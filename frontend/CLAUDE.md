@@ -21,6 +21,7 @@ frontend/
 │   │   ├── QueryInput.tsx    # Question input textarea
 │   │   ├── UserMessage.tsx   # User message bubble
 │   │   ├── AssistantMessage.tsx # AI response with markdown
+│   │   ├── TranscriptModal.tsx # Debug modal for API transcript
 │   │   └── index.ts          # Component exports
 │   ├── hooks/
 │   │   ├── useSettings.ts    # Settings with localStorage persistence
@@ -106,7 +107,7 @@ The streaming endpoint sends these event types:
 | `tool_result` | `{ tool: string, ... }` | Tool result |
 | `turn_complete` | `{ is_final: boolean }` | Agentic turn finished (reasoning vs final answer) |
 | `error` | `{ message: string }` | Error occurred |
-| `done` | `{ complete: boolean }` | Response complete |
+| `done` | `{ complete: boolean, transcript?: Transcript }` | Response complete with API transcript |
 
 ## Settings
 
@@ -119,12 +120,13 @@ Settings are persisted to localStorage under the key `pf-rules-settings`:
 - **reranker_model**: "ms-marco" | "bge-large" | "llm-haiku" | null (default: null)
 - **verbose**: boolean (default: false) - Server-side debug logging
 - **show_reasoning**: boolean (default: false) - Display AI reasoning in UI
+- **show_transcript**: boolean (default: false) - Show "View transcript" button on messages
 
 ## Component Details
 
 ### ChatContainer
 
-Displays the message list with auto-scroll. Shows a welcome message when empty. During streaming, shows current turn text with pending styling when tool calls are in progress. Passes `showReasoning` setting to AssistantMessage components.
+Displays the message list with auto-scroll. Shows a welcome message when empty. During streaming, shows current turn text with pending styling when tool calls are in progress. Passes `showReasoning` and `showTranscript` settings to AssistantMessage components.
 
 ### QueryInput
 
@@ -143,6 +145,7 @@ Slide-out drawer with:
 - Reranker model dropdown
 - Show reasoning toggle (Debug section)
 - Verbose logging toggle (Debug section)
+- Show transcript toggle (Debug section)
 - Reset to defaults button
 
 ### AssistantMessage
@@ -151,5 +154,15 @@ Renders AI responses with:
 - Markdown formatting via react-markdown
 - Tool call badges showing searches and links
 - Collapsible reasoning section (when show_reasoning enabled)
+- "View transcript" button (when show_transcript enabled and transcript available)
 - Pending styling during multi-turn streaming
 - Streaming cursor animation
+
+### TranscriptModal
+
+Debug modal for viewing the full API transcript:
+- Collapsible system prompt section
+- Messages list with formatted content blocks (text, tool_use, tool_result)
+- Copy-to-clipboard for full JSON transcript
+- Close on Escape key or backdrop click
+- Scrollable content for long transcripts

@@ -38,7 +38,32 @@ The `/api/ask` endpoint uses Server-Sent Events (SSE) to stream responses as the
 - `timing_summary` - Final timing summary with all operations
 - `turn_complete` - Agentic turn finished, with `is_final` flag indicating if this was the final answer or intermediate reasoning
 - `error` - An error occurred
-- `done` - Response complete
+- `done` - Response complete (includes full API transcript for debugging)
+
+### Done Event
+
+The `done` event signals completion and includes the full API transcript for debugging:
+
+```json
+{
+  "event": "done",
+  "data": {
+    "complete": true,
+    "transcript": {
+      "system_prompt": "You are a Pathfinder 1e rules expert...",
+      "messages": [
+        {"role": "user", "content": "..."},
+        {"role": "assistant", "content": [...]},
+        ...
+      ]
+    }
+  }
+}
+```
+
+The transcript contains:
+- `system_prompt` - The full system prompt sent to Claude
+- `messages` - The complete messages array including user prompts with context, assistant responses, tool_use blocks, and tool_result blocks
 
 ### Turn Complete Event
 
