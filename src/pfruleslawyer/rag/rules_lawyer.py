@@ -17,7 +17,7 @@ MODEL_IDS = {
 
 SEARCH_TOOL = {
     "name": "search_rules",
-    "description": "Search the Pathfinder 1e rules database for additional rules sections. Use this when you need more information about specific rules, conditions, abilities, or mechanics not covered in the provided context. It's best to use this to look up one specific term or mechanic at a time. If a search result is marked as duplicate, it means it was already retrieved in the initial search or a previous search. If all or most of the results of your search are duplicates, you've exhausted the available rules and should assume there's nothing more relevant, or try a different search topic.",
+    "description": "Search the Pathfinder 1e rules database for additional rules sections. Use this when you need more information about specific rules, conditions, abilities, or mechanics not covered in the provided context. It's best to use this to look up one specific term or mechanic at a time. The output will indicate if some of the results are rules sections that were already retrieved in the initial search or a previous use of this tool. If all or most of the results of your search were already retrieved, you've exhausted the available rules and should assume there's nothing more relevant, or try a different search topic.",
     "input_schema": {
         "type": "object",
         "properties": {
@@ -121,7 +121,7 @@ def format_score_breakdown(result: dict, indent: str = "      ") -> list[str]:
 
     # Combined/rerank score if available, otherwise retrieval score
     if 'combined_score' in result:
-        lines.append(f"{indent}{Colors.DIM}combined: {result['combined_score']:.3f} (rerank: {result['rerank_score']:.2f}, retrieval: {result['score']:.3f}){Colors.RESET}")
+        lines.append(f"{indent}{Colors.DIM}combined: {result['combined_score']:.3f} (rerank: {result['rerank_contribution']:.3f}, retrieval: {result['retrieval_contribution']:.3f}){Colors.RESET}")
     else:
         lines.append(f"{indent}{Colors.DIM}score: {result['score']:.3f}{Colors.RESET}")
 
@@ -170,7 +170,8 @@ def print_search_results(results: list[dict], verbose: bool = False,
 def execute_search(query: str, store: RulesVectorStore, n_results: int = 5,
                    rerank: bool = True, verbose: bool = False,
                    seen_ids: set[str] | None = None,
-                   reranker_model: str | None = None) -> tuple[str, list[str], list[dict]]:
+                   reranker_model: str | None = None,
+                   original_query: str | None = None) -> tuple[str, list[str], list[dict]]:
     """Execute a search and return formatted results for tool response.
 
     Args:
@@ -181,11 +182,15 @@ def execute_search(query: str, store: RulesVectorStore, n_results: int = 5,
         verbose: Whether to print debug info
         seen_ids: Set of chunk IDs already retrieved this session
         reranker_model: Reranker model to use (default: ms-marco)
+        original_query: The original user question (for LLM reranker context)
 
     Returns:
         Tuple of (formatted_context, list_of_new_ids, list_of_new_results)
     """
-    results = store.query(query, n_results=n_results, rerank=rerank, reranker_model=reranker_model)
+    results = store.query(
+        query, n_results=n_results, rerank=rerank, reranker_model=reranker_model,
+        original_query=original_query
+    )
 
     # Separate new vs already-seen results
     if seen_ids:
@@ -341,7 +346,8 @@ def ask_rules_question(
                     search_results, new_ids, _ = execute_search(
                         query, store, n_results=n_results,
                         rerank=rerank, verbose=verbose,
-                        seen_ids=seen_ids, reranker_model=reranker_model
+                        seen_ids=seen_ids, reranker_model=reranker_model,
+                        original_query=question
                     )
                 seen_ids.update(new_ids)
 

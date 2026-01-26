@@ -19,14 +19,34 @@ RERANKER_MODELS = {
 DEFAULT_RERANKER = "ms-marco"
 
 # Prompt template for LLM-based reranking
-LLM_RERANK_PROMPT = '''Rate each document's relevance to the search query on a 1-5 scale:
-- 5: Directly answers the query with specific relevant rules
-- 4: Highly relevant, contains key information for the query
+LLM_RERANK_PROMPT = '''Rate each document's relevance to the user's question on a 1-5 scale:
+- 5: Directly answers the question with specific relevant rules
+- 4: Highly relevant, contains key information for the question
 - 3: Moderately relevant, related topic but may not fully answer
 - 2: Tangentially related, mentions some query terms
-- 1: Not relevant to the query
+- 1: Not relevant to the question
 
 ## Query
+{query}
+
+## Documents
+{documents}
+
+Return JSON mapping document IDs to scores:
+{{"doc_0": 4, "doc_1": 2, ...}}'''
+
+# Prompt template when original question differs from search query
+LLM_RERANK_PROMPT_WITH_ORIGINAL = '''Rate each document's relevance to the user's question on a 1-5 scale:
+- 5: Directly answers the question with specific relevant rules
+- 4: Highly relevant, contains key information for the question
+- 3: Moderately relevant, related topic but may not fully answer
+- 2: Tangentially related, mentions some query terms
+- 1: Not relevant to the question
+
+## Original Question
+{original_query}
+
+## Search Query
 {query}
 
 ## Documents
@@ -140,12 +160,15 @@ class Reranker:
 
         return scores
 
-    def _rerank_with_llm(self, query: str, results: list[dict]) -> list[dict]:
+    def _rerank_with_llm(
+        self, query: str, results: list[dict], original_query: str | None = None
+    ) -> list[dict]:
         """Rerank results using Claude Haiku LLM.
 
         Args:
             query: The search query
             results: List of result dicts from vector search
+            original_query: The original user question (if different from search query)
 
         Returns:
             Results with 'rerank_score' added (on 1-5 scale, to be normalized later)
@@ -159,7 +182,13 @@ class Reranker:
             doc_texts.append(self._format_doc_for_llm(f"doc_{i}", result))
         documents = "\n\n".join(doc_texts)
 
-        prompt = LLM_RERANK_PROMPT.format(query=query, documents=documents)
+        # Use prompt with original question if it differs from the search query
+        if original_query and original_query != query:
+            prompt = LLM_RERANK_PROMPT_WITH_ORIGINAL.format(
+                original_query=original_query, query=query, documents=documents
+            )
+        else:
+            prompt = LLM_RERANK_PROMPT.format(query=query, documents=documents)
 
         try:
             client = self._ensure_anthropic_client()
@@ -229,7 +258,9 @@ class Reranker:
 
             # Combine with retrieval score (weighted average)
             retrieval_score = result.get("score", 0.5)
-            result["combined_score"] = rerank_weight * normalized_rerank + retrieval_weight * retrieval_score
+            result["rerank_contribution"] = rerank_weight * normalized_rerank
+            result["retrieval_contribution"] = retrieval_weight * retrieval_score
+            result["combined_score"] = result["rerank_contribution"] + result["retrieval_contribution"]
 
         return sorted(results, key=lambda x: x["combined_score"], reverse=True)
 
@@ -237,7 +268,8 @@ class Reranker:
         self,
         query: str,
         results: list[dict],
-        weight_getter: "callable[[str], float] | None" = None
+        weight_getter: "callable[[str], float] | None" = None,
+        original_query: str | None = None
     ) -> list[dict]:
         """Rerank results using cross-encoder or LLM relevance scores.
 
@@ -250,6 +282,8 @@ class Reranker:
             weight_getter: Optional callable that takes a category name and returns
                           the rerank_weight for that category. If None, uses global
                           RERANK_WEIGHT constant.
+            original_query: The original user question (for LLM reranker context
+                           when the search query differs from the original question)
 
         Returns:
             Results sorted by relevance score, with
@@ -260,7 +294,7 @@ class Reranker:
 
         if self._model_name == "llm-haiku":
             # LLM-based reranking
-            results = self._rerank_with_llm(query, results)
+            results = self._rerank_with_llm(query, results, original_query=original_query)
             # LLM scores are 1-5, normalize using fixed range
             return self._compute_combined_scores(results, weight_getter, score_range=(1.0, 5.0))
         else:

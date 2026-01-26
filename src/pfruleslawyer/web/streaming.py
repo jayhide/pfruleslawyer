@@ -131,7 +131,8 @@ async def stream_rules_question(
     results = await loop.run_in_executor(
         None,
         lambda: store.query(
-            question, n_results=n_results, rerank=rerank, reranker_model=reranker_model
+            question, n_results=n_results, rerank=rerank, reranker_model=reranker_model,
+            original_query=question
         ),
     )
     if ctx:
@@ -293,6 +294,7 @@ async def stream_rules_question(
                         verbose=verbose,
                         seen_ids=seen_ids,
                         reranker_model=reranker_model,
+                        original_query=question,
                     ),
                 )
                 if ctx:

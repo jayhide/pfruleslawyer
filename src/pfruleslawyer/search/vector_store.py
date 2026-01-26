@@ -780,7 +780,8 @@ Keywords: {keywords_str}
         n_results: int = 5,
         include_content: bool = True,
         rerank: bool = True,
-        reranker_model: str | None = None
+        reranker_model: str | None = None,
+        original_query: str | None = None
     ) -> list[dict]:
         """Query the vector store for relevant sections.
 
@@ -793,6 +794,8 @@ Keywords: {keywords_str}
             include_content: Whether to include full content in results
             rerank: Whether to use cross-encoder reranking (default True)
             reranker_model: Reranker model to use (default: ms-marco)
+            original_query: The original user question (for LLM reranker context
+                           when the search query differs from the original question)
 
         Returns:
             List of result dicts with id, title, description, score, and optionally content.
@@ -965,7 +968,9 @@ Keywords: {keywords_str}
                 weights = self._get_weights_for_category(category)
                 return weights.get("rerank_weight", RERANK_WEIGHT)
 
-            candidates = reranker.rerank(query_text, candidates, weight_getter=get_rerank_weight)
+            candidates = reranker.rerank(
+                query_text, candidates, weight_getter=get_rerank_weight, original_query=original_query
+            )
             # Take top n after reranking
             candidates = candidates[:n_results]
 
