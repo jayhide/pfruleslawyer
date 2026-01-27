@@ -107,7 +107,7 @@ def format_context(results: list[dict], max_sections: int = 5) -> str:
                 content = parts[1]
 
         source = result.get('source_name', result['source_file'])
-        sections.append(f"### {result['title']} (from {source})\n\n{content}")
+        sections.append(f"# SOURCE {i}: {result['title']} (from {source})\n\n{content}")
 
     return "\n\n---\n\n".join(sections)
 
