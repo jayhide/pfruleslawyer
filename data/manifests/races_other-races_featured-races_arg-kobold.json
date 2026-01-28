@@ -1,0 +1,196 @@
+{
+  "file": "arg-kobold.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/featured-races/arg-kobold/",
+  "source_name": "Race: Kobold (5 RP)",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "kobold_5_rp_standard_racial_traits",
+      "title": "Kobold (5 RP) Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Kobold (5 RP), including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "kobold (5 rp)",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_beast_bond",
+      "title": "Beast Bond (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Beast Bond {#beast_bond}",
+      "description": "The Beast Bond alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "beast bond",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_day_raider",
+      "title": "Day Raider (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Day Raider {#day_raider}",
+      "description": "The Day Raider alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "day raider",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_dragon_affinity",
+      "title": "Dragon Affinity (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Dragon Affinity {#dragon_affinity}",
+      "description": "The Dragon Affinity alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "dragon affinity",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_dragonmaw",
+      "title": "Dragonmaw (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Dragonmaw {#dragonmaw}",
+      "description": "The Dragonmaw alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "dragonmaw",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_dragonscaled",
+      "title": "Dragon-Scaled (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Dragon-Scaled {#dragonscaled}",
+      "description": "The Dragon-Scaled alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "dragon-scaled",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_echo_whistler",
+      "title": "Echo Whistler (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Echo Whistler {#echo_whistler}",
+      "description": "The Echo Whistler alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "echo whistler",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_frightener",
+      "title": "Frightener (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Frightener {#frightener}",
+      "description": "The Frightener alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "frightener",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_gliding_wings",
+      "title": "Gliding Wings (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Gliding Wings {#gliding_wings}",
+      "description": "The Gliding Wings alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "gliding wings",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_jester",
+      "title": "Jester (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Jester {#jester}",
+      "description": "The Jester alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "jester",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_prehensile_tail",
+      "title": "Prehensile Tail (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Prehensile Tail {#prehensile_tail}",
+      "description": "The Prehensile Tail alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "prehensile tail",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_secret_strider",
+      "title": "Secret Strider (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Secret Strider {#secret_strider}",
+      "description": "The Secret Strider alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "secret strider",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_shoulder_to_shoulder",
+      "title": "Shoulder to Shoulder (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Shoulder to Shoulder {#shoulder_to_shoulder}",
+      "description": "The Shoulder to Shoulder alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "shoulder to shoulder",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_spellcaster_sneak",
+      "title": "Spellcaster Sneak (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Spellcaster Sneak {#spellcaster_sneak}",
+      "description": "The Spellcaster Sneak alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "spellcaster sneak",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_wild_forest_kobold",
+      "title": "Wild Forest Kobold (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Wild Forest Kobold {#wild_forest_kobold}",
+      "description": "The Wild Forest Kobold alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "wild forest kobold",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_wyrmcrowned",
+      "title": "Wyrmcrowned (Kobold (5 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Wyrmcrowned {#wyrmcrowned}",
+      "description": "The Wyrmcrowned alternate racial trait for Kobold (5 RP).",
+      "keywords": [
+        "kobold (5 rp)",
+        "wyrmcrowned",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kobold_5_rp_favored_class_options",
+      "title": "Kobold (5 RP) Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Kobold (5 RP) characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "kobold (5 rp)",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

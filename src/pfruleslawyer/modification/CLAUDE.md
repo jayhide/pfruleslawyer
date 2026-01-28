@@ -49,6 +49,7 @@ for entry in modifier.get_all_modified_urls():
 | `remove_lines` | Remove lines matching regex | `pattern` |
 | `remove_text` | Remove exact text | `text` |
 | `replace` | Regex find-and-replace | `pattern`, `replacement` |
+| `transform_traits_to_headings` | Convert bullet traits to headings | `section_heading`, `heading_level` (optional) |
 
 ### remove_section
 
@@ -88,6 +89,33 @@ Regex find-and-replace. Supports backreferences.
 - type: replace
   pattern: "\\[Show\\].*?\\[Hide\\]"
   replacement: ""
+```
+
+### transform_traits_to_headings
+
+Converts bullet point traits into headings within a section. Used for race pages where alternate racial traits are formatted as bullets but need to be extracted as individual sections.
+
+Converts lines like:
+```markdown
+* **Trait Name**: Description text...
+* **Trait Name (RP cost)**: Description text...
+```
+
+Into:
+```markdown
+#### Trait Name {#trait_name}
+
+Description text...
+```
+
+Parameters:
+- `section_heading` (required): The heading that starts the section to transform
+- `heading_level` (optional, default: 4): The heading level to use (e.g., 4 for `####`)
+
+```yaml
+- type: transform_traits_to_headings
+  section_heading: "### Alternate Racial Traits"
+  heading_level: 4
 ```
 
 ## Configuration

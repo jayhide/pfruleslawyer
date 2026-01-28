@@ -49,6 +49,7 @@ modifications:
 | `remove_lines` | Remove lines matching regex | `pattern` |
 | `remove_text` | Remove exact text | `text` |
 | `replace` | Regex find-and-replace | `pattern`, `replacement` |
+| `transform_traits_to_headings` | Convert bullet traits to headings | `section_heading`, `heading_level` (optional) |
 
 #### Preview Commands
 
@@ -155,6 +156,7 @@ entries:
 | `template` | Template-based extraction (spells, feats) | No |
 | `faq` | Q&A pair extraction from FAQ pages | No |
 | `class` | Class feature extraction with TOC | Yes |
+| `race` | Race page extraction (traits, favored class) | No |
 
 #### Exclude Patterns
 

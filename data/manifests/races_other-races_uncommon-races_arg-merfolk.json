@@ -1,0 +1,86 @@
+{
+  "file": "arg-merfolk.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/uncommon-races/arg-merfolk/",
+  "source_name": "Race: Merfolk",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "merfolk_standard_racial_traits",
+      "title": "Merfolk Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Merfolk, including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "merfolk",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "merfolk_darkvision",
+      "title": "Darkvision (Merfolk Alternate Racial Trait)",
+      "anchor_heading": "#### Darkvision {#darkvision}",
+      "description": "The Darkvision alternate racial trait for Merfolk.",
+      "keywords": [
+        "merfolk",
+        "darkvision",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "merfolk_seasinger",
+      "title": "Seasinger (Merfolk Alternate Racial Trait)",
+      "anchor_heading": "#### Seasinger {#seasinger}",
+      "description": "The Seasinger alternate racial trait for Merfolk.",
+      "keywords": [
+        "merfolk",
+        "seasinger",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "merfolk_secret_magic",
+      "title": "Secret Magic (Merfolk Alternate Racial Trait)",
+      "anchor_heading": "#### Secret Magic {#secret_magic}",
+      "description": "The Secret Magic alternate racial trait for Merfolk.",
+      "keywords": [
+        "merfolk",
+        "secret magic",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "merfolk_strongtail",
+      "title": "Strongtail (Merfolk Alternate Racial Trait)",
+      "anchor_heading": "#### Strongtail {#strongtail}",
+      "description": "The Strongtail alternate racial trait for Merfolk.",
+      "keywords": [
+        "merfolk",
+        "strongtail",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "merfolk_unexpected_ally",
+      "title": "Unexpected Ally (Merfolk Alternate Racial Trait)",
+      "anchor_heading": "#### Unexpected Ally {#unexpected_ally}",
+      "description": "The Unexpected Ally alternate racial trait for Merfolk.",
+      "keywords": [
+        "merfolk",
+        "unexpected ally",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "merfolk_favored_class_options",
+      "title": "Merfolk Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Merfolk characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "merfolk",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

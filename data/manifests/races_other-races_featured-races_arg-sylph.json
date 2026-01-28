@@ -1,0 +1,141 @@
+{
+  "file": "arg-sylph.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/featured-races/arg-sylph/",
+  "source_name": "Race: Sylph (6 RP)",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "sylph_6_rp_standard_racial_traits",
+      "title": "Sylph (6 RP) Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Sylph (6 RP), including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "sylph (6 rp)",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_air_insight",
+      "title": "Air Insight (Sylph (6 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Air Insight {#air_insight}",
+      "description": "The Air Insight alternate racial trait for Sylph (6 RP).",
+      "keywords": [
+        "sylph (6 rp)",
+        "air insight",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_breezekissed",
+      "title": "Breeze-Kissed (Sylph (6 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Breeze-Kissed {#breezekissed}",
+      "description": "The Breeze-Kissed alternate racial trait for Sylph (6 RP).",
+      "keywords": [
+        "sylph (6 rp)",
+        "breeze-kissed",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_like_the_wind",
+      "title": "Like the Wind (Sylph (6 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Like the Wind {#like_the_wind}",
+      "description": "The Like the Wind alternate racial trait for Sylph (6 RP).",
+      "keywords": [
+        "sylph (6 rp)",
+        "like the wind",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_mostly_human",
+      "title": "Mostly Human (Sylph (6 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Mostly Human {#mostly_human}",
+      "description": "The Mostly Human alternate racial trait for Sylph (6 RP).",
+      "keywords": [
+        "sylph (6 rp)",
+        "mostly human",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_sky_speaker",
+      "title": "Sky Speaker (Sylph (6 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Sky Speaker {#sky_speaker}",
+      "description": "The Sky Speaker alternate racial trait for Sylph (6 RP).",
+      "keywords": [
+        "sylph (6 rp)",
+        "sky speaker",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_secretive",
+      "title": "Secretive (Sylph (6 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Secretive {#secretive}",
+      "description": "The Secretive alternate racial trait for Sylph (6 RP).",
+      "keywords": [
+        "sylph (6 rp)",
+        "secretive",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_storm_in_the_blood",
+      "title": "Storm in the Blood (Sylph (6 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Storm in the Blood {#storm_in_the_blood}",
+      "description": "The Storm in the Blood alternate racial trait for Sylph (6 RP).",
+      "keywords": [
+        "sylph (6 rp)",
+        "storm in the blood",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_thunderous_resilience",
+      "title": "Thunderous Resilience (Sylph (6 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Thunderous Resilience {#thunderous_resilience}",
+      "description": "The Thunderous Resilience alternate racial trait for Sylph (6 RP).",
+      "keywords": [
+        "sylph (6 rp)",
+        "thunderous resilience",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_weather_savvy",
+      "title": "Weather Savvy (Sylph (6 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Weather Savvy {#weather_savvy}",
+      "description": "The Weather Savvy alternate racial trait for Sylph (6 RP).",
+      "keywords": [
+        "sylph (6 rp)",
+        "weather savvy",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_whispering_wind",
+      "title": "Whispering Wind (Sylph (6 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Whispering Wind {#whispering_wind}",
+      "description": "The Whispering Wind alternate racial trait for Sylph (6 RP).",
+      "keywords": [
+        "sylph (6 rp)",
+        "whispering wind",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "sylph_6_rp_favored_class_options",
+      "title": "Sylph (6 RP) Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Sylph (6 RP) characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "sylph (6 rp)",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

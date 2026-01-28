@@ -1,0 +1,86 @@
+{
+  "file": "arg-duergar.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/uncommon-races/arg-duergar/",
+  "source_name": "Race: Duergar (8 RP)",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "duergar_8_rp_standard_racial_traits",
+      "title": "Duergar (8 RP) Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Duergar (8 RP), including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "duergar (8 rp)",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "duergar_8_rp_blood_enmity",
+      "title": "Blood Enmity (Duergar (8 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Blood Enmity {#blood_enmity}",
+      "description": "The Blood Enmity alternate racial trait for Duergar (8 RP).",
+      "keywords": [
+        "duergar (8 rp)",
+        "blood enmity",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "duergar_8_rp_daysighted",
+      "title": "Daysighted (Duergar (8 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Daysighted {#daysighted}",
+      "description": "The Daysighted alternate racial trait for Duergar (8 RP).",
+      "keywords": [
+        "duergar (8 rp)",
+        "daysighted",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "duergar_8_rp_deep_magic",
+      "title": "Deep Magic (Duergar (8 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Deep Magic {#deep_magic}",
+      "description": "The Deep Magic alternate racial trait for Duergar (8 RP).",
+      "keywords": [
+        "duergar (8 rp)",
+        "deep magic",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "duergar_8_rp_dwarf_traits",
+      "title": "Dwarf Traits (Duergar (8 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Dwarf Traits {#dwarf_traits}",
+      "description": "The Dwarf Traits alternate racial trait for Duergar (8 RP).",
+      "keywords": [
+        "duergar (8 rp)",
+        "dwarf traits",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "duergar_8_rp_magical_taskmaster",
+      "title": "Magical Taskmaster (Duergar (8 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Magical Taskmaster {#magical_taskmaster}",
+      "description": "The Magical Taskmaster alternate racial trait for Duergar (8 RP).",
+      "keywords": [
+        "duergar (8 rp)",
+        "magical taskmaster",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "duergar_8_rp_favored_class_options",
+      "title": "Duergar (8 RP) Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Duergar (8 RP) characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "duergar (8 rp)",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

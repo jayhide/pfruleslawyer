@@ -1,0 +1,86 @@
+{
+  "file": "arg-vanaras.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/uncommon-races/arg-vanaras/",
+  "source_name": "Race: Vanara (8 RP)",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "vanara_8_rp_standard_racial_traits",
+      "title": "Vanara (8 RP) Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Vanara (8 RP), including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "vanara (8 rp)",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "vanara_8_rp_acrobatic",
+      "title": "Acrobatic (Vanara (8 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Acrobatic {#acrobatic}",
+      "description": "The Acrobatic alternate racial trait for Vanara (8 RP).",
+      "keywords": [
+        "vanara (8 rp)",
+        "acrobatic",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "vanara_8_rp_change_size_su",
+      "title": "Change Size (Su) (Vanara (8 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Change Size (Su) {#change_size_su}",
+      "description": "The Change Size (Su) alternate racial trait for Vanara (8 RP).",
+      "keywords": [
+        "vanara (8 rp)",
+        "change size (su)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "vanara_8_rp_risky_troublemaker",
+      "title": "Risky Troublemaker (Vanara (8 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Risky Troublemaker {#risky_troublemaker}",
+      "description": "The Risky Troublemaker alternate racial trait for Vanara (8 RP).",
+      "keywords": [
+        "vanara (8 rp)",
+        "risky troublemaker",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "vanara_8_rp_tree_stranger",
+      "title": "Tree Stranger (Vanara (8 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Tree Stranger {#tree_stranger}",
+      "description": "The Tree Stranger alternate racial trait for Vanara (8 RP).",
+      "keywords": [
+        "vanara (8 rp)",
+        "tree stranger",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "vanara_8_rp_whitecape",
+      "title": "Whitecape (Vanara (8 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Whitecape {#whitecape}",
+      "description": "The Whitecape alternate racial trait for Vanara (8 RP).",
+      "keywords": [
+        "vanara (8 rp)",
+        "whitecape",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "vanara_8_rp_favored_class_options",
+      "title": "Vanara (8 RP) Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Vanara (8 RP) characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "vanara (8 rp)",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

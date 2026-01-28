@@ -11,6 +11,30 @@ modifications:
       - type: remove_section
         start_heading: "### All Paizo Rods"
 
+  # ---------------------------------------------------------------------------
+  # Races - Transform alternate trait bullets to headings for extraction
+  # ---------------------------------------------------------------------------
+  # Core Races
+  - pattern: https://www.d20pfsrd.com/races/core-races/*/
+    operations:
+      - type: transform_traits_to_headings
+        section_heading: "### Alternate Racial Traits"
+        heading_level: 4
+
+  # Featured Races
+  - pattern: https://www.d20pfsrd.com/races/other-races/featured-races/*/
+    operations:
+      - type: transform_traits_to_headings
+        section_heading: "### Alternate Racial Traits"
+        heading_level: 4
+
+  # Uncommon Races
+  - pattern: https://www.d20pfsrd.com/races/other-races/uncommon-races/*/
+    operations:
+      - type: transform_traits_to_headings
+        section_heading: "### Alternate Racial Traits"
+        heading_level: 4
+
   # Example:
   # - pattern: https://www.d20pfsrd.com/feats/*/*
   #   operations:

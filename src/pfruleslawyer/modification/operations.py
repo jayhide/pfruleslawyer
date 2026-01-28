@@ -157,12 +157,140 @@ def replace_text(
     return result, change_desc
 
 
+def slugify(text: str, max_length: int = 60) -> str:
+    """Convert text to snake_case slug for use as anchor ID."""
+    text = text.lower()
+    text = re.sub(r'[^\w\s]', '', text)  # Remove punctuation
+    text = re.sub(r'\s+', '_', text)     # Spaces to underscores
+    text = re.sub(r'_+', '_', text)      # Collapse multiple underscores
+    text = text.strip('_')
+    return text[:max_length]
+
+
+def transform_traits_to_headings(
+    markdown: str,
+    section_heading: str,
+    heading_level: int = 4
+) -> tuple[str, str | None]:
+    """Transform bullet point traits into headings within a section.
+
+    Converts lines like:
+        * **Trait Name**: Description text...
+        * **Trait Name (RP cost)**: Description text...
+    Into:
+        #### Trait Name {#trait_name}
+
+        Description text...
+
+    Args:
+        markdown: The markdown content to modify
+        section_heading: Heading that starts the section (e.g., "### Alternate Racial Traits")
+        heading_level: Level for generated headings (default: 4 for ####)
+
+    Returns:
+        Tuple of (modified_markdown, change_description or None if no change)
+    """
+    lines = markdown.split('\n')
+
+    # Parse section heading level
+    heading_match = re.match(r'^(#{1,6})\s+(.+)$', section_heading)
+    if not heading_match:
+        return markdown, None
+
+    section_level = len(heading_match.group(1))
+    section_text = heading_match.group(2).strip()
+    # Strip anchor ID if present in search pattern
+    section_text = re.sub(r'\s*\{#[^}]+\}\s*$', '', section_text)
+
+    # Find section start
+    section_start = None
+    for i, line in enumerate(lines):
+        line_match = re.match(r'^(#{1,6})\s+(.+)$', line)
+        if line_match:
+            level = len(line_match.group(1))
+            text = line_match.group(2).strip()
+            # Strip anchor ID for comparison
+            text = re.sub(r'\s*\{#[^}]+\}\s*$', '', text)
+            if level == section_level and text == section_text:
+                section_start = i
+                break
+
+    if section_start is None:
+        return markdown, None
+
+    # Find section end (next heading at same or higher level)
+    section_end = len(lines)
+    for i in range(section_start + 1, len(lines)):
+        line_match = re.match(r'^(#{1,6})\s+', lines[i])
+        if line_match:
+            level = len(line_match.group(1))
+            if level <= section_level:
+                section_end = i
+                break
+
+    # Process lines in section, converting trait bullets to headings
+    result_lines = lines[:section_start + 1]  # Include section heading
+    trait_count = 0
+    heading_prefix = '#' * heading_level
+
+    # Pattern to match trait bullets: * **Trait Name**: or * **Trait Name (RP cost)**:
+    # Also handles * **Trait Name** (RP cost): format
+    trait_pattern = re.compile(
+        r'^\*\s+\*\*([^*]+)\*\*\s*(?:\(([^)]+)\)\s*)?:?\s*(.*)$'
+    )
+
+    i = section_start + 1
+    while i < section_end:
+        line = lines[i]
+        match = trait_pattern.match(line)
+
+        if match:
+            trait_name = match.group(1).strip()
+            rp_cost = match.group(2)  # May be None
+            rest_of_line = match.group(3).strip()
+
+            # Generate anchor ID from trait name
+            anchor_id = slugify(trait_name)
+
+            # Build the new heading
+            new_heading = f"{heading_prefix} {trait_name} {{#{anchor_id}}}"
+            result_lines.append('')  # Blank line before heading
+            result_lines.append(new_heading)
+            result_lines.append('')  # Blank line after heading
+
+            # Build the description line
+            if rp_cost:
+                desc_line = f"({rp_cost}) {rest_of_line}" if rest_of_line else f"({rp_cost})"
+            else:
+                desc_line = rest_of_line
+
+            if desc_line:
+                result_lines.append(desc_line)
+
+            trait_count += 1
+        else:
+            result_lines.append(line)
+
+        i += 1
+
+    # Add remaining lines after section
+    result_lines.extend(lines[section_end:])
+
+    if trait_count == 0:
+        return markdown, None
+
+    result = '\n'.join(result_lines)
+    change_desc = f"Transformed {trait_count} trait bullet(s) to H{heading_level} headings in '{section_heading}'"
+    return result, change_desc
+
+
 # Map operation type names to functions
 OPERATIONS = {
     "remove_section": remove_section,
     "remove_lines": remove_lines,
     "remove_text": remove_text,
     "replace": replace_text,
+    "transform_traits_to_headings": transform_traits_to_headings,
 }
 
 
@@ -213,6 +341,13 @@ def apply_operation(markdown: str, operation: dict) -> tuple[str, str | None]:
         if replacement is None:
             raise ValueError("replace requires 'replacement'")
         return replace_text(markdown, pattern, replacement)
+
+    elif op_type == "transform_traits_to_headings":
+        section_heading = operation.get("section_heading")
+        if not section_heading:
+            raise ValueError("transform_traits_to_headings requires 'section_heading'")
+        heading_level = operation.get("heading_level", 4)
+        return transform_traits_to_headings(markdown, section_heading, heading_level)
 
     # Should never reach here due to earlier check
     raise ValueError(f"Unhandled operation type: {op_type}")

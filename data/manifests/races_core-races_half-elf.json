@@ -1,0 +1,493 @@
+{
+  "file": "half-elf.md",
+  "source_path": "https://www.d20pfsrd.com/races/core-races/half-elf/",
+  "source_name": "Race: Half-elves",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "halfelves_standard_racial_traits",
+      "title": "Half-elves Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Half-elves, including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "half-elves",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "halfelves_alert_for_betrayal",
+      "title": "Alert for Betrayal (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Alert for Betrayal {#alert_for_betrayal}",
+      "description": "The Alert for Betrayal alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "alert for betrayal",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_ancestral_arms",
+      "title": "Ancestral Arms (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Ancestral Arms {#ancestral_arms}",
+      "description": "The Ancestral Arms alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "ancestral arms",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_arcane_training",
+      "title": "Arcane Training (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Arcane Training {#arcane_training}",
+      "description": "The Arcane Training alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "arcane training",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_behind_the_veil_1_rp",
+      "title": "Behind the Veil (1 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Behind the Veil (1 RP) {#behind_the_veil_1_rp}",
+      "description": "The Behind the Veil (1 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "behind the veil (1 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_blended_view_2_rp",
+      "title": "Blended View (2 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Blended View (2 RP) {#blended_view_2_rp}",
+      "description": "The Blended View (2 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "blended view (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_child_of_the_sea_from_coastal_regions",
+      "title": "Child of the Sea (from Coastal Regions) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Child of the Sea (from Coastal Regions) {#child_of_the_sea_from_coastal_regions}",
+      "description": "The Child of the Sea (from Coastal Regions) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "child of the sea (from coastal regions)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_coldhoned_from_arctic_region",
+      "title": "Cold-Honed (from Arctic Region) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Cold-Honed (from Arctic Region) {#coldhoned_from_arctic_region}",
+      "description": "The Cold-Honed (from Arctic Region) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "cold-honed (from arctic region)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_dimdweller_2_rp",
+      "title": "Dimdweller (2 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Dimdweller (2 RP) {#dimdweller_2_rp}",
+      "description": "The Dimdweller (2 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "dimdweller (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_dragon_soul_4_rp",
+      "title": "Dragon Soul (4 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Dragon Soul (4 RP) {#dragon_soul_4_rp}",
+      "description": "The Dragon Soul (4 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "dragon soul (4 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_dreamer",
+      "title": "Dreamer (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Dreamer {#dreamer}",
+      "description": "The Dreamer alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "dreamer",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_drowblooded",
+      "title": "Drow-Blooded (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Drow-Blooded {#drowblooded}",
+      "description": "The Drow-Blooded alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "drow-blooded",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_drow_heritage",
+      "title": "Drow Heritage (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Drow Heritage {#drow_heritage}",
+      "description": "The Drow Heritage alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "drow heritage",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_drow_magic",
+      "title": "Drow Magic (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Drow Magic {#drow_magic}",
+      "description": "The Drow Magic alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "drow magic",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_drowtrained",
+      "title": "Drow-Trained (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Drow-Trained {#drowtrained}",
+      "description": "The Drow-Trained alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "drow-trained",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_dual_minded",
+      "title": "Dual Minded (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Dual Minded {#dual_minded}",
+      "description": "The Dual Minded alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "dual minded",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_dusksight_2_rp",
+      "title": "Dusksight (2 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Dusksight (2 RP) {#dusksight_2_rp}",
+      "description": "The Dusksight (2 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "dusksight (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_elfscorned",
+      "title": "Elf-Scorned (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Elf-Scorned {#elfscorned}",
+      "description": "The Elf-Scorned alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "elf-scorned",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_eye_for_opportunity",
+      "title": "Eye for Opportunity (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Eye for Opportunity {#eye_for_opportunity}",
+      "description": "The Eye for Opportunity alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "eye for opportunity",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_fey_magic_2_rp",
+      "title": "Fey Magic (2 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Fey Magic (2 RP) {#fey_magic_2_rp}",
+      "description": "The Fey Magic (2 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "fey magic (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_fey_thoughts_1_rp",
+      "title": "Fey Thoughts (1 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Fey Thoughts (1 RP) {#fey_thoughts_1_rp}",
+      "description": "The Fey Thoughts (1 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "fey thoughts (1 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_inspire_imitation",
+      "title": "Inspire Imitation (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Inspire Imitation {#inspire_imitation}",
+      "description": "The Inspire Imitation alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "inspire imitation",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_integrated",
+      "title": "Integrated (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Integrated {#integrated}",
+      "description": "The Integrated alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "integrated",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_jungle_affinity_from_a_jungle",
+      "title": "Jungle Affinity (from a Jungle) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Jungle Affinity (from a Jungle) {#jungle_affinity_from_a_jungle}",
+      "description": "The Jungle Affinity (from a Jungle) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "jungle affinity (from a jungle)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_kindredraised",
+      "title": "Kindred-Raised (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Kindred-Raised {#kindredraised}",
+      "description": "The Kindred-Raised alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "kindred-raised",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_mismatched",
+      "title": "Mismatched (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Mismatched {#mismatched}",
+      "description": "The Mismatched alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "mismatched",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_mordant_envoy_from_mountainous_terrain",
+      "title": "Mordant Envoy (from Mountainous Terrain) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Mordant Envoy (from Mountainous Terrain) {#mordant_envoy_from_mountainous_terrain}",
+      "description": "The Mordant Envoy (from Mountainous Terrain) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "mordant envoy (from mountainous terrain)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_multidisciplined",
+      "title": "Multidisciplined (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Multidisciplined {#multidisciplined}",
+      "description": "The Multidisciplined alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "multidisciplined",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_poison_minion_4_rp",
+      "title": "Poison Minion (4 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Poison Minion (4 RP) {#poison_minion_4_rp}",
+      "description": "The Poison Minion (4 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "poison minion (4 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_reflexive_improvisation",
+      "title": "Reflexive Improvisation (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Reflexive Improvisation {#reflexive_improvisation}",
+      "description": "The Reflexive Improvisation alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "reflexive improvisation",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_round_ears",
+      "title": "Round Ears (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Round Ears {#round_ears}",
+      "description": "The Round Ears alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "round ears",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_sea_legs",
+      "title": "Sea Legs (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Sea Legs {#sea_legs}",
+      "description": "The Sea Legs alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "sea legs",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_shadowhunter_2_rp",
+      "title": "Shadowhunter (2 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Shadowhunter (2 RP) {#shadowhunter_2_rp}",
+      "description": "The Shadowhunter (2 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "shadowhunter (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_sure_step_2_rp",
+      "title": "Sure Step (2 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Sure Step (2 RP) {#sure_step_2_rp}",
+      "description": "The Sure Step (2 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "sure step (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_sociable",
+      "title": "Sociable (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Sociable {#sociable}",
+      "description": "The Sociable alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "sociable",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_sophisticate",
+      "title": "Sophisticate (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Sophisticate {#sophisticate}",
+      "description": "The Sophisticate alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "sophisticate",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_starchild",
+      "title": "Starchild (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Starchild {#starchild}",
+      "description": "The Starchild alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "starchild",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_thinblood_resilience_from_the_underdark",
+      "title": "Thinblood Resilience (from the Underdark) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Thinblood Resilience (from the Underdark) {#thinblood_resilience_from_the_underdark}",
+      "description": "The Thinblood Resilience (from the Underdark) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "thinblood resilience (from the underdark)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_underworld_guide_2_rp",
+      "title": "Underworld Guide (2 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Underworld Guide (2 RP) {#underworld_guide_2_rp}",
+      "description": "The Underworld Guide (2 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "underworld guide (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_voice_in_the_darkness_2_rp",
+      "title": "Voice in the Darkness (2 RP) (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Voice in the Darkness (2 RP) {#voice_in_the_darkness_2_rp}",
+      "description": "The Voice in the Darkness (2 RP) alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "voice in the darkness (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_wary",
+      "title": "Wary (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Wary {#wary}",
+      "description": "The Wary alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "wary",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_water_child",
+      "title": "Water Child (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Water Child {#water_child}",
+      "description": "The Water Child alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "water child",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_weapon_familiarity",
+      "title": "Weapon Familiarity (Half-elves Alternate Racial Trait)",
+      "anchor_heading": "#### Weapon Familiarity {#weapon_familiarity}",
+      "description": "The Weapon Familiarity alternate racial trait for Half-elves.",
+      "keywords": [
+        "half-elves",
+        "weapon familiarity",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halfelves_favored_class_options",
+      "title": "Half-elves Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Half-elves characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "half-elves",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

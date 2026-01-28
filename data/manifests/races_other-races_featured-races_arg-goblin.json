@@ -1,0 +1,119 @@
+{
+  "file": "arg-goblin.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/featured-races/arg-goblin/",
+  "source_name": "Race: Goblin (10 RP)",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "goblin_10_rp_standard_racial_traits",
+      "title": "Goblin (10 RP) Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Goblin (10 RP), including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "goblin (10 rp)",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "goblin_10_rp_cave_crawler",
+      "title": "Cave Crawler (Goblin (10 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Cave Crawler {#cave_crawler}",
+      "description": "The Cave Crawler alternate racial trait for Goblin (10 RP).",
+      "keywords": [
+        "goblin (10 rp)",
+        "cave crawler",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "goblin_10_rp_city_scavenger",
+      "title": "City Scavenger (Goblin (10 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### City Scavenger {#city_scavenger}",
+      "description": "The City Scavenger alternate racial trait for Goblin (10 RP).",
+      "keywords": [
+        "goblin (10 rp)",
+        "city scavenger",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "goblin_10_rp_eat_anything",
+      "title": "Eat Anything (Goblin (10 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Eat Anything {#eat_anything}",
+      "description": "The Eat Anything alternate racial trait for Goblin (10 RP).",
+      "keywords": [
+        "goblin (10 rp)",
+        "eat anything",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "goblin_10_rp_hard_head_big_teeth",
+      "title": "Hard Head, Big Teeth (Goblin (10 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Hard Head, Big Teeth {#hard_head_big_teeth}",
+      "description": "The Hard Head, Big Teeth alternate racial trait for Goblin (10 RP).",
+      "keywords": [
+        "goblin (10 rp)",
+        "hard head, big teeth",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "goblin_10_rp_junk_tinker",
+      "title": "Junk Tinker (Goblin (10 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Junk Tinker {#junk_tinker}",
+      "description": "The Junk Tinker alternate racial trait for Goblin (10 RP).",
+      "keywords": [
+        "goblin (10 rp)",
+        "junk tinker",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "goblin_10_rp_oversized_ears",
+      "title": "Over-Sized Ears (Goblin (10 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Over-Sized Ears {#oversized_ears}",
+      "description": "The Over-Sized Ears alternate racial trait for Goblin (10 RP).",
+      "keywords": [
+        "goblin (10 rp)",
+        "over-sized ears",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "goblin_10_rp_tree_runner",
+      "title": "Tree Runner (Goblin (10 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Tree Runner {#tree_runner}",
+      "description": "The Tree Runner alternate racial trait for Goblin (10 RP).",
+      "keywords": [
+        "goblin (10 rp)",
+        "tree runner",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "goblin_10_rp_weapon_familiarity",
+      "title": "Weapon Familiarity (Goblin (10 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Weapon Familiarity {#weapon_familiarity}",
+      "description": "The Weapon Familiarity alternate racial trait for Goblin (10 RP).",
+      "keywords": [
+        "goblin (10 rp)",
+        "weapon familiarity",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "goblin_10_rp_favored_class_options",
+      "title": "Goblin (10 RP) Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Goblin (10 RP) characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "goblin (10 rp)",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

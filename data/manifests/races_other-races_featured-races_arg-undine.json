@@ -1,0 +1,152 @@
+{
+  "file": "arg-undine.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/featured-races/arg-undine/",
+  "source_name": "Race: Undine (7 RP)",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "undine_7_rp_standard_racial_traits",
+      "title": "Undine (7 RP) Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Undine (7 RP), including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "undine (7 rp)",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "undine_7_rp_acid_breath",
+      "title": "Acid Breath (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Acid Breath {#acid_breath}",
+      "description": "The Acid Breath alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "acid breath",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_amphibious",
+      "title": "Amphibious (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Amphibious {#amphibious}",
+      "description": "The Amphibious alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "amphibious",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_deepsight",
+      "title": "Deepsight (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Deepsight {#deepsight}",
+      "description": "The Deepsight alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "deepsight",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_flesh_chameleon",
+      "title": "Flesh Chameleon (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Flesh Chameleon {#flesh_chameleon}",
+      "description": "The Flesh Chameleon alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "flesh chameleon",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_hydrated_vitality",
+      "title": "Hydrated Vitality (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Hydrated Vitality {#hydrated_vitality}",
+      "description": "The Hydrated Vitality alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "hydrated vitality",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_mostly_human",
+      "title": "Mostly Human (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Mostly Human {#mostly_human}",
+      "description": "The Mostly Human alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "mostly human",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_nereid_fascination",
+      "title": "Nereid Fascination (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Nereid Fascination {#nereid_fascination}",
+      "description": "The Nereid Fascination alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "nereid fascination",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_ooze_breath",
+      "title": "Ooze Breath (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Ooze Breath {#ooze_breath}",
+      "description": "The Ooze Breath alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "ooze breath",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_terrain_chameleon",
+      "title": "Terrain Chameleon (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Terrain Chameleon {#terrain_chameleon}",
+      "description": "The Terrain Chameleon alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "terrain chameleon",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_triton_magic",
+      "title": "Triton Magic (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Triton Magic {#triton_magic}",
+      "description": "The Triton Magic alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "triton magic",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_water_sense",
+      "title": "Water Sense (Undine (7 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Water Sense {#water_sense}",
+      "description": "The Water Sense alternate racial trait for Undine (7 RP).",
+      "keywords": [
+        "undine (7 rp)",
+        "water sense",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "undine_7_rp_favored_class_options",
+      "title": "Undine (7 RP) Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Undine (7 RP) characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "undine (7 rp)",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

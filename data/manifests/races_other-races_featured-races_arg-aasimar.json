@@ -1,0 +1,152 @@
+{
+  "file": "arg-aasimar.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/featured-races/arg-aasimar/",
+  "source_name": "Race: Aasimar (15 RP)",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "aasimar_15_rp_standard_racial_traits",
+      "title": "Aasimar (15 RP) Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Aasimar (15 RP), including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "aasimar (15 rp)",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_celestial_crusader",
+      "title": "Celestial Crusader (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Celestial Crusader {#celestial_crusader}",
+      "description": "The Celestial Crusader alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "celestial crusader",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_crusading_magic",
+      "title": "Crusading Magic (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Crusading Magic {#crusading_magic}",
+      "description": "The Crusading Magic alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "crusading magic",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_deathless_spirit",
+      "title": "Deathless Spirit (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Deathless Spirit {#deathless_spirit}",
+      "description": "The Deathless Spirit alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "deathless spirit",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_exalted_resistance",
+      "title": "Exalted Resistance (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Exalted Resistance {#exalted_resistance}",
+      "description": "The Exalted Resistance alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "exalted resistance",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_halo",
+      "title": "Halo (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Halo {#halo}",
+      "description": "The Halo alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "halo",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_heavenborn",
+      "title": "Heavenborn (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Heavenborn {#heavenborn}",
+      "description": "The Heavenborn alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "heavenborn",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_immortal_spark",
+      "title": "Immortal Spark (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Immortal Spark {#immortal_spark}",
+      "description": "The Immortal Spark alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "immortal spark",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_incorruptible",
+      "title": "Incorruptible (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Incorruptible {#incorruptible}",
+      "description": "The Incorruptible alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "incorruptible",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_lost_promise",
+      "title": "Lost Promise (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Lost Promise {#lost_promise}",
+      "description": "The Lost Promise alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "lost promise",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_scion_of_humanity",
+      "title": "Scion of Humanity (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Scion of Humanity {#scion_of_humanity}",
+      "description": "The Scion of Humanity alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "scion of humanity",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_truespeaker",
+      "title": "Truespeaker (Aasimar (15 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Truespeaker {#truespeaker}",
+      "description": "The Truespeaker alternate racial trait for Aasimar (15 RP).",
+      "keywords": [
+        "aasimar (15 rp)",
+        "truespeaker",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "aasimar_15_rp_favored_class_options",
+      "title": "Aasimar (15 RP) Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Aasimar (15 RP) characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "aasimar (15 rp)",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

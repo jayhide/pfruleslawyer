@@ -72,6 +72,14 @@ category_weights:
   Sorcerer Bloodlines: *title_only
   Bloodrager Bloodlines: *title_only
 
+  # Races use mixed semantic + title matching
+  Races:
+    semantic_weight: 0.5
+    keyword_boost: 0.3
+    subheading_boost: 0.2
+    title_boost: 0.5
+    rerank_weight: 0.3
+
 # =============================================================================
 # Entries
 # =============================================================================
@@ -479,3 +487,33 @@ entries:
     category: Bloodrager Bloodlines
     name_prefix: Bloodrager Bloodline
     exclude_index_pages: true
+
+  # ---------------------------------------------------------------------------
+  # Races
+  # ---------------------------------------------------------------------------
+  # Core Races (Dwarf, Elf, Gnome, Half-Elf, Half-Orc, Halfling, Human)
+  - pattern: https://www.d20pfsrd.com/races/core-races/*/
+    mode: race
+    category: Races
+    name_prefix: Race
+    exclude:
+      - https://www.d20pfsrd.com/races/core-races/
+      - "*/races/core-races/*/?*/"  # Exclude subpages (archetypes, etc.)
+
+  # Featured Races (Aasimar, Catfolk, Dhampir, Drow, Fetchling, Goblin, etc.)
+  - pattern: https://www.d20pfsrd.com/races/other-races/featured-races/*/
+    mode: race
+    category: Races
+    name_prefix: Race
+    exclude:
+      - https://www.d20pfsrd.com/races/other-races/featured-races/
+      - "*/races/other-races/featured-races/*/?*/"
+
+  # Uncommon Races (Changeling, Gillman, Grippli, Kitsune, Merfolk, etc.)
+  - pattern: https://www.d20pfsrd.com/races/other-races/uncommon-races/*/
+    mode: race
+    category: Races
+    name_prefix: Race
+    exclude:
+      - https://www.d20pfsrd.com/races/other-races/uncommon-races/
+      - "*/races/other-races/uncommon-races/*/?*/"

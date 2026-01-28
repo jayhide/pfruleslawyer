@@ -1,0 +1,64 @@
+{
+  "file": "arg-wayang.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/uncommon-races/arg-wayang/",
+  "source_name": "Race: Wayangs",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "wayangs_standard_racial_traits",
+      "title": "Wayangs Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Wayangs, including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "wayangs",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "wayangs_dissolutions_child",
+      "title": "Dissolution\u2019s Child (Wayangs Alternate Racial Trait)",
+      "anchor_heading": "#### Dissolution\u2019s Child {#dissolutions_child}",
+      "description": "The Dissolution\u2019s Child alternate racial trait for Wayangs.",
+      "keywords": [
+        "wayangs",
+        "dissolution\u2019s child",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "wayangs_in_the_shadows",
+      "title": "In the Shadows (Wayangs Alternate Racial Trait)",
+      "anchor_heading": "#### In the Shadows {#in_the_shadows}",
+      "description": "The In the Shadows alternate racial trait for Wayangs.",
+      "keywords": [
+        "wayangs",
+        "in the shadows",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "wayangs_poison_minion_4_rp",
+      "title": "Poison Minion (4 RP) (Wayangs Alternate Racial Trait)",
+      "anchor_heading": "#### Poison Minion (4 RP) {#poison_minion_4_rp}",
+      "description": "The Poison Minion (4 RP) alternate racial trait for Wayangs.",
+      "keywords": [
+        "wayangs",
+        "poison minion (4 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "wayangs_favored_class_options",
+      "title": "Wayangs Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Wayangs characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "wayangs",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

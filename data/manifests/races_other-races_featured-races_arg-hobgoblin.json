@@ -1,0 +1,141 @@
+{
+  "file": "arg-hobgoblin.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/featured-races/arg-hobgoblin/",
+  "source_name": "Race: Hobgoblin (9 RP)",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "hobgoblin_9_rp_standard_racial_traits",
+      "title": "Hobgoblin (9 RP) Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Hobgoblin (9 RP), including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_authoritative",
+      "title": "Authoritative (Hobgoblin (9 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Authoritative {#authoritative}",
+      "description": "The Authoritative alternate racial trait for Hobgoblin (9 RP).",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "authoritative",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_bandylegged",
+      "title": "Bandy-Legged (Hobgoblin (9 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Bandy-Legged {#bandylegged}",
+      "description": "The Bandy-Legged alternate racial trait for Hobgoblin (9 RP).",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "bandy-legged",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_battlehardened",
+      "title": "Battle-Hardened (Hobgoblin (9 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Battle-Hardened {#battlehardened}",
+      "description": "The Battle-Hardened alternate racial trait for Hobgoblin (9 RP).",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "battle-hardened",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_engineer",
+      "title": "Engineer (Hobgoblin (9 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Engineer {#engineer}",
+      "description": "The Engineer alternate racial trait for Hobgoblin (9 RP).",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "engineer",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_fearsome",
+      "title": "Fearsome (Hobgoblin (9 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Fearsome {#fearsome}",
+      "description": "The Fearsome alternate racial trait for Hobgoblin (9 RP).",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "fearsome",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_magehunter",
+      "title": "Magehunter (Hobgoblin (9 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Magehunter {#magehunter}",
+      "description": "The Magehunter alternate racial trait for Hobgoblin (9 RP).",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "magehunter",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_pit_boss",
+      "title": "Pit Boss (Hobgoblin (9 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Pit Boss {#pit_boss}",
+      "description": "The Pit Boss alternate racial trait for Hobgoblin (9 RP).",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "pit boss",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_scarred",
+      "title": "Scarred (Hobgoblin (9 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Scarred {#scarred}",
+      "description": "The Scarred alternate racial trait for Hobgoblin (9 RP).",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "scarred",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_slave_hunter",
+      "title": "Slave Hunter (Hobgoblin (9 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Slave Hunter {#slave_hunter}",
+      "description": "The Slave Hunter alternate racial trait for Hobgoblin (9 RP).",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "slave hunter",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_unfit",
+      "title": "Unfit (Hobgoblin (9 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Unfit {#unfit}",
+      "description": "The Unfit alternate racial trait for Hobgoblin (9 RP).",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "unfit",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "hobgoblin_9_rp_favored_class_options",
+      "title": "Hobgoblin (9 RP) Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Hobgoblin (9 RP) characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "hobgoblin (9 rp)",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

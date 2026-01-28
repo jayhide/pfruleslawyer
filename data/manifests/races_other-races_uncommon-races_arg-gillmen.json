@@ -1,0 +1,119 @@
+{
+  "file": "arg-gillmen.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/uncommon-races/arg-gillmen/",
+  "source_name": "Race: Gillmen",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "gillmen_standard_racial_traits",
+      "title": "Gillmen Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Gillmen, including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "gillmen",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "gillmen_deep_gillman",
+      "title": "Deep Gillman (Gillmen Alternate Racial Trait)",
+      "anchor_heading": "#### Deep Gillman {#deep_gillman}",
+      "description": "The Deep Gillman alternate racial trait for Gillmen.",
+      "keywords": [
+        "gillmen",
+        "deep gillman",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "gillmen_riverfolk",
+      "title": "Riverfolk (Gillmen Alternate Racial Trait)",
+      "anchor_heading": "#### Riverfolk {#riverfolk}",
+      "description": "The Riverfolk alternate racial trait for Gillmen.",
+      "keywords": [
+        "gillmen",
+        "riverfolk",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "gillmen_slimehunter",
+      "title": "Slimehunter (Gillmen Alternate Racial Trait)",
+      "anchor_heading": "#### Slimehunter {#slimehunter}",
+      "description": "The Slimehunter alternate racial trait for Gillmen.",
+      "keywords": [
+        "gillmen",
+        "slimehunter",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "gillmen_submerged",
+      "title": "Submerged (Gillmen Alternate Racial Trait)",
+      "anchor_heading": "#### Submerged {#submerged}",
+      "description": "The Submerged alternate racial trait for Gillmen.",
+      "keywords": [
+        "gillmen",
+        "submerged",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "gillmen_taskmaster",
+      "title": "Taskmaster (Gillmen Alternate Racial Trait)",
+      "anchor_heading": "#### Taskmaster {#taskmaster}",
+      "description": "The Taskmaster alternate racial trait for Gillmen.",
+      "keywords": [
+        "gillmen",
+        "taskmaster",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "gillmen_throwback",
+      "title": "Throwback (Gillmen Alternate Racial Trait)",
+      "anchor_heading": "#### Throwback {#throwback}",
+      "description": "The Throwback alternate racial trait for Gillmen.",
+      "keywords": [
+        "gillmen",
+        "throwback",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "gillmen_truthseer",
+      "title": "Truthseer (Gillmen Alternate Racial Trait)",
+      "anchor_heading": "#### Truthseer {#truthseer}",
+      "description": "The Truthseer alternate racial trait for Gillmen.",
+      "keywords": [
+        "gillmen",
+        "truthseer",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "gillmen_venomkissed",
+      "title": "Venomkissed (Gillmen Alternate Racial Trait)",
+      "anchor_heading": "#### Venomkissed {#venomkissed}",
+      "description": "The Venomkissed alternate racial trait for Gillmen.",
+      "keywords": [
+        "gillmen",
+        "venomkissed",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "gillmen_favored_class_options",
+      "title": "Gillmen Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Gillmen characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "gillmen",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

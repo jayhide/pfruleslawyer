@@ -17,6 +17,7 @@ LLM-powered section extraction and manifest generation.
 | `template` | Template-based extraction (spells, feats) | No |
 | `faq` | Q&A pair extraction from FAQ pages | No |
 | `class` | Class feature extraction with TOC | Yes |
+| `race` | Race page extraction (traits, favored class) | No |
 
 ## Key Functions
 
@@ -26,6 +27,7 @@ LLM-powered section extraction and manifest generation.
 - `process_markdown_template()` - No-LLM template processing
 - `process_markdown_faq()` - FAQ Q&A extraction
 - `process_markdown_class()` - Class document processing
+- `process_markdown_race()` - Race page processing (standard traits, alternate traits, favored class)
 - `get_source_name()` - Generate human-readable source names
 
 ### from_db.py

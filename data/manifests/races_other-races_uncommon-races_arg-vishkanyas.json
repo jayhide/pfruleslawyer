@@ -1,0 +1,64 @@
+{
+  "file": "arg-vishkanyas.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/uncommon-races/arg-vishkanyas/",
+  "source_name": "Race: Vishkanya (13 RP)",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "vishkanya_13_rp_standard_racial_traits",
+      "title": "Vishkanya (13 RP) Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Vishkanya (13 RP), including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "vishkanya (13 rp)",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "vishkanya_13_rp_deceptive",
+      "title": "Deceptive (Vishkanya (13 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Deceptive {#deceptive}",
+      "description": "The Deceptive alternate racial trait for Vishkanya (13 RP).",
+      "keywords": [
+        "vishkanya (13 rp)",
+        "deceptive",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "vishkanya_13_rp_sensual",
+      "title": "Sensual (Vishkanya (13 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Sensual {#sensual}",
+      "description": "The Sensual alternate racial trait for Vishkanya (13 RP).",
+      "keywords": [
+        "vishkanya (13 rp)",
+        "sensual",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "vishkanya_13_rp_subtle_appearance",
+      "title": "Subtle Appearance (Vishkanya (13 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Subtle Appearance {#subtle_appearance}",
+      "description": "The Subtle Appearance alternate racial trait for Vishkanya (13 RP).",
+      "keywords": [
+        "vishkanya (13 rp)",
+        "subtle appearance",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "vishkanya_13_rp_favored_class_options",
+      "title": "Vishkanya (13 RP) Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Vishkanya (13 RP) characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "vishkanya (13 rp)",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

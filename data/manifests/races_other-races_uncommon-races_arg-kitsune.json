@@ -1,0 +1,108 @@
+{
+  "file": "arg-kitsune.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/uncommon-races/arg-kitsune/",
+  "source_name": "Race: Kitsune",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "kitsune_standard_racial_traits",
+      "title": "Kitsune Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Kitsune, including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "kitsune",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "kitsune_duplicitous",
+      "title": "Duplicitous (Kitsune Alternate Racial Trait)",
+      "anchor_heading": "#### Duplicitous {#duplicitous}",
+      "description": "The Duplicitous alternate racial trait for Kitsune.",
+      "keywords": [
+        "kitsune",
+        "duplicitous",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kitsune_fast_shifter_su",
+      "title": "Fast Shifter (Su) (Kitsune Alternate Racial Trait)",
+      "anchor_heading": "#### Fast Shifter (Su) {#fast_shifter_su}",
+      "description": "The Fast Shifter (Su) alternate racial trait for Kitsune.",
+      "keywords": [
+        "kitsune",
+        "fast shifter (su)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kitsune_gregarious_ex",
+      "title": "Gregarious (Ex) (Kitsune Alternate Racial Trait)",
+      "anchor_heading": "#### Gregarious (Ex) {#gregarious_ex}",
+      "description": "The Gregarious (Ex) alternate racial trait for Kitsune.",
+      "keywords": [
+        "kitsune",
+        "gregarious (ex)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kitsune_keen_kitsune",
+      "title": "Keen Kitsune (Kitsune Alternate Racial Trait)",
+      "anchor_heading": "#### Keen Kitsune {#keen_kitsune}",
+      "description": "The Keen Kitsune alternate racial trait for Kitsune.",
+      "keywords": [
+        "kitsune",
+        "keen kitsune",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kitsune_multilingual",
+      "title": "Multilingual (Kitsune Alternate Racial Trait)",
+      "anchor_heading": "#### Multilingual {#multilingual}",
+      "description": "The Multilingual alternate racial trait for Kitsune.",
+      "keywords": [
+        "kitsune",
+        "multilingual",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kitsune_skilled",
+      "title": "Skilled (Kitsune Alternate Racial Trait)",
+      "anchor_heading": "#### Skilled {#skilled}",
+      "description": "The Skilled alternate racial trait for Kitsune.",
+      "keywords": [
+        "kitsune",
+        "skilled",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kitsune_superior_shapeshifter",
+      "title": "Superior Shapeshifter (Kitsune Alternate Racial Trait)",
+      "anchor_heading": "#### Superior Shapeshifter {#superior_shapeshifter}",
+      "description": "The Superior Shapeshifter alternate racial trait for Kitsune.",
+      "keywords": [
+        "kitsune",
+        "superior shapeshifter",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "kitsune_favored_class_options",
+      "title": "Kitsune Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Kitsune characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "kitsune",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

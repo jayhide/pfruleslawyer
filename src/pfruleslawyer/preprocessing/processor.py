@@ -716,6 +716,146 @@ def process_markdown_class(
     return manifest
 
 
+def extract_alternate_traits(markdown: str) -> list[dict]:
+    """Extract H4 trait headings from Alternate Racial Traits section.
+
+    Assumes bullets have been converted to headings by modification layer.
+    Handles duplicate trait names by appending numeric suffixes.
+
+    Args:
+        markdown: Markdown with traits already converted to H4 headings
+
+    Returns:
+        List of dicts with 'id', 'title', 'anchor_heading' keys
+    """
+    lines = markdown.split('\n')
+    traits = []
+
+    # Find start of Alternate Racial Traits section
+    section_start = None
+    for i, line in enumerate(lines):
+        if re.match(r'^###\s+Alternate Racial Traits', line):
+            section_start = i
+            break
+
+    if section_start is None:
+        return traits
+
+    # Find section end (next H3 or higher)
+    section_end = len(lines)
+    for i in range(section_start + 1, len(lines)):
+        if re.match(r'^#{1,3}\s+', lines[i]):
+            section_end = i
+            break
+
+    # Track seen anchor IDs to handle duplicates
+    seen_ids: dict[str, int] = {}
+
+    # Extract H4 headings in section
+    for i in range(section_start + 1, section_end):
+        line = lines[i]
+        match = re.match(r'^####\s+(.+?)(?:\s*\{#([^}]+)\})?\s*$', line)
+        if match:
+            title = match.group(1).strip()
+            anchor_id = match.group(2)
+            if not anchor_id:
+                anchor_id = slugify(title)
+
+            # Handle duplicate anchor IDs by appending suffix
+            if anchor_id in seen_ids:
+                seen_ids[anchor_id] += 1
+                unique_anchor_id = f"{anchor_id}_{seen_ids[anchor_id]}"
+            else:
+                seen_ids[anchor_id] = 1
+                unique_anchor_id = anchor_id
+
+            traits.append({
+                'title': title,
+                'anchor_id': unique_anchor_id,
+                'anchor_heading': line.strip()
+            })
+
+    return traits
+
+
+def process_markdown_race(
+    markdown: str,
+    source_path: str,
+    source_name: str | None = None
+) -> dict:
+    """Process race markdown into manifest sections.
+
+    Creates:
+    - One section for Standard Racial Traits
+    - One section per Alternate Racial Trait (after bullet->heading transform)
+    - One section for Favored Class Options
+
+    No LLM required - uses template descriptions.
+
+    Args:
+        markdown: Markdown content (should have traits transformed to headings)
+        source_path: Source URL or file path
+        source_name: Display name for the source (e.g., "Race: Elf")
+
+    Returns:
+        Manifest dictionary with sections
+    """
+    # Extract race name from H1 title
+    title, _ = extract_title_from_markdown(markdown)
+    race_name = title
+
+    # Generate filename for manifest
+    filename = source_path.rstrip("/").split("/")[-1]
+    if not filename.endswith(".md"):
+        filename = f"{filename}.md"
+
+    race_prefix = slugify(race_name)
+    sections = []
+
+    # 1. Standard Racial Traits section
+    if re.search(r'^###\s+Standard Racial Traits', markdown, re.MULTILINE):
+        sections.append({
+            'id': f"{race_prefix}_standard_racial_traits",
+            'title': f"{race_name} Standard Racial Traits",
+            'anchor_heading': "### Standard Racial Traits",
+            'description': f"Standard racial traits for {race_name}, including ability scores, size, type, speed, and innate abilities.",
+            'keywords': [race_name.lower(), 'racial traits', 'standard', 'ability scores']
+        })
+
+    # 2. Alternate Racial Traits - one section per trait
+    alternate_traits = extract_alternate_traits(markdown)
+    for trait in alternate_traits:
+        trait_name = trait['title']
+        trait_id = f"{race_prefix}_{trait['anchor_id']}"
+
+        sections.append({
+            'id': trait_id,
+            'title': f"{trait_name} ({race_name} Alternate Racial Trait)",
+            'anchor_heading': trait['anchor_heading'],
+            'description': f"The {trait_name} alternate racial trait for {race_name}.",
+            'keywords': [race_name.lower(), trait_name.lower(), 'alternate racial trait']
+        })
+
+    # 3. Favored Class Options section
+    if re.search(r'^###\s+Favored Class Options', markdown, re.MULTILINE):
+        sections.append({
+            'id': f"{race_prefix}_favored_class_options",
+            'title': f"{race_name} Favored Class Options",
+            'anchor_heading': "### Favored Class Options",
+            'description': f"Favored class options available for {race_name} characters, providing bonuses when leveling in their favored class.",
+            'keywords': [race_name.lower(), 'favored class', 'favored class options']
+        })
+
+    # Build manifest
+    return {
+        'file': filename,
+        'source_path': source_path,
+        'source_name': source_name or f"Race: {race_name}",
+        'category': 'Races',
+        'sections': sections
+    }
+
+
 def process_file(
     client: anthropic.Anthropic,
     file_path: Path,

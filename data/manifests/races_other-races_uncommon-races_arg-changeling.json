@@ -1,0 +1,97 @@
+{
+  "file": "arg-changeling.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/uncommon-races/arg-changeling/",
+  "source_name": "Race: Changelings",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "changelings_standard_racial_traits",
+      "title": "Changelings Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Changelings, including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "changelings",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "changelings_hag_magic",
+      "title": "Hag Magic (Changelings Alternate Racial Trait)",
+      "anchor_heading": "#### Hag Magic {#hag_magic}",
+      "description": "The Hag Magic alternate racial trait for Changelings.",
+      "keywords": [
+        "changelings",
+        "hag magic",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "changelings_hag_magic_2",
+      "title": "Hag Magic (Changelings Alternate Racial Trait)",
+      "anchor_heading": "#### Hag Magic {#hag_magic}",
+      "description": "The Hag Magic alternate racial trait for Changelings.",
+      "keywords": [
+        "changelings",
+        "hag magic",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "changelings_mist_child",
+      "title": "Mist Child (Changelings Alternate Racial Trait)",
+      "anchor_heading": "#### Mist Child {#mist_child}",
+      "description": "The Mist Child alternate racial trait for Changelings.",
+      "keywords": [
+        "changelings",
+        "mist child",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "changelings_object_of_desire",
+      "title": "Object of Desire (Changelings Alternate Racial Trait)",
+      "anchor_heading": "#### Object of Desire {#object_of_desire}",
+      "description": "The Object of Desire alternate racial trait for Changelings.",
+      "keywords": [
+        "changelings",
+        "object of desire",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "changelings_oceans_daughter",
+      "title": "Ocean\u2019s Daughter (Changelings Alternate Racial Trait)",
+      "anchor_heading": "#### Ocean\u2019s Daughter {#oceans_daughter}",
+      "description": "The Ocean\u2019s Daughter alternate racial trait for Changelings.",
+      "keywords": [
+        "changelings",
+        "ocean\u2019s daughter",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "changelings_witchborn",
+      "title": "Witchborn (Changelings Alternate Racial Trait)",
+      "anchor_heading": "#### Witchborn {#witchborn}",
+      "description": "The Witchborn alternate racial trait for Changelings.",
+      "keywords": [
+        "changelings",
+        "witchborn",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "changelings_favored_class_options",
+      "title": "Changelings Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Changelings characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "changelings",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

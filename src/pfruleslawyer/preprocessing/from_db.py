@@ -16,6 +16,7 @@ from .processor import (
     process_markdown_template,
     process_markdown_faq,
     process_markdown_class,
+    process_markdown_race,
 )
 
 # Default paths relative to project root
@@ -260,6 +261,9 @@ def process_url(
         elif mode == "class":
             # Class documents: split by feature, prepend TOC
             manifest = process_markdown_class(client, markdown, url, source_name, model, timeout)
+        elif mode == "race":
+            # Race documents: standard traits, alternate traits, favored class options
+            manifest = process_markdown_race(markdown, url, source_name)
         else:
             manifest = process_markdown_simple(client, markdown, url, model, timeout)
 
@@ -323,7 +327,7 @@ def get_urls_to_process(
         entries = [e for e in entries if e.get("category") == category_filter]
 
     # Filter to non-LLM modes if requested
-    NO_LLM_MODES = {"template", "faq"}
+    NO_LLM_MODES = {"template", "faq", "race"}
     if no_llm:
         entries = [e for e in entries if e.get("mode") in NO_LLM_MODES]
 

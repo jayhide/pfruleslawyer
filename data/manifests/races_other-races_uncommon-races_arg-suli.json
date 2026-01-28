@@ -1,0 +1,64 @@
+{
+  "file": "arg-suli.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/uncommon-races/arg-suli/",
+  "source_name": "Race: Suli (16 RP)",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "suli_16_rp_standard_racial_traits",
+      "title": "Suli (16 RP) Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Suli (16 RP), including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "suli (16 rp)",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "suli_16_rp_energy_strike_su",
+      "title": "Energy Strike (Su) (Suli (16 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Energy Strike (Su) {#energy_strike_su}",
+      "description": "The Energy Strike (Su) alternate racial trait for Suli (16 RP).",
+      "keywords": [
+        "suli (16 rp)",
+        "energy strike (su)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "suli_16_rp_mostly_human",
+      "title": "Mostly Human (Suli (16 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Mostly Human {#mostly_human}",
+      "description": "The Mostly Human alternate racial trait for Suli (16 RP).",
+      "keywords": [
+        "suli (16 rp)",
+        "mostly human",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "suli_16_rp_trusted_mediator",
+      "title": "Trusted Mediator (Suli (16 RP) Alternate Racial Trait)",
+      "anchor_heading": "#### Trusted Mediator {#trusted_mediator}",
+      "description": "The Trusted Mediator alternate racial trait for Suli (16 RP).",
+      "keywords": [
+        "suli (16 rp)",
+        "trusted mediator",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "suli_16_rp_favored_class_options",
+      "title": "Suli (16 RP) Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Suli (16 RP) characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "suli (16 rp)",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

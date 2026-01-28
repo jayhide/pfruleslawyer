@@ -1,0 +1,97 @@
+{
+  "file": "arg-strix.md",
+  "source_path": "https://www.d20pfsrd.com/races/other-races/uncommon-races/arg-strix/",
+  "source_name": "Race: Strix",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "strix_standard_racial_traits",
+      "title": "Strix Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Strix, including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "strix",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "strix_cautious_brawler",
+      "title": "Cautious Brawler (Strix Alternate Racial Trait)",
+      "anchor_heading": "#### Cautious Brawler {#cautious_brawler}",
+      "description": "The Cautious Brawler alternate racial trait for Strix.",
+      "keywords": [
+        "strix",
+        "cautious brawler",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "strix_dayguard",
+      "title": "Dayguard (Strix Alternate Racial Trait)",
+      "anchor_heading": "#### Dayguard {#dayguard}",
+      "description": "The Dayguard alternate racial trait for Strix.",
+      "keywords": [
+        "strix",
+        "dayguard",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "strix_frightening",
+      "title": "Frightening (Strix Alternate Racial Trait)",
+      "anchor_heading": "#### Frightening {#frightening}",
+      "description": "The Frightening alternate racial trait for Strix.",
+      "keywords": [
+        "strix",
+        "frightening",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "strix_nimble",
+      "title": "Nimble (Strix Alternate Racial Trait)",
+      "anchor_heading": "#### Nimble {#nimble}",
+      "description": "The Nimble alternate racial trait for Strix.",
+      "keywords": [
+        "strix",
+        "nimble",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "strix_tough",
+      "title": "Tough (Strix Alternate Racial Trait)",
+      "anchor_heading": "#### Tough {#tough}",
+      "description": "The Tough alternate racial trait for Strix.",
+      "keywords": [
+        "strix",
+        "tough",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "strix_wingclipped",
+      "title": "Wing-Clipped (Strix Alternate Racial Trait)",
+      "anchor_heading": "#### Wing-Clipped {#wingclipped}",
+      "description": "The Wing-Clipped alternate racial trait for Strix.",
+      "keywords": [
+        "strix",
+        "wing-clipped",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "strix_favored_class_options",
+      "title": "Strix Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Strix characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "strix",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}

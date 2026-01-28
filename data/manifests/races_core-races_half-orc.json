@@ -1,0 +1,559 @@
+{
+  "file": "half-orc.md",
+  "source_path": "https://www.d20pfsrd.com/races/core-races/half-orc/",
+  "source_name": "Race: Half-orcs",
+  "category": "Races",
+  "sections": [
+    {
+      "id": "halforcs_standard_racial_traits",
+      "title": "Half-orcs Standard Racial Traits",
+      "anchor_heading": "### Standard Racial Traits",
+      "description": "Standard racial traits for Half-orcs, including ability scores, size, type, speed, and innate abilities.",
+      "keywords": [
+        "half-orcs",
+        "racial traits",
+        "standard",
+        "ability scores"
+      ]
+    },
+    {
+      "id": "halforcs_acute_darkvision",
+      "title": "Acute Darkvision (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Acute Darkvision {#acute_darkvision}",
+      "description": "The Acute Darkvision alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "acute darkvision",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_beastmaster",
+      "title": "Beastmaster (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Beastmaster {#beastmaster}",
+      "description": "The Beastmaster alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "beastmaster",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_behind_the_veil_1_rp",
+      "title": "Behind the Veil (1 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Behind the Veil (1 RP) {#behind_the_veil_1_rp}",
+      "description": "The Behind the Veil (1 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "behind the veil (1 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_bestial",
+      "title": "Bestial (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Bestial {#bestial}",
+      "description": "The Bestial alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "bestial",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_burning_assurance",
+      "title": "Burning Assurance (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Burning Assurance {#burning_assurance}",
+      "description": "The Burning Assurance alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "burning assurance",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_cavewight",
+      "title": "Cavewight (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Cavewight {#cavewight}",
+      "description": "The Cavewight alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "cavewight",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_chain_fighter",
+      "title": "Chain Fighter (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Chain Fighter {#chain_fighter}",
+      "description": "The Chain Fighter alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "chain fighter",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_cityraised",
+      "title": "City-Raised (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### City-Raised {#cityraised}",
+      "description": "The City-Raised alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "city-raised",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_cliffside_charger",
+      "title": "Cliffside Charger (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Cliffside Charger {#cliffside_charger}",
+      "description": "The Cliffside Charger alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "cliffside charger",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_dimdweller_2_rp",
+      "title": "Dimdweller (2 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Dimdweller (2 RP) {#dimdweller_2_rp}",
+      "description": "The Dimdweller (2 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "dimdweller (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_divided_attention",
+      "title": "Divided Attention (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Divided Attention {#divided_attention}",
+      "description": "The Divided Attention alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "divided attention",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_dragon_sight_2_rp",
+      "title": "Dragon Sight (2 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Dragon Sight (2 RP) {#dragon_sight_2_rp}",
+      "description": "The Dragon Sight (2 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "dragon sight (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_dragon_slayer_2_rp",
+      "title": "Dragon Slayer (2 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Dragon Slayer (2 RP) {#dragon_slayer_2_rp}",
+      "description": "The Dragon Slayer (2 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "dragon slayer (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_dusksight_2_rp",
+      "title": "Dusksight (2 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Dusksight (2 RP) {#dusksight_2_rp}",
+      "description": "The Dusksight (2 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "dusksight (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_evader",
+      "title": "Evader (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Evader {#evader}",
+      "description": "The Evader alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "evader",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_fey_magic_2_rp",
+      "title": "Fey Magic (2 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Fey Magic (2 RP) {#fey_magic_2_rp}",
+      "description": "The Fey Magic (2 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "fey magic (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_fey_thoughts_1_rp",
+      "title": "Fey Thoughts (1 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Fey Thoughts (1 RP) {#fey_thoughts_1_rp}",
+      "description": "The Fey Thoughts (1 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "fey thoughts (1 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_forest_walker",
+      "title": "Forest Walker (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Forest Walker {#forest_walker}",
+      "description": "The Forest Walker alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "forest walker",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_gatecrasher",
+      "title": "Gatecrasher (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Gatecrasher {#gatecrasher}",
+      "description": "The Gatecrasher alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "gatecrasher",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_hatred",
+      "title": "Hatred (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Hatred {#hatred}",
+      "description": "The Hatred alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "hatred",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_humanraised",
+      "title": "Human-Raised (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Human-Raised {#humanraised}",
+      "description": "The Human-Raised alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "human-raised",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_inured",
+      "title": "Inured (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Inured {#inured}",
+      "description": "The Inured alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "inured",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_lowlight_vision_1_rp",
+      "title": "Low-Light Vision (1 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Low-Light Vision (1 RP) {#lowlight_vision_1_rp}",
+      "description": "The Low-Light Vision (1 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "low-light vision (1 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_monstrous_sympathy",
+      "title": "Monstrous Sympathy (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Monstrous Sympathy {#monstrous_sympathy}",
+      "description": "The Monstrous Sympathy alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "monstrous sympathy",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_orc_atavism",
+      "title": "Orc Atavism (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Orc Atavism {#orc_atavism}",
+      "description": "The Orc Atavism alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "orc atavism",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_overlooked_mastermind",
+      "title": "Overlooked Mastermind (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Overlooked Mastermind {#overlooked_mastermind}",
+      "description": "The Overlooked Mastermind alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "overlooked mastermind",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_pain_tolerance",
+      "title": "Pain Tolerance (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Pain Tolerance {#pain_tolerance}",
+      "description": "The Pain Tolerance alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "pain tolerance",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_pariah",
+      "title": "Pariah (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Pariah {#pariah}",
+      "description": "The Pariah alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "pariah",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_poison_minion_4_rp",
+      "title": "Poison Minion (4 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Poison Minion (4 RP) {#poison_minion_4_rp}",
+      "description": "The Poison Minion (4 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "poison minion (4 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_projection",
+      "title": "Projection (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Projection {#projection}",
+      "description": "The Projection alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "projection",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_rock_climber",
+      "title": "Rock Climber (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Rock Climber {#rock_climber}",
+      "description": "The Rock Climber alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "rock climber",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_sacred_tattoo",
+      "title": "Sacred Tattoo (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Sacred Tattoo {#sacred_tattoo}",
+      "description": "The Sacred Tattoo alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "sacred tattoo",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_scavenger",
+      "title": "Scavenger (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Scavenger {#scavenger}",
+      "description": "The Scavenger alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "scavenger",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_sea_raider",
+      "title": "Sea Raider (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Sea Raider {#sea_raider}",
+      "description": "The Sea Raider alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "sea raider",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_shadowhunter_2_rp",
+      "title": "Shadowhunter (2 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Shadowhunter (2 RP) {#shadowhunter_2_rp}",
+      "description": "The Shadowhunter (2 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "shadowhunter (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_shadowplay_1_rp",
+      "title": "Shadowplay (1 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Shadowplay (1 RP) {#shadowplay_1_rp}",
+      "description": "The Shadowplay (1 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "shadowplay (1 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_shaman_enhancement",
+      "title": "Shaman Enhancement (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Shaman Enhancement {#shaman_enhancement}",
+      "description": "The Shaman Enhancement alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "shaman enhancement",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_shamans_apprentice",
+      "title": "Shaman\u2019s Apprentice (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Shaman\u2019s Apprentice {#shamans_apprentice}",
+      "description": "The Shaman\u2019s Apprentice alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "shaman\u2019s apprentice",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_skilled",
+      "title": "Skilled (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Skilled {#skilled}",
+      "description": "The Skilled alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "skilled",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_smog_sight",
+      "title": "Smog Sight (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Smog Sight {#smog_sight}",
+      "description": "The Smog Sight alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "smog sight",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_squalid",
+      "title": "Squalid (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Squalid {#squalid}",
+      "description": "The Squalid alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "squalid",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_stoic",
+      "title": "Stoic (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Stoic {#stoic}",
+      "description": "The Stoic alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "stoic",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_tenacious",
+      "title": "Tenacious (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Tenacious {#tenacious}",
+      "description": "The Tenacious alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "tenacious",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_toothy",
+      "title": "Toothy (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Toothy {#toothy}",
+      "description": "The Toothy alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "toothy",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_unflinching_valor",
+      "title": "Unflinching Valor (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Unflinching Valor {#unflinching_valor}",
+      "description": "The Unflinching Valor alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "unflinching valor",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_voice_in_the_darkness_2_rp",
+      "title": "Voice in the Darkness (2 RP) (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Voice in the Darkness (2 RP) {#voice_in_the_darkness_2_rp}",
+      "description": "The Voice in the Darkness (2 RP) alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "voice in the darkness (2 rp)",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_warded_skin",
+      "title": "Warded Skin (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### Warded Skin {#warded_skin}",
+      "description": "The Warded Skin alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "warded skin",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_warleader",
+      "title": "War-Leader (Half-orcs Alternate Racial Trait)",
+      "anchor_heading": "#### War-Leader {#warleader}",
+      "description": "The War-Leader alternate racial trait for Half-orcs.",
+      "keywords": [
+        "half-orcs",
+        "war-leader",
+        "alternate racial trait"
+      ]
+    },
+    {
+      "id": "halforcs_favored_class_options",
+      "title": "Half-orcs Favored Class Options",
+      "anchor_heading": "### Favored Class Options",
+      "description": "Favored class options available for Half-orcs characters, providing bonuses when leveling in their favored class.",
+      "keywords": [
+        "half-orcs",
+        "favored class",
+        "favored class options"
+      ]
+    }
+  ]
+}
