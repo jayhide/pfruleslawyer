@@ -41,16 +41,9 @@ def log_initial_search(question: str, results: list[dict], verbose: bool = False
     print(file=sys.stderr)
 
 
-def log_context(context: str, user_prompt: str, verbose: bool = False) -> None:
+def log_context(context: str) -> None:
     """Log context information to stderr."""
     print(f"Context length: {len(context)} chars", file=sys.stderr)
-
-    if verbose:
-        print(f"\n{Colors.DIM}{'='*60}{Colors.RESET}", file=sys.stderr)
-        print(f"{Colors.CYAN}[Full prompt sent to model]{Colors.RESET}", file=sys.stderr)
-        print(f"{Colors.DIM}{'='*60}{Colors.RESET}", file=sys.stderr)
-        print(f"{Colors.DIM}{user_prompt}{Colors.RESET}", file=sys.stderr)
-        print(f"{Colors.DIM}{'='*60}{Colors.RESET}\n", file=sys.stderr)
 
 
 def log_tool_call(tool_name: str, tool_calls: int, query: str | None = None, url: str | None = None) -> None:
@@ -158,7 +151,7 @@ async def stream_rules_question(
     messages = [{"role": "user", "content": user_prompt}]
 
     # Log context info
-    log_context(context, user_prompt, verbose=verbose)
+    log_context(context)
 
     # Agentic loop
     max_tool_calls = 5
