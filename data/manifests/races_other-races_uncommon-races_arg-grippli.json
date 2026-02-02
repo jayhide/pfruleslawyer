@@ -8,6 +8,7 @@
       "id": "grippli_6_rp_standard_racial_traits",
       "title": "Grippli (6 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Grippli (6 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "grippli (6 rp)",
@@ -20,6 +21,7 @@
       "id": "grippli_6_rp_defensive_training",
       "title": "Defensive Training (Grippli (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Defensive Training {#defensive_training}",
+      "category": "Alternate Racial Traits",
       "description": "The Defensive Training alternate racial trait for Grippli (6 RP).",
       "keywords": [
         "grippli (6 rp)",
@@ -31,6 +33,7 @@
       "id": "grippli_6_rp_glider",
       "title": "Glider (Grippli (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Glider {#glider}",
+      "category": "Alternate Racial Traits",
       "description": "The Glider alternate racial trait for Grippli (6 RP).",
       "keywords": [
         "grippli (6 rp)",
@@ -42,6 +45,7 @@
       "id": "grippli_6_rp_jumper",
       "title": "Jumper (Grippli (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Jumper {#jumper}",
+      "category": "Alternate Racial Traits",
       "description": "The Jumper alternate racial trait for Grippli (6 RP).",
       "keywords": [
         "grippli (6 rp)",
@@ -53,6 +57,7 @@
       "id": "grippli_6_rp_princely",
       "title": "Princely (Grippli (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Princely {#princely}",
+      "category": "Alternate Racial Traits",
       "description": "The Princely alternate racial trait for Grippli (6 RP).",
       "keywords": [
         "grippli (6 rp)",
@@ -64,6 +69,7 @@
       "id": "grippli_6_rp_toxic_skin_ex",
       "title": "Toxic Skin (Ex) (Grippli (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Toxic Skin (Ex) {#toxic_skin_ex}",
+      "category": "Alternate Racial Traits",
       "description": "The Toxic Skin (Ex) alternate racial trait for Grippli (6 RP).",
       "keywords": [
         "grippli (6 rp)",
@@ -75,6 +81,7 @@
       "id": "grippli_6_rp_favored_class_options",
       "title": "Grippli (6 RP) Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Grippli (6 RP) characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "grippli (6 rp)",

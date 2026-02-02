@@ -8,6 +8,7 @@
       "id": "dwarves_standard_racial_traits",
       "title": "Dwarves Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Dwarves, including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "dwarves",
@@ -20,6 +21,7 @@
       "id": "dwarves_ancient_enmity",
       "title": "Ancient Enmity (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Ancient Enmity {#ancient_enmity}",
+      "category": "Alternate Racial Traits",
       "description": "The Ancient Enmity alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -31,6 +33,7 @@
       "id": "dwarves_barrow_scholar",
       "title": "Barrow Scholar (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Barrow Scholar {#barrow_scholar}",
+      "category": "Alternate Racial Traits",
       "description": "The Barrow Scholar alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -42,6 +45,7 @@
       "id": "dwarves_barrow_warden",
       "title": "Barrow Warden (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Barrow Warden {#barrow_warden}",
+      "category": "Alternate Racial Traits",
       "description": "The Barrow Warden alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -53,6 +57,7 @@
       "id": "dwarves_behind_the_veil_1_rp",
       "title": "Behind the Veil (1 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Behind the Veil (1 RP) {#behind_the_veil_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Behind the Veil (1 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -64,6 +69,7 @@
       "id": "dwarves_breath_weapon",
       "title": "Breath Weapon (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Breath Weapon {#breath_weapon}",
+      "category": "Alternate Racial Traits",
       "description": "The Breath Weapon alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -75,6 +81,7 @@
       "id": "dwarves_craftsman",
       "title": "Craftsman (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Craftsman {#craftsman}",
+      "category": "Alternate Racial Traits",
       "description": "The Craftsman alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -86,6 +93,7 @@
       "id": "dwarves_deaths_end",
       "title": "Death\u2019s End (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Death\u2019s End {#deaths_end}",
+      "category": "Alternate Racial Traits",
       "description": "The Death\u2019s End alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -97,6 +105,7 @@
       "id": "dwarves_deep_tradition",
       "title": "Deep Tradition (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Deep Tradition {#deep_tradition}",
+      "category": "Alternate Racial Traits",
       "description": "The Deep Tradition alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -108,6 +117,7 @@
       "id": "dwarves_deep_warrior",
       "title": "Deep Warrior (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Deep Warrior {#deep_warrior}",
+      "category": "Alternate Racial Traits",
       "description": "The Deep Warrior alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -119,6 +129,7 @@
       "id": "dwarves_desert_delver",
       "title": "Desert Delver (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Desert Delver {#desert_delver}",
+      "category": "Alternate Racial Traits",
       "description": "The Desert Delver alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -130,6 +141,7 @@
       "id": "dwarves_dimdweller_2_rp",
       "title": "Dimdweller (2 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Dimdweller (2 RP) {#dimdweller_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Dimdweller (2 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -141,6 +153,7 @@
       "id": "dwarves_dusksight_2_rp",
       "title": "Dusksight (2 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Dusksight (2 RP) {#dusksight_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Dusksight (2 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -152,6 +165,7 @@
       "id": "dwarves_fey_magic_2_rp",
       "title": "Fey Magic (2 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Fey Magic (2 RP) {#fey_magic_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Fey Magic (2 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -163,6 +177,7 @@
       "id": "dwarves_fey_thoughts_1_rp",
       "title": "Fey Thoughts (1 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Fey Thoughts (1 RP) {#fey_thoughts_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Fey Thoughts (1 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -174,6 +189,7 @@
       "id": "dwarves_giant_hunter",
       "title": "Giant Hunter (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Giant Hunter {#giant_hunter}",
+      "category": "Alternate Racial Traits",
       "description": "The Giant Hunter alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -185,6 +201,7 @@
       "id": "dwarves_healthy",
       "title": "Healthy (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Healthy {#healthy}",
+      "category": "Alternate Racial Traits",
       "description": "The Healthy alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -196,6 +213,7 @@
       "id": "dwarves_industrious_urbanite",
       "title": "Industrious Urbanite (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Industrious Urbanite {#industrious_urbanite}",
+      "category": "Alternate Racial Traits",
       "description": "The Industrious Urbanite alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -207,6 +225,7 @@
       "id": "dwarves_iron_citizen",
       "title": "Iron Citizen (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Iron Citizen {#iron_citizen}",
+      "category": "Alternate Racial Traits",
       "description": "The Iron Citizen alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -218,6 +237,7 @@
       "id": "dwarves_iron_within",
       "title": "Iron Within (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Iron Within {#iron_within}",
+      "category": "Alternate Racial Traits",
       "description": "The Iron Within alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -229,6 +249,7 @@
       "id": "dwarves_lasting_grudge",
       "title": "Lasting Grudge (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Lasting Grudge {#lasting_grudge}",
+      "category": "Alternate Racial Traits",
       "description": "The Lasting Grudge alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -240,6 +261,7 @@
       "id": "dwarves_lorekeeper",
       "title": "Lorekeeper (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Lorekeeper {#lorekeeper}",
+      "category": "Alternate Racial Traits",
       "description": "The Lorekeeper alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -251,6 +273,7 @@
       "id": "dwarves_lowlight_vision_1_rp",
       "title": "Low-Light Vision (1 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Low-Light Vision (1 RP) {#lowlight_vision_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Low-Light Vision (1 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -262,6 +285,7 @@
       "id": "dwarves_magic_resistant",
       "title": "Magic Resistant (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Magic Resistant {#magic_resistant}",
+      "category": "Alternate Racial Traits",
       "description": "The Magic Resistant alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -273,6 +297,7 @@
       "id": "dwarves_minesight",
       "title": "Minesight (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Minesight {#minesight}",
+      "category": "Alternate Racial Traits",
       "description": "The Minesight alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -284,6 +309,7 @@
       "id": "dwarves_mountaineer",
       "title": "Mountaineer (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Mountaineer {#mountaineer}",
+      "category": "Alternate Racial Traits",
       "description": "The Mountaineer alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -295,6 +321,7 @@
       "id": "dwarves_poison_minion_4_rp",
       "title": "Poison Minion (4 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Poison Minion (4 RP) {#poison_minion_4_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Poison Minion (4 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -306,6 +333,7 @@
       "id": "dwarves_relentless",
       "title": "Relentless (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Relentless {#relentless}",
+      "category": "Alternate Racial Traits",
       "description": "The Relentless alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -317,6 +345,7 @@
       "id": "dwarves_rock_stepper",
       "title": "Rock Stepper (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Rock Stepper {#rock_stepper}",
+      "category": "Alternate Racial Traits",
       "description": "The Rock Stepper alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -328,6 +357,7 @@
       "id": "dwarves_saltbeard",
       "title": "Saltbeard (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Saltbeard {#saltbeard}",
+      "category": "Alternate Racial Traits",
       "description": "The Saltbeard alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -339,6 +369,7 @@
       "id": "dwarves_sense_aberration",
       "title": "Sense Aberration (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Sense Aberration {#sense_aberration}",
+      "category": "Alternate Racial Traits",
       "description": "The Sense Aberration alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -350,6 +381,7 @@
       "id": "dwarves_shadowhunter_2_rp",
       "title": "Shadowhunter (2 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Shadowhunter (2 RP) {#shadowhunter_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Shadowhunter (2 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -361,6 +393,7 @@
       "id": "dwarves_shadowplay_1_rp",
       "title": "Shadowplay (1 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Shadowplay (1 RP) {#shadowplay_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Shadowplay (1 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -372,6 +405,7 @@
       "id": "dwarves_siege_survivor",
       "title": "Siege Survivor (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Siege Survivor {#siege_survivor}",
+      "category": "Alternate Racial Traits",
       "description": "The Siege Survivor alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -383,6 +417,7 @@
       "id": "dwarves_slag_child",
       "title": "Slag Child (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Slag Child {#slag_child}",
+      "category": "Alternate Racial Traits",
       "description": "The Slag Child alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -394,6 +429,7 @@
       "id": "dwarves_sky_sentinel",
       "title": "Sky Sentinel (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Sky Sentinel {#sky_sentinel}",
+      "category": "Alternate Racial Traits",
       "description": "The Sky Sentinel alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -405,6 +441,7 @@
       "id": "dwarves_spell_smasher",
       "title": "Spell Smasher (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Spell Smasher {#spell_smasher}",
+      "category": "Alternate Racial Traits",
       "description": "The Spell Smasher alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -416,6 +453,7 @@
       "id": "dwarves_spiritual_support",
       "title": "Spiritual Support (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Spiritual Support {#spiritual_support}",
+      "category": "Alternate Racial Traits",
       "description": "The Spiritual Support alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -427,6 +465,7 @@
       "id": "dwarves_stoic_negotiator",
       "title": "Stoic Negotiator (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Stoic Negotiator {#stoic_negotiator}",
+      "category": "Alternate Racial Traits",
       "description": "The Stoic Negotiator alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -438,6 +477,7 @@
       "id": "dwarves_stonesinger",
       "title": "Stonesinger (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Stonesinger {#stonesinger}",
+      "category": "Alternate Racial Traits",
       "description": "The Stonesinger alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -449,6 +489,7 @@
       "id": "dwarves_stubborn",
       "title": "Stubborn (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Stubborn {#stubborn}",
+      "category": "Alternate Racial Traits",
       "description": "The Stubborn alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -460,6 +501,7 @@
       "id": "dwarves_surface_survivalist",
       "title": "Surface Survivalist (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Surface Survivalist {#surface_survivalist}",
+      "category": "Alternate Racial Traits",
       "description": "The Surface Survivalist alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -471,6 +513,7 @@
       "id": "dwarves_tightfisted",
       "title": "Tightfisted (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Tightfisted {#tightfisted}",
+      "category": "Alternate Racial Traits",
       "description": "The Tightfisted alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -482,6 +525,7 @@
       "id": "dwarves_treasure_sense_2_rp",
       "title": "Treasure Sense (2 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Treasure Sense (2 RP) {#treasure_sense_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Treasure Sense (2 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -493,6 +537,7 @@
       "id": "dwarves_unstoppable",
       "title": "Unstoppable (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Unstoppable {#unstoppable}",
+      "category": "Alternate Racial Traits",
       "description": "The Unstoppable alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -504,6 +549,7 @@
       "id": "dwarves_viscous_blood",
       "title": "Viscous Blood (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Viscous Blood {#viscous_blood}",
+      "category": "Alternate Racial Traits",
       "description": "The Viscous Blood alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -515,6 +561,7 @@
       "id": "dwarves_voice_in_the_darkness_2_rp",
       "title": "Voice in the Darkness (2 RP) (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Voice in the Darkness (2 RP) {#voice_in_the_darkness_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Voice in the Darkness (2 RP) alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -526,6 +573,7 @@
       "id": "dwarves_xenophobic",
       "title": "Xenophobic (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Xenophobic {#xenophobic}",
+      "category": "Alternate Racial Traits",
       "description": "The Xenophobic alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -537,6 +585,7 @@
       "id": "dwarves_wanderer",
       "title": "Wanderer (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Wanderer {#wanderer}",
+      "category": "Alternate Racial Traits",
       "description": "The Wanderer alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -548,6 +597,7 @@
       "id": "dwarves_wyrmscourged",
       "title": "Wyrmscourged (Dwarves Alternate Racial Trait)",
       "anchor_heading": "#### Wyrmscourged {#wyrmscourged}",
+      "category": "Alternate Racial Traits",
       "description": "The Wyrmscourged alternate racial trait for Dwarves.",
       "keywords": [
         "dwarves",
@@ -559,6 +609,7 @@
       "id": "dwarves_favored_class_options",
       "title": "Dwarves Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Dwarves characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "dwarves",

@@ -8,6 +8,7 @@
       "id": "fetchling_17_rp_standard_racial_traits",
       "title": "Fetchling (17 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Fetchling (17 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "fetchling (17 rp)",
@@ -20,6 +21,7 @@
       "id": "fetchling_17_rp_bound_to_here",
       "title": "Bound to Here (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Bound to Here {#bound_to_here}",
+      "category": "Alternate Racial Traits",
       "description": "The Bound to Here alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -31,6 +33,7 @@
       "id": "fetchling_17_rp_boundary_walker",
       "title": "Boundary Walker (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Boundary Walker {#boundary_walker}",
+      "category": "Alternate Racial Traits",
       "description": "The Boundary Walker alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -42,6 +45,7 @@
       "id": "fetchling_17_rp_deep_shadow_explorer",
       "title": "Deep Shadow Explorer (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Deep Shadow Explorer {#deep_shadow_explorer}",
+      "category": "Alternate Racial Traits",
       "description": "The Deep Shadow Explorer alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -53,6 +57,7 @@
       "id": "fetchling_17_rp_emissary",
       "title": "Emissary (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Emissary {#emissary}",
+      "category": "Alternate Racial Traits",
       "description": "The Emissary alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -64,6 +69,7 @@
       "id": "fetchling_17_rp_gloom_shimmer",
       "title": "Gloom Shimmer (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Gloom Shimmer {#gloom_shimmer}",
+      "category": "Alternate Racial Traits",
       "description": "The Gloom Shimmer alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -75,6 +81,7 @@
       "id": "fetchling_17_rp_recluse",
       "title": "Recluse (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Recluse {#recluse}",
+      "category": "Alternate Racial Traits",
       "description": "The Recluse alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -86,6 +93,7 @@
       "id": "fetchling_17_rp_shadow_agent",
       "title": "Shadow Agent (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Shadow Agent {#shadow_agent}",
+      "category": "Alternate Racial Traits",
       "description": "The Shadow Agent alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -97,6 +105,7 @@
       "id": "fetchling_17_rp_shadow_magic",
       "title": "Shadow Magic (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Shadow Magic {#shadow_magic}",
+      "category": "Alternate Racial Traits",
       "description": "The Shadow Magic alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -108,6 +117,7 @@
       "id": "fetchling_17_rp_subtle_manipulator",
       "title": "Subtle Manipulator (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Subtle Manipulator {#subtle_manipulator}",
+      "category": "Alternate Racial Traits",
       "description": "The Subtle Manipulator alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -119,6 +129,7 @@
       "id": "fetchling_17_rp_umbral_escort",
       "title": "Umbral Escort (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Umbral Escort {#umbral_escort}",
+      "category": "Alternate Racial Traits",
       "description": "The Umbral Escort alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -130,6 +141,7 @@
       "id": "fetchling_17_rp_unnerving_gaze",
       "title": "Unnerving Gaze (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Unnerving Gaze {#unnerving_gaze}",
+      "category": "Alternate Racial Traits",
       "description": "The Unnerving Gaze alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -141,6 +153,7 @@
       "id": "fetchling_17_rp_whispers_from_shadow",
       "title": "Whispers from Shadow (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Whispers from Shadow {#whispers_from_shadow}",
+      "category": "Alternate Racial Traits",
       "description": "The Whispers from Shadow alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -152,6 +165,7 @@
       "id": "fetchling_17_rp_world_walker",
       "title": "World Walker (Fetchling (17 RP) Alternate Racial Trait)",
       "anchor_heading": "#### World Walker {#world_walker}",
+      "category": "Alternate Racial Traits",
       "description": "The World Walker alternate racial trait for Fetchling (17 RP).",
       "keywords": [
         "fetchling (17 rp)",
@@ -163,6 +177,7 @@
       "id": "fetchling_17_rp_favored_class_options",
       "title": "Fetchling (17 RP) Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Fetchling (17 RP) characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "fetchling (17 rp)",

@@ -8,6 +8,7 @@
       "id": "suli_16_rp_standard_racial_traits",
       "title": "Suli (16 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Suli (16 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "suli (16 rp)",
@@ -20,6 +21,7 @@
       "id": "suli_16_rp_energy_strike_su",
       "title": "Energy Strike (Su) (Suli (16 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Energy Strike (Su) {#energy_strike_su}",
+      "category": "Alternate Racial Traits",
       "description": "The Energy Strike (Su) alternate racial trait for Suli (16 RP).",
       "keywords": [
         "suli (16 rp)",
@@ -31,6 +33,7 @@
       "id": "suli_16_rp_mostly_human",
       "title": "Mostly Human (Suli (16 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Mostly Human {#mostly_human}",
+      "category": "Alternate Racial Traits",
       "description": "The Mostly Human alternate racial trait for Suli (16 RP).",
       "keywords": [
         "suli (16 rp)",
@@ -42,6 +45,7 @@
       "id": "suli_16_rp_trusted_mediator",
       "title": "Trusted Mediator (Suli (16 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Trusted Mediator {#trusted_mediator}",
+      "category": "Alternate Racial Traits",
       "description": "The Trusted Mediator alternate racial trait for Suli (16 RP).",
       "keywords": [
         "suli (16 rp)",
@@ -53,6 +57,7 @@
       "id": "suli_16_rp_favored_class_options",
       "title": "Suli (16 RP) Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Suli (16 RP) characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "suli (16 rp)",

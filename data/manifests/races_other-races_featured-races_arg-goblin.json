@@ -8,6 +8,7 @@
       "id": "goblin_10_rp_standard_racial_traits",
       "title": "Goblin (10 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Goblin (10 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "goblin (10 rp)",
@@ -20,6 +21,7 @@
       "id": "goblin_10_rp_cave_crawler",
       "title": "Cave Crawler (Goblin (10 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Cave Crawler {#cave_crawler}",
+      "category": "Alternate Racial Traits",
       "description": "The Cave Crawler alternate racial trait for Goblin (10 RP).",
       "keywords": [
         "goblin (10 rp)",
@@ -31,6 +33,7 @@
       "id": "goblin_10_rp_city_scavenger",
       "title": "City Scavenger (Goblin (10 RP) Alternate Racial Trait)",
       "anchor_heading": "#### City Scavenger {#city_scavenger}",
+      "category": "Alternate Racial Traits",
       "description": "The City Scavenger alternate racial trait for Goblin (10 RP).",
       "keywords": [
         "goblin (10 rp)",
@@ -42,6 +45,7 @@
       "id": "goblin_10_rp_eat_anything",
       "title": "Eat Anything (Goblin (10 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Eat Anything {#eat_anything}",
+      "category": "Alternate Racial Traits",
       "description": "The Eat Anything alternate racial trait for Goblin (10 RP).",
       "keywords": [
         "goblin (10 rp)",
@@ -53,6 +57,7 @@
       "id": "goblin_10_rp_hard_head_big_teeth",
       "title": "Hard Head, Big Teeth (Goblin (10 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Hard Head, Big Teeth {#hard_head_big_teeth}",
+      "category": "Alternate Racial Traits",
       "description": "The Hard Head, Big Teeth alternate racial trait for Goblin (10 RP).",
       "keywords": [
         "goblin (10 rp)",
@@ -64,6 +69,7 @@
       "id": "goblin_10_rp_junk_tinker",
       "title": "Junk Tinker (Goblin (10 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Junk Tinker {#junk_tinker}",
+      "category": "Alternate Racial Traits",
       "description": "The Junk Tinker alternate racial trait for Goblin (10 RP).",
       "keywords": [
         "goblin (10 rp)",
@@ -75,6 +81,7 @@
       "id": "goblin_10_rp_oversized_ears",
       "title": "Over-Sized Ears (Goblin (10 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Over-Sized Ears {#oversized_ears}",
+      "category": "Alternate Racial Traits",
       "description": "The Over-Sized Ears alternate racial trait for Goblin (10 RP).",
       "keywords": [
         "goblin (10 rp)",
@@ -86,6 +93,7 @@
       "id": "goblin_10_rp_tree_runner",
       "title": "Tree Runner (Goblin (10 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Tree Runner {#tree_runner}",
+      "category": "Alternate Racial Traits",
       "description": "The Tree Runner alternate racial trait for Goblin (10 RP).",
       "keywords": [
         "goblin (10 rp)",
@@ -97,6 +105,7 @@
       "id": "goblin_10_rp_weapon_familiarity",
       "title": "Weapon Familiarity (Goblin (10 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Weapon Familiarity {#weapon_familiarity}",
+      "category": "Alternate Racial Traits",
       "description": "The Weapon Familiarity alternate racial trait for Goblin (10 RP).",
       "keywords": [
         "goblin (10 rp)",
@@ -108,6 +117,7 @@
       "id": "goblin_10_rp_favored_class_options",
       "title": "Goblin (10 RP) Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Goblin (10 RP) characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "goblin (10 rp)",

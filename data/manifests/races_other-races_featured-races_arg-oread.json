@@ -8,6 +8,7 @@
       "id": "oread_8_rp_standard_racial_traits",
       "title": "Oread (8 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Oread (8 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "oread (8 rp)",
@@ -20,6 +21,7 @@
       "id": "oread_8_rp_crystalline_form",
       "title": "Crystalline Form (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Crystalline Form {#crystalline_form}",
+      "category": "Alternate Racial Traits",
       "description": "The Crystalline Form alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -31,6 +33,7 @@
       "id": "oread_8_rp_earth_insight",
       "title": "Earth Insight (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Earth Insight {#earth_insight}",
+      "category": "Alternate Racial Traits",
       "description": "The Earth Insight alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -42,6 +45,7 @@
       "id": "oread_8_rp_ferrous_growth",
       "title": "Ferrous Growth (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Ferrous Growth {#ferrous_growth}",
+      "category": "Alternate Racial Traits",
       "description": "The Ferrous Growth alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -53,6 +57,7 @@
       "id": "oread_8_rp_fertile_soil",
       "title": "Fertile Soil (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Fertile Soil {#fertile_soil}",
+      "category": "Alternate Racial Traits",
       "description": "The Fertile Soil alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -64,6 +69,7 @@
       "id": "oread_8_rp_granite_skin",
       "title": "Granite Skin (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Granite Skin {#granite_skin}",
+      "category": "Alternate Racial Traits",
       "description": "The Granite Skin alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -75,6 +81,7 @@
       "id": "oread_8_rp_isolated",
       "title": "Isolated (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Isolated {#isolated}",
+      "category": "Alternate Racial Traits",
       "description": "The Isolated alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -86,6 +93,7 @@
       "id": "oread_8_rp_mountainborn",
       "title": "Mountain-Born (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Mountain-Born {#mountainborn}",
+      "category": "Alternate Racial Traits",
       "description": "The Mountain-Born alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -97,6 +105,7 @@
       "id": "oread_8_rp_mostly_human",
       "title": "Mostly Human (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Mostly Human {#mostly_human}",
+      "category": "Alternate Racial Traits",
       "description": "The Mostly Human alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -108,6 +117,7 @@
       "id": "oread_8_rp_oread_gem_magic_1_rp",
       "title": "Oread Gem Magic (1 RP) (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Oread Gem Magic (1 RP) {#oread_gem_magic_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Oread Gem Magic (1 RP) alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -119,6 +129,7 @@
       "id": "oread_8_rp_stone_in_the_blood",
       "title": "Stone in the Blood (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Stone in the Blood {#stone_in_the_blood}",
+      "category": "Alternate Racial Traits",
       "description": "The Stone in the Blood alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -130,6 +141,7 @@
       "id": "oread_8_rp_treacherous_earth",
       "title": "Treacherous Earth (Oread (8 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Treacherous Earth {#treacherous_earth}",
+      "category": "Alternate Racial Traits",
       "description": "The Treacherous Earth alternate racial trait for Oread (8 RP).",
       "keywords": [
         "oread (8 rp)",
@@ -141,6 +153,7 @@
       "id": "oread_8_rp_favored_class_options",
       "title": "Oread (8 RP) Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Oread (8 RP) characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "oread (8 rp)",

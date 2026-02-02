@@ -8,6 +8,7 @@
       "id": "gnomes_standard_racial_traits",
       "title": "Gnomes Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Gnomes, including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "gnomes",
@@ -20,6 +21,7 @@
       "id": "gnomes_academician",
       "title": "Academician (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Academician {#academician}",
+      "category": "Alternate Racial Traits",
       "description": "The Academician alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -31,6 +33,7 @@
       "id": "gnomes_architectural_ingenuity",
       "title": "Architectural Ingenuity (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Architectural Ingenuity {#architectural_ingenuity}",
+      "category": "Alternate Racial Traits",
       "description": "The Architectural Ingenuity alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -42,6 +45,7 @@
       "id": "gnomes_artistic",
       "title": "Artistic (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Artistic {#artistic}",
+      "category": "Alternate Racial Traits",
       "description": "The Artistic alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -53,6 +57,7 @@
       "id": "gnomes_behind_the_veil_1_rp",
       "title": "Behind the Veil (1 RP) (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Behind the Veil (1 RP) {#behind_the_veil_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Behind the Veil (1 RP) alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -64,6 +69,7 @@
       "id": "gnomes_blended_view_2_rp",
       "title": "Blended View (2 RP) (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Blended View (2 RP) {#blended_view_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Blended View (2 RP) alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -75,6 +81,7 @@
       "id": "gnomes_bond_to_the_land",
       "title": "Bond to the Land (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Bond to the Land {#bond_to_the_land}",
+      "category": "Alternate Racial Traits",
       "description": "The Bond to the Land alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -86,6 +93,7 @@
       "id": "gnomes_charming_diviner",
       "title": "Charming Diviner (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Charming Diviner {#charming_diviner}",
+      "category": "Alternate Racial Traits",
       "description": "The Charming Diviner alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -97,6 +105,7 @@
       "id": "gnomes_darkvision",
       "title": "Darkvision (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Darkvision {#darkvision}",
+      "category": "Alternate Racial Traits",
       "description": "The Darkvision alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -108,6 +117,7 @@
       "id": "gnomes_dimdweller_2_rp",
       "title": "Dimdweller (2 RP) (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Dimdweller (2 RP) {#dimdweller_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Dimdweller (2 RP) alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -119,6 +129,7 @@
       "id": "gnomes_dirty_trickster",
       "title": "Dirty Trickster (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Dirty Trickster {#dirty_trickster}",
+      "category": "Alternate Racial Traits",
       "description": "The Dirty Trickster alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -130,6 +141,7 @@
       "id": "gnomes_dusksight_2_rp",
       "title": "Dusksight (2 RP) (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Dusksight (2 RP) {#dusksight_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Dusksight (2 RP) alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -141,6 +153,7 @@
       "id": "gnomes_eternal_hope",
       "title": "Eternal Hope (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Eternal Hope {#eternal_hope}",
+      "category": "Alternate Racial Traits",
       "description": "The Eternal Hope alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -152,6 +165,7 @@
       "id": "gnomes_explorer",
       "title": "Explorer (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Explorer {#explorer}",
+      "category": "Alternate Racial Traits",
       "description": "The Explorer alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -163,6 +177,7 @@
       "id": "gnomes_fairy_catcher",
       "title": "Fairy Catcher (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Fairy Catcher {#fairy_catcher}",
+      "category": "Alternate Racial Traits",
       "description": "The Fairy Catcher alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -174,6 +189,7 @@
       "id": "gnomes_faerie_dragon_magic_2_rp",
       "title": "Faerie Dragon Magic (2 RP) (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Faerie Dragon Magic (2 RP) {#faerie_dragon_magic_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Faerie Dragon Magic (2 RP) alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -185,6 +201,7 @@
       "id": "gnomes_fell_magic",
       "title": "Fell Magic (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Fell Magic {#fell_magic}",
+      "category": "Alternate Racial Traits",
       "description": "The Fell Magic alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -196,6 +213,7 @@
       "id": "gnomes_fey_fortitude",
       "title": "Fey Fortitude (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Fey Fortitude {#fey_fortitude}",
+      "category": "Alternate Racial Traits",
       "description": "The Fey Fortitude alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -207,6 +225,7 @@
       "id": "gnomes_fey_magic",
       "title": "Fey Magic (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Fey Magic {#fey_magic}",
+      "category": "Alternate Racial Traits",
       "description": "The Fey Magic alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -218,6 +237,7 @@
       "id": "gnomes_fey_thoughts_1_rp",
       "title": "Fey Thoughts (1 RP) (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Fey Thoughts (1 RP) {#fey_thoughts_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Fey Thoughts (1 RP) alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -229,6 +249,7 @@
       "id": "gnomes_feytongued",
       "title": "Fey-Tongued (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Fey-Tongued {#feytongued}",
+      "category": "Alternate Racial Traits",
       "description": "The Fey-Tongued alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -240,6 +261,7 @@
       "id": "gnomes_gift_of_tongues",
       "title": "Gift of Tongues (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Gift of Tongues {#gift_of_tongues}",
+      "category": "Alternate Racial Traits",
       "description": "The Gift of Tongues alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -251,6 +273,7 @@
       "id": "gnomes_inquisitive",
       "title": "Inquisitive (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Inquisitive {#inquisitive}",
+      "category": "Alternate Racial Traits",
       "description": "The Inquisitive alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -262,6 +285,7 @@
       "id": "gnomes_intrepid_settler",
       "title": "Intrepid Settler (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Intrepid Settler {#intrepid_settler}",
+      "category": "Alternate Racial Traits",
       "description": "The Intrepid Settler alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -273,6 +297,7 @@
       "id": "gnomes_knack_with_poison",
       "title": "Knack with Poison (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Knack with Poison {#knack_with_poison}",
+      "category": "Alternate Racial Traits",
       "description": "The Knack with Poison alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -284,6 +309,7 @@
       "id": "gnomes_magical_linguist",
       "title": "Magical Linguist (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Magical Linguist {#magical_linguist}",
+      "category": "Alternate Racial Traits",
       "description": "The Magical Linguist alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -295,6 +321,7 @@
       "id": "gnomes_master_tinker",
       "title": "Master Tinker (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Master Tinker {#master_tinker}",
+      "category": "Alternate Racial Traits",
       "description": "The Master Tinker alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -306,6 +333,7 @@
       "id": "gnomes_nature_affinity",
       "title": "Nature Affinity (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Nature Affinity {#nature_affinity}",
+      "category": "Alternate Racial Traits",
       "description": "The Nature Affinity alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -317,6 +345,7 @@
       "id": "gnomes_nosophobia",
       "title": "Nosophobia (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Nosophobia {#nosophobia}",
+      "category": "Alternate Racial Traits",
       "description": "The Nosophobia alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -328,6 +357,7 @@
       "id": "gnomes_poison_minion_4_rp",
       "title": "Poison Minion (4 RP) (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Poison Minion (4 RP) {#poison_minion_4_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Poison Minion (4 RP) alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -339,6 +369,7 @@
       "id": "gnomes_pyromaniac",
       "title": "Pyromaniac (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Pyromaniac {#pyromaniac}",
+      "category": "Alternate Racial Traits",
       "description": "The Pyromaniac alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -350,6 +381,7 @@
       "id": "gnomes_shadow_dodger",
       "title": "Shadow Dodger (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Shadow Dodger {#shadow_dodger}",
+      "category": "Alternate Racial Traits",
       "description": "The Shadow Dodger alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -361,6 +393,7 @@
       "id": "gnomes_shadow_foe",
       "title": "Shadow Foe (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Shadow Foe {#shadow_foe}",
+      "category": "Alternate Racial Traits",
       "description": "The Shadow Foe alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -372,6 +405,7 @@
       "id": "gnomes_shadowhunter_2_rp",
       "title": "Shadowhunter (2 RP) (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Shadowhunter (2 RP) {#shadowhunter_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Shadowhunter (2 RP) alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -383,6 +417,7 @@
       "id": "gnomes_shadowplay_1_rp",
       "title": "Shadowplay (1 RP) (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Shadowplay (1 RP) {#shadowplay_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Shadowplay (1 RP) alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -394,6 +429,7 @@
       "id": "gnomes_sound_mimicry",
       "title": "Sound Mimicry (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Sound Mimicry {#sound_mimicry}",
+      "category": "Alternate Racial Traits",
       "description": "The Sound Mimicry alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -405,6 +441,7 @@
       "id": "gnomes_stalker",
       "title": "Stalker (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Stalker {#stalker}",
+      "category": "Alternate Racial Traits",
       "description": "The Stalker alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -416,6 +453,7 @@
       "id": "gnomes_student_of_the_city",
       "title": "Student of the City (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Student of the City {#student_of_the_city}",
+      "category": "Alternate Racial Traits",
       "description": "The Student of the City alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -427,6 +465,7 @@
       "id": "gnomes_utilitarian_magic",
       "title": "Utilitarian Magic (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Utilitarian Magic {#utilitarian_magic}",
+      "category": "Alternate Racial Traits",
       "description": "The Utilitarian Magic alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -438,6 +477,7 @@
       "id": "gnomes_vivacious",
       "title": "Vivacious (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Vivacious {#vivacious}",
+      "category": "Alternate Racial Traits",
       "description": "The Vivacious alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -449,6 +489,7 @@
       "id": "gnomes_warden_of_nature",
       "title": "Warden of Nature (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Warden of Nature {#warden_of_nature}",
+      "category": "Alternate Racial Traits",
       "description": "The Warden of Nature alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -460,6 +501,7 @@
       "id": "gnomes_wright",
       "title": "Wright (Gnomes Alternate Racial Trait)",
       "anchor_heading": "#### Wright {#wright}",
+      "category": "Alternate Racial Traits",
       "description": "The Wright alternate racial trait for Gnomes.",
       "keywords": [
         "gnomes",
@@ -471,6 +513,7 @@
       "id": "gnomes_favored_class_options",
       "title": "Gnomes Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Gnomes characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "gnomes",

@@ -80,6 +80,9 @@ category_weights:
     title_boost: 0.5
     rerank_weight: 0.3
 
+  # Alternate racial traits - title-only like spells/feats
+  Alternate Racial Traits: *title_only
+
 # =============================================================================
 # Entries
 # =============================================================================

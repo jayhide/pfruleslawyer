@@ -8,6 +8,7 @@
       "id": "ratfolk_9_rp_standard_racial_traits",
       "title": "Ratfolk (9 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Ratfolk (9 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "ratfolk (9 rp)",
@@ -20,6 +21,7 @@
       "id": "ratfolk_9_rp_cornered_fury",
       "title": "Cornered Fury (Ratfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Cornered Fury {#cornered_fury}",
+      "category": "Alternate Racial Traits",
       "description": "The Cornered Fury alternate racial trait for Ratfolk (9 RP).",
       "keywords": [
         "ratfolk (9 rp)",
@@ -31,6 +33,7 @@
       "id": "ratfolk_9_rp_market_dweller",
       "title": "Market Dweller (Ratfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Market Dweller {#market_dweller}",
+      "category": "Alternate Racial Traits",
       "description": "The Market Dweller alternate racial trait for Ratfolk (9 RP).",
       "keywords": [
         "ratfolk (9 rp)",
@@ -42,6 +45,7 @@
       "id": "ratfolk_9_rp_scent",
       "title": "Scent (Ratfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Scent {#scent}",
+      "category": "Alternate Racial Traits",
       "description": "The Scent alternate racial trait for Ratfolk (9 RP).",
       "keywords": [
         "ratfolk (9 rp)",
@@ -53,6 +57,7 @@
       "id": "ratfolk_9_rp_skulk",
       "title": "Skulk (Ratfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Skulk {#skulk}",
+      "category": "Alternate Racial Traits",
       "description": "The Skulk alternate racial trait for Ratfolk (9 RP).",
       "keywords": [
         "ratfolk (9 rp)",
@@ -64,6 +69,7 @@
       "id": "ratfolk_9_rp_unnatural",
       "title": "Unnatural (Ratfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Unnatural {#unnatural}",
+      "category": "Alternate Racial Traits",
       "description": "The Unnatural alternate racial trait for Ratfolk (9 RP).",
       "keywords": [
         "ratfolk (9 rp)",
@@ -75,6 +81,7 @@
       "id": "ratfolk_9_rp_favored_class_options",
       "title": "Ratfolk (9 RP) Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Ratfolk (9 RP) characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "ratfolk (9 rp)",

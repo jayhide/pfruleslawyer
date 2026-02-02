@@ -812,17 +812,19 @@ def process_markdown_race(
     race_prefix = slugify(race_name)
     sections = []
 
-    # 1. Standard Racial Traits section
+    # 1. Standard Racial Traits section - uses "Races" category (semantic search)
     if re.search(r'^###\s+Standard Racial Traits', markdown, re.MULTILINE):
         sections.append({
             'id': f"{race_prefix}_standard_racial_traits",
             'title': f"{race_name} Standard Racial Traits",
             'anchor_heading': "### Standard Racial Traits",
+            'category': 'Races',
             'description': f"Standard racial traits for {race_name}, including ability scores, size, type, speed, and innate abilities.",
             'keywords': [race_name.lower(), 'racial traits', 'standard', 'ability scores']
         })
 
     # 2. Alternate Racial Traits - one section per trait
+    # Uses "Alternate Racial Traits" category (title-only, no semantic embedding)
     alternate_traits = extract_alternate_traits(markdown)
     for trait in alternate_traits:
         trait_name = trait['title']
@@ -832,16 +834,18 @@ def process_markdown_race(
             'id': trait_id,
             'title': f"{trait_name} ({race_name} Alternate Racial Trait)",
             'anchor_heading': trait['anchor_heading'],
+            'category': 'Alternate Racial Traits',
             'description': f"The {trait_name} alternate racial trait for {race_name}.",
             'keywords': [race_name.lower(), trait_name.lower(), 'alternate racial trait']
         })
 
-    # 3. Favored Class Options section
+    # 3. Favored Class Options section - uses "Races" category (semantic search)
     if re.search(r'^###\s+Favored Class Options', markdown, re.MULTILINE):
         sections.append({
             'id': f"{race_prefix}_favored_class_options",
             'title': f"{race_name} Favored Class Options",
             'anchor_heading': "### Favored Class Options",
+            'category': 'Races',
             'description': f"Favored class options available for {race_name} characters, providing bonuses when leveling in their favored class.",
             'keywords': [race_name.lower(), 'favored class', 'favored class options']
         })

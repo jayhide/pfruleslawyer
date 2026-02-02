@@ -8,6 +8,7 @@
       "id": "tengu_13_rp_standard_racial_traits",
       "title": "Tengu (13 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Tengu (13 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "tengu (13 rp)",
@@ -20,6 +21,7 @@
       "id": "tengu_13_rp_carrion_sense",
       "title": "Carrion Sense (Tengu (13 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Carrion Sense {#carrion_sense}",
+      "category": "Alternate Racial Traits",
       "description": "The Carrion Sense alternate racial trait for Tengu (13 RP).",
       "keywords": [
         "tengu (13 rp)",
@@ -31,6 +33,7 @@
       "id": "tengu_13_rp_claw_attack",
       "title": "Claw Attack (Tengu (13 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Claw Attack {#claw_attack}",
+      "category": "Alternate Racial Traits",
       "description": "The Claw Attack alternate racial trait for Tengu (13 RP).",
       "keywords": [
         "tengu (13 rp)",
@@ -42,6 +45,7 @@
       "id": "tengu_13_rp_deft_swords",
       "title": "Deft Swords (Tengu (13 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Deft Swords {#deft_swords}",
+      "category": "Alternate Racial Traits",
       "description": "The Deft Swords alternate racial trait for Tengu (13 RP).",
       "keywords": [
         "tengu (13 rp)",
@@ -53,6 +57,7 @@
       "id": "tengu_13_rp_exotic_weapon_training",
       "title": "Exotic Weapon Training (Tengu (13 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Exotic Weapon Training {#exotic_weapon_training}",
+      "category": "Alternate Racial Traits",
       "description": "The Exotic Weapon Training alternate racial trait for Tengu (13 RP).",
       "keywords": [
         "tengu (13 rp)",
@@ -64,6 +69,7 @@
       "id": "tengu_13_rp_glide",
       "title": "Glide (Tengu (13 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Glide {#glide}",
+      "category": "Alternate Racial Traits",
       "description": "The Glide alternate racial trait for Tengu (13 RP).",
       "keywords": [
         "tengu (13 rp)",

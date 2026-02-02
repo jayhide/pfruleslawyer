@@ -8,6 +8,7 @@
       "id": "halflings_standard_racial_traits",
       "title": "Halflings Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Halflings, including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "halflings",
@@ -20,6 +21,7 @@
       "id": "halflings_adaptable_luck",
       "title": "Adaptable Luck (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Adaptable Luck {#adaptable_luck}",
+      "category": "Alternate Racial Traits",
       "description": "The Adaptable Luck alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -31,6 +33,7 @@
       "id": "halflings_acquisitive",
       "title": "Acquisitive (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Acquisitive {#acquisitive}",
+      "category": "Alternate Racial Traits",
       "description": "The Acquisitive alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -42,6 +45,7 @@
       "id": "halflings_attentive",
       "title": "Attentive (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Attentive {#attentive}",
+      "category": "Alternate Racial Traits",
       "description": "The Attentive alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -53,6 +57,7 @@
       "id": "halflings_behind_the_veil_1_rp",
       "title": "Behind the Veil (1 RP) (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Behind the Veil (1 RP) {#behind_the_veil_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Behind the Veil (1 RP) alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -64,6 +69,7 @@
       "id": "halflings_blessed",
       "title": "Blessed (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Blessed {#blessed}",
+      "category": "Alternate Racial Traits",
       "description": "The Blessed alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -75,6 +81,7 @@
       "id": "halflings_caretaker",
       "title": "Caretaker (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Caretaker {#caretaker}",
+      "category": "Alternate Racial Traits",
       "description": "The Caretaker alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -86,6 +93,7 @@
       "id": "halflings_craven",
       "title": "Craven (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Craven {#craven}",
+      "category": "Alternate Racial Traits",
       "description": "The Craven alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -97,6 +105,7 @@
       "id": "halflings_creepy_doll",
       "title": "Creepy Doll (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Creepy Doll {#creepy_doll}",
+      "category": "Alternate Racial Traits",
       "description": "The Creepy Doll alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -108,6 +117,7 @@
       "id": "halflings_danger_detection",
       "title": "Danger Detection (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Danger Detection {#danger_detection}",
+      "category": "Alternate Racial Traits",
       "description": "The Danger Detection alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -119,6 +129,7 @@
       "id": "halflings_deep_jungle",
       "title": "Deep Jungle (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Deep Jungle {#deep_jungle}",
+      "category": "Alternate Racial Traits",
       "description": "The Deep Jungle alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -130,6 +141,7 @@
       "id": "halflings_dimdweller_2_rp",
       "title": "Dimdweller (2 RP) (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Dimdweller (2 RP) {#dimdweller_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Dimdweller (2 RP) alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -141,6 +153,7 @@
       "id": "halflings_driven_worker",
       "title": "Driven Worker (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Driven Worker {#driven_worker}",
+      "category": "Alternate Racial Traits",
       "description": "The Driven Worker alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -152,6 +165,7 @@
       "id": "halflings_dusksight_2_rp",
       "title": "Dusksight (2 RP) (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Dusksight (2 RP) {#dusksight_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Dusksight (2 RP) alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -163,6 +177,7 @@
       "id": "halflings_evasive_nomad",
       "title": "Evasive Nomad (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Evasive Nomad {#evasive_nomad}",
+      "category": "Alternate Racial Traits",
       "description": "The Evasive Nomad alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -174,6 +189,7 @@
       "id": "halflings_festive",
       "title": "Festive (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Festive {#festive}",
+      "category": "Alternate Racial Traits",
       "description": "The Festive alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -185,6 +201,7 @@
       "id": "halflings_fey_magic_2_rp",
       "title": "Fey Magic (2 RP) (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Fey Magic (2 RP) {#fey_magic_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Fey Magic (2 RP) alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -196,6 +213,7 @@
       "id": "halflings_feyquickened",
       "title": "Fey-Quickened (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Fey-Quickened {#feyquickened}",
+      "category": "Alternate Racial Traits",
       "description": "The Fey-Quickened alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -207,6 +225,7 @@
       "id": "halflings_fey_thoughts_1_rp",
       "title": "Fey Thoughts (1 RP) (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Fey Thoughts (1 RP) {#fey_thoughts_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Fey Thoughts (1 RP) alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -218,6 +237,7 @@
       "id": "halflings_fleet_of_foot",
       "title": "Fleet of Foot (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Fleet of Foot {#fleet_of_foot}",
+      "category": "Alternate Racial Traits",
       "description": "The Fleet of Foot alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -229,6 +249,7 @@
       "id": "halflings_halfling_jinx",
       "title": "Halfling Jinx (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Halfling Jinx {#halfling_jinx}",
+      "category": "Alternate Racial Traits",
       "description": "The Halfling Jinx alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -240,6 +261,7 @@
       "id": "halflings_human_shadow",
       "title": "Human Shadow (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Human Shadow {#human_shadow}",
+      "category": "Alternate Racial Traits",
       "description": "The Human Shadow alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -251,6 +273,7 @@
       "id": "halflings_ingratiating",
       "title": "Ingratiating (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Ingratiating {#ingratiating}",
+      "category": "Alternate Racial Traits",
       "description": "The Ingratiating alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -262,6 +285,7 @@
       "id": "halflings_irrepressible",
       "title": "Irrepressible (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Irrepressible {#irrepressible}",
+      "category": "Alternate Racial Traits",
       "description": "The Irrepressible alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -273,6 +297,7 @@
       "id": "halflings_joyous_companion_2_rp",
       "title": "Joyous Companion (2 RP) (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Joyous Companion (2 RP) {#joyous_companion_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Joyous Companion (2 RP) alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -284,6 +309,7 @@
       "id": "halflings_low_blow",
       "title": "Low Blow (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Low Blow {#low_blow}",
+      "category": "Alternate Racial Traits",
       "description": "The Low Blow alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -295,6 +321,7 @@
       "id": "halflings_luckbringer_2_rp",
       "title": "Luckbringer (2 RP) (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Luckbringer (2 RP) {#luckbringer_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Luckbringer (2 RP) alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -306,6 +333,7 @@
       "id": "halflings_outrider",
       "title": "Outrider (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Outrider {#outrider}",
+      "category": "Alternate Racial Traits",
       "description": "The Outrider alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -317,6 +345,7 @@
       "id": "halflings_polyglot",
       "title": "Polyglot (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Polyglot {#polyglot}",
+      "category": "Alternate Racial Traits",
       "description": "The Polyglot alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -328,6 +357,7 @@
       "id": "halflings_practicality",
       "title": "Practicality (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Practicality {#practicality}",
+      "category": "Alternate Racial Traits",
       "description": "The Practicality alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -339,6 +369,7 @@
       "id": "halflings_resourceful",
       "title": "Resourceful (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Resourceful {#resourceful}",
+      "category": "Alternate Racial Traits",
       "description": "The Resourceful alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -350,6 +381,7 @@
       "id": "halflings_secretive_survivor",
       "title": "Secretive Survivor (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Secretive Survivor {#secretive_survivor}",
+      "category": "Alternate Racial Traits",
       "description": "The Secretive Survivor alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -361,6 +393,7 @@
       "id": "halflings_shadowhunter_2_rp",
       "title": "Shadowhunter (2 RP) (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Shadowhunter (2 RP) {#shadowhunter_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Shadowhunter (2 RP) alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -372,6 +405,7 @@
       "id": "halflings_shadowplay_1_rp",
       "title": "Shadowplay (1 RP) (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Shadowplay (1 RP) {#shadowplay_1_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Shadowplay (1 RP) alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -383,6 +417,7 @@
       "id": "halflings_shiftless",
       "title": "Shiftless (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Shiftless {#shiftless}",
+      "category": "Alternate Racial Traits",
       "description": "The Shiftless alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -394,6 +429,7 @@
       "id": "halflings_skulker",
       "title": "Skulker (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Skulker {#skulker}",
+      "category": "Alternate Racial Traits",
       "description": "The Skulker alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -405,6 +441,7 @@
       "id": "halflings_small_quarter_ally",
       "title": "Small Quarter Ally (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Small Quarter Ally {#small_quarter_ally}",
+      "category": "Alternate Racial Traits",
       "description": "The Small Quarter Ally alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -416,6 +453,7 @@
       "id": "halflings_swift_as_shadows",
       "title": "Swift as Shadows (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Swift as Shadows {#swift_as_shadows}",
+      "category": "Alternate Racial Traits",
       "description": "The Swift as Shadows alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -427,6 +465,7 @@
       "id": "halflings_underfoot",
       "title": "Underfoot (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Underfoot {#underfoot}",
+      "category": "Alternate Racial Traits",
       "description": "The Underfoot alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -438,6 +477,7 @@
       "id": "halflings_underfoot_dodger",
       "title": "Underfoot Dodger (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Underfoot Dodger {#underfoot_dodger}",
+      "category": "Alternate Racial Traits",
       "description": "The Underfoot Dodger alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -449,6 +489,7 @@
       "id": "halflings_unfettered",
       "title": "Unfettered (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Unfettered {#unfettered}",
+      "category": "Alternate Racial Traits",
       "description": "The Unfettered alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -460,6 +501,7 @@
       "id": "halflings_unlucky_halfling",
       "title": "Unlucky Halfling (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Unlucky Halfling {#unlucky_halfling}",
+      "category": "Alternate Racial Traits",
       "description": "The Unlucky Halfling alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -471,6 +513,7 @@
       "id": "halflings_wanderlust",
       "title": "Wanderlust (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Wanderlust {#wanderlust}",
+      "category": "Alternate Racial Traits",
       "description": "The Wanderlust alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -482,6 +525,7 @@
       "id": "halflings_warslinger",
       "title": "Warslinger (Halflings Alternate Racial Trait)",
       "anchor_heading": "#### Warslinger {#warslinger}",
+      "category": "Alternate Racial Traits",
       "description": "The Warslinger alternate racial trait for Halflings.",
       "keywords": [
         "halflings",
@@ -493,6 +537,7 @@
       "id": "halflings_favored_class_options",
       "title": "Halflings Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Halflings characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "halflings",

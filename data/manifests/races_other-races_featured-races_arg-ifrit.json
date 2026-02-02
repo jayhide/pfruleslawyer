@@ -8,6 +8,7 @@
       "id": "ifrit_6_rp_standard_racial_traits",
       "title": "Ifrit (6 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Ifrit (6 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "ifrit (6 rp)",
@@ -20,6 +21,7 @@
       "id": "ifrit_6_rp_brazen_flame",
       "title": "Brazen Flame (Ifrit (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Brazen Flame {#brazen_flame}",
+      "category": "Alternate Racial Traits",
       "description": "The Brazen Flame alternate racial trait for Ifrit (6 RP).",
       "keywords": [
         "ifrit (6 rp)",
@@ -31,6 +33,7 @@
       "id": "ifrit_6_rp_desert_mirage",
       "title": "Desert Mirage (Ifrit (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Desert Mirage {#desert_mirage}",
+      "category": "Alternate Racial Traits",
       "description": "The Desert Mirage alternate racial trait for Ifrit (6 RP).",
       "keywords": [
         "ifrit (6 rp)",
@@ -42,6 +45,7 @@
       "id": "ifrit_6_rp_efreeti_magic",
       "title": "Efreeti Magic (Ifrit (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Efreeti Magic {#efreeti_magic}",
+      "category": "Alternate Racial Traits",
       "description": "The Efreeti Magic alternate racial trait for Ifrit (6 RP).",
       "keywords": [
         "ifrit (6 rp)",
@@ -53,6 +57,7 @@
       "id": "ifrit_6_rp_fire_in_the_blood",
       "title": "Fire in the Blood (Ifrit (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Fire in the Blood {#fire_in_the_blood}",
+      "category": "Alternate Racial Traits",
       "description": "The Fire in the Blood alternate racial trait for Ifrit (6 RP).",
       "keywords": [
         "ifrit (6 rp)",
@@ -64,6 +69,7 @@
       "id": "ifrit_6_rp_fire_insight",
       "title": "Fire Insight (Ifrit (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Fire Insight {#fire_insight}",
+      "category": "Alternate Racial Traits",
       "description": "The Fire Insight alternate racial trait for Ifrit (6 RP).",
       "keywords": [
         "ifrit (6 rp)",
@@ -75,6 +81,7 @@
       "id": "ifrit_6_rp_firestarter",
       "title": "Fire-Starter (Ifrit (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Fire-Starter {#firestarter}",
+      "category": "Alternate Racial Traits",
       "description": "The Fire-Starter alternate racial trait for Ifrit (6 RP).",
       "keywords": [
         "ifrit (6 rp)",
@@ -86,6 +93,7 @@
       "id": "ifrit_6_rp_forgehardened",
       "title": "Forge-Hardened (Ifrit (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Forge-Hardened {#forgehardened}",
+      "category": "Alternate Racial Traits",
       "description": "The Forge-Hardened alternate racial trait for Ifrit (6 RP).",
       "keywords": [
         "ifrit (6 rp)",
@@ -97,6 +105,7 @@
       "id": "ifrit_6_rp_hypnotic",
       "title": "Hypnotic (Ifrit (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Hypnotic {#hypnotic}",
+      "category": "Alternate Racial Traits",
       "description": "The Hypnotic alternate racial trait for Ifrit (6 RP).",
       "keywords": [
         "ifrit (6 rp)",
@@ -108,6 +117,7 @@
       "id": "ifrit_6_rp_mostly_human",
       "title": "Mostly Human (Ifrit (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Mostly Human {#mostly_human}",
+      "category": "Alternate Racial Traits",
       "description": "The Mostly Human alternate racial trait for Ifrit (6 RP).",
       "keywords": [
         "ifrit (6 rp)",
@@ -119,6 +129,7 @@
       "id": "ifrit_6_rp_wildfire_heart",
       "title": "Wildfire Heart (Ifrit (6 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Wildfire Heart {#wildfire_heart}",
+      "category": "Alternate Racial Traits",
       "description": "The Wildfire Heart alternate racial trait for Ifrit (6 RP).",
       "keywords": [
         "ifrit (6 rp)",
@@ -130,6 +141,7 @@
       "id": "ifrit_6_rp_favored_class_options",
       "title": "Ifrit (6 RP) Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Ifrit (6 RP) characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "ifrit (6 rp)",

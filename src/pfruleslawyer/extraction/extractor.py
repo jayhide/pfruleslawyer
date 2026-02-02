@@ -228,6 +228,9 @@ class SectionExtractor:
                     toc_header = f"## {class_name} Table of Contents\n\n{toc_content}\n\n---\n\n"
                     content = toc_header + content
 
+                # Section-level category overrides manifest-level category
+                section_category = section_def.get("category", category)
+
                 section = Section(
                     id=section_def["id"],
                     title=section_def["title"],
@@ -237,7 +240,7 @@ class SectionExtractor:
                     source_file=source_path,
                     source_name=source_name,
                     anchor_heading=section_def["anchor_heading"],
-                    category=category
+                    category=section_category
                 )
                 self._sections.append(section)
 

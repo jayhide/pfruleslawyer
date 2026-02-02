@@ -8,6 +8,7 @@
       "id": "catfolk_9_rp_standard_racial_traits",
       "title": "Catfolk (9 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Catfolk (9 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "catfolk (9 rp)",
@@ -20,6 +21,7 @@
       "id": "catfolk_9_rp_cats_claws",
       "title": "Cat\u2019s Claws (Catfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Cat\u2019s Claws {#cats_claws}",
+      "category": "Alternate Racial Traits",
       "description": "The Cat\u2019s Claws alternate racial trait for Catfolk (9 RP).",
       "keywords": [
         "catfolk (9 rp)",
@@ -31,6 +33,7 @@
       "id": "catfolk_9_rp_clever_cat",
       "title": "Clever Cat (Catfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Clever Cat {#clever_cat}",
+      "category": "Alternate Racial Traits",
       "description": "The Clever Cat alternate racial trait for Catfolk (9 RP).",
       "keywords": [
         "catfolk (9 rp)",
@@ -42,6 +45,7 @@
       "id": "catfolk_9_rp_climber",
       "title": "Climber (Catfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Climber {#climber}",
+      "category": "Alternate Racial Traits",
       "description": "The Climber alternate racial trait for Catfolk (9 RP).",
       "keywords": [
         "catfolk (9 rp)",
@@ -53,6 +57,7 @@
       "id": "catfolk_9_rp_curiosity",
       "title": "Curiosity (Catfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Curiosity {#curiosity}",
+      "category": "Alternate Racial Traits",
       "description": "The Curiosity alternate racial trait for Catfolk (9 RP).",
       "keywords": [
         "catfolk (9 rp)",
@@ -64,6 +69,7 @@
       "id": "catfolk_9_rp_jungle_stalker",
       "title": "Jungle Stalker (Catfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Jungle Stalker {#jungle_stalker}",
+      "category": "Alternate Racial Traits",
       "description": "The Jungle Stalker alternate racial trait for Catfolk (9 RP).",
       "keywords": [
         "catfolk (9 rp)",
@@ -75,6 +81,7 @@
       "id": "catfolk_9_rp_nimble_faller",
       "title": "Nimble Faller (Catfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Nimble Faller {#nimble_faller}",
+      "category": "Alternate Racial Traits",
       "description": "The Nimble Faller alternate racial trait for Catfolk (9 RP).",
       "keywords": [
         "catfolk (9 rp)",
@@ -86,6 +93,7 @@
       "id": "catfolk_9_rp_scent",
       "title": "Scent (Catfolk (9 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Scent {#scent}",
+      "category": "Alternate Racial Traits",
       "description": "The Scent alternate racial trait for Catfolk (9 RP).",
       "keywords": [
         "catfolk (9 rp)",

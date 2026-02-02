@@ -8,6 +8,7 @@
       "id": "dhampir_11_rp_standard_racial_traits",
       "title": "Dhampir (11 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Dhampir (11 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "dhampir (11 rp)",
@@ -20,6 +21,7 @@
       "id": "dhampir_11_rp_dayborn",
       "title": "Dayborn (Dhampir (11 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Dayborn {#dayborn}",
+      "category": "Alternate Racial Traits",
       "description": "The Dayborn alternate racial trait for Dhampir (11 RP).",
       "keywords": [
         "dhampir (11 rp)",
@@ -31,6 +33,7 @@
       "id": "dhampir_11_rp_fangs",
       "title": "Fangs (Dhampir (11 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Fangs {#fangs}",
+      "category": "Alternate Racial Traits",
       "description": "The Fangs alternate racial trait for Dhampir (11 RP).",
       "keywords": [
         "dhampir (11 rp)",
@@ -42,6 +45,7 @@
       "id": "dhampir_11_rp_heir_to_undying_nobility",
       "title": "Heir to Undying Nobility (Dhampir (11 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Heir to Undying Nobility {#heir_to_undying_nobility}",
+      "category": "Alternate Racial Traits",
       "description": "The Heir to Undying Nobility alternate racial trait for Dhampir (11 RP).",
       "keywords": [
         "dhampir (11 rp)",
@@ -53,6 +57,7 @@
       "id": "dhampir_11_rp_vampire_hunter",
       "title": "Vampire Hunter (Dhampir (11 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Vampire Hunter {#vampire_hunter}",
+      "category": "Alternate Racial Traits",
       "description": "The Vampire Hunter alternate racial trait for Dhampir (11 RP).",
       "keywords": [
         "dhampir (11 rp)",
@@ -64,6 +69,7 @@
       "id": "dhampir_11_rp_vampiric_empathy",
       "title": "Vampiric Empathy (Dhampir (11 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Vampiric Empathy {#vampiric_empathy}",
+      "category": "Alternate Racial Traits",
       "description": "The Vampiric Empathy alternate racial trait for Dhampir (11 RP).",
       "keywords": [
         "dhampir (11 rp)",
@@ -75,6 +81,7 @@
       "id": "dhampir_11_rp_favored_class_options",
       "title": "Dhampir (11 RP) Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Dhampir (11 RP) characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "dhampir (11 rp)",

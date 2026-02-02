@@ -8,6 +8,7 @@
       "id": "wayangs_standard_racial_traits",
       "title": "Wayangs Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Wayangs, including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "wayangs",
@@ -20,6 +21,7 @@
       "id": "wayangs_dissolutions_child",
       "title": "Dissolution\u2019s Child (Wayangs Alternate Racial Trait)",
       "anchor_heading": "#### Dissolution\u2019s Child {#dissolutions_child}",
+      "category": "Alternate Racial Traits",
       "description": "The Dissolution\u2019s Child alternate racial trait for Wayangs.",
       "keywords": [
         "wayangs",
@@ -31,6 +33,7 @@
       "id": "wayangs_in_the_shadows",
       "title": "In the Shadows (Wayangs Alternate Racial Trait)",
       "anchor_heading": "#### In the Shadows {#in_the_shadows}",
+      "category": "Alternate Racial Traits",
       "description": "The In the Shadows alternate racial trait for Wayangs.",
       "keywords": [
         "wayangs",
@@ -42,6 +45,7 @@
       "id": "wayangs_poison_minion_4_rp",
       "title": "Poison Minion (4 RP) (Wayangs Alternate Racial Trait)",
       "anchor_heading": "#### Poison Minion (4 RP) {#poison_minion_4_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Poison Minion (4 RP) alternate racial trait for Wayangs.",
       "keywords": [
         "wayangs",
@@ -53,6 +57,7 @@
       "id": "wayangs_favored_class_options",
       "title": "Wayangs Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Wayangs characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "wayangs",

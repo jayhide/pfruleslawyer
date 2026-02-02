@@ -8,6 +8,7 @@
       "id": "drow_1441_rp_standard_racial_traits",
       "title": "Drow (14/41 RP) Standard Racial Traits",
       "anchor_heading": "### Standard Racial Traits",
+      "category": "Races",
       "description": "Standard racial traits for Drow (14/41 RP), including ability scores, size, type, speed, and innate abilities.",
       "keywords": [
         "drow (14/41 rp)",
@@ -20,6 +21,7 @@
       "id": "drow_1441_rp_ambitious_schemer",
       "title": "Ambitious Schemer (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Ambitious Schemer {#ambitious_schemer}",
+      "category": "Alternate Racial Traits",
       "description": "The Ambitious Schemer alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -31,6 +33,7 @@
       "id": "drow_1441_rp_ancestral_grudge",
       "title": "Ancestral Grudge (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Ancestral Grudge {#ancestral_grudge}",
+      "category": "Alternate Racial Traits",
       "description": "The Ancestral Grudge alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -42,6 +45,7 @@
       "id": "drow_1441_rp_blasphemous_covenant",
       "title": "Blasphemous Covenant (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Blasphemous Covenant {#blasphemous_covenant}",
+      "category": "Alternate Racial Traits",
       "description": "The Blasphemous Covenant alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -53,6 +57,7 @@
       "id": "drow_1441_rp_champion_of_dark_powers",
       "title": "Champion of Dark Powers (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Champion of Dark Powers {#champion_of_dark_powers}",
+      "category": "Alternate Racial Traits",
       "description": "The Champion of Dark Powers alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -64,6 +69,7 @@
       "id": "drow_1441_rp_defensive_training",
       "title": "Defensive Training (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Defensive Training {#defensive_training}",
+      "category": "Alternate Racial Traits",
       "description": "The Defensive Training alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -75,6 +81,7 @@
       "id": "drow_1441_rp_poison_minion_4_rp",
       "title": "Poison Minion (4 RP) (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Poison Minion (4 RP) {#poison_minion_4_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Poison Minion (4 RP) alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -86,6 +93,7 @@
       "id": "drow_1441_rp_seducer",
       "title": "Seducer (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Seducer {#seducer}",
+      "category": "Alternate Racial Traits",
       "description": "The Seducer alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -97,6 +105,7 @@
       "id": "drow_1441_rp_stalker",
       "title": "Stalker (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Stalker {#stalker}",
+      "category": "Alternate Racial Traits",
       "description": "The Stalker alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -108,6 +117,7 @@
       "id": "drow_1441_rp_sure_step_2_rp",
       "title": "Sure Step (2 RP) (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Sure Step (2 RP) {#sure_step_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Sure Step (2 RP) alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -119,6 +129,7 @@
       "id": "drow_1441_rp_surface_infiltrator",
       "title": "Surface Infiltrator (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Surface Infiltrator {#surface_infiltrator}",
+      "category": "Alternate Racial Traits",
       "description": "The Surface Infiltrator alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -130,6 +141,7 @@
       "id": "drow_1441_rp_underworld_guide_2_rp",
       "title": "Underworld Guide (2 RP) (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Underworld Guide (2 RP) {#underworld_guide_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Underworld Guide (2 RP) alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -141,6 +153,7 @@
       "id": "drow_1441_rp_voice_in_the_darkness_2_rp",
       "title": "Voice in the Darkness (2 RP) (Drow (14/41 RP) Alternate Racial Trait)",
       "anchor_heading": "#### Voice in the Darkness (2 RP) {#voice_in_the_darkness_2_rp}",
+      "category": "Alternate Racial Traits",
       "description": "The Voice in the Darkness (2 RP) alternate racial trait for Drow (14/41 RP).",
       "keywords": [
         "drow (14/41 rp)",
@@ -152,6 +165,7 @@
       "id": "drow_1441_rp_favored_class_options",
       "title": "Drow (14/41 RP) Favored Class Options",
       "anchor_heading": "### Favored Class Options",
+      "category": "Races",
       "description": "Favored class options available for Drow (14/41 RP) characters, providing bonuses when leveling in their favored class.",
       "keywords": [
         "drow (14/41 rp)",
