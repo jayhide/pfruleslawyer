@@ -35,6 +35,8 @@ At query time `query()` fetches several hundred passages, keeps the best distanc
 
 Exact-match sections not reached by the passage search are scored by embedding the query and taking the best cosine distance over their passages (scaled to match ChromaDB's squared-L2 space).
 
+The first passage of a section is often a short lead-in (a heading plus one sentence; 99 of the 1,201 multi-passage sections have one under 300 characters), and because it carries the title, description, and keywords it tends to be the closest passage for a question that uses those keywords. The rerankers then judge the section on a sentence of preamble: for "Does Freedom of Movement mean I'm unaffected by difficult terrain?" the Terrain and Obstacles lead-in scored 0.14 with ms-marco while the Difficult Terrain passage scored 0.68. So when the query matched one of the section's subheadings exactly, `_prefer_matched_subheading_passages()` swaps `best_passage` to the passage under that heading (the closest one, if the heading spans several) for the rerank candidates. The retrieval score is unchanged; only what the rerankers and the judge see changes. A match on the section's own heading is ignored: it does not say which part is relevant, and swapping to it moved the Charge section from its "Movement During a Charge" passage to its FAQ lead-in.
+
 ### Lemmatizer
 Hybrid spaCy + Porter stemmer for word normalization.
 - Markdown escapes (`\*`, `\_`) are stripped before tokenizing. Without this, spaCy glues the backslash to the preceding word and drops it, so "Focusing Attack\*" indexed as just "focus".
@@ -97,6 +99,10 @@ During `--build`, lemmatized indices are precomputed and saved to `data/vectordb
 **Server warmup**: The web server (`app.py`) eagerly loads the lemmatizer and keyword indices at startup, so even the first request has minimal latency.
 
 **Backward compatibility**: If `lemmatized_indices.json` is missing (e.g., old builds), indices are built dynamically on first query. A version mismatch prints a warning and also triggers dynamic rebuild.
+
+## Longest Matching Name Wins
+
+Titles and subheadings are names. When a longer name matches the query, shorter names that occur only inside it get no credit for that occurrence: "Freedom" and "Movement" inside "Freedom of Movement", "Shield" inside "Shield Other", "Armor" inside "Medium Armor". Without this, the spell Freedom scored the same full title boost as Freedom of Movement, and two "Movement" sections stacked title, subheading, and keyword boosts to outrank both the spell and the terrain rules. A separate occurrence still counts ("Does Shield stack with Shield Other?" matches both spells), and keywords are topic tags rather than names, so they are exempt. Implemented in `_find_exact_matches()` by locating every title and subheading span first and crediting only names with a span not covered by a longer name's span. Title-only sections whose only match was subsumed end with a zero score and drop out of retrieval.
 
 ## Title Disambiguation
 

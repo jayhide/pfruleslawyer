@@ -768,18 +768,26 @@ class RulesVectorStore:
         # Convert to distance (ChromaDB uses L2, but cosine distance works similarly)
         return 1 - cosine_similarity
 
-    def _find_exact_matches(self, query_text: str) -> dict[str, dict[str, float]]:
-        """Find sections with exact keyword or subheading matches.
+    def _find_exact_matches(self, query_text: str) -> dict[str, dict]:
+        """Find sections with exact keyword, subheading, or title matches.
 
         Uses lemmatization to match word variations (e.g., "polymorphed" matches "polymorph").
+
+        Titles and subheadings are names, and the longest matching name wins:
+        a shorter name that occurs only inside a longer matching one ("Freedom"
+        and "Movement" inside "Freedom of Movement", "Shield" inside "Shield
+        Other") is a different entry whose name happens to overlap, and gets no
+        credit for that occurrence. Keywords are topic tags, not names, and are
+        not subject to this rule.
 
         Args:
             query_text: The search query
 
         Returns:
             Dict mapping unique_id to dict of raw match counts by type
-            (keyword_matches, subheading_matches, title_matches).
-            These are raw counts, not weighted - weights are applied per-category
+            (keyword_matches, subheading_matches, title_matches) plus
+            ``subheadings``, the lemmatized subheadings that matched.
+            Counts are raw, not weighted - weights are applied per-category
             in the query() method.
         """
         self._load_keyword_index()
@@ -792,13 +800,15 @@ class RulesVectorStore:
         query_lemma_text = " ".join(query_lemmas)
         query_lemma_words = set(query_lemmas)
 
-        def _ensure_entry(uid: str) -> dict[str, float]:
+        def _ensure_entry(uid: str) -> dict:
             if uid not in matches:
-                matches[uid] = {"keyword_matches": 0, "subheading_matches": 0, "title_matches": 0}
+                matches[uid] = {
+                    "keyword_matches": 0, "subheading_matches": 0, "title_matches": 0, "subheadings": [],
+                }
             return matches[uid]
 
-        def _matches_whole_word(phrase: str, text: str) -> bool:
-            """Check if phrase appears as whole word(s) in text, not as substring.
+        def _find_spans(phrase: str, text: str) -> list[tuple[int, int]]:
+            """Spans where phrase appears as whole word(s) in text, not as substring.
 
             Also excludes matches that are part of hyphenated compounds like
             'non-magical' should not match 'magical'.
@@ -806,7 +816,10 @@ class RulesVectorStore:
             # Use negative lookbehind/lookahead for hyphens to avoid matching
             # parts of hyphenated words
             pattern = r'(?<!-)' + r'\b' + re.escape(phrase) + r'\b' + r'(?!-)'
-            return bool(re.search(pattern, text))
+            return [m.span() for m in re.finditer(pattern, text)]
+
+        def _matches_whole_word(phrase: str, text: str) -> bool:
+            return bool(_find_spans(phrase, text))
 
         # Check for keyword matches (keywords are already lemmatized in the index)
         for keyword, section_ids in self._keyword_index.items():
@@ -819,17 +832,20 @@ class RulesVectorStore:
                 for uid in section_ids:
                     _ensure_entry(uid)["keyword_matches"] += 0.5
 
-        # Check for subheading matches (subheadings are already lemmatized in the index)
-        for subheading, section_ids in self._subheading_index.items():
-            if _matches_whole_word(subheading, query_lemma_text):
-                for uid in section_ids:
-                    _ensure_entry(uid)["subheading_matches"] += 1.0
+        # Locate subheading and title matches (both already lemmatized in the
+        # index) before crediting them, so longer names can suppress the
+        # shorter names they contain.
+        subheading_spans: dict[str, list[tuple[int, int]]] = {}
+        for subheading in self._subheading_index:
+            spans = _find_spans(subheading, query_lemma_text)
+            if spans:
+                subheading_spans[subheading] = spans
 
-        # Check for title/anchor_heading matches (titles are already lemmatized in the index)
         # Load disambiguation rules if needed
         self._load_category_weights()
         query_lower = query_text.lower()
 
+        title_spans: dict[str, list[tuple[int, int]]] = {}
         for title, section_ids in self._title_index.items():
             # Check disambiguation rules - skip if negative context detected
             if title in self._disambiguation_rules:
@@ -837,14 +853,102 @@ class RulesVectorStore:
                 if any(ctx.lower() in query_lower for ctx in negative_contexts):
                     continue  # Skip this title entirely
 
-            if _matches_whole_word(title, query_lemma_text):
-                for uid in section_ids:
-                    _ensure_entry(uid)["title_matches"] += 1.0
+            spans = _find_spans(title, query_lemma_text)
+            if spans:
+                title_spans[title] = spans
             elif title in query_lemma_words:
+                # A single word the hyphen rule kept from matching as a phrase.
                 for uid in section_ids:
                     _ensure_entry(uid)["title_matches"] += 0.5
 
+        covering = [
+            (len(name), span)
+            for found in (title_spans, subheading_spans)
+            for name, spans in found.items()
+            for span in spans
+        ]
+
+        def _stands_alone(name: str, spans: list[tuple[int, int]]) -> bool:
+            """Whether some occurrence of name lies outside every longer matched name."""
+            return any(
+                not any(n > len(name) and c[0] <= s[0] and s[1] <= c[1] for n, c in covering)
+                for s in spans
+            )
+
+        for subheading, spans in subheading_spans.items():
+            if _stands_alone(subheading, spans):
+                for uid in self._subheading_index[subheading]:
+                    entry = _ensure_entry(uid)
+                    entry["subheading_matches"] += 1.0
+                    entry["subheadings"].append(subheading)
+
+        for title, spans in title_spans.items():
+            if _stands_alone(title, spans):
+                for uid in self._title_index[title]:
+                    _ensure_entry(uid)["title_matches"] += 1.0
+
         return matches
+
+    def _prefer_matched_subheading_passages(
+        self, results: list[dict], exact_matches: dict[str, dict], query_text: str
+    ) -> None:
+        """Point each result's best passage at a subheading the query named.
+
+        The passage search keeps the passage closest to the query. For a
+        section whose first passage is a short lead-in, that passage carries
+        the title, description, and keywords, so it often wins over the
+        sub-rule the question is actually about and the rerankers then judge
+        the section on a sentence of preamble. When the query matched one of
+        the section's subheadings exactly, the passage under that heading is
+        what the rerankers and the judge should see, so it replaces the best
+        passage. The retrieval score is left as it was.
+
+        A section's own heading is also indexed as a subheading. Matching it
+        says nothing about which part of the section is relevant (and its
+        passage is often a lead-in or FAQ preamble), so it is ignored.
+        """
+        lemmatizer = Lemmatizer()
+
+        def _lemma(text: str) -> str:
+            lemmas = lemmatizer.lemmatize(text)
+            return " ".join(lemmas) if lemmas else text.lower()
+
+        wanted: dict[str, set[str]] = {}
+        for result in results:
+            matched = exact_matches.get(result["id"], {}).get("subheadings")
+            if not matched or result.get("best_passage") is None:
+                continue
+            headings = set(matched) - {_lemma(result.get("title", ""))}
+            if headings:
+                wanted[result["id"]] = headings
+        if not wanted:
+            return
+
+        passages = self.collection.get(
+            where={"parent_id": {"$in": list(wanted)}},
+            include=["metadatas", "embeddings"],
+        )
+        query_embedding = self.embedding_fn([query_text])[0]
+        heading_lemmas: dict[str, str] = {}
+        best: dict[str, dict] = {}
+        for meta, embedding in zip(passages["metadatas"], passages["embeddings"]):
+            heading = meta.get("heading") or ""
+            if not heading:
+                continue
+            if heading not in heading_lemmas:
+                heading_lemmas[heading] = _lemma(heading)
+            parent = meta["parent_id"]
+            if heading_lemmas[heading] not in wanted[parent]:
+                continue
+            distance = 2 * self._cosine_distance(query_embedding, embedding)
+            if parent not in best or distance < best[parent]["distance"]:
+                best[parent] = {"distance": distance, "text": meta.get("text", ""), "heading": heading}
+
+        for result in results:
+            chosen = best.get(result["id"])
+            if chosen and chosen["text"] != result["best_passage"]:
+                result["best_passage"] = chosen["text"]
+                result["best_passage_heading"] = chosen["heading"]
 
     def index_sections(self, sections: list[Section], batch_size: int = 100) -> int:
         """Index sections into the vector store.
@@ -1011,9 +1115,11 @@ class RulesVectorStore:
                     "heading": meta.get("heading") or None,
                 }
 
-        def _get_raw_matches(uid: str) -> dict[str, float]:
+        def _get_raw_matches(uid: str) -> dict:
             """Get raw match counts for a uid, defaulting to zeros."""
-            return exact_matches.get(uid, {"keyword_matches": 0, "subheading_matches": 0, "title_matches": 0})
+            return exact_matches.get(
+                uid, {"keyword_matches": 0, "subheading_matches": 0, "title_matches": 0, "subheadings": []}
+            )
 
         def _apply_category_weights(
             semantic_score: float,
@@ -1120,6 +1226,10 @@ class RulesVectorStore:
         # Take top candidates for reranking. The reranker can only promote what
         # it sees, so hand it a pool well beyond n_results.
         candidates = sorted_results[:max(n_results * 2, RERANK_CANDIDATES)] if rerank else sorted_results[:n_results]
+
+        # Where the query named one of a section's subheadings, show the
+        # rerankers and the judge the passage under that heading.
+        self._prefer_matched_subheading_passages(candidates, exact_matches, query_text)
 
         # Apply cross-encoder reranking if requested
         if rerank and candidates:

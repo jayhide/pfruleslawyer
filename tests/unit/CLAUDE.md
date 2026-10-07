@@ -12,6 +12,7 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_link_tables.py` - Tests for compact delivery of link-heavy reference sections
 - `test_reranker.py` - Tests for reranker module (LLM, Jev, and cross-encoder)
 - `test_rules_lawyer_dedup.py` - Tests for search result deduplication
+- `test_benchmark.py` - Tests for `cli.benchmark` case matching and pass/fail evaluation
 
 ## Test Coverage
 
@@ -21,6 +22,13 @@ Tests for `pfruleslawyer.search.vector_store` disambiguation:
 
 - `TestDisambiguationRules` - Negative context detection suppressing title matches (e.g., "medium armor" query should not match "Medium" archetype)
 - `TestDisambiguationConfigLoading` - Loading disambiguation_rules from config file
+
+### test_exact_matches.py
+
+Tests for `pfruleslawyer.search.vector_store` exact matching:
+
+- `TestLongestNameWins` - A title or subheading occurring only inside a longer matched name gets no credit; separate occurrences and keywords still count
+- `TestPreferMatchedSubheadingPassage` - `_prefer_matched_subheading_passages()` swaps a result's best passage to the one under a subheading the query matched, with a mocked ChromaDB collection
 
 ### test_preprocess_sections.py
 

@@ -114,8 +114,13 @@ class TestDisambiguationRules:
         """Disambiguation rules should only affect the specified title."""
         matches = mock_store._find_exact_matches("What is medium armor?")
 
-        # 'armor' title should still match
-        assert "rules::armor" in matches
+        # The longest matching name, 'medium armor', takes the title match;
+        # 'armor' occurs only inside it and gets none.
+        assert matches["rules::medium-armor-section"]["title_matches"] > 0
+        assert matches.get("rules::armor", {}).get("title_matches", 0) == 0
+
+        # On its own, 'armor' still matches.
+        matches = mock_store._find_exact_matches("What is armor?")
         assert matches["rules::armor"]["title_matches"] > 0
 
     def test_multi_word_title_still_matches(self, mock_store):
