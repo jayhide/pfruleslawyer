@@ -6,7 +6,7 @@ Vector-based semantic search over rules sections.
 
 - `vector_store.py` - `RulesVectorStore` class using ChromaDB
 - `lemmatizer.py` - `Lemmatizer` singleton for word normalization
-- `reranker.py` - `Reranker` singleton for cross-encoder reranking
+- `reranker.py` - `Reranker` singleton for cross-encoder, LLM, and Jev reranking
 
 ## Key Classes
 
@@ -48,11 +48,14 @@ Hybrid spaCy + Porter stemmer for word normalization.
 Reranking models for improving search result relevance.
 
 Available models:
-- `ms-marco` (default): Fast cross-encoder (`cross-encoder/ms-marco-MiniLM-L-6-v2`), ~50-200ms
+- `ms-marco`: Fast cross-encoder (`cross-encoder/ms-marco-MiniLM-L-6-v2`), ~50-200ms. Used automatically when `TYPESAFE_API_KEY` is not set.
 - `bge-large`: Higher quality cross-encoder (`BAAI/bge-reranker-large`), ~100-400ms
 - `llm-haiku`: LLM-based reranker using Claude Haiku 4.5, ~200-500ms
+- `jev` (default): TypeSafe's Jev model (`jev-latest`) via `typesafe-sdk`; needs `TYPESAFE_API_KEY`. Adds ~300ms over ms-marco for 30 candidates.
 
 The LLM reranker evaluates passage relevance on a 1-5 scale, which is normalized linearly to 0-1. On API errors or parse failures, it falls back to neutral scores (3).
+
+The Jev reranker sends each candidate once with two yes/no questions: "does this candidate contain the rules text that answers the question?" and "does it define a key game term the question uses?" (criteria in `JEV_ANSWERS_*` and `JEV_DEFINES_*`). Jev returns a probability of "yes" for each; the higher one is the 0-1 rerank score, and both are kept on the result as `jev_answers` and `jev_defines`. The second question exists because Jev anchors tightly on the literal "answers the question" and otherwise scores a spell's own entry around 0.6-0.7 when the spell text does not mention the detail asked about. Jev takes one state per request, so the 30 candidates are 30 HTTP calls, run on a thread pool of `JEV_MAX_WORKERS` (12). Each call sends a state object with `question` (the original user question), `search_query` (only when it differs), and a `candidate` with title, source, description, and the section's rules text: the full `text` when it fits in `JEV_CONTENT_CHARS` (4,000 characters, which covers every spell and feat and most sections), otherwise the best-matching `passage` (1,500 characters), or the head of the text for long sections reached by title match only. Markdown links are stripped first, since spell headers are mostly URLs. A failed call scores neutral (0.5). When `TYPESAFE_API_KEY` is not set, `rerank()` warns once and delegates to the `ms-marco` cross-encoder instead (`FALLBACK_RERANKER`). Jev is priced per input token (about $0.001 per search) with free output. Because the noul is a probability rather than a degree of relevance, strong candidates often tie near 1.0 and the retrieval score separates them.
 
 Cross-encoders emit logits; these are normalized with a sigmoid so the score is absolute (a logit of -6 is ~0, +4 is ~0.98). A min-max over the candidate set was used previously, which handed the best candidate a full score even when the model judged every candidate irrelevant.
 

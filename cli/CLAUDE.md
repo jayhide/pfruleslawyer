@@ -19,6 +19,7 @@ poetry run pfrules "How does grappling work?"
 poetry run pfrules -v                    # verbose
 poetry run pfrules --timing              # show timing breakdown
 poetry run pfrules --no-rerank           # disable reranking
+poetry run pfrules --reranker jev        # reranker: ms-marco (default), bge-large, llm-haiku, jev
 poetry run pfrules --no-tools            # no follow-up searches
 poetry run pfrules                       # interactive mode
 ```
@@ -29,6 +30,7 @@ Manage the vector search index:
 poetry run pfrules-vectordb --build      # build/rebuild index
 poetry run pfrules-vectordb --rebuild-indices  # rebuild lemmatized indices only (after lemmatizer changes)
 poetry run pfrules-vectordb -q "grapple" # query
+poetry run pfrules-vectordb -q "grapple" --reranker jev  # query with a specific reranker
 poetry run pfrules-vectordb              # show stats
 ```
 

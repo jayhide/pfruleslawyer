@@ -3,12 +3,15 @@
 
 import argparse
 
-from pfruleslawyer.search import RulesVectorStore
+from dotenv import load_dotenv
+
+from pfruleslawyer.search import RulesVectorStore, DEFAULT_RERANKER
 from pfruleslawyer.search.vector_store import build_index
 
 
 def main():
     """Build index and run queries."""
+    load_dotenv()  # TYPESAFE_API_KEY for the jev reranker
     parser = argparse.ArgumentParser(description="Build and query the rules vector store")
     parser.add_argument("--build", action="store_true", help="Build/rebuild the index")
     parser.add_argument(
@@ -20,9 +23,9 @@ def main():
     parser.add_argument("--no-rerank", action="store_true", help="Disable cross-encoder reranking")
     parser.add_argument(
         "--reranker",
-        choices=["ms-marco", "bge-large"],
-        default="ms-marco",
-        help="Cross-encoder model for reranking (default: ms-marco)"
+        choices=["ms-marco", "bge-large", "llm-haiku", "jev"],
+        default=None,
+        help=f"Reranker model (default: {DEFAULT_RERANKER})"
     )
 
     args = parser.parse_args()

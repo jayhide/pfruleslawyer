@@ -1,10 +1,12 @@
-"""Cross-encoder reranker for improving search result relevance."""
+"""Rerankers (cross-encoder, LLM, and Jev) for improving search result relevance."""
 
 import json
 import logging
 import math
+import os
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 
 import anthropic
 from sentence_transformers import CrossEncoder
@@ -16,8 +18,69 @@ RERANKER_MODELS = {
     "ms-marco": "cross-encoder/ms-marco-MiniLM-L-6-v2",
     "bge-large": "BAAI/bge-reranker-large",
     "llm-haiku": "claude-haiku-4-5",  # LLM-based reranker
+    "jev": "jev-latest",  # TypeSafe Jev yes/no probability model
 }
-DEFAULT_RERANKER = "ms-marco"
+DEFAULT_RERANKER = "jev"
+# Used in place of the default when TYPESAFE_API_KEY is not set.
+FALLBACK_RERANKER = "ms-marco"
+
+# Jev reranker settings. Jev answers one yes/no question per (query, candidate)
+# pair and returns the probability of "yes", so each candidate is a separate
+# HTTP call; they are issued concurrently on a thread pool.
+JEV_MAX_WORKERS = 12
+JEV_TIMEOUT_SECONDS = 30.0
+JEV_NEUTRAL_SCORE = 0.5
+# A section whose full text fits in this many characters (after stripping
+# markdown links) is sent whole; longer sections send their best-matching
+# passage, or their head when they have none.
+JEV_CONTENT_CHARS = 4000
+JEV_PASSAGE_EXCERPT_CHARS = 1500
+
+# The yes/no questions Jev is asked about each candidate, both in one request.
+# Keys in the instructions refer to the fields of the state object built by
+# Reranker._build_jev_state(). The rerank score is the higher of the two
+# probabilities, so a section counts if it either answers the question or
+# defines a term the question depends on.
+JEV_STATE_PREAMBLE = (
+    "The question is about the Pathfinder 1st edition tabletop RPG rules. "
+    "The candidate is a section of the rules (its title, source book, summary, "
+    "and either its full text or the passage of its text that best matched "
+    "the search). "
+    "When a search_query is given, it is a sub-question the answerer derived "
+    "from the question; the candidate should serve that sub-question. "
+)
+JEV_ANSWERS_INSTRUCTIONS = (
+    JEV_STATE_PREAMBLE
+    + "Does the candidate contain the rules text that answers the question?"
+)
+JEV_ANSWERS_CRITERIA_TRUE = (
+    "The candidate states the specific rule, mechanic, value, or definition the "
+    "question asks about, or is the canonical entry for the thing the question "
+    "names (a specific spell, feat, class feature, condition, or action)."
+)
+JEV_ANSWERS_CRITERIA_FALSE = (
+    "The candidate is merely on the same topic, shares keywords with the "
+    "question, or mentions the subject in passing without giving the rule "
+    "the question needs. In particular, the candidate is a different spell, "
+    "feat, item, or ability whose name merely contains, or is contained in, "
+    "the name the question uses."
+)
+JEV_DEFINES_INSTRUCTIONS = (
+    JEV_STATE_PREAMBLE
+    + "Does the candidate define a key game term that the question uses?"
+)
+JEV_DEFINES_CRITERIA_TRUE = (
+    "The question uses a specific game term (a named spell, feat, condition, "
+    "action, combat maneuver, terrain type, or similar) and the candidate is "
+    "the rules entry that defines that term, so answering the question "
+    "depends on this candidate's text."
+)
+JEV_DEFINES_CRITERIA_FALSE = (
+    "The candidate does not define any term the question uses; it only uses "
+    "such a term, or defines a term the question does not mention. A name "
+    "that merely contains, or is contained in, a term the question uses is "
+    "a different term."
+)
 
 # Prompt template for LLM-based reranking
 LLM_RERANK_PROMPT = '''Rate each document's relevance to the user's question on a 1-5 scale:
@@ -86,6 +149,7 @@ class Reranker:
     _model_name: str
     _model: CrossEncoder | None
     _anthropic_client: anthropic.Anthropic | None
+    _typesafe_client: object | None
 
     def __new__(cls, model: str = DEFAULT_RERANKER) -> "Reranker":
         """Per-model singleton pattern to avoid loading models multiple times."""
@@ -96,6 +160,7 @@ class Reranker:
             instance._model_name = model
             instance._model = None
             instance._anthropic_client = None
+            instance._typesafe_client = None
             cls._instances[model] = instance
         return cls._instances[model]
 
@@ -111,6 +176,14 @@ class Reranker:
         if self._anthropic_client is None:
             self._anthropic_client = anthropic.Anthropic()
         return self._anthropic_client
+
+    def _ensure_typesafe_client(self):
+        """Lazy load the TypeSafe client (reads TYPESAFE_API_KEY from the environment)."""
+        if self._typesafe_client is None:
+            from typesafe_sdk import TypeSafeClient
+
+            self._typesafe_client = TypeSafeClient(timeout=JEV_TIMEOUT_SECONDS)
+        return self._typesafe_client
 
     @staticmethod
     def _extract_rules_content(content: str) -> str:
@@ -246,6 +319,125 @@ class Reranker:
 
         return results
 
+    _MARKDOWN_LINK_RE = re.compile(r"!?\[([^\]]*)\]\([^)]*\)")
+
+    @classmethod
+    def _strip_markdown_links(cls, text: str) -> str:
+        """Replace ``[text](url)`` links with their text; URLs are noise for Jev."""
+        return cls._MARKDOWN_LINK_RE.sub(r"\1", text)
+
+    @staticmethod
+    def _truncate(text: str, limit: int) -> str:
+        return text if len(text) <= limit else text[:limit] + "..."
+
+    @classmethod
+    def _build_jev_state(cls, query: str, result: dict, original_query: str | None = None) -> dict:
+        """Build the state object Jev is asked about for one candidate.
+
+        The candidate carries the section's full ``text`` when it fits in
+        ``JEV_CONTENT_CHARS``; otherwise the best-matching ``passage`` (long
+        embedded sections), or the head of the text (long sections reached by
+        title/keyword match only, which have no passage).
+        """
+        candidate: dict = {
+            "title": result.get("title", ""),
+            "source": result.get("source_name", ""),
+            "description": result.get("description", ""),
+        }
+        content = cls._strip_markdown_links(result.get("content") or "")
+        passage = result.get("best_passage")
+        if content and len(content) <= JEV_CONTENT_CHARS:
+            candidate["text"] = content
+        elif passage:
+            heading = result.get("best_passage_heading")
+            if heading:
+                candidate["passage_heading"] = heading
+            candidate["passage"] = cls._truncate(
+                cls._strip_markdown_links(passage), JEV_PASSAGE_EXCERPT_CHARS
+            )
+        elif content:
+            candidate["text"] = cls._truncate(content, JEV_CONTENT_CHARS)
+        state = {"question": original_query or query, "candidate": candidate}
+        if original_query and original_query != query:
+            state["search_query"] = query
+        return state
+
+    def _rerank_with_jev(
+        self, query: str, results: list[dict], original_query: str | None = None
+    ) -> list[dict]:
+        """Rerank results with TypeSafe's Jev model.
+
+        Each candidate is sent once with two yes/no questions ("does this
+        candidate answer the question?" and "does it define a term the
+        question uses?"); Jev returns a probability of yes for each, and the
+        higher one is the 0-1 rerank score. Calls run concurrently. A failed
+        call scores neutral (0.5) rather than failing the search.
+
+        Args:
+            query: The search query
+            results: List of result dicts from vector search
+            original_query: The original user question (if different from search query)
+
+        Returns:
+            Results with 'rerank_score' added (0-1 probability)
+        """
+        if not results:
+            return results
+
+        try:
+            from typesafe_sdk import Noul, NoulCriteria
+
+            client = self._ensure_typesafe_client()
+        except Exception as e:
+            logger.warning(f"Jev reranking unavailable: {e}")
+            print(f"Warning: Jev reranking unavailable ({e}), using neutral scores", file=sys.stderr)
+            for result in results:
+                result["rerank_score"] = JEV_NEUTRAL_SCORE
+            return results
+
+        questions = {
+            "answers": Noul(
+                instructions=JEV_ANSWERS_INSTRUCTIONS,
+                criteria=NoulCriteria(
+                    true=JEV_ANSWERS_CRITERIA_TRUE, false=JEV_ANSWERS_CRITERIA_FALSE
+                ),
+            ),
+            "defines": Noul(
+                instructions=JEV_DEFINES_INSTRUCTIONS,
+                criteria=NoulCriteria(
+                    true=JEV_DEFINES_CRITERIA_TRUE, false=JEV_DEFINES_CRITERIA_FALSE
+                ),
+            ),
+        }
+        model = RERANKER_MODELS["jev"]
+
+        def score_one(result: dict) -> dict[str, float] | None:
+            state = self._build_jev_state(query, result, original_query)
+            try:
+                response = client.system_one(state=state, questions=questions, model=model)
+                return {key: float(response.answers[key].noul) for key in questions}
+            except Exception as e:
+                logger.warning(f"Jev call failed for {result.get('title')!r}: {e}")
+                return None
+
+        workers = min(JEV_MAX_WORKERS, len(results))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            answers = list(pool.map(score_one, results))
+
+        if all(a is None for a in answers):
+            print("Warning: every Jev reranking call failed, using neutral scores", file=sys.stderr)
+
+        for result, nouls in zip(results, answers):
+            if nouls is None:
+                result["rerank_score"] = JEV_NEUTRAL_SCORE
+                continue
+            # Keep the per-question probabilities for debugging, and score on
+            # the better of the two.
+            result["jev_answers"] = nouls["answers"]
+            result["jev_defines"] = nouls["defines"]
+            result["rerank_score"] = max(nouls.values())
+        return results
+
     def _compute_combined_scores(
         self,
         results: list[dict],
@@ -256,8 +448,8 @@ class Reranker:
 
         Normalization is absolute, not relative to the candidate set:
 
-        - With ``score_range`` (LLM reranker), scores are scaled linearly from
-          that fixed range.
+        - With ``score_range`` (LLM and Jev rerankers), scores are scaled
+          linearly from that fixed range.
         - Without it (cross-encoders), the raw logit is passed through a
           sigmoid. ms-marco and bge rerankers emit logits where >0 means
           "relevant", so this yields a calibrated probability.
@@ -325,9 +517,9 @@ class Reranker:
                           the rerank_weight for that category. If None, uses global
                           RERANK_WEIGHT constant.
             original_query: The original user question. When it differs from the
-                           search query, the LLM reranker sees both, and the
-                           cross-encoders score each document against both
-                           and keep the higher score.
+                           search query, the LLM and Jev rerankers see both,
+                           and the cross-encoders score each document against
+                           both and keep the higher score.
 
         Returns:
             Results sorted by relevance score, with
@@ -341,6 +533,19 @@ class Reranker:
             results = self._rerank_with_llm(query, results, original_query=original_query)
             # LLM scores are 1-5, normalize using fixed range
             return self._compute_combined_scores(results, weight_getter, score_range=(1.0, 5.0))
+        elif self._model_name == "jev":
+            if self._typesafe_client is None and not os.environ.get("TYPESAFE_API_KEY"):
+                # No key: use the local cross-encoder rather than neutral scores.
+                if not getattr(self, "_warned_no_key", False):
+                    self._warned_no_key = True
+                    logger.warning("TYPESAFE_API_KEY not set; falling back to %s reranker", FALLBACK_RERANKER)
+                    print(f"Warning: TYPESAFE_API_KEY not set, using {FALLBACK_RERANKER} reranker", file=sys.stderr)
+                return Reranker(FALLBACK_RERANKER).rerank(
+                    query, results, weight_getter=weight_getter, original_query=original_query
+                )
+            # Jev returns a 0-1 probability already
+            results = self._rerank_with_jev(query, results, original_query=original_query)
+            return self._compute_combined_scores(results, weight_getter, score_range=(0.0, 1.0))
         else:
             # Cross-encoder reranking
             model = self._ensure_model()

@@ -5,6 +5,7 @@ import argparse
 import sys
 
 from pfruleslawyer.rag import ask_rules_question, interactive_mode, Colors
+from pfruleslawyer.search import DEFAULT_RERANKER
 
 
 def main():
@@ -40,9 +41,9 @@ def main():
     )
     parser.add_argument(
         "--reranker",
-        choices=["ms-marco", "bge-large"],
-        default="ms-marco",
-        help="Cross-encoder model for reranking (default: ms-marco)"
+        choices=["ms-marco", "bge-large", "llm-haiku", "jev"],
+        default=None,
+        help=f"Reranker model (default: {DEFAULT_RERANKER})"
     )
     parser.add_argument(
         "--no-tools",

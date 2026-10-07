@@ -1,10 +1,12 @@
+export type RerankerModel = 'ms-marco' | 'bge-large' | 'llm-haiku' | 'jev';
+
 // Settings types - mirrors backend AskRequest model
 export interface Settings {
   model: 'sonnet' | 'opus';
   n_results: number; // 1-20, default 7
   rerank: boolean; // default true
   use_tools: boolean; // default true
-  reranker_model: 'ms-marco' | 'bge-large' | 'llm-haiku' | null; // default null
+  reranker_model: RerankerModel | null; // default null
   verbose: boolean; // default false - enables server-side debug logging
   show_reasoning: boolean; // default false - show AI reasoning in UI
   show_transcript: boolean; // default false - show transcript debug button
@@ -28,7 +30,7 @@ export interface AskRequest {
   model?: 'sonnet' | 'opus';
   rerank?: boolean;
   use_tools?: boolean;
-  reranker_model?: 'ms-marco' | 'bge-large' | 'llm-haiku' | null;
+  reranker_model?: RerankerModel | null;
 }
 
 export interface AskResponse {

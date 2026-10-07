@@ -117,7 +117,7 @@ Settings are persisted to localStorage under the key `pf-rules-settings`:
 - **n_results**: 1-20 (default: 7)
 - **rerank**: boolean (default: true)
 - **use_tools**: boolean (default: true)
-- **reranker_model**: "ms-marco" | "bge-large" | "llm-haiku" | null (default: null)
+- **reranker_model**: "ms-marco" | "bge-large" | "llm-haiku" | "jev" | null (default: null, which the server treats as "jev")
 - **verbose**: boolean (default: false) - Server-side debug logging
 - **show_reasoning**: boolean (default: false) - Display AI reasoning in UI
 - **show_transcript**: boolean (default: false) - Show "View transcript" button on messages

@@ -39,6 +39,7 @@ poetry run pfrules-vectordb -q "attack of opportunity"
 
 - Python 3.10+
 - `ANTHROPIC_API_KEY` environment variable (in `.env` file)
+- `TYPESAFE_API_KEY` for the default `jev` reranker (without it, the local `ms-marco` reranker is used)
 
 ## License
 

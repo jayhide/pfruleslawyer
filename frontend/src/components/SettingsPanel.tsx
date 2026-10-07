@@ -1,4 +1,4 @@
-import type { Settings } from '../types';
+import type { RerankerModel, Settings } from '../types';
 
 interface SettingsPanelProps {
   isOpen: boolean;
@@ -184,7 +184,7 @@ export function SettingsPanel({
                     'reranker_model',
                     e.target.value === ''
                       ? null
-                      : (e.target.value as 'ms-marco' | 'bge-large' | 'llm-haiku')
+                      : (e.target.value as RerankerModel)
                   )
                 }
                 disabled={!settings.rerank}
@@ -194,6 +194,7 @@ export function SettingsPanel({
                 <option value="ms-marco">MS-MARCO (fast)</option>
                 <option value="bge-large">BGE-Large (better)</option>
                 <option value="llm-haiku">LLM Haiku (experimental)</option>
+                <option value="jev">Jev (TypeSafe, experimental)</option>
               </select>
             </div>
 

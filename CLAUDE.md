@@ -164,4 +164,4 @@ See `tests/CLAUDE.md` for test organization details.
 
 ## Environment
 
-Requires `ANTHROPIC_API_KEY` in `.env` file.
+Requires `ANTHROPIC_API_KEY` in `.env` file. The default `jev` reranker needs `TYPESAFE_API_KEY`; without it, searches fall back to the local `ms-marco` cross-encoder.

@@ -977,7 +977,7 @@ class RulesVectorStore:
             n_results: Maximum number of results to return
             include_content: Whether to include full content in results
             rerank: Whether to use cross-encoder reranking (default True)
-            reranker_model: Reranker model to use (default: ms-marco)
+            reranker_model: Reranker model to use (default: jev)
             original_query: The original user question (for reranker context
                            when the search query differs from the original question)
 
@@ -1061,8 +1061,10 @@ class RulesVectorStore:
                 "title_boost": title_boost,
                 "best_passage": best["text"] if best else None,
                 "best_passage_heading": best["heading"] if best else None,
-                # Original content with links from the section store
-                "content": record.get("content") if include_content else None,
+                # Original content with links from the section store. Always
+                # attached here so rerankers can read it; stripped below
+                # when include_content is False.
+                "content": record.get("content"),
             }
 
         results_by_id: dict[str, dict] = {}

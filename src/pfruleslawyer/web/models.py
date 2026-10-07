@@ -21,8 +21,8 @@ class AskRequest(BaseModel):
     use_tools: bool = Field(
         default=True, description="Whether to allow follow-up searches"
     )
-    reranker_model: Literal["ms-marco", "bge-large", "llm-haiku"] | None = Field(
-        default=None, description="Reranker model (default: ms-marco)"
+    reranker_model: Literal["ms-marco", "bge-large", "llm-haiku", "jev"] | None = Field(
+        default=None, description="Reranker model (default: jev)"
     )
     verbose: bool = Field(
         default=False, description="Print verbose debug output to server logs"

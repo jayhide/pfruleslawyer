@@ -5,6 +5,7 @@ from unittest.mock import MagicMock, patch
 
 from pfruleslawyer.search.reranker import (
     Reranker, RERANKER_MODELS, RERANK_WEIGHT, RETRIEVAL_WEIGHT, sigmoid,
+    JEV_NEUTRAL_SCORE, JEV_PASSAGE_EXCERPT_CHARS, JEV_CONTENT_CHARS, DEFAULT_RERANKER,
 )
 
 
@@ -379,3 +380,187 @@ class TestRerankerModelRegistry:
         Reranker._instances.pop("invalid-model", None)
         with pytest.raises(ValueError, match="Unknown reranker model"):
             Reranker("invalid-model")
+
+
+class TestRerankWithJev:
+    """Tests for _rerank_with_jev() with a mocked TypeSafe client."""
+
+    @staticmethod
+    def _make_client(scores_by_title: dict[str, float | tuple[float, float]]):
+        """Build a mock client whose nouls depend on the candidate title.
+
+        A single float is returned for both questions; a tuple gives
+        (answers, defines) separately.
+        """
+        client = MagicMock()
+
+        def system_one(state, questions, model):
+            score = scores_by_title[state["candidate"]["title"]]
+            answers, defines = score if isinstance(score, tuple) else (score, score)
+            response = MagicMock()
+            response.answers = {
+                "answers": MagicMock(noul=answers),
+                "defines": MagicMock(noul=defines),
+            }
+            return response
+
+        client.system_one.side_effect = system_one
+        return client
+
+    def test_uses_noul_as_rerank_score(self):
+        Reranker._instances.pop("jev", None)
+        reranker = Reranker("jev")
+        reranker._typesafe_client = self._make_client({"Grapple": 0.9, "Fireball": 0.05})
+
+        results = [make_result("id1", "Grapple"), make_result("id2", "Fireball")]
+        reranked = reranker._rerank_with_jev("grapple rules", results)
+
+        assert reranked[0]["rerank_score"] == 0.9
+        assert reranked[1]["rerank_score"] == 0.05
+        assert reranker._typesafe_client.system_one.call_count == 2
+
+    def test_scores_on_the_higher_of_the_two_questions(self):
+        Reranker._instances.pop("jev", None)
+        reranker = Reranker("jev")
+        reranker._typesafe_client = self._make_client({
+            "Freedom of Movement": (0.6, 0.95),
+            "Terrain": (0.3, 0.1),
+        })
+
+        results = [make_result("id1", "Freedom of Movement"), make_result("id2", "Terrain")]
+        reranked = reranker._rerank_with_jev("q", results)
+
+        assert reranked[0]["rerank_score"] == 0.95
+        assert reranked[0]["jev_answers"] == 0.6
+        assert reranked[0]["jev_defines"] == 0.95
+        assert reranked[1]["rerank_score"] == 0.3
+
+    def test_sends_both_questions_in_one_call(self):
+        Reranker._instances.pop("jev", None)
+        reranker = Reranker("jev")
+        reranker._typesafe_client = self._make_client({"Grapple": 0.5})
+
+        reranker._rerank_with_jev("q", [make_result("id1", "Grapple")])
+
+        call = reranker._typesafe_client.system_one.call_args
+        assert set(call.kwargs["questions"]) == {"answers", "defines"}
+
+    def test_jev_is_the_default(self):
+        assert DEFAULT_RERANKER == "jev"
+
+    def test_falls_back_to_ms_marco_without_api_key(self, monkeypatch):
+        Reranker._instances.pop("jev", None)
+        Reranker._instances.pop("ms-marco", None)
+        monkeypatch.delenv("TYPESAFE_API_KEY", raising=False)
+
+        mock_model = MagicMock()
+        mock_model.predict.return_value = [2.0]
+        with patch("pfruleslawyer.search.reranker.CrossEncoder", return_value=mock_model):
+            fallback = Reranker("ms-marco")
+            fallback._model = mock_model
+
+            reranker = Reranker("jev")
+            reranked = reranker.rerank("query", [make_result("id1", "Grapple")])
+
+        mock_model.predict.assert_called_once()
+        assert reranked[0]["rerank_score"] == 2.0
+        assert reranker._typesafe_client is None
+
+    def test_failed_call_scores_neutral(self):
+        Reranker._instances.pop("jev", None)
+        reranker = Reranker("jev")
+        client = MagicMock()
+        client.system_one.side_effect = RuntimeError("boom")
+        reranker._typesafe_client = client
+
+        results = [make_result("id1", "Grapple")]
+        reranked = reranker._rerank_with_jev("grapple rules", results)
+
+        assert reranked[0]["rerank_score"] == JEV_NEUTRAL_SCORE
+
+    def test_empty_results_returns_empty(self):
+        Reranker._instances.pop("jev", None)
+        reranker = Reranker("jev")
+        assert reranker._rerank_with_jev("query", []) == []
+
+    def test_rerank_dispatches_to_jev_and_normalizes_identity(self):
+        Reranker._instances.pop("jev", None)
+        reranker = Reranker("jev")
+        reranker._typesafe_client = self._make_client({"Grapple": 0.8})
+
+        results = [make_result("id1", "Grapple")]
+        reranked = reranker.rerank("query", results)
+
+        assert reranked[0]["rerank_normalized"] == pytest.approx(0.8)
+        assert reranked[0]["combined_score"] == pytest.approx(
+            RERANK_WEIGHT * 0.8 + RETRIEVAL_WEIGHT * 0.8
+        )
+
+
+class TestBuildJevState:
+    """Tests for the state object sent to Jev."""
+
+    def test_uses_passage_when_section_has_no_content(self):
+        result = make_result("id1", "Grapple")
+        result["best_passage"] = "As a standard action, you can attempt to grapple a foe."
+        result["best_passage_heading"] = "Grapple"
+        state = Reranker._build_jev_state("grapple rules", result)
+
+        assert state["question"] == "grapple rules"
+        assert "search_query" not in state
+        assert state["candidate"]["title"] == "Grapple"
+        assert state["candidate"]["source"] == "Core Rulebook"
+        assert state["candidate"]["passage_heading"] == "Grapple"
+        assert state["candidate"]["passage"].startswith("As a standard action")
+        assert "text" not in state["candidate"]
+
+    def test_sends_full_text_when_it_fits(self):
+        result = make_result("id1", "Freedom of Movement")
+        result["content"] = "# Freedom of Movement\n\nThis spell enables you to move normally."
+        result["best_passage"] = "ignored because the whole section fits"
+        state = Reranker._build_jev_state("q", result)
+
+        assert state["candidate"]["text"] == result["content"]
+        assert "passage" not in state["candidate"]
+
+    def test_long_section_falls_back_to_passage(self):
+        result = make_result("id1", "Combat")
+        result["content"] = "x" * (JEV_CONTENT_CHARS + 1)
+        result["best_passage"] = "Grapple: make a combat maneuver check."
+        state = Reranker._build_jev_state("q", result)
+
+        assert "text" not in state["candidate"]
+        assert state["candidate"]["passage"] == result["best_passage"]
+
+    def test_long_section_without_passage_sends_truncated_text(self):
+        result = make_result("id1", "Big Spell")
+        result["content"] = "x" * (JEV_CONTENT_CHARS + 100)
+        state = Reranker._build_jev_state("q", result)
+
+        assert len(state["candidate"]["text"]) == JEV_CONTENT_CHARS + 3
+        assert state["candidate"]["text"].endswith("...")
+
+    def test_strips_markdown_links(self):
+        result = make_result("id1", "Freedom of Movement")
+        result["content"] = "**Level** [bard](https://example.com/bard) 4 ![img](https://x/y.png)"
+        state = Reranker._build_jev_state("q", result)
+
+        assert state["candidate"]["text"] == "**Level** bard 4 img"
+
+    def test_original_question_becomes_question_and_search_query_kept(self):
+        result = make_result("id1", "Grapple")
+        state = Reranker._build_jev_state("grapple CMB", result, original_query="How does grappling work?")
+
+        assert state["question"] == "How does grappling work?"
+        assert state["search_query"] == "grapple CMB"
+
+    def test_passage_is_truncated(self):
+        result = make_result("id1", "Grapple")
+        result["best_passage"] = "x" * (JEV_PASSAGE_EXCERPT_CHARS + 100)
+        state = Reranker._build_jev_state("q", result)
+        assert len(state["candidate"]["passage"]) == JEV_PASSAGE_EXCERPT_CHARS + 3
+        assert state["candidate"]["passage"].endswith("...")
+
+    def test_omits_passage_when_absent(self):
+        state = Reranker._build_jev_state("q", make_result("id1", "Grapple"))
+        assert "passage" not in state["candidate"]

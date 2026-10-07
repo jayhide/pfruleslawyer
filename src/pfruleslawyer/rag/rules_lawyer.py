@@ -264,7 +264,7 @@ def execute_search(query: str, store: RulesVectorStore, n_results: int = 5,
         rerank: Whether to use cross-encoder reranking
         verbose: Whether to print debug info
         seen_ids: Set of chunk IDs already retrieved this session
-        reranker_model: Reranker model to use (default: ms-marco)
+        reranker_model: Reranker model to use (default: jev)
         original_query: The original user question (for LLM reranker context)
 
     Returns:
@@ -317,7 +317,7 @@ def ask_rules_question(
         verbose: Whether to print debug info
         rerank: Whether to use cross-encoder reranking
         use_tools: Whether to allow model to issue additional searches
-        reranker_model: Reranker model to use (default: ms-marco)
+        reranker_model: Reranker model to use (default: jev)
         timing: Whether to show timing breakdown for operations
 
     Returns:
@@ -497,7 +497,7 @@ def interactive_mode(
         rerank: Whether to use cross-encoder reranking
         use_tools: Whether to allow model to issue additional searches
         verbose: Whether to print debug info
-        reranker_model: Reranker model to use (default: ms-marco)
+        reranker_model: Reranker model to use (default: jev)
         timing: Whether to show timing breakdown for operations
     """
     print("Pathfinder 1e Rules Lawyer")

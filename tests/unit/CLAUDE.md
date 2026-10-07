@@ -10,7 +10,7 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_passages.py` - Tests for `split_into_passages()` (heading boundaries, forward merging, size limits)
 - `test_splitter.py` - Tests for deterministic manifest splitting and extractor end-heading/id matching
 - `test_link_tables.py` - Tests for compact delivery of link-heavy reference sections
-- `test_reranker.py` - Tests for reranker module (LLM and cross-encoder)
+- `test_reranker.py` - Tests for reranker module (LLM, Jev, and cross-encoder)
 - `test_rules_lawyer_dedup.py` - Tests for search result deduplication
 
 ## Test Coverage
@@ -63,6 +63,8 @@ Tests for `pfruleslawyer.search.reranker`:
 - `TestComputeCombinedScores` - Score normalization (sigmoid for cross-encoder logits, fixed range for LLM) and weighted combination
 - `TestRerankDispatch` - Dispatch logic between LLM and cross-encoder, including scoring against the original question
 - `TestRerankerModelRegistry` - Model registry validation
+- `TestRerankWithJev` - Jev reranking with a mocked TypeSafe client (max of the two question nouls as score, neutral on failure, identity normalization, ms-marco fallback without an API key)
+- `TestBuildJevState` - The state object sent to Jev (question, search_query, candidate fields, passage truncation)
 
 ## Running
 

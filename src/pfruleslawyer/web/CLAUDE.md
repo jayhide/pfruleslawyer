@@ -106,7 +106,7 @@ curl -X POST http://localhost:8000/api/ask/sync \
 - `model` (default: "sonnet") - Claude model: "sonnet" or "opus"
 - `rerank` (default: true) - Use cross-encoder reranking
 - `use_tools` (default: true) - Allow follow-up searches
-- `reranker_model` (default: null) - Reranker: "ms-marco" or "bge-large"
+- `reranker_model` (default: null, meaning "jev") - Reranker: "ms-marco", "bge-large", "llm-haiku", or "jev"
 - `verbose` (default: false) - Print debug output to server terminal
 - `timing` (default: false) - Include timing events in SSE stream
 
