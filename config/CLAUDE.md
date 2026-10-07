@@ -194,3 +194,19 @@ Excludes can be specified as:
     - https://www.d20pfsrd.com/skills/background-skills/
     - "*/skills-from-other-publishers/"  # 3rd party content
 ```
+
+## ranking_benchmark.yaml
+
+Hard-query cases for `pfrules-bench` (see `cli/CLAUDE.md`). Each case:
+
+```yaml
+- name: shield-other
+  query: "Can I cast Shield Other on myself?"
+  note: why this is hard
+  expect:
+    - {title: "Shield Other", source: "Spell", top: 1}   # must rank at or above `top`
+  reject:
+    - {title: "Shield", source: "Spell"}                 # must be absent or below every expect
+```
+
+`title` is matched exactly (case-insensitive); `source` is a case-insensitive substring of the source name. `top` defaults to the CLI's `--top` (3).

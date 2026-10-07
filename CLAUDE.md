@@ -49,7 +49,8 @@ pfruleslawyer/
 │   ├── ask.py                   # rules_lawyer CLI
 │   ├── preprocess.py            # preprocessing CLI
 │   ├── vectordb.py              # vector store management CLI
-│   └── db.py                    # database query CLI
+│   ├── db.py                    # database query CLI
+│   └── benchmark.py             # ranking benchmark CLI
 │
 ├── scraper/                     # Standalone scraping pipeline
 │   ├── fetch_sitemap_urls.py
@@ -62,6 +63,7 @@ pfruleslawyer/
 │
 ├── config/                      # Configuration files
 │   ├── preprocess_config.yaml   # URL processing config
+│   ├── ranking_benchmark.yaml   # hard-query cases for pfrules-bench
 │   └── class_secondary_urls.json
 │
 ├── data/                        # Generated/runtime data
@@ -100,6 +102,7 @@ poetry run pfrules "How does grappling work?"  # Ask a rules question
 poetry run pfrules-vectordb --build            # Build search index
 poetry run pfrules-preprocess -v               # Process markdown to manifests
 poetry run pfrules-db stats                    # Database statistics
+poetry run pfrules-bench                       # Compare rerankers on hard queries
 poetry run pfrules-server                      # Start web server
 ```
 

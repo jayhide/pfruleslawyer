@@ -39,6 +39,7 @@ pfrules = "cli.ask:main"
 pfrules-preprocess = "cli.preprocess:main"
 pfrules-vectordb = "cli.vectordb:main"
 pfrules-db = "cli.db:main"
+pfrules-bench = "cli.benchmark:main"
 pfrules-server = "cli.server:main"
 
 [tool.poetry.group.dev.dependencies]

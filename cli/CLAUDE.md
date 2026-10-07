@@ -9,6 +9,7 @@ Command-line interface entry points.
 - `vectordb.py` - Vector store management (`pfrules-vectordb`)
 - `preprocess.py` - Preprocessing CLI (`pfrules-preprocess`)
 - `db.py` - Database queries (`pfrules-db`)
+- `benchmark.py` - Ranking benchmark over hard queries (`pfrules-bench`)
 
 ## Commands
 
@@ -59,6 +60,17 @@ poetry run pfrules-server --host 0.0.0.0 # bind to all interfaces
 poetry run pfrules-server --reload       # development mode with auto-reload
 poetry run pfrules-server --workers 4    # multiple workers
 ```
+
+### pfrules-bench
+Compare rerankers on the hard-query cases in `config/ranking_benchmark.yaml`:
+```bash
+poetry run pfrules-bench                          # none, ms-marco, jev
+poetry run pfrules-bench --rankers ms-marco jev -v  # chosen rankers, show top results
+poetry run pfrules-bench --case shield-other      # one case
+poetry run pfrules-bench --save before.json       # keep a run
+poetry run pfrules-bench --compare before.json    # pass/fail changes since that run
+```
+Each case lists sections that must rank within `top` and tempting false positives that must rank below them. The summary gives cases passed, mean reciprocal rank of the first expected section, and average seconds per query. Add a case whenever a ranking failure is found.
 
 ### pfrules-db
 Query the HTML cache database:

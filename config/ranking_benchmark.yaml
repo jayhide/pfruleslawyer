@@ -1,0 +1,67 @@
+# Ranking benchmark cases for `pfrules-bench`.
+#
+# Each case is a query with the sections it should surface (`expect`) and
+# sections that are tempting false positives (`reject`). A case passes for a
+# ranker when every expected section is ranked at or above its `top` (default
+# from --top, 3) and every rejected section is either absent from the examined
+# results or ranked below all expected sections.
+#
+# Sections are matched by exact title (case-insensitive) and an optional
+# case-insensitive substring of the source name.
+#
+# Add a case whenever a ranking failure is found; keep the note explaining
+# what makes it hard so changes to the ranker can be judged against it.
+
+cases:
+  - name: freedom-of-movement-terrain
+    query: "Does Freedom of Movement mean I'm unaffected by difficult terrain?"
+    note: >
+      "Freedom" is a substring of the spell asked about, so both spells get the
+      same exact-title boost. The terrain rules should also surface since the
+      answer depends on what difficult terrain is.
+    expect:
+      - {title: "Freedom of Movement", source: "Spell", top: 1}
+      - {title: "Terrain and Obstacles", source: "Combat Rules", top: 5}
+    reject:
+      - {title: "Freedom", source: "Spell"}
+
+  - name: shield-other
+    query: "Can I cast Shield Other on myself?"
+    note: >
+      "Shield" is a substring of "Shield Other"; both are spells with the same
+      title boost. Only Shield Other is relevant.
+    expect:
+      - {title: "Shield Other", source: "Spell", top: 1}
+    reject:
+      - {title: "Shield", source: "Spell"}
+
+  - name: invisibility-purge
+    query: "What does Invisibility Purge do to a creature under greater invisibility?"
+    note: >
+      "Invisibility" is a substring of the spell asked about and also matches a
+      spell and a special-ability section. The spell Invisibility is not what
+      the question is about.
+    expect:
+      - {title: "Invisibility Purge", source: "Spell", top: 1}
+    reject:
+      - {title: "Invisibility", source: "Spell"}
+
+  - name: charge-difficult-terrain
+    query: "Can I charge across difficult terrain?"
+    note: >
+      Plain rules question with no named spell or feat. Needs the terrain rules
+      (which say you can't) and the charge rules.
+    expect:
+      - {title: "Terrain and Obstacles", source: "Combat Rules", top: 3}
+      - {title: "Charge", source: "Combat Rules", top: 3}
+
+  - name: cast-while-grappled
+    query: "Can I cast a spell while grappled?"
+    note: >
+      The answer is spread over the condition, the cast-a-spell action, and
+      the grapple rules. Cross-encoders tend to score the core Grapple section
+      near zero for this phrasing.
+    expect:
+      - {title: "Grappled", source: "Conditions", top: 3}
+      - {title: "Standard Actions: Cast a Spell", source: "Combat Rules", top: 3}
+      - {title: "Grapple", source: "Combat Rules", top: 5}
