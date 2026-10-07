@@ -11,6 +11,9 @@
 #
 # Add a case whenever a ranking failure is found; keep the note explaining
 # what makes it hard so changes to the ranker can be judged against it.
+#
+# tricky_questions.yaml holds table questions that have not yet been turned
+# into cases.
 
 cases:
   - name: freedom-of-movement-terrain

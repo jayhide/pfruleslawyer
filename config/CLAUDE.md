@@ -195,6 +195,10 @@ Excludes can be specified as:
     - "*/skills-from-other-publishers/"  # 3rd party content
 ```
 
+## tricky_questions.yaml
+
+A running list of rules questions that were hard to adjudicate at the table, each with a note on what makes it hard. It is not run by anything; it is the pool from which `pfrules-bench` cases are drawn once the sections an answer needs are known. Entries carry `question`, `note`, and an optional `benchmark_case` naming the matching case in `ranking_benchmark.yaml`. Add to it whenever a tricky question comes up.
+
 ## ranking_benchmark.yaml
 
 Hard-query cases for `pfrules-bench` (see `cli/CLAUDE.md`). Each case:

@@ -1,0 +1,49 @@
+# Tricky rules questions met at the table.
+#
+# A running list of questions that have been genuinely hard to adjudicate as a
+# GM. They are kept because they are good tests of the whole system: the
+# answer usually depends on reading two or three rules together rather than
+# finding one entry. Each one is a candidate for a `pfrules-bench` case in
+# ranking_benchmark.yaml once the sections an answer needs are known; the
+# `benchmark_case` field names the case when one exists.
+#
+# Add a question whenever one comes up, with a note on what makes it hard.
+
+questions:
+  - question: "Does Freedom of Movement make you unaffected by difficult terrain?"
+    benchmark_case: freedom-of-movement-terrain
+    note: >
+      The spell promises you "move and attack normally", but its examples are
+      all magical impediments (paralysis, solid fog, slow, web). Whether
+      mundane difficult terrain counts turns on how literally to read that
+      list, and the answer needs the terrain rules as well as the spell.
+
+  - question: "Do I threaten an incorporeal enemy while wielding a non-magical weapon?"
+    note: >
+      Incorporeal creatures are immune to non-magical weapons, and threatening
+      is defined as being able to make a melee attack into a square. Whether
+      "able to attack" means "able to harm" decides flanking and attacks of
+      opportunity against ghosts and shadows.
+
+  - question: "Can an incorporeal enemy take a 5 ft step while blinded?"
+    note: >
+      A 5-foot step is not allowed when movement is hampered by difficult
+      terrain or darkness, and a blinded creature needs an Acrobatics check
+      to move faster than half speed. Incorporeal movement ignores most
+      terrain. Three rules from three places, none of which mentions the
+      others.
+
+  - question: "Do I need to have a divine focus in one hand and the other hand free in order to cast divine spells?"
+    note: >
+      Somatic components need a free hand and a divine focus must be
+      presented, so a cleric with a weapon and shield looks stuck. Whether
+      the hand holding the focus is also the hand that gestures is settled
+      by FAQ, not by the component rules themselves.
+
+  - question: "Can a swashbuckler parry an invisible attacker?"
+    note: >
+      Opportune Parry and Riposte spends a use of an attack of opportunity
+      but is not itself an attack of opportunity, and you cannot make
+      attacks of opportunity against a creature you cannot see. Whether that
+      restriction carries over to the parry is a judgment call between the
+      deed text and the invisibility rules.
