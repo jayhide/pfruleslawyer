@@ -6,17 +6,23 @@
       "id": "staves_general_rules",
       "title": "Staves General Rules and Mechanics",
       "anchor_heading": "# Staves",
-      "description": "Complete rules for staves including physical description, activation, usage, recharging, caster level requirements, and how they interact with wielder abilities",
+      "description": "Explains how staves work: they hold up to 10 charges of themed spells, are activated by spell trigger (usually a standard action that doesn't provoke attacks of opportunity), and use the wielder's ability score, feats, and higher caster level. Covers physical stats (AC 7, 10 hp, hardness 5, break DC 24), daily recharging by forgoing a spell or slot, and the minimum caster level of 8th.",
       "keywords": [
         "staves",
         "staff",
-        "charges",
+        "Staves General Rules and Mechanics",
+        "staff charges",
+        "recharging staves",
+        "imbue staff",
         "spell trigger",
-        "recharging",
-        "caster level",
-        "physical description",
-        "activation"
-      ]
+        "staff activation",
+        "wielder's caster level",
+        "staff save DC",
+        "staff minimum caster level",
+        "staff hardness and hit points",
+        "staff break DC"
+      ],
+      "end_at_heading": "### Table: Staffs {#table_staffs}"
     },
     {
       "id": "staff_treasure_tables",

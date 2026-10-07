@@ -1,0 +1,15 @@
+{
+  "file": "war-razor.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/war-razor/",
+  "source_name": "Weapon: War Razor",
+  "sections": [
+    {
+      "id": "war_razor",
+      "title": "War Razor",
+      "anchor_heading": "# War Razor",
+      "description": "Statistics and description of the weapon War Razor, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

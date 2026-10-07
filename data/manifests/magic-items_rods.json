@@ -6,29 +6,36 @@
       "id": "rods_overview",
       "title": "Rods Overview",
       "anchor_heading": "# Rods",
-      "description": "General rules for rods including physical description, activation mechanics, special qualities, and basic mechanics for how rods function",
+      "description": "Introduces rods as scepter-like magic items that anyone can use and that usually have no charges. Covers their physical stats (weight, length, AC, hit points, hardness, break DC), activation (must be held unless noted), and the table for special qualities such as intelligence or a clue to function.",
       "keywords": [
         "rods",
-        "scepter",
-        "activation",
-        "intelligent items",
-        "special qualities"
-      ]
+        "Rods Overview",
+        "rod physical description",
+        "rod hardness",
+        "rod break DC",
+        "rod activation",
+        "rod special qualities",
+        "intelligent rod"
+      ],
+      "end_at_heading": "### Metamagic Rods {#metamagic_rods}"
     },
     {
       "id": "metamagic_rods",
       "title": "Metamagic Rods",
       "anchor_heading": "### Metamagic Rods",
-      "description": "Complete rules for metamagic rods including how they work, limitations, spell level restrictions, and the differences between lesser, normal, and greater versions",
+      "description": "Explains how metamagic rods let the wielder apply a metamagic feat's effect to spells (not spell-like abilities) without changing the spell slot. Covers use activation and attacks of opportunity, the limit of one rod per spell, combining with metamagic feats, the full-round action for sorcerers (swift for quicken rods), and the spell level limits of lesser, normal, and greater rods.",
       "keywords": [
         "metamagic rods",
-        "metamagic feat",
-        "spell slot",
-        "lesser",
-        "greater",
-        "sorcerer",
-        "full-round action"
-      ]
+        "Metamagic Rods",
+        "lesser metamagic rod",
+        "greater metamagic rod",
+        "metamagic rod spell level limit",
+        "quicken metamagic rod",
+        "metamagic rod and metamagic feats",
+        "metamagic rod uses per day",
+        "metamagic rod full-round action"
+      ],
+      "end_at_heading": "#### Table: Lesser Medium Rods {#table_lesser_medium_rods}"
     },
     {
       "id": "lesser_medium_rods_table",

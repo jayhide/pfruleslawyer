@@ -27,6 +27,7 @@ poetry run pfrules                       # interactive mode
 Manage the vector search index:
 ```bash
 poetry run pfrules-vectordb --build      # build/rebuild index
+poetry run pfrules-vectordb --rebuild-indices  # rebuild lemmatized indices only (after lemmatizer changes)
 poetry run pfrules-vectordb -q "grapple" # query
 poetry run pfrules-vectordb              # show stats
 ```
@@ -38,6 +39,9 @@ poetry run pfrules-preprocess --stats    # show what would be processed
 poetry run pfrules-preprocess --dry-run  # preview without API calls
 poetry run pfrules-preprocess -v         # process all
 poetry run pfrules-preprocess --category "Spells"  # specific category
+poetry run pfrules-preprocess --force --url URL [--url URL ...]  # re-extract specific pages
+poetry run pfrules-preprocess --split-oversized --dry-run -v  # preview splitting of chapter-scale sections
+poetry run pfrules-preprocess --split-oversized               # split them (LLM writes child metadata), then rebuild the index
 
 # Markdown modification commands
 poetry run pfrules-preprocess --list-modifications           # list configured modifications

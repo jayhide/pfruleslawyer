@@ -31,7 +31,7 @@ category_weights:
     keyword_boost: 0.2
     subheading_boost: 0.2
     title_boost: 0.3
-    rerank_weight: 0.3
+    rerank_weight: 0.5
 
   # Title-only categories - no embedding, fast title-based lookup
   # Used for categories where exact name matching is preferred
@@ -40,7 +40,7 @@ category_weights:
     keyword_boost: 0.0
     subheading_boost: 0.0
     title_boost: 1.0
-    rerank_weight: 0.3
+    rerank_weight: 0.5
 
   # FAQ uses pure semantic matching
   FAQ:
@@ -48,7 +48,7 @@ category_weights:
     keyword_boost: 0.0
     subheading_boost: 0.0
     title_boost: 0.0
-    rerank_weight: 0.3
+    rerank_weight: 0.5
 
   # Classes use mixed semantic + title matching
   Classes:
@@ -56,7 +56,7 @@ category_weights:
     keyword_boost: 0.2
     subheading_boost: 0.2
     title_boost: 0.5
-    rerank_weight: 0.3
+    rerank_weight: 0.5
 
   # Title-only categories (reference the anchor)
   Spells: *title_only
@@ -68,6 +68,8 @@ category_weights:
   Alchemist Discoveries: *title_only
   Witch Hexes: *title_only
   Investigator Talents: *title_only
+  Wondrous Items: *title_only
+  Weapons: *title_only
   Rage Powers: *title_only
   Sorcerer Bloodlines: *title_only
   Bloodrager Bloodlines: *title_only
@@ -78,7 +80,7 @@ category_weights:
     keyword_boost: 0.3
     subheading_boost: 0.2
     title_boost: 0.5
-    rerank_weight: 0.3
+    rerank_weight: 0.5
 
   # Alternate racial traits - title-only like spells/feats
   Alternate Racial Traits: *title_only
@@ -349,6 +351,30 @@ entries:
       - "*/paizo-warpriest-archetypes/"
       - "*/archetypes-paizo/"
       - "*/paizo-archetypes/"
+
+  # ---------------------------------------------------------------------------
+  # Item pages (title lookup only, no LLM). The wondrous item and weapon
+  # overview pages are chapter-scale link tables; these entries index the
+  # pages those links point at so an exact item name finds the item.
+  # ---------------------------------------------------------------------------
+  - pattern: https://www.d20pfsrd.com/magic-items/wondrous-items/*
+    mode: template
+    category: Wondrous Items
+    name_prefix: Wondrous Item
+    exclude_index_pages: true
+    exclude:
+      - https://www.d20pfsrd.com/magic-items/wondrous-items/a-b/
+      - https://www.d20pfsrd.com/magic-items/wondrous-items/c-d/
+      - https://www.d20pfsrd.com/magic-items/wondrous-items/e-g/
+      - https://www.d20pfsrd.com/magic-items/wondrous-items/h-l/
+      - https://www.d20pfsrd.com/magic-items/wondrous-items/m-p/
+      - https://www.d20pfsrd.com/magic-items/wondrous-items/r-z/
+
+  - pattern: https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/*
+    mode: template
+    category: Weapons
+    name_prefix: Weapon
+    exclude_index_pages: true
 
   # ---------------------------------------------------------------------------
   # Feats

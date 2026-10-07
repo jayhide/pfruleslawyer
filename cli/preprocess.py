@@ -54,6 +54,13 @@ def main():
         help="Only process entries matching this category"
     )
     parser.add_argument(
+        "--url",
+        action="append",
+        dest="urls",
+        metavar="URL",
+        help="Only process this URL (repeatable). Combine with --force to re-extract a page."
+    )
+    parser.add_argument(
         "--model",
         default="claude-sonnet-5-5",
         help="Claude model to use (default: claude-sonnet-5-5)"
@@ -99,6 +106,14 @@ def main():
         "--list-modifications",
         action="store_true",
         help="List all URLs/patterns with configured modifications and exit"
+    )
+    parser.add_argument(
+        "--split-oversized",
+        action="store_true",
+        help=(
+            "Split chapter-scale sections of existing manifests at their sub-headings "
+            "(no re-chunking). Honors --url/--category; --dry-run reports without writing."
+        )
     )
 
     args = parser.parse_args()
@@ -166,6 +181,17 @@ def main():
         print("No entries in config file")
         return
 
+    if args.split_oversized:
+        from pfruleslawyer.preprocessing.splitter import split_existing_manifests
+        db = HtmlCacheDB(args.db)
+        client = None if args.dry_run else anthropic.Anthropic()
+        split_existing_manifests(
+            config, db, args.output_dir, client, modifier,
+            urls=args.urls, category=args.category, model=args.model,
+            timeout=args.timeout, dry_run=args.dry_run, verbose=args.verbose,
+        )
+        return
+
     # Initialize database
     db = HtmlCacheDB(args.db)
 
@@ -175,6 +201,13 @@ def main():
         category_filter=args.category,
         no_llm=args.no_llm
     )
+
+    if args.urls:
+        wanted = {u.rstrip("/") for u in args.urls}
+        url_mode_map = {u: v for u, v in url_mode_map.items() if u.rstrip("/") in wanted}
+        missing = wanted - {u.rstrip("/") for u in url_mode_map}
+        for u in sorted(missing):
+            print(f"Warning: {u} does not match any config entry", file=sys.stderr)
 
     if not url_mode_map:
         if args.category:

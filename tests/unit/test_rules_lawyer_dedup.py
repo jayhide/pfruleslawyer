@@ -214,9 +214,29 @@ class TestFormatContext:
 
         formatted = format_context(results)
 
-        assert "### Section One (from Test Source)" in formatted
-        assert "### Section Two (from Test Source)" in formatted
+        assert "# SOURCE 1: Section One (from Test Source)" in formatted
+        assert "# SOURCE 2: Section Two (from Test Source)" in formatted
         assert "---" in formatted
+        assert "Most relevant subsection" not in formatted
+
+    def test_names_best_passage_subsection(self):
+        """Should point the judge at the matched subsection of a long section."""
+        result = make_result("test.md::s1", "Spell Descriptions Overview")
+        result["best_passage_heading"] = "Components"
+
+        formatted = format_context([result])
+
+        assert "# SOURCE 1: Spell Descriptions Overview (from Test Source)" in formatted
+        assert "*Most relevant subsection: Components*" in formatted
+
+    def test_omits_subsection_when_same_as_title(self):
+        """A passage under the section's own heading adds nothing."""
+        result = make_result("test.md::s1", "Grapple")
+        result["best_passage_heading"] = "Grapple"
+
+        formatted = format_context([result])
+
+        assert "Most relevant subsection" not in formatted
 
     def test_respects_max_sections(self):
         """Should respect max_sections limit."""

@@ -1,0 +1,15 @@
+{
+  "file": "longsword.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/longsword/",
+  "source_name": "Weapon: Longsword",
+  "sections": [
+    {
+      "id": "longsword",
+      "title": "Longsword",
+      "anchor_heading": "# Longsword",
+      "description": "Statistics and description of the weapon Longsword, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

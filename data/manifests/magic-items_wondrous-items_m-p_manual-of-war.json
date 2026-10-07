@@ -1,0 +1,15 @@
+{
+  "file": "manual-of-war.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/m-p/manual-of-war/",
+  "source_name": "Wondrous Item: Manual of War",
+  "sections": [
+    {
+      "id": "manual_of_war",
+      "title": "Manual of War",
+      "anchor_heading": "# Manual of War",
+      "description": "Full description of the wondrous item Manual of War, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

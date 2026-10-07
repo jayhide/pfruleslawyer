@@ -3,7 +3,9 @@
 import pytest
 from unittest.mock import MagicMock, patch
 
-from pfruleslawyer.search.reranker import Reranker, RERANKER_MODELS
+from pfruleslawyer.search.reranker import (
+    Reranker, RERANKER_MODELS, RERANK_WEIGHT, RETRIEVAL_WEIGHT, sigmoid,
+)
 
 
 def make_result(id: str, title: str, description: str = "Test description") -> dict:
@@ -109,7 +111,7 @@ class TestRerankWithLlm:
         Reranker._instances.pop("llm-haiku", None)
 
         mock_response = MagicMock()
-        mock_response.content = [MagicMock(text='{"doc_0": 5, "doc_1": 3}')]
+        mock_response.content = [MagicMock(type="text", text='{"doc_0": 5, "doc_1": 3}')]
 
         mock_client = MagicMock()
         mock_client.messages.create.return_value = mock_response
@@ -155,7 +157,7 @@ class TestRerankWithLlm:
 
         mock_response = MagicMock()
         # Only returns score for doc_0, not doc_1
-        mock_response.content = [MagicMock(text='{"doc_0": 5}')]
+        mock_response.content = [MagicMock(type="text", text='{"doc_0": 5}')]
 
         mock_client = MagicMock()
         mock_client.messages.create.return_value = mock_response
@@ -203,11 +205,43 @@ class TestComputeCombinedScores:
         reranked = reranker._compute_combined_scores(results, score_range=(1.0, 5.0))
 
         # Score 5 normalizes to 1.0, score 1 normalizes to 0.0
-        # With default weights (0.4 rerank, 0.6 retrieval):
-        # doc1: 0.4*1.0 + 0.6*0.8 = 0.88
-        # doc2: 0.4*0.0 + 0.6*0.6 = 0.36
-        assert reranked[0]["combined_score"] == pytest.approx(0.88)
-        assert reranked[1]["combined_score"] == pytest.approx(0.36)
+        assert reranked[0]["combined_score"] == pytest.approx(
+            RERANK_WEIGHT * 1.0 + RETRIEVAL_WEIGHT * 0.8
+        )
+        assert reranked[1]["combined_score"] == pytest.approx(
+            RERANK_WEIGHT * 0.0 + RETRIEVAL_WEIGHT * 0.6
+        )
+
+    def test_sigmoid_normalization_without_range(self, reranker):
+        """Cross-encoder logits should be normalized with a sigmoid, not min-max.
+
+        Min-max would give the best candidate 1.0 even when the reranker
+        judged everything irrelevant (all logits negative).
+        """
+        results = [
+            {"rerank_score": -6.0, "score": 0.5, "title": "A"},
+            {"rerank_score": -10.0, "score": 0.5, "title": "B"},
+        ]
+
+        reranked = reranker._compute_combined_scores(results)
+
+        assert reranked[0]["title"] == "A"
+        assert reranked[0]["rerank_normalized"] == pytest.approx(sigmoid(-6.0))
+        assert reranked[0]["rerank_normalized"] < 0.01  # Nowhere near full credit
+        assert reranked[0]["rerank_contribution"] == pytest.approx(RERANK_WEIGHT * sigmoid(-6.0))
+
+    def test_sigmoid_rewards_confident_positive_logits(self, reranker):
+        """A strongly positive logit should approach the full rerank weight."""
+        results = [{"rerank_score": 5.0, "score": 0.0}]
+        reranked = reranker._compute_combined_scores(results)
+        assert reranked[0]["rerank_contribution"] == pytest.approx(RERANK_WEIGHT, abs=0.01)
+
+    def test_fixed_range_clamps_out_of_range_scores(self, reranker):
+        """Scores outside the fixed range should clamp to [0, 1]."""
+        results = [{"rerank_score": 7.0, "score": 0.0}, {"rerank_score": -1.0, "score": 0.0}]
+        reranked = reranker._compute_combined_scores(results, score_range=(1.0, 5.0))
+        assert reranked[0]["rerank_normalized"] == 1.0
+        assert reranked[1]["rerank_normalized"] == 0.0
 
     def test_sorts_by_combined_score(self, reranker):
         """Should sort results by combined score descending."""
@@ -257,7 +291,7 @@ class TestRerankDispatch:
         Reranker._instances.pop("llm-haiku", None)
 
         mock_response = MagicMock()
-        mock_response.content = [MagicMock(text='{"doc_0": 4}')]
+        mock_response.content = [MagicMock(type="text", text='{"doc_0": 4}')]
 
         mock_client = MagicMock()
         mock_client.messages.create.return_value = mock_response
@@ -289,6 +323,47 @@ class TestRerankDispatch:
 
         # Verify cross-encoder was called
         mock_model.predict.assert_called_once()
+        assert reranked[0]["rerank_score"] == pytest.approx(0.9)
+
+    def test_cross_encoder_scores_against_original_question_too(self):
+        """When the original question differs, score both and keep the max."""
+        Reranker._instances.pop("ms-marco", None)
+
+        mock_model = MagicMock()
+        # Two docs x two queries: [q_doc0, q_doc1, orig_doc0, orig_doc1]
+        mock_model.predict.return_value = [-4.0, 1.0, 3.0, -2.0]
+
+        with patch("pfruleslawyer.search.reranker.CrossEncoder", return_value=mock_model):
+            reranker = Reranker("ms-marco")
+            reranker._model = mock_model
+
+            results = [make_result("id1", "Doc0"), make_result("id2", "Doc1")]
+            reranked = reranker.rerank(
+                "somatic component free hand", results,
+                original_query="Can I cast a spell while holding a shield?",
+            )
+
+        pairs = mock_model.predict.call_args[0][0]
+        assert len(pairs) == 4
+        assert pairs[0][0] == "somatic component free hand"
+        assert pairs[2][0] == "Can I cast a spell while holding a shield?"
+        by_title = {r["title"]: r["rerank_score"] for r in reranked}
+        assert by_title["Doc0"] == pytest.approx(3.0)
+        assert by_title["Doc1"] == pytest.approx(1.0)
+
+    def test_cross_encoder_skips_duplicate_original_query(self):
+        """Identical original and search query should not double the pairs."""
+        Reranker._instances.pop("ms-marco", None)
+
+        mock_model = MagicMock()
+        mock_model.predict.return_value = [0.5]
+
+        with patch("pfruleslawyer.search.reranker.CrossEncoder", return_value=mock_model):
+            reranker = Reranker("ms-marco")
+            reranker._model = mock_model
+            reranker.rerank("query", [make_result("id1", "Test")], original_query="query")
+
+        assert len(mock_model.predict.call_args[0][0]) == 1
 
 
 class TestRerankerModelRegistry:

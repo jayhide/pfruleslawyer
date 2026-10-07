@@ -1,0 +1,15 @@
+{
+  "file": "tailblade.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/tailblade/",
+  "source_name": "Weapon: Tailblade",
+  "sections": [
+    {
+      "id": "tailblade",
+      "title": "Tailblade",
+      "anchor_heading": "# Tailblade",
+      "description": "Statistics and description of the weapon Tailblade, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

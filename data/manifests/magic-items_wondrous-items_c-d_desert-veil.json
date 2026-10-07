@@ -1,0 +1,15 @@
+{
+  "file": "desert-veil.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/c-d/desert-veil/",
+  "source_name": "Wondrous Item: Desert Veil",
+  "sections": [
+    {
+      "id": "desert_veil",
+      "title": "Desert Veil",
+      "anchor_heading": "# Desert Veil",
+      "description": "Full description of the wondrous item Desert Veil, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

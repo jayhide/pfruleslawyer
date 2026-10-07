@@ -1,0 +1,15 @@
+{
+  "file": "kumade.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/kumade/",
+  "source_name": "Weapon: Kumade",
+  "sections": [
+    {
+      "id": "kumade",
+      "title": "Kumade",
+      "anchor_heading": "# Kumade",
+      "description": "Statistics and description of the weapon Kumade, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -6,13 +6,48 @@
       "id": "familiar_basics_and_table",
       "title": "Familiar Basics and Selection Table",
       "anchor_heading": "# Familiars",
-      "description": "Core rules for familiars including what they are, how to obtain and replace them, and the complete table of familiar options with their special abilities",
+      "description": "Explains what a familiar is (an animal that becomes a magical beast, keeping its Hit Dice, BAB, saves, skills and feats), the 1-mile range for its master's benefits, how class levels stack, and the 8-hour, 200 gp per wizard level ritual to replace a lost familiar. Begins the table of familiars and the special abilities each grants its master. The section includes the chapter table of contents.",
       "keywords": [
         "familiar",
-        "animal companion",
-        "magical beast",
-        "ritual",
-        "improved familiar"
+        "Familiar Basics",
+        "familiar special abilities table",
+        "familiar replacement ritual",
+        "familiar range 1 mile",
+        "familiar magical beast",
+        "Improved Familiar",
+        "stacking levels for familiar abilities",
+        "master"
+      ],
+      "end_at_heading": "#### Familiar Basics {#familiar_basics}"
+    },
+    {
+      "id": "familiar_archetypes",
+      "title": "Familiar Archetypes",
+      "anchor_heading": "## [Familiar Archetypes](https://www.d20pfsrd.com/classes/core-classes/wizard/familiar/familiar-archetypes) {#familiar_archetypes}",
+      "description": "Index listing the familiar archetypes available, such as Ambassador, Animal Exemplar, Arcane Amplifier, Mauler, Protector, Sage, Soulbound Familiar and Valet. Each links to its own page.",
+      "keywords": [
+        "Familiar Archetypes",
+        "familiar archetype",
+        "Ambassador",
+        "Animal Exemplar",
+        "Arcane Amplifier",
+        "Decoy",
+        "Egotist",
+        "Elemental Familiar",
+        "Emissary",
+        "Figment",
+        "Infiltrator",
+        "Mascot",
+        "Mauler",
+        "Occult Messenger",
+        "Parasite",
+        "Pilferer",
+        "Prankster",
+        "Protector",
+        "Sage",
+        "School Familiar",
+        "Soulbound Familiar",
+        "Valet"
       ]
     },
     {
@@ -92,14 +127,54 @@
       "id": "controlling_companions",
       "title": "Controlling Companions and Familiars",
       "anchor_heading": "## Controlling Companions, Familiars and Followers",
-      "description": "Rules for who controls various types of companions including familiars, covering aspects of control, game balance, and information sharing between characters and companions",
+      "description": "Introduces the issue of who controls a companion (animal companion, cohort, eidolon or familiar): the player acts as if it were a subsidiary PC, or the GM decides whether it is willing or able to do what the player asks.",
       "keywords": [
+        "Controlling Companions, Familiars and Followers",
         "companion control",
-        "nonsentient",
-        "sentient",
+        "animal companion",
+        "cohort",
         "eidolon",
+        "familiar",
+        "GM-controlled companion",
+        "player-controlled companion"
+      ],
+      "end_at_heading": "### Aspects of Control {#aspects_of_control}"
+    },
+    {
+      "id": "aspects_of_control",
+      "title": "Aspects of Control",
+      "anchor_heading": "### Aspects of Control {#aspects_of_control}",
+      "description": "Describes how control depends on a companion's intelligence and independence. Nonsentient companions are GM-controlled and directed with Handle Animal. Sentient companions (Int 3+, including familiars, cohorts and paladin mounts) are usually player-controlled. Eidolons are normally player-controlled but may refuse extreme orders. Charm and dominate effects give limited control over NPCs.",
+      "keywords": [
+        "Aspects of Control",
+        "nonsentient companion",
+        "sentient companion",
+        "eidolon obedience",
         "magical control",
-        "handle animal"
+        "charm person",
+        "dominate person",
+        "Handle Animal",
+        "Intelligence 3",
+        "familiar control",
+        "cohort",
+        "paladin bonded mount"
+      ]
+    },
+    {
+      "id": "issues_of_control",
+      "title": "Issues of Control",
+      "anchor_heading": "### Issues of Control {#issues_of_control}",
+      "description": "Covers the GM's considerations when deciding who controls a companion: ease of play (a GM-run cohort adds complexity, while a player running two characters slows the game) and game balance (full control of animals reduces the need for Handle Animal, and full control of a cohort gives extra actions).",
+      "keywords": [
+        "Issues of Control",
+        "ease of play",
+        "game balance",
+        "Handle Animal",
+        "cohort",
+        "Leadership",
+        "player control of companion",
+        "animal companion",
+        "extra actions"
       ]
     },
     {
@@ -136,15 +211,88 @@
       "id": "companion_plot_hooks",
       "title": "Companion Plot Hooks",
       "anchor_heading": "## Companion Plot Hooks",
-      "description": "Story and roleplaying opportunities created by companions, with specific plot hook ideas for animal companions, cohorts, eidolons, familiars, and followers",
+      "description": "Introduction to using companions as sources of plot hooks, prompting the GM to consider a companion's history, motivation, goals and activities when the PC is absent.",
       "keywords": [
-        "plot hooks",
-        "animal companion",
-        "cohort",
-        "eidolon",
-        "familiar",
-        "follower",
-        "backstory"
+        "Companion Plot Hooks",
+        "companion backstory",
+        "companion motivation",
+        "plot hooks"
+      ],
+      "end_at_heading": "### Animal Companion {#animal_companion}"
+    },
+    {
+      "id": "animal_companion",
+      "title": "Animal Companion",
+      "anchor_heading": "### Animal Companion {#animal_companion}",
+      "description": "Plot hook ideas for animal companions: hidden pasts, behavioral quirks, polymorphed or awakened animals, and townsfolk reactions to large or exotic animals such as lodging refusals and blame for livestock attacks.",
+      "keywords": [
+        "Animal Companion",
+        "animal companion plot hooks",
+        "awaken",
+        "druid",
+        "animal companion backstory",
+        "townsfolk fear of animals",
+        "stabling exotic animals"
+      ]
+    },
+    {
+      "id": "companion_plot_hooks_cohort",
+      "title": "Companion Plot Hooks: Cohort",
+      "anchor_heading": "### Cohort {#cohort}",
+      "description": "Plot hook ideas for cohorts: a past life, family and friends, being targeted by enemies, monster-related fears, and secret vices or virtues that affect the relationship with the PC.",
+      "keywords": [
+        "Cohort",
+        "cohort plot hooks",
+        "Leadership",
+        "cohort backstory",
+        "cohort as target",
+        "cohort fears and vices"
+      ]
+    },
+    {
+      "id": "companion_plot_hooks_eidolon",
+      "title": "Companion Plot Hooks: Eidolon",
+      "anchor_heading": "### Eidolon {#eidolon}",
+      "description": "Plot hook ideas for eidolons: possible origins, a secret life on its home plane, and townsfolk panic if it is called without warning. Notes that sending the eidolon away lets the summoner move about town unnoticed.",
+      "keywords": [
+        "Eidolon",
+        "eidolon plot hooks",
+        "summoner",
+        "eidolon origins",
+        "eidolon extraplanar home",
+        "calling an eidolon",
+        "townsfolk reaction"
+      ]
+    },
+    {
+      "id": "companion_plot_hooks_familiar",
+      "title": "Companion Plot Hooks: Familiar",
+      "anchor_heading": "### Familiar {#familiar}",
+      "description": "Plot hook ideas for familiars: they pass as ordinary pets unless they reveal their intelligence, and their empathic link and animal instincts can reveal threats or gather news by speaking with animals of their kind.",
+      "keywords": [
+        "Familiar",
+        "familiar plot hooks",
+        "empathic link",
+        "familiar instincts",
+        "speak with animals of its kind",
+        "familiar as pet",
+        "familiar backstory"
+      ]
+    },
+    {
+      "id": "companion_plot_hooks_follower",
+      "title": "Companion Plot Hooks: Follower",
+      "anchor_heading": "### Follower {#follower}",
+      "description": "Plot hook ideas for followers gained through Leadership: they are loyal, non-adventuring contacts (Trust score 4) spread across settlements, can be a source of rumors, aid and quests, can serve as cohort replacements, and form clusters as the Leadership score rises.",
+      "keywords": [
+        "Follower",
+        "follower plot hooks",
+        "Leadership score",
+        "Leadership",
+        "followers as contacts",
+        "Trust score",
+        "replacing a cohort",
+        "cohort"
       ]
     },
     {

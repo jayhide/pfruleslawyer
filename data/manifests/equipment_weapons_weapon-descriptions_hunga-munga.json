@@ -1,0 +1,15 @@
+{
+  "file": "hunga-munga.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/hunga-munga/",
+  "source_name": "Weapon: Hunga Munga",
+  "sections": [
+    {
+      "id": "hunga_munga",
+      "title": "Hunga Munga",
+      "anchor_heading": "# Hunga Munga",
+      "description": "Statistics and description of the weapon Hunga Munga, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

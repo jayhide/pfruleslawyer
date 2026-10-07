@@ -1,5 +1,6 @@
 """RAG-powered Pathfinder 1e rules assistant."""
 
+import re
 import sys
 
 import anthropic
@@ -109,6 +110,58 @@ class Colors:
     RESET = "\033[0m"      # Reset to default
 
 
+# Sections longer than this whose bulk is link URLs (item tables, lists of
+# subpages) are delivered without the URLs. The linked pages are indexed by
+# title, so the judge retrieves an item by name instead of by link.
+LINK_TABLE_MIN_CHARS = 20000
+LINK_TABLE_MIN_REDUCTION = 0.5
+
+_MD_LINK_RE = re.compile(r'\[([^\]]*)\]\((?:[^()]|\([^()]*\))*\)')
+_BARE_URL_RE = re.compile(r'<?https?://\S+>?')
+
+
+def strip_link_urls(content: str) -> str:
+    """Replace markdown links with their text and drop bare URLs."""
+    text = _MD_LINK_RE.sub(r'\1', content)
+    text = _BARE_URL_RE.sub('', text)
+    return re.sub(r'[ \t]{2,}', ' ', text)
+
+
+def compact_link_table(content: str) -> tuple[str, bool]:
+    """Compact a section whose bulk is link URLs.
+
+    Applies only to long sections where removing URLs shrinks them by at
+    least half, which singles out reference tables and subpage lists
+    (hundreds of item links) and leaves long prose alone. The lead-in text
+    and every row survive; only the URLs go.
+
+    Returns:
+        (content, compacted)
+    """
+    if len(content) < LINK_TABLE_MIN_CHARS:
+        return content, False
+    stripped = strip_link_urls(content)
+    if len(stripped) > len(content) * (1 - LINK_TABLE_MIN_REDUCTION):
+        return content, False
+    link_count = len(_MD_LINK_RE.findall(content))
+    note = (
+        f"\n\n*{link_count} links were removed from this reference list to save space. "
+        f"Items, weapons, spells and feats named here are indexed by name: use search_rules "
+        f"with the exact name to read one.*"
+    )
+    return stripped.rstrip() + note, True
+
+
+def format_section_for_judge(title: str, source: str, content: str, heading_prefix: str = "###",
+                             best_passage_heading: str | None = None) -> str:
+    """Render one section as the judge sees it, compacting link tables."""
+    header = f"{heading_prefix} {title} (from {source})"
+    if best_passage_heading and best_passage_heading != title:
+        header += f"\n*Most relevant subsection: {best_passage_heading}*"
+    body, _ = compact_link_table(content)
+    return f"{header}\n\n{body}"
+
+
 def format_context(results: list[dict], max_sections: int = 5) -> str:
     """Format search results as context for the prompt.
 
@@ -131,7 +184,10 @@ def format_context(results: list[dict], max_sections: int = 5) -> str:
                 content = parts[1]
 
         source = result.get('source_name', result['source_file'])
-        sections.append(f"# SOURCE {i}: {result['title']} (from {source})\n\n{content}")
+        sections.append(format_section_for_judge(
+            result['title'], source, content, heading_prefix=f"# SOURCE {i}:",
+            best_passage_heading=result.get('best_passage_heading'),
+        ))
 
     return "\n\n---\n\n".join(sections)
 
@@ -189,6 +245,9 @@ def print_search_results(results: list[dict], verbose: bool = False,
         # Always show score breakdown
         for line in format_score_breakdown(r, indent="        "):
             print(line, file=sys.stderr)
+        heading = r.get('best_passage_heading')
+        if heading and heading != r['title']:
+            print(f"        {Colors.DIM}best passage under: {heading}{Colors.RESET}", file=sys.stderr)
 
 
 def execute_search(query: str, store: RulesVectorStore, n_results: int = 5,
@@ -400,7 +459,7 @@ def ask_rules_question(
                 else:
                     print(f"  {Colors.YELLOW}-> {result['title']}{Colors.RESET} {Colors.DIM}({result['source_name']}){Colors.RESET}", file=sys.stderr)
                     # Format similar to search results
-                    content = f"### {result['title']} (from {result['source_name']})\n\n{result['content']}"
+                    content = format_section_for_judge(result['title'], result['source_name'], result['content'])
 
                     # Check for duplicate and track
                     result_id = result.get("id")

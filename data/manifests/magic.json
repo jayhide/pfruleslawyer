@@ -3,59 +3,283 @@
   "source_path": "https://www.d20pfsrd.com/magic/",
   "sections": [
     {
-      "id": "casting_spells",
-      "title": "Casting Spells",
-      "anchor_heading": "## Casting Spells",
-      "includes_subheadings": [
-        "### Choosing a Spell",
-        "### Concentration",
-        "### Counterspells",
-        "### Caster Level",
-        "### Spell Failure",
-        "### The Spell's Result",
-        "### Special Spell Effects",
-        "### Combining Magic Effects"
-      ],
-      "description": "Comprehensive rules for how to cast spells, including spell selection, concentration, counterspells, caster level effects, spell failure conditions, and how multiple magic effects interact",
+      "id": "choosing_a_spell",
+      "title": "Choosing a Spell",
+      "anchor_heading": "### Choosing a Spell {#choosing_a_spell}",
+      "description": "Explains how a caster picks which spell to cast: prepared casters choose from prepared spells, spontaneous casters (bard, sorcerer) from spells known. Also covers the verbal, somatic and material requirements, concentration, choosing a spell version, and how prepared versus spontaneous casting uses up spells.",
       "keywords": [
-        "casting",
-        "concentration",
-        "counterspell",
-        "caster level",
-        "spell failure",
-        "concentration check"
+        "Choosing a Spell",
+        "prepared spells",
+        "spells known",
+        "spontaneous casting",
+        "daily spell limit",
+        "spell versions",
+        "verbal component",
+        "somatic component",
+        "material component",
+        "focus"
       ]
     },
     {
-      "id": "spell_descriptions_overview",
-      "title": "Spell Descriptions Overview",
-      "anchor_heading": "## Spell Descriptions",
-      "includes_subheadings": [
-        "### Name",
-        "### School (Subschool)",
-        "### [Descriptor]",
-        "### Level",
-        "### Components",
-        "### Casting Time",
-        "### Range",
-        "### Aiming a Spell",
-        "### Duration",
-        "### Saving Throws",
-        "### Spell Resistance",
-        "### Descriptive Text",
-        "### Communal Spells",
-        "### Extradimensional Spaces"
-      ],
-      "description": "How to read and understand spell stat blocks, including all the standard components like schools, descriptors, components, range, duration, saves, and spell resistance",
+      "id": "casting_spells_concentration",
+      "title": "Casting Spells: Concentration",
+      "anchor_heading": "### Concentration {#concentration}",
+      "description": "Covers concentration checks when casting is interrupted (1d20 + caster level + casting ability modifier). Gives DCs for casting defensively, injury, continuous damage, grappled or pinned, entangled, violent motion, bad weather, and being affected by another spell.",
       "keywords": [
-        "spell description",
-        "components",
-        "casting time",
-        "range",
-        "duration",
-        "saving throw",
+        "concentration",
+        "concentration check",
+        "Concentration Check DCs",
+        "cast defensively",
+        "injury while casting",
+        "continuous damage",
+        "grappled or pinned while casting",
+        "entangled while casting",
+        "violent motion",
+        "caster level",
+        "lose the spell",
+        "Casting Spells: Concentration"
+      ]
+    },
+    {
+      "id": "casting_spells_counterspells",
+      "title": "Casting Spells: Counterspells",
+      "anchor_heading": "### Counterspells {#counterspells}",
+      "description": "Explains how to counterspell by readying an action, identifying the spell with a Spellcraft check (DC 15 + spell level), and casting the same spell to negate it. Also covers metamagic, specific spell exceptions, and using dispel magic as a counterspell.",
+      "keywords": [
+        "counterspell",
+        "counterspelling",
+        "ready an action",
+        "Spellcraft",
+        "identify spell",
+        "dispel magic",
+        "metamagic feats",
+        "Casting Spells: Counterspells"
+      ]
+    },
+    {
+      "id": "caster_level",
+      "title": "Caster Level",
+      "anchor_heading": "### Caster Level {#caster_level}",
+      "description": "Defines caster level as normally equal to class level in the casting class. Covers casting at a lower caster level, and how caster level adjustments apply to level-dependent effects, spell resistance checks, and dispel checks.",
+      "keywords": [
+        "caster level",
+        "lower caster level",
+        "caster level adjustment",
+        "caster level check",
         "spell resistance",
-        "communal spells"
+        "dispel check",
+        "Caster Level"
+      ]
+    },
+    {
+      "id": "spell_failure",
+      "title": "Spell Failure, The Spell’s Result",
+      "anchor_heading": "### Spell Failure {#spell_failure}",
+      "description": "Describes when a spell fails and is wasted: conditions the spell cannot conform to, broken concentration, and possible failure from armor with somatic components. Also notes that once targets and saves are determined, the spell's results are applied.",
+      "keywords": [
+        "spell failure",
+        "spell wasted",
+        "broken concentration",
+        "armor and somatic components",
+        "spell's result",
+        "Spell Failure",
+        "The Spell's Result"
+      ],
+      "end_at_heading": "### Special Spell Effects {#special_spell_effects}"
+    },
+    {
+      "id": "special_spell_effects",
+      "title": "Special Spell Effects",
+      "anchor_heading": "### Special Spell Effects {#special_spell_effects}",
+      "description": "Covers special effects shared across schools: what counts as an attack, bonus types and stacking, and bringing back the dead. Revivification rules include negative levels, preventing revivification, and the soul's unwillingness to return.",
+      "keywords": [
+        "attacks",
+        "bonus types",
+        "stacking bonuses",
+        "bringing back the dead",
+        "negative levels",
+        "raise dead",
+        "resurrection",
+        "trap the soul",
+        "revivification",
+        "unwilling soul",
+        "Special Spell Effects"
+      ]
+    },
+    {
+      "id": "combining_magic_effects",
+      "title": "Combining Magic Effects",
+      "anchor_heading": "### Combining Magic Effects {#combining_magic_effects}",
+      "description": "Explains how multiple spells or magical effects interact in the same area or on the same target. Covers stacking of bonuses by type, same effect at different strengths, differing results, one effect making another irrelevant, and multiple mental control effects, with an FAQ on non-stacking effects.",
+      "keywords": [
+        "combining magic effects",
+        "stacking effects",
+        "bonus types stack",
+        "same effect different strengths",
+        "mental control",
+        "opposed Charisma check",
+        "does not stack",
+        "similar effects FAQ",
+        "Combining Magic Effects"
+      ]
+    },
+    {
+      "id": "spell_descriptions_overview_name",
+      "title": "Spell Descriptions Overview: Name, School (Subschool)",
+      "anchor_heading": "### Name {#name}",
+      "description": "Explains the name line of a spell description and the school (and subschool) line. Notes the eight schools of magic and the universal spells that belong to no school.",
+      "keywords": [
+        "spell name",
+        "school of magic",
+        "subschool",
+        "universal spells",
+        "Name",
+        "School (Subschool)"
+      ],
+      "end_at_heading": "#### Abjuration {#abjuration}"
+    },
+    {
+      "id": "spell_descriptions_overview_level",
+      "title": "Spell Descriptions Overview: Level, Components",
+      "anchor_heading": "### Level {#level}",
+      "description": "Explains the spell level line (0 to 9, with the classes that can cast the spell) and its effect on save DCs. Also defines spell components: verbal, somatic, material, focus, and divine focus, including deafness failure chance and F/DF notation.",
+      "keywords": [
+        "spell level",
+        "components",
+        "verbal component",
+        "somatic component",
+        "material component",
+        "focus component",
+        "divine focus",
+        "holy symbol",
+        "spell component pouch",
+        "deafened 20% spell failure",
+        "silence",
+        "Level",
+        "Components"
+      ],
+      "end_at_heading": "### Casting Time {#casting_time}"
+    },
+    {
+      "id": "casting_time",
+      "title": "Casting Time",
+      "anchor_heading": "### Casting Time {#casting_time}",
+      "description": "Describes spell casting times: standard action, swift action, 1 round, and 1 minute or more. Covers when long-casting spells take effect, the need for uninterrupted concentration, the swift action limit of one per round, and when spell decisions are made.",
+      "keywords": [
+        "casting time",
+        "standard action",
+        "full-round action",
+        "swift action spell",
+        "1 round casting time",
+        "1 minute casting time",
+        "uninterrupted casting",
+        "attacks of opportunity",
+        "Casting Time"
+      ]
+    },
+    {
+      "id": "spell_descriptions_overview_range",
+      "title": "Spell Descriptions Overview: Range",
+      "anchor_heading": "### Range {#range}",
+      "description": "Defines spell range categories: personal, touch, close, medium, long, unlimited, and ranges in feet. Includes the formulas for each and touch spell rules such as critical hits, multiple touch targets, and holding the charge FAQs.",
+      "keywords": [
+        "spell range",
+        "personal",
+        "touch spell",
+        "close range",
+        "medium range",
+        "long range",
+        "unlimited range",
+        "multiple touch targets",
+        "touch spell critical hit",
+        "holding the charge",
+        "Range"
+      ]
+    },
+    {
+      "id": "spell_descriptions_overview_duration",
+      "title": "Spell Descriptions Overview: Duration",
+      "anchor_heading": "### Duration {#duration}",
+      "description": "Defines spell duration types: timed, instantaneous, permanent, concentration, and discharge. Covers how subjects, effects and areas are tracked, touch spells and holding the charge, and dismissible (D) spells.",
+      "keywords": [
+        "spell duration",
+        "timed duration",
+        "instantaneous",
+        "permanent",
+        "concentration duration",
+        "holding the charge",
+        "touch spells",
+        "discharge",
+        "dismissible (D)",
+        "dismiss spell",
+        "Duration"
+      ]
+    },
+    {
+      "id": "saving_throws",
+      "title": "Saving Throws",
+      "anchor_heading": "### Saving Throws {#saving_throws}",
+      "description": "Explains saving throw entries in spells: negates, partial, half, none, disbelief, (object) and (harmless). Covers saving throw DC (10 + spell level + ability modifier), automatic success on a natural 20 and failure on a natural 1, voluntarily giving up a save, and which items are harmed after a failed save.",
+      "keywords": [
+        "saving throw",
+        "saving throw DC",
+        "negates",
+        "partial",
+        "half",
+        "disbelief",
+        "(object)",
+        "(harmless)",
+        "natural 1",
+        "natural 20",
+        "voluntarily giving up a saving throw",
+        "items surviving after a saving throw",
+        "Items Affected by Magical Attacks",
+        "Saving Throws"
+      ]
+    },
+    {
+      "id": "spell_resistance",
+      "title": "Spell Resistance, Descriptive Text",
+      "anchor_heading": "### Spell Resistance {#spell_resistance}",
+      "description": "Explains spell resistance: the caster makes a caster level check (1d20 + caster level) against the creature's SR for the spell to affect it. Covers the meaning of object and harmless for SR, lowering SR voluntarily, and the descriptive text of a spell entry.",
+      "keywords": [
+        "spell resistance",
+        "caster level check",
+        "SR",
+        "lower spell resistance",
+        "harmless",
+        "object",
+        "descriptive text",
+        "Spell Resistance"
+      ],
+      "end_at_heading": "### Communal Spells {#communal_spells}"
+    },
+    {
+      "id": "communal_spells",
+      "title": "Communal Spells",
+      "anchor_heading": "### Communal Spells {#communal_spells}",
+      "description": "Rules for communal spells, which let the caster divide the duration among multiple targets. The duration is split as evenly as possible and no target gets less than the smallest listed duration increment.",
+      "keywords": [
+        "communal spells",
+        "divide duration",
+        "duration increment",
+        "multiple targets",
+        "Communal Spells"
+      ]
+    },
+    {
+      "id": "extradimensional_spaces",
+      "title": "Extradimensional Spaces",
+      "anchor_heading": "### Extradimensional Spaces {#extradimensional_spaces}",
+      "description": "Rules for spells and items that create extradimensional spaces (rope trick, bag of holding, handy haversack, portable hole). Such items stop functioning inside another extradimensional space, except for the bag of holding and portable hole interaction, which forms a rift to the Astral Plane.",
+      "keywords": [
+        "extradimensional space",
+        "bag of holding",
+        "portable hole",
+        "handy haversack",
+        "rope trick",
+        "Astral Plane rift",
+        "Extradimensional Spaces"
       ]
     },
     {
@@ -175,26 +399,38 @@
       "includes_subheadings": [
         "#### Additional Information on the Evil Descriptor"
       ],
-      "description": "Complete list and rules for spell descriptors like acid, air, chaotic, cold, curse, darkness, death, disease, evil, fear, fire, force, good, language-dependent, lawful, light, mind-affecting, poison, and others",
+      "description": "Lists spell descriptors (acid, air, chaotic, cold, curse, fear, fire, force, etc.) and explains how they govern interactions with other spells, abilities and creatures. Defines individual descriptors in detail, including curses and how they are removed.",
       "keywords": [
+        "spell descriptor",
         "descriptor",
         "acid",
-        "air",
-        "chaotic",
         "cold",
         "curse",
-        "darkness",
-        "death",
-        "disease",
-        "evil",
-        "fear",
-        "fire",
-        "force",
-        "good",
-        "lawful",
-        "light",
+        "bestow curse",
+        "remove curse",
+        "air",
+        "chaotic",
         "mind-affecting",
-        "poison"
+        "Spell Descriptors"
+      ],
+      "end_at_heading": "#### Additional Information on the Evil Descriptor {#additional_information_on_the_evil_descriptor}"
+    },
+    {
+      "id": "additional_information_on_the_evil_descriptor",
+      "title": "Additional Information on the Evil Descriptor",
+      "anchor_heading": "#### Additional Information on the Evil Descriptor {#additional_information_on_the_evil_descriptor}",
+      "description": "Explains how casting evil spells can affect alignment (typically two evil spells make a good creature nongood, three or more make the caster evil), and consequences for divine casters restricted from opposed-alignment spells. Also defines fear, fire, and force descriptors, with an FAQ stating that the shaken condition counts as a fear effect.",
+      "keywords": [
+        "evil descriptor",
+        "alignment change",
+        "casting evil spells",
+        "alignment descriptors",
+        "fear descriptor",
+        "fire descriptor",
+        "force descriptor",
+        "shaken",
+        "emotion",
+        "Additional Information on the Evil Descriptor"
       ]
     },
     {
@@ -360,29 +596,201 @@
       "title": "Spells of the Wild",
       "anchor_heading": "## Spells of the Wild",
       "includes_subheadings": [
-        "### Low-Level Play (Levels 1\u20136)",
+        "### Low-Level Play (Levels 1–6)",
         "#### Conjuration",
         "#### Divination",
         "#### Enchantment",
         "#### Transmutation",
         "#### Intrigue in the Wild",
-        "### Mid-Level Play (Levels 7\u201312)",
+        "### Mid-Level Play (Levels 7–12)",
         "#### Abjuration",
         "#### Conjuration",
         "#### Transmutation",
         "### High-Level Play (Level 13+)"
       ],
-      "description": "Comprehensive guide to wilderness-themed spells organized by level ranges, covering nature magic, terrain manipulation, weather control, and survival spells",
+      "description": "Introduces the Spells of the Wild chapter, which focuses on spells for nature-themed classes such as druids and rangers. It also covers spells for navigating wilderness and manipulating weather or terrain.",
       "keywords": [
-        "wilderness",
-        "nature",
-        "druid",
-        "ranger",
-        "terrain",
-        "weather",
-        "survival",
-        "plants",
-        "animals"
+        "Spells of the Wild",
+        "wilderness spells",
+        "druid spells",
+        "ranger spells",
+        "weather and terrain spells"
+      ],
+      "end_at_heading": "### Low-Level Play (Levels 1–6) {#low-level_play_levels_16}"
+    },
+    {
+      "id": "lowlevel_play_levels_16",
+      "title": "Low-Level Play (Levels 1–6)",
+      "anchor_heading": "### Low-Level Play (Levels 1–6) {#low-level_play_levels_16}",
+      "description": "Overview of wilderness-appropriate spells available at low levels (1st–6th). Explains that they are often disregarded because class abilities, equipment and skills can replace them, but they remain useful at high levels.",
+      "keywords": [
+        "Low-Level Play",
+        "low-level spells",
+        "wilderness spells",
+        "levels 1-6"
+      ],
+      "end_at_heading": "#### Conjuration {#conjuration-2}"
+    },
+    {
+      "id": "lowlevel_play_levels_16_conjuration",
+      "title": "Low-Level Play (Levels 1–6): Conjuration",
+      "anchor_heading": "#### Conjuration {#conjuration-2}",
+      "description": "GM and player advice on low-level conjuration spells for the wilderness, including create food and water (vs. the Survival skill), mount and phantom steed, and neutralize poison.",
+      "keywords": [
+        "conjuration",
+        "create food and water",
+        "Survival",
+        "mount",
+        "phantom steed",
+        "neutralize poison",
+        "wilderness survival",
+        "Low-Level Play: Conjuration"
+      ]
+    },
+    {
+      "id": "lowlevel_play_levels_16_divination",
+      "title": "Low-Level Play (Levels 1–6): Divination",
+      "anchor_heading": "#### Divination {#divination-2}",
+      "description": "Discusses low-level wilderness divination spells, notably detect animals or plants (large area, specific kind) and detect snares and pits (a concentration effect). Suggests using NPCs with these spells to show their utility.",
+      "keywords": [
+        "divination",
+        "detect animals or plants",
+        "detect snares and pits",
+        "Perception",
+        "wilderness detection",
+        "Low-Level Play: Divination"
+      ]
+    },
+    {
+      "id": "lowlevel_play_levels_16_enchantment",
+      "title": "Low-Level Play (Levels 1–6): Enchantment",
+      "anchor_heading": "#### Enchantment {#enchantment-2}",
+      "description": "Covers low-level enchantment spells for wilderness campaigns that manipulate animal minds: animal messenger, calm animals, charm animal, and dominate animal. Includes GM advice on handling failed deliveries and on affecting animal companions.",
+      "keywords": [
+        "enchantment",
+        "animal messenger",
+        "calm animals",
+        "charm animal",
+        "dominate animal",
+        "animal companion",
+        "Low-Level Play: Enchantment"
+      ]
+    },
+    {
+      "id": "lowlevel_play_levels_16_transmutation",
+      "title": "Low-Level Play (Levels 1–6): Transmutation",
+      "anchor_heading": "#### Transmutation {#transmutation-2}",
+      "description": "Covers low-level transmutation spells common in the wilderness, including diminish plants, meld into stone, tree shape, and pass without trace. Includes GM advice on their use for control, spying, and defeating tracking.",
+      "keywords": [
+        "transmutation",
+        "diminish plants",
+        "meld into stone",
+        "tree shape",
+        "pass without trace",
+        "tracking",
+        "plants immune to mind-affecting",
+        "Low-Level Play: Transmutation"
+      ]
+    },
+    {
+      "id": "intrigue_in_the_wild",
+      "title": "Intrigue in the Wild",
+      "anchor_heading": "#### Intrigue in the Wild {#intrigue_in_the_wild}",
+      "description": "Notes intrigue-themed spells suited to wilderness campaigns that were covered in Ultimate Intrigue. Gives advice on water breathing, water walk, and whispering wind, including GM cautions about dispelling water breathing and unintended message recipients.",
+      "keywords": [
+        "Intrigue in the Wild",
+        "water breathing",
+        "water walk",
+        "whispering wind",
+        "sending",
+        "aboleth's lung",
+        "air bubble",
+        "dispel magic",
+        "Ultimate Intrigue spells"
+      ]
+    },
+    {
+      "id": "midlevel_play_levels_712",
+      "title": "Mid-Level Play (Levels 7–12)",
+      "anchor_heading": "### Mid-Level Play (Levels 7–12) {#mid-level_play_levels_712}",
+      "description": "Introduction to mid-level (levels 7–12) wilderness-themed spells, noting that many are control effects covered elsewhere (Ultimate Intrigue) and that divination spells are plentiful at this tier.",
+      "keywords": [
+        "Mid-Level Play (Levels 7–12)",
+        "wilderness spells",
+        "mid-level spells",
+        "control effects",
+        "divination"
+      ],
+      "end_at_heading": "#### Abjuration {#abjuration-2}"
+    },
+    {
+      "id": "midlevel_play_levels_712_abjuration",
+      "title": "Mid-Level Play (Levels 7–12): Abjuration",
+      "anchor_heading": "#### Abjuration {#abjuration-2}",
+      "description": "Covers mid-level abjuration spells for wilderness defense: antilife shell and antiplant shell (no saving throw, casting time differences) and repel vermin (Will save to bypass, damage to vermin and swarms).",
+      "keywords": [
+        "Abjuration",
+        "antilife shell",
+        "antiplant shell",
+        "repel vermin",
+        "vermin swarms",
+        "plant creatures",
+        "spell resistance",
+        "Mid-Level Play (Levels 7–12)"
+      ]
+    },
+    {
+      "id": "midlevel_play_levels_712_conjuration",
+      "title": "Mid-Level Play (Levels 7–12): Conjuration",
+      "anchor_heading": "#### Conjuration {#conjuration-3}",
+      "description": "Covers mid-level conjuration spells for the wilderness: heroes' feast (benefits, long casting and consumption time), tree stride and transport via plants (travel through plants), and wall of stone versus wall of thorns (duration, Reflex save, area covered).",
+      "keywords": [
+        "Conjuration",
+        "heroes' feast",
+        "tree stride",
+        "transport via plants",
+        "wall of stone",
+        "wall of thorns",
+        "teleportation",
+        "Reflex save",
+        "Mid-Level Play (Levels 7–12)"
+      ]
+    },
+    {
+      "id": "midlevel_play_levels_712_transmutation",
+      "title": "Mid-Level Play (Levels 7–12): Transmutation",
+      "anchor_heading": "#### Transmutation {#transmutation-3}",
+      "description": "Covers mid-level transmutation spells: air walk and wind walk (travel speed and vulnerability), command plants (bypasses plant mind-affecting immunity, Spell Focus transmutation applies), and control water and control winds (wind speed Fly penalties).",
+      "keywords": [
+        "Transmutation",
+        "air walk",
+        "wind walk",
+        "command plants",
+        "control water",
+        "control winds",
+        "mind-affecting",
+        "plant immunity",
+        "Spell Focus (transmutation)",
+        "Fly check wind penalty",
+        "Mid-Level Play (Levels 7–12)"
+      ]
+    },
+    {
+      "id": "highlevel_play_level_13",
+      "title": "High-Level Play (Level 13+)",
+      "anchor_heading": "### High-Level Play (Level 13+) {#high-level_play_level_13}",
+      "description": "Covers high-level (level 13+) wilderness spells: animate plants (including its entangle option), changestaff (treant ally for siege), control plants (Will save, no spell resistance), and earthquake (environment-dependent effects, rubble and fissures).",
+      "keywords": [
+        "High-Level Play (Level 13+)",
+        "animate plants",
+        "changestaff",
+        "control plants",
+        "earthquake",
+        "treant",
+        "entangle",
+        "plant creatures",
+        "mind-affecting",
+        "spell resistance"
       ]
     }
   ],

@@ -1,0 +1,15 @@
+{
+  "file": "crystal-helm.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/h-l/crystal-helm/",
+  "source_name": "Wondrous Item: Crystal Helm",
+  "sections": [
+    {
+      "id": "crystal_helm",
+      "title": "Crystal Helm",
+      "anchor_heading": "# Crystal Helm",
+      "description": "Full description of the wondrous item Crystal Helm, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

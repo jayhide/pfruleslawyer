@@ -25,23 +25,42 @@
         "### Using Magic to Bargain",
         "### Unofficial Extras!"
       ],
-      "description": "Covers the Sense Motive skill including detecting lies, sensing enchantments, discerning secret messages, skill unlocks, and detailed bargaining mechanics for buying and selling items.",
+      "description": "Covers the Sense Motive skill: resisting Bluff, getting a hunch, sensing enchantment (DC 25, or 15 for dominated targets), and discerning secret messages. Also covers time required, retry limits, Alertness and ranger favored enemy bonuses, and the start of the Unchained skill-unlock option.",
       "keywords": [
-        "sense motive",
+        "Sense Motive",
         "hunch",
         "sense enchantment",
         "discern secret message",
-        "bluff detection",
+        "Sense Motive DC",
+        "opposed Bluff check",
+        "Alertness",
+        "ranger favored enemy",
+        "dominate person",
+        "Sense Motive Unchained",
+        "skill unlocks",
+        "retry"
+      ],
+      "end_at_heading": "## Bargaining {#bargaining}"
+    },
+    {
+      "id": "sense_motive_wis_bargaining",
+      "title": "Sense Motive (Wis): Bargaining",
+      "anchor_heading": "## Bargaining {#bargaining}",
+      "description": "Optional bargaining rules for selling items to NPCs, used for rare or unique goods and otherwise replaced by the sell-for-half default. Explains valuation and the first steps of the process: the seller's Asking Price and minimum acceptable price, the buyer's Appraise or Sense Motive evaluation, and the Undercut Percentage from an opposed Bluff vs. Sense Motive check. The section is cut off at Step 4.",
+      "keywords": [
+        "Sense Motive (Wis): Bargaining",
         "bargaining",
         "valuation",
-        "appraise",
-        "asking price",
-        "undercut",
-        "collector npcs",
-        "flooding the market",
-        "analyze prowess",
-        "quick scan",
-        "skill unlocks"
+        "sell for half",
+        "Asking Price",
+        "Evaluate Item",
+        "Undercut Percentage",
+        "Initial Offer",
+        "Final Offer",
+        "Appraise",
+        "opposed Bluff and Sense Motive",
+        "Wealth by Level",
+        "selling items"
       ]
     }
   ],

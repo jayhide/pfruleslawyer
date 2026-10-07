@@ -1,0 +1,15 @@
+{
+  "file": "spear-sling.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spear-sling/",
+  "source_name": "Weapon: Spear-Sling",
+  "sections": [
+    {
+      "id": "spear_sling",
+      "title": "Spear-Sling",
+      "anchor_heading": "# Spear-Sling",
+      "description": "Statistics and description of the weapon Spear-Sling, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

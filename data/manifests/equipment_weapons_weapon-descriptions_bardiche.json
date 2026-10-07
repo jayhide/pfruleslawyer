@@ -1,0 +1,15 @@
+{
+  "file": "bardiche.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/bardiche/",
+  "source_name": "Weapon: Bardiche",
+  "sections": [
+    {
+      "id": "bardiche",
+      "title": "Bardiche",
+      "anchor_heading": "# Bardiche",
+      "description": "Statistics and description of the weapon Bardiche, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

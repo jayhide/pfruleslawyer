@@ -15,15 +15,125 @@
         "### Example Territory: Gnoll Canyon",
         "#### Gnoll Canyon Territory CR 5"
       ],
-      "description": "Complete exploration system for discovering locations in wilderness territories using Discovery Points, exploration checks, and way signs",
+      "description": "Introduces the optional wilderness exploration subsystem and defines its core terms: Discovery Points, exploration checks (usually Survival, or Perception at a –5 penalty), locations and discovery scores, territories with their own CR, and way signs.",
       "keywords": [
-        "exploration",
-        "discovery points",
+        "Exploration System",
+        "Discovery Points",
         "exploration check",
         "location",
+        "discovery score",
         "territory",
         "way sign",
-        "survival"
+        "Perception –5 penalty",
+        "territory CR",
+        "Ultimate Campaign hex exploration"
+      ],
+      "end_at_heading": "### The Exploration Process {#the_exploration_process}"
+    },
+    {
+      "id": "the_exploration_process",
+      "title": "The Exploration Process",
+      "anchor_heading": "### The Exploration Process {#the_exploration_process}",
+      "description": "Explains the overall flow of exploration: explorers accumulate Discovery Points through exploration checks and way signs, then spend them to discover locations. Points are tied to a single territory and persist indefinitely, even if the PCs leave and return.",
+      "keywords": [
+        "The Exploration Process",
+        "Discovery Points",
+        "way signs",
+        "discover locations",
+        "territory-bound points",
+        "exploration"
+      ]
+    },
+    {
+      "id": "character_actions",
+      "title": "Character Actions",
+      "anchor_heading": "### Character Actions {#character_actions}",
+      "description": "Covers the daily actions that contribute to exploration: documenting (maps and gazetteers, +5 circumstance bonus), exploring (exploration check, Discovery Points earned or lost by margin of success or failure), and seeking a location (spending Discovery Points against a discovery score, or at random).",
+      "keywords": [
+        "Character Actions",
+        "documenting",
+        "exploring",
+        "seeking a location",
+        "exploration check",
+        "Discovery Points",
+        "discovery score",
+        "map",
+        "gazetteer",
+        "Profession (cartographer)",
+        "Linguistics",
+        "aid another",
+        "Perception –5 penalty",
+        "random location discovery"
+      ]
+    },
+    {
+      "id": "additional_factors",
+      "title": "Additional Factors",
+      "anchor_heading": "### Additional Factors {#additional_factors}",
+      "description": "Lists modifiers to exploration checks and rate: careful exploration (extra checks, max 1 Discovery Point), darkness penalties, extending the exploration day (cumulative –4 per extra stretch), and weather penalties.",
+      "keywords": [
+        "Additional Factors",
+        "careful exploration",
+        "darkness penalty",
+        "extending the day",
+        "weather penalty",
+        "exploration check penalties",
+        "fatigue",
+        "exhaustion",
+        "darkvision"
+      ]
+    },
+    {
+      "id": "exploration_rewards",
+      "title": "Exploration Rewards",
+      "anchor_heading": "### Exploration Rewards {#exploration_rewards}",
+      "description": "Describes suggested rewards for discovering all locations in a territory: XP equal to a monster of the territory's CR, and gold from selling maps or gazetteers (100 gp × CR for first sale, about 10% afterward).",
+      "keywords": [
+        "Exploration Rewards",
+        "experience points",
+        "territory CR",
+        "selling maps",
+        "gazetteer",
+        "100 gp × CR",
+        "map value"
+      ]
+    },
+    {
+      "id": "creating_a_territory",
+      "title": "Creating A Territory",
+      "anchor_heading": "### Creating A Territory {#creating_a_territory}",
+      "description": "GM guidance for building a territory: set its CR and base exploration DC (Table 4–1), choose the exploration skill, design locations, and assign discovery scores (base 3 for obvious, 6 for obscure) modified by terrain and other conditions (Table 4–2).",
+      "keywords": [
+        "Creating A Territory",
+        "Table 4–1 Exploration DCs",
+        "Table 4–2 Discovery Score Modifiers",
+        "exploration DC",
+        "territory CR",
+        "discovery score",
+        "design locations",
+        "terrain modifier",
+        "hidden location",
+        "exploration skill",
+        "hex"
+      ]
+    },
+    {
+      "id": "example_territory_gnoll_canyon",
+      "title": "Example Territory: Gnoll Canyon",
+      "anchor_heading": "### Example Territory: Gnoll Canyon {#example_territory_gnoll_canyon}",
+      "description": "A worked example of a CR 5 territory (Gnoll Canyon/White Canyon) showing the exploration DC, location discovery scores calculated from modifiers, way signs worth 1, 3, or 5 Discovery Points, and a random encounter table.",
+      "keywords": [
+        "Example Territory: Gnoll Canyon",
+        "Gnoll Canyon",
+        "White Canyon",
+        "example territory",
+        "discovery score calculation",
+        "simple way signs",
+        "moderate way signs",
+        "complex way signs",
+        "random encounters",
+        "encounter frequency",
+        "hidden temple"
       ]
     },
     {

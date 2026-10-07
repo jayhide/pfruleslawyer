@@ -1,0 +1,15 @@
+{
+  "file": "blade-boot.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/blade-boot/",
+  "source_name": "Weapon: Blade Boot",
+  "sections": [
+    {
+      "id": "blade_boot",
+      "title": "Blade Boot",
+      "anchor_heading": "# Blade Boot",
+      "description": "Statistics and description of the weapon Blade Boot, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

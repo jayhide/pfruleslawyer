@@ -16,17 +16,27 @@
       ]
     },
     {
-      "id": "creature_statistics_table",
-      "title": "Creature Statistics Table",
-      "anchor_heading": "# Types",
-      "includes_subheadings": [],
-      "description": "Reference table showing Hit Dice, BAB, saves, skill ranks, and class skills for each creature type",
+      "id": "five_things_almost_everyone_knows_about_undead",
+      "title": "Five Things Almost Everyone Knows About Undead",
+      "anchor_heading": "### Five Things Almost Everyone Knows About Undead {#five_things_almost_everyone_knows_about_undead}",
+      "description": "Lists common knowledge about undead: most were once living, holy water damages them like acid, they are invariably evil, negative energy heals them and positive energy harms them, and they are immune to many effects such as mind-affecting effects. Also includes the vermin creature type: d8 Hit Die, medium BAB progression, good Fortitude saves, skill points, and traits such as mindless, darkvision 60 feet, natural weapon proficiency only, and no armor proficiency.",
       "keywords": [
-        "Hit Die",
-        "base attack bonus",
-        "saving throws",
-        "skill ranks",
-        "class skills"
+        "Five Things Almost Everyone Knows About Undead",
+        "undead",
+        "holy water",
+        "negative energy",
+        "positive energy",
+        "mind-affecting immunity",
+        "vermin",
+        "vermin type",
+        "vermin traits",
+        "mindless",
+        "d8 Hit Die",
+        "medium base attack bonus",
+        "good Fortitude saves",
+        "darkvision 60 feet",
+        "natural weapon proficiency",
+        "no armor proficiency"
       ]
     },
     {

@@ -1,0 +1,15 @@
+{
+  "file": "estoc.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/estoc/",
+  "source_name": "Weapon: Estoc",
+  "sections": [
+    {
+      "id": "estoc",
+      "title": "Estoc",
+      "anchor_heading": "# Estoc",
+      "description": "Statistics and description of the weapon Estoc, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

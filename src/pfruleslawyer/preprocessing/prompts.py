@@ -1,5 +1,7 @@
 """Prompt template and schema for LLM-powered section extraction from markdown rules files."""
 
+import re
+
 SECTION_SCHEMA = {
     "type": "object",
     "required": ["file", "source_path", "sections"],
@@ -43,6 +45,8 @@ Your task: Identify self-contained "topics" that should be retrieved together wh
 
 5. **Keywords**: List keywords / phrases defined in this section.
 
+6. **Size limit**: A section should stay under about {max_section_chars:,} characters. The Document Outline below gives each heading's size including everything nested beneath it. When a heading is over the limit and has sub-headings, do NOT use it as one section: descend and make sections from its sub-headings instead (grouping a few small related ones is fine). A heading may exceed the limit only when it is a single table or list that is meaningless when cut.
+
 ## Examples of GOOD chunking:
 
 - "Initiative" as one section including: initiative checks, flat-footed at start of combat, tie-breaking rules, inaction
@@ -55,6 +59,7 @@ Your task: Identify self-contained "topics" that should be retrieved together wh
 
 ## Examples of BAD chunking:
 
+- Using a 70,000-character "Spell Descriptions" heading as one section when it contains separate sub-headings for School, Components, Range, Duration, Saving Throws, etc. - each of those is its own topic and should be its own section
 - Splitting "Flat-Footed" away from "Initiative" when they're discussing the same combat concept
 - Splitting "Attack Roll" from "Automatic Misses and Hits" - these belong together
 - Making each small subsection its own chunk when they're all part of one topic
@@ -88,6 +93,12 @@ Output valid JSON matching this exact structure. Do not include any text before 
   ]
 }}
 
+## Document Outline
+
+Each heading with the size of its content (including nested sub-headings). Headings marked OVER LIMIT have sub-headings and must be split.
+
+{outline}
+
 ## Document to Analyze
 
 Filename: {filename}
@@ -95,6 +106,56 @@ Filename: {filename}
 <document>
 {markdown_content}
 </document>'''
+
+# Sections larger than this (in characters) should be split at their
+# sub-headings. Roughly 3,500 tokens; a thorough topic like Grapple is ~10k.
+MAX_SECTION_CHARS = 15000
+
+
+def heading_sizes(markdown_content: str) -> list[tuple[int, str, int, bool]]:
+    """Measure the content under each markdown heading.
+
+    Args:
+        markdown_content: Full markdown text
+
+    Returns:
+        List of (level, heading_line, size_in_chars, has_subheadings) in
+        document order. Size covers everything from the heading to the next
+        heading of the same or higher level.
+    """
+    lines = markdown_content.split('\n')
+    headings: list[tuple[int, int, str]] = []  # (line_index, level, heading_line)
+    for i, line in enumerate(lines):
+        match = re.match(r'^(#{1,6})\s+\S', line)
+        if match:
+            headings.append((i, len(match.group(1)), line.rstrip()))
+
+    # Precompute cumulative character offsets per line
+    offsets = [0]
+    for line in lines:
+        offsets.append(offsets[-1] + len(line) + 1)
+
+    result = []
+    for idx, (start, level, heading_line) in enumerate(headings):
+        end_line = len(lines)
+        has_sub = False
+        for next_start, next_level, _ in headings[idx + 1:]:
+            if next_level <= level:
+                end_line = next_start
+                break
+            has_sub = True
+        size = offsets[end_line] - offsets[start]
+        result.append((level, heading_line, size, has_sub))
+    return result
+
+
+def format_document_outline(markdown_content: str, max_section_chars: int = MAX_SECTION_CHARS) -> str:
+    """Render the heading outline with sizes for the chunking prompt."""
+    rows = []
+    for level, heading_line, size, has_sub in heading_sizes(markdown_content):
+        flag = "  <- OVER LIMIT, split at sub-headings" if size > max_section_chars and has_sub else ""
+        rows.append(f"{'  ' * (level - 1)}{heading_line}  [{size:,} chars]{flag}")
+    return "\n".join(rows) if rows else "(no headings)"
 
 
 def format_prompt(markdown_content: str, filename: str, source_path: str) -> str:
@@ -111,7 +172,9 @@ def format_prompt(markdown_content: str, filename: str, source_path: str) -> str
     return CHUNKING_PROMPT.format(
         markdown_content=markdown_content,
         filename=filename,
-        source_path=source_path
+        source_path=source_path,
+        max_section_chars=MAX_SECTION_CHARS,
+        outline=format_document_outline(markdown_content),
     )
 
 
@@ -224,4 +287,58 @@ def format_class_features_prompt(class_name: str, features: list[dict]) -> str:
     return CLASS_FEATURES_PROMPT.format(
         class_name=class_name,
         features_list="\n\n---\n\n".join(features_text)
+    )
+
+
+SUBSECTION_METADATA_PROMPT = '''You are generating metadata for sections of a Pathfinder 1e rules document in a retrieval-augmented generation (RAG) system.
+
+A long chapter has been split at its sub-headings. For each resulting section, write a description and keywords that will help it be retrieved when a rules question concerns it.
+
+## Guidelines
+
+1. **Description**: One or two sentences summarizing what rules the section covers. Focus on mechanics a player or GM would search for. Mention the chapter it belongs to only if that is needed to make sense of it.
+
+2. **Keywords**: Specific game terms defined or governed by this section (e.g. "divine focus", "somatic component", "concentration check"). Include the section name. Do not include generic terms like "magic", "rules", or "combat", and do not include terms that are only mentioned in passing.
+
+## Output Format
+
+Output valid JSON matching this exact structure, with no text before or after it. The keys are the section IDs given below:
+
+{{
+  "sections": {{
+    "section_id_1": {{
+      "description": "Brief description of the rules covered",
+      "keywords": ["keyword1", "keyword2"]
+    }}
+  }}
+}}
+
+## Document
+
+{page_title}
+
+## Sections to Analyze
+
+{sections_list}'''
+
+
+def format_subsection_metadata_prompt(page_title: str, items: list[dict]) -> str:
+    """Format the metadata prompt for sections produced by splitting.
+
+    Args:
+        page_title: Human-readable name of the source page
+        items: Dicts with 'id', 'title', 'parent', and 'content' keys
+
+    Returns:
+        The formatted prompt ready to send to the LLM
+    """
+    blocks = []
+    for item in items:
+        blocks.append(
+            f"### Section ID: {item['id']}\n**Title**: {item['title']}\n"
+            f"**Chapter**: {item['parent']}\n\n{item['content']}"
+        )
+    return SUBSECTION_METADATA_PROMPT.format(
+        page_title=page_title,
+        sections_list="\n\n---\n\n".join(blocks),
     )

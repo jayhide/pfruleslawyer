@@ -1,0 +1,15 @@
+{
+  "file": "axe-great.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/axe-great/",
+  "source_name": "Weapon: Greataxe",
+  "sections": [
+    {
+      "id": "axe_great",
+      "title": "Greataxe",
+      "anchor_heading": "# Greataxe",
+      "description": "Statistics and description of the weapon Greataxe, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

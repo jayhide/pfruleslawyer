@@ -2,6 +2,7 @@
 
 import json
 import logging
+import math
 import re
 import sys
 
@@ -59,10 +60,23 @@ Return JSON mapping document IDs to scores:
 RERANKER_MODEL = RERANKER_MODELS[DEFAULT_RERANKER]
 
 # Reranking weights (must sum to 1.0)
-# Higher RERANK_WEIGHT means cross-encoder has more influence on final ranking
+# Higher RERANK_WEIGHT means the reranker has more influence on final ranking
 # Higher RETRIEVAL_WEIGHT preserves more of the original semantic + keyword ranking
-RERANK_WEIGHT = 0.4
-RETRIEVAL_WEIGHT = 0.6
+RERANK_WEIGHT = 0.5
+RETRIEVAL_WEIGHT = 0.5
+
+# How many top retrieval candidates are handed to the reranker. The reranker
+# can only promote what it sees, so this is deliberately larger than the
+# number of results returned.
+RERANK_CANDIDATES = 30
+
+
+def sigmoid(x: float) -> float:
+    """Logistic function, used to turn cross-encoder logits into 0-1 scores."""
+    if x >= 0:
+        return 1.0 / (1.0 + math.exp(-x))
+    e = math.exp(x)
+    return e / (1.0 + e)
 
 
 class Reranker:
@@ -117,13 +131,28 @@ class Reranker:
                 return parts[1]
         return content
 
-    @staticmethod
-    def _format_doc_for_llm(doc_id: str, result: dict) -> str:
+    # Passage excerpt lengths fed to the rerankers. Cross-encoders truncate
+    # the document side at their own max length (512 tokens for ms-marco), so
+    # the full passage is fine; the LLM prompt lists up to 30 documents, so
+    # it gets a shorter excerpt.
+    LLM_PASSAGE_EXCERPT_CHARS = 500
+
+    @classmethod
+    def _format_doc_for_llm(cls, doc_id: str, result: dict) -> str:
         """Format a document for inclusion in the LLM reranking prompt."""
         source = result.get('source_name', '')
         title = result.get('title', '')
         desc = result.get('description', '')
-        return f"[{doc_id}] {title} ({source})\n{desc}"
+        text = f"[{doc_id}] {title} ({source})\n{desc}"
+        passage = result.get('best_passage')
+        if passage:
+            heading = result.get('best_passage_heading')
+            label = f"Best-matching passage ({heading})" if heading else "Best-matching passage"
+            excerpt = passage[:cls.LLM_PASSAGE_EXCERPT_CHARS]
+            if len(passage) > cls.LLM_PASSAGE_EXCERPT_CHARS:
+                excerpt += "..."
+            text += f"\n{label}: {excerpt}"
+        return text
 
     def _extract_scores_from_response(self, text: str, count: int) -> dict[str, float]:
         """Extract document scores from LLM response.
@@ -194,11 +223,13 @@ class Reranker:
             client = self._ensure_anthropic_client()
             response = client.messages.create(
                 model=RERANKER_MODELS["llm-haiku"],
-                max_tokens=256,
+                max_tokens=512,
                 messages=[{"role": "user", "content": prompt}],
             )
 
-            response_text = response.content[0].text
+            response_text = "".join(
+                block.text for block in response.content if getattr(block, "type", None) == "text"
+            )
             scores = self._extract_scores_from_response(response_text, len(results))
 
             # Add scores to results (default to 3 for missing)
@@ -221,12 +252,24 @@ class Reranker:
         weight_getter: "callable[[str], float] | None" = None,
         score_range: tuple[float, float] | None = None,
     ) -> list[dict]:
-        """Normalize rerank scores and compute combined scores.
+        """Normalize rerank scores to 0-1 and compute combined scores.
+
+        Normalization is absolute, not relative to the candidate set:
+
+        - With ``score_range`` (LLM reranker), scores are scaled linearly from
+          that fixed range.
+        - Without it (cross-encoders), the raw logit is passed through a
+          sigmoid. ms-marco and bge rerankers emit logits where >0 means
+          "relevant", so this yields a calibrated probability.
+
+        A min-max over the candidates was used previously, which always handed
+        the best candidate a full score even when the reranker judged every
+        candidate irrelevant.
 
         Args:
             results: Results with 'rerank_score' already set
             weight_getter: Optional callable for category-specific weights
-            score_range: Optional (min, max) for normalization. If None, computed from results.
+            score_range: Optional (min, max) for linear normalization.
 
         Returns:
             Results sorted by combined_score
@@ -234,19 +277,18 @@ class Reranker:
         if not results:
             return results
 
-        # Get score range for normalization
-        if score_range is None:
-            scores = [r["rerank_score"] for r in results]
-            min_score = min(scores)
-            max_score = max(scores)
-        else:
+        if score_range is not None:
             min_score, max_score = score_range
+            range_diff = max_score - min_score if max_score != min_score else 1.0
 
-        range_diff = max_score - min_score if max_score != min_score else 1.0
+            def normalize(score: float) -> float:
+                return min(1.0, max(0.0, (score - min_score) / range_diff))
+        else:
+            normalize = sigmoid
 
         for result in results:
-            score = result["rerank_score"]
-            normalized_rerank = (score - min_score) / range_diff
+            normalized_rerank = normalize(result["rerank_score"])
+            result["rerank_normalized"] = normalized_rerank
 
             # Get category-specific rerank weight or use global default
             if weight_getter:
@@ -273,8 +315,8 @@ class Reranker:
     ) -> list[dict]:
         """Rerank results using cross-encoder or LLM relevance scores.
 
-        Uses title + description for scoring, which provides cleaner signal
-        than full content (which may contain promotional text, links, etc.).
+        Scores title + description + keywords plus the best-matching passage
+        of each section, so long sections are judged on their relevant part.
 
         Args:
             query: The search query
@@ -282,8 +324,10 @@ class Reranker:
             weight_getter: Optional callable that takes a category name and returns
                           the rerank_weight for that category. If None, uses global
                           RERANK_WEIGHT constant.
-            original_query: The original user question (for LLM reranker context
-                           when the search query differs from the original question)
+            original_query: The original user question. When it differs from the
+                           search query, the LLM reranker sees both, and the
+                           cross-encoders score each document against both
+                           and keep the higher score.
 
         Returns:
             Results sorted by relevance score, with
@@ -301,22 +345,42 @@ class Reranker:
             # Cross-encoder reranking
             model = self._ensure_model()
 
-            # Build query-document pairs for cross-encoder
-            # Use source name + title + description for clean, focused text
-            pairs = []
+            # Build document texts for the cross-encoder.
+            # Source name + title + description gives clean, focused text; the
+            # keyword list is appended because large sections have generic
+            # descriptions. The best-matching passage (when the section was
+            # reached by semantic search) supplies the actual rules text, so
+            # the reranker judges the relevant part of a long section rather
+            # than its summary.
+            doc_texts = []
             for result in results:
                 source = result.get('source_name', '')
                 title = result.get('title', '')
                 desc = result.get('description', '')
+                keywords = result.get('keywords', '')
                 doc_text = f"{title} ({source}) - {desc}"
-                pairs.append((query, doc_text))
+                if keywords:
+                    doc_text = f"{doc_text} Keywords: {keywords}"
+                passage = result.get('best_passage')
+                if passage:
+                    doc_text = f"{doc_text}\n{passage}"
+                doc_texts.append(doc_text)
 
-            # Get relevance scores from cross-encoder
-            scores = model.predict(pairs)
+            # Score against the search query, and also against the original
+            # question when it differs (LLM-generated sub-queries are often
+            # terse keyword strings that cross-encoders handle poorly).
+            queries = [query]
+            if original_query and original_query != query:
+                queries.append(original_query)
+            pairs = [(q, doc) for q in queries for doc in doc_texts]
 
-            # Add rerank scores to results
-            for result, score in zip(results, scores):
-                result["rerank_score"] = float(score)
+            # Get relevance scores (logits) from cross-encoder
+            scores = [float(x) for x in model.predict(pairs)]
 
-            # Compute combined scores (will normalize based on actual score range)
+            # Keep the best score per document across the query variants
+            n = len(doc_texts)
+            for i, result in enumerate(results):
+                result["rerank_score"] = max(scores[i + k * n] for k in range(len(queries)))
+
+            # Compute combined scores (sigmoid-normalized)
             return self._compute_combined_scores(results, weight_getter)

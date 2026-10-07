@@ -88,7 +88,7 @@ category_weights:
     keyword_boost: 0.2
     subheading_boost: 0.2
     title_boost: 0.3
-    rerank_weight: 0.1
+    rerank_weight: 0.5
 
   # Define reusable anchor
   _title_only: &title_only
@@ -96,13 +96,17 @@ category_weights:
     keyword_boost: 0.0
     subheading_boost: 0.0
     title_boost: 1.0
-    rerank_weight: 0.1
+    rerank_weight: 0.5
 
   # Reference the anchor
   Spells: *title_only
   Feats: *title_only
   Archetypes: *title_only
+  Wondrous Items: *title_only   # 1,668 item pages, template mode
+  Weapons: *title_only          # 371 weapon description pages, template mode
 ```
+
+Title-only categories are not embedded and are reached by exact title match. They are the right choice for large sets of short, individually named pages (spells, feats, items, weapons) whose names are what a question would contain. The wondrous item and weapon pages exist so the chapter-scale link tables on the overview pages can be delivered without URLs (see `src/pfruleslawyer/rag/CLAUDE.md`).
 
 Setting `semantic_weight: 0` makes sections metadata-only (faster indexing, title-based retrieval).
 

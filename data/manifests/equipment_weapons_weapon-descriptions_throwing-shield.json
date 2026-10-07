@@ -1,0 +1,15 @@
+{
+  "file": "throwing-shield.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/throwing-shield/",
+  "source_name": "Weapon: Throwing Shield",
+  "sections": [
+    {
+      "id": "throwing_shield",
+      "title": "Throwing Shield",
+      "anchor_heading": "# Throwing Shield",
+      "description": "Statistics and description of the weapon Throwing Shield, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

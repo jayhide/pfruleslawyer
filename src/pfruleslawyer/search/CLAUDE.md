@@ -19,16 +19,30 @@ results = store.query("how does grappling work", n_results=5)
 ```
 
 Features:
-- Semantic similarity search via sentence-transformers
+- Semantic similarity search over passages, collapsed to their parent section
 - Exact keyword/title matching with configurable boosts
 - Cross-encoder reranking for improved relevance
 - Category-specific weights (e.g., spells use title-only matching)
 - Link resolution with URL fragment support
 
+### Passages and parent collapse
+
+The default embedder truncates at 256 tokens (~1,000 characters) and about half the sections are longer than that, so a section is not embedded as one document. `split_into_passages()` splits its content at markdown headings, then at paragraph breaks, then at line or sentence boundaries, into passages of roughly 1,000 characters (hard cap 1,400 plus a small overlap). Fragments under 150 characters are merged forward into what follows them so a heading's lead-in stays with its own body.
+
+Each passage is stored in ChromaDB with `parent_id`, `passage_index`, `heading`, and its raw `text`. The first passage of a section is prefixed with the title, description, and keywords; later ones with the title and their heading.
+
+At query time `query()` fetches several hundred passages, keeps the best distance per `parent_id`, and continues with the existing boost and rerank pipeline on sections. Each result carries `best_passage` and `best_passage_heading`, which the rerankers score and `format_context()` reports to the judge as "Most relevant subsection". The section remains the unit that is ranked, deduplicated, linked, and delivered.
+
+Exact-match sections not reached by the passage search are scored by embedding the query and taking the best cosine distance over their passages (scaled to match ChromaDB's squared-L2 space).
+
 ### Lemmatizer
 Hybrid spaCy + Porter stemmer for word normalization.
-- Handles both common English and domain-specific terms (e.g., "polymorph")
+- Markdown escapes (`\*`, `\_`) are stripped before tokenizing. Without this, spaCy glues the backslash to the preceding word and drops it, so "Focusing Attack\*" indexed as just "focus".
+- Words spaCy knows (present in its `lemma_index` lookup table) keep spaCy's lemma: "grappled" -> "grapple", "divination" -> "divination".
+- Words spaCy does not know fall back to the Porter stem of the surface form: "polymorphed" -> "polymorph", "spellcasting"/"spellcaster" -> "spellcast".
+- Stemming everything (the old behaviour) merged unrelated words such as divine/divination and wit/witness, producing false title matches.
 - `warmup()` method eagerly loads spaCy model to avoid first-query latency
+- Changing normalization rules requires bumping `LEMMATIZED_INDICES_VERSION` and running `pfrules-vectordb --rebuild-indices`.
 
 ### Reranker
 Reranking models for improving search result relevance.
@@ -38,24 +52,35 @@ Available models:
 - `bge-large`: Higher quality cross-encoder (`BAAI/bge-reranker-large`), ~100-400ms
 - `llm-haiku`: LLM-based reranker using Claude Haiku 4.5, ~200-500ms
 
-The LLM reranker evaluates passage relevance on a 1-5 scale, which is normalized to 0-1 for compatibility with the weighted scoring system. On API errors or parse failures, it falls back to neutral scores (3).
+The LLM reranker evaluates passage relevance on a 1-5 scale, which is normalized linearly to 0-1. On API errors or parse failures, it falls back to neutral scores (3).
 
-All rerankers combine their relevance score with the retrieval score using configurable weights (default: 40% rerank, 60% retrieval).
+Cross-encoders emit logits; these are normalized with a sigmoid so the score is absolute (a logit of -6 is ~0, +4 is ~0.98). A min-max over the candidate set was used previously, which handed the best candidate a full score even when the model judged every candidate irrelevant.
 
-## Index Types
+Cross-encoders score each document as `title (source) - description Keywords: ...` followed by the section's best-matching passage when it has one. The passage is what lets a long section be judged on its relevant part rather than its summary. The LLM reranker sees a 500-character excerpt of the passage.
 
-Sections are split into two storage types based on category weights:
-- **Semantic sections**: Embedded in ChromaDB (categories with `semantic_weight > 0`)
-- **Metadata-only sections**: Stored in JSON for title matching only (spells, archetypes)
+When the search query differs from the original user question (the LLM agent issues terse sub-queries), cross-encoders score each document against both and keep the higher score. The LLM reranker sees both in its prompt.
+
+The reranker receives the top `RERANK_CANDIDATES` (30) retrieval candidates, or `2 * n_results` if larger. It then combines its normalized score with the retrieval score using per-category weights from `config/preprocess_config.yaml` (default: 50% rerank, 50% retrieval).
+
+Retrieval scores are not bounded to 0-1: the semantic score sits around 0.4-0.55 and each keyword/subheading/title boost adds 0.2-1.0 on top. With a 0.5 rerank weight, a confident reranker can lift a semantic-only hit over one or two stacked boosts, but a strong title match with a mediocre rerank score still wins.
+
+## Index Files
+
+`data/vectordb/` holds three things, all written by `--build`:
+- `chroma.sqlite3` - passages and their embeddings (only for categories with `semantic_weight > 0`)
+- `sections.json` - every section's metadata and full content, keyed by unique id, with an `embedded` flag. Content is served from here, never from ChromaDB.
+- `lemmatized_indices.json` - keyword, title, subheading, and URL indices (see below)
+
+Sections from categories with `semantic_weight: 0` (spells, feats, archetypes) are in `sections.json` only and are reached through title matching.
 
 ## Precomputed Lemmatized Indices
 
-During `--build`, lemmatized indices are precomputed and saved to `data/vectordb/lemmatized_indices.json`. This eliminates the 600-1400ms latency that would otherwise occur on first query when indices are built dynamically.
+During `--build`, lemmatized indices are precomputed and saved to `data/vectordb/lemmatized_indices.json`. This eliminates the 600-1400ms latency that would otherwise occur on first query when indices are built dynamically. `--rebuild-indices` regenerates only this file (no re-embedding), which is the right tool after a lemmatizer change.
 
 **File format** (`lemmatized_indices.json`):
 ```json
 {
-  "version": 1,
+  "version": 2,
   "keyword_index": {"<lemmatized_keyword>": ["<unique_id>", ...]},
   "title_index": {"<lemmatized_title>": ["<unique_id>", ...]},
   "subheading_index": {"<lemmatized_subheading>": ["<unique_id>", ...]},

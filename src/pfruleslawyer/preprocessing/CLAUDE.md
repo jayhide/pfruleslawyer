@@ -6,6 +6,7 @@ LLM-powered section extraction and manifest generation.
 
 - `prompts.py` - Prompt templates for LLM-based section extraction
 - `processor.py` - Processing functions for different content types
+- `splitter.py` - Deterministic splitting of oversized sections
 - `from_db.py` - Config-driven batch processing from database
 
 ## Processing Modes
@@ -19,10 +20,38 @@ LLM-powered section extraction and manifest generation.
 | `class` | Class feature extraction with TOC | Yes |
 | `race` | Race page extraction (traits, favored class) | No |
 
+## Section Size Limit and Deterministic Splitting
+
+The chunking prompt favours large topics, which on chapter-scale pages produced sections of 20k to 300k characters (a 72k "Spell Descriptions" section holding Components, Range, Duration and the rest as sub-headings). `MAX_SECTION_CHARS` (15,000) in `prompts.py` is the limit.
+
+Asking the LLM to re-chunk such pages was tried and rejected: it regrouped sections under new titles whose anchors only covered their first sub-block, silently dropping the disease tracks and every individual disease on the afflictions page. Instead, `splitter.py` splits oversized sections mechanically:
+
+- A section over the limit whose heading has sub-headings is replaced by one section per direct sub-heading (recursively), plus an overview section for any lead-in of 300+ characters before the first sub-heading. The overview keeps the parent's title and id and gets an `end_at_heading`.
+- Children partition the parent exactly, so no text is lost. A sub-heading that already has its own section in the manifest is left alone.
+- Children under 300 characters are merged with a neighbouring sibling (title "A, B", bounded by `end_at_heading`). If splitting would create 8+ sections with a median under 800 characters (a glossary, a trick list), the section is a definition list and stays whole, like a table. Sections with no sub-headings (bold-paragraph talent lists, big tables) also stay whole.
+- Heading text can repeat on a page ("Conjuration" the school and "Conjuration" the spell list). Anchors and the extractor match by `{#id}` when present, and a child whose heading text repeats, or is a single word ("Head", "Web"), gets a title qualified by its parent ("Spells of the Wild: Conjuration") so it does not produce false title matches.
+- The LLM writes only descriptions and keywords for the new children (`SUBSECTION_METADATA_PROMPT`, batched 25 at a time, 4,000-character excerpts). On failure the child keeps a title-derived description.
+
+The split runs automatically in `process_url()` for `full`, `simple` and `class` modes, and across existing manifests with `pfrules-preprocess --split-oversized` (use `--dry-run -v` to preview). Categories with `semantic_weight: 0` are skipped because that content is looked up by title and delivered whole.
+
+The chunking prompt also receives a **Document Outline** (each heading with its content size, oversized ones flagged) and a size guideline, and `process_markdown_full()` warns when chapter-scale sections come back, but it no longer retries.
+
 ## Key Functions
+
+### prompts.py
+- `heading_sizes()` - Size of the content under each heading
+- `format_document_outline()` - Outline block for the chunking prompt
 
 ### processor.py
 - `process_markdown_full()` - Full LLM extraction
+- `find_oversized_sections()` - Sections over `MAX_SECTION_CHARS` that have sub-headings to split at
+- `response_text_of()` - Joins an API response's text blocks (responses may lead with thinking blocks)
+
+### splitter.py
+- `split_oversized_sections()` - Deterministic split of a manifest's oversized sections
+- `fill_child_metadata()` - LLM descriptions/keywords for new child sections
+- `split_manifest()` - Both of the above, in place, for one manifest
+- `split_existing_manifests()` - Batch over the manifests directory (`--split-oversized`)
 - `process_markdown_simple()` - Single section with summary
 - `process_markdown_template()` - No-LLM template processing
 - `process_markdown_faq()` - FAQ Q&A extraction

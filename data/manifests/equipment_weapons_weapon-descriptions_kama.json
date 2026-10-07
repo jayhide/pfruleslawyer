@@ -1,0 +1,15 @@
+{
+  "file": "kama.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/kama/",
+  "source_name": "Weapon: Kama",
+  "sections": [
+    {
+      "id": "kama",
+      "title": "Kama",
+      "anchor_heading": "# Kama",
+      "description": "Statistics and description of the weapon Kama, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

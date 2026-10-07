@@ -1,0 +1,15 @@
+{
+  "file": "musket-axe.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/musket-axe/",
+  "source_name": "Weapon: Musket, Axe",
+  "sections": [
+    {
+      "id": "musket_axe",
+      "title": "Musket, Axe",
+      "anchor_heading": "# Musket, Axe",
+      "description": "Statistics and description of the weapon Musket, Axe, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

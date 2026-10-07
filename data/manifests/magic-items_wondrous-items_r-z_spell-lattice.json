@@ -1,0 +1,15 @@
+{
+  "file": "spell-lattice.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/r-z/spell-lattice/",
+  "source_name": "Wondrous Item: Spell Lattice",
+  "sections": [
+    {
+      "id": "spell_lattice",
+      "title": "Spell Lattice",
+      "anchor_heading": "# Spell Lattice",
+      "description": "Full description of the wondrous item Spell Lattice, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

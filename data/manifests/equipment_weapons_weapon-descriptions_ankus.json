@@ -1,0 +1,15 @@
+{
+  "file": "ankus.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/ankus/",
+  "source_name": "Weapon: Ankus",
+  "sections": [
+    {
+      "id": "ankus",
+      "title": "Ankus",
+      "anchor_heading": "# Ankus",
+      "description": "Statistics and description of the weapon Ankus, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

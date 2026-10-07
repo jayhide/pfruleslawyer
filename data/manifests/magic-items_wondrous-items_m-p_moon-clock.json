@@ -1,0 +1,15 @@
+{
+  "file": "moon-clock.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/m-p/moon-clock/",
+  "source_name": "Wondrous Item: Moon Clock",
+  "sections": [
+    {
+      "id": "moon_clock",
+      "title": "Moon Clock",
+      "anchor_heading": "# Moon Clock",
+      "description": "Full description of the wondrous item Moon Clock, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

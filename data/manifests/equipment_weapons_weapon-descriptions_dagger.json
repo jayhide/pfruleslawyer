@@ -1,0 +1,15 @@
+{
+  "file": "dagger.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/dagger/",
+  "source_name": "Weapon: Dagger",
+  "sections": [
+    {
+      "id": "dagger",
+      "title": "Dagger",
+      "anchor_heading": "# Dagger",
+      "description": "Statistics and description of the weapon Dagger, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "whip.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/whip/",
+  "source_name": "Weapon: Whip",
+  "sections": [
+    {
+      "id": "whip",
+      "title": "Whip",
+      "anchor_heading": "# Whip",
+      "description": "Statistics and description of the weapon Whip, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

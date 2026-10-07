@@ -1,0 +1,15 @@
+{
+  "file": "flail-light.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/flail-light/",
+  "source_name": "Weapon: Light Flail",
+  "sections": [
+    {
+      "id": "flail_light",
+      "title": "Light Flail",
+      "anchor_heading": "# Light Flail",
+      "description": "Statistics and description of the weapon Light Flail, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

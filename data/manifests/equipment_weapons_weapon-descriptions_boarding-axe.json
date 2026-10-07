@@ -1,0 +1,15 @@
+{
+  "file": "boarding-axe.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/boarding-axe/",
+  "source_name": "Weapon: Axe, Boarding",
+  "sections": [
+    {
+      "id": "boarding_axe",
+      "title": "Axe, Boarding",
+      "anchor_heading": "# Axe, Boarding",
+      "description": "Statistics and description of the weapon Axe, Boarding, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

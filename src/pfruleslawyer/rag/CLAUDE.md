@@ -32,6 +32,13 @@ The model has access to two tools:
 - `search_rules` - Search for additional rules sections
 - `follow_link` - Follow URLs in rules text (supports fragments)
 
+## What the judge receives
+
+`format_context()` and the `follow_link` result both go through `format_section_for_judge()`:
+
+- Whole sections, headed `# SOURCE n: Title (from Source)`, with a `*Most relevant subsection: ...*` line when the matching passage sits under a sub-heading of a long section.
+- **Link tables are compacted.** A section over 20,000 characters that shrinks by at least half when its link URLs are removed is a reference list (the 173k "Complete List of Paizo Wondrous Items", slot tables, the exotic weapons table), not prose. It is delivered with every row and all lead-in text but without URLs, plus a note saying the named items can be fetched by exact name with `search_rules`. Wondrous item and weapon pages are indexed title-only for exactly that. Long prose (e.g. a 51k talent list) is never compacted.
+
 ## Flow
 
 1. Initial vector search for relevant sections

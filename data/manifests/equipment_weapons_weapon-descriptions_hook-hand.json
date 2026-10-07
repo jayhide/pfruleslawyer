@@ -1,0 +1,15 @@
+{
+  "file": "hook-hand.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/hook-hand/",
+  "source_name": "Weapon: Hook Hand",
+  "sections": [
+    {
+      "id": "hook_hand",
+      "title": "Hook Hand",
+      "anchor_heading": "# Hook Hand",
+      "description": "Statistics and description of the weapon Hook Hand, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

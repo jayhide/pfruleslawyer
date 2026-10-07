@@ -1,0 +1,15 @@
+{
+  "file": "atlatl.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/atlatl/",
+  "source_name": "Weapon: Atlatl",
+  "sections": [
+    {
+      "id": "atlatl",
+      "title": "Atlatl",
+      "anchor_heading": "# Atlatl",
+      "description": "Statistics and description of the weapon Atlatl, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

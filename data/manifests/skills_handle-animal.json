@@ -79,20 +79,142 @@
         "#### Handle Animal Unchained",
         "### Feats for Animal Companions"
       ],
-      "description": "Rules for the Handle Animal skill, including teaching tricks, training animals for general purposes, and commanding animal companions in Pathfinder 1e.",
+      "description": "Introduction and table of contents for the Handle Animal skill, which covers working with animals: commanding them, teaching tricks, training them for purposes, and domesticating them. The contents list the many individual tricks and their DCs.",
       "keywords": [
         "Handle Animal",
-        "animal tricks",
-        "train animal",
-        "animal companion",
-        "push animal",
-        "handle animal",
-        "teach trick",
         "animal training",
+        "tricks",
+        "domesticate animals",
+        "Handle Animal skill"
+      ],
+      "end_at_heading": "### Check {#check}"
+    },
+    {
+      "id": "handle_animal_cha_trained_only_check",
+      "title": "Handle Animal (Cha; Trained Only): Check",
+      "anchor_heading": "### Check {#check}",
+      "description": "Gives the Handle Animal DC table for handling, pushing, teaching a trick, training for a general purpose, and rearing a wild animal. Includes an editor's note that Combat Training via Handle Animal does not grant Light Armor Proficiency.",
+      "keywords": [
+        "Handle Animal check",
+        "Handle Animal DC",
+        "handle an animal DC 10",
+        "push an animal DC 25",
+        "teach a trick DC",
+        "rear a wild animal DC",
+        "Combat Trained",
+        "Light Armor Proficiency",
+        "Handle Animal (Cha; Trained Only): Check"
+      ]
+    },
+    {
+      "id": "common_uses",
+      "title": "Common Uses",
+      "anchor_heading": "### Common Uses {#common_uses}",
+      "description": "Explains the common uses of Handle Animal: handling an animal to perform a known trick, pushing it to do an unknown trick, and teaching tricks in one week, with trick limits by Intelligence. Also begins the list of common tricks, such as aid, attack, and bombard, with their DCs and effects.",
+      "keywords": [
+        "Common Uses",
+        "handle an animal",
+        "push an animal",
+        "forced march",
+        "teach an animal a trick",
+        "trick limit",
+        "Intelligence 1 or 2 animals",
+        "common tricks",
+        "aid trick",
+        "attack trick",
+        "bombard trick",
+        "wounded animal DC increase"
+      ]
+    },
+    {
+      "id": "train_an_animal_for_a_purpose",
+      "title": "Train an Animal for a Purpose",
+      "anchor_heading": "### Train an Animal for a Purpose {#train_an_animal_for_a_purpose}",
+      "description": "Covers training an animal for a general purpose, a preselected package of tricks. Lists purposes with DCs, training times, and included tricks (combat riding, fighting, guarding, heavy labor, hunting, performance, riding, steal, air support, liberate, serve), and rules for rearing a wild animal from infancy.",
+      "keywords": [
+        "Train an Animal for a Purpose",
+        "general purpose",
+        "combat riding",
         "combat training",
-        "rear wild animal",
-        "animal purpose",
-        "domesticate animal"
+        "guarding",
+        "heavy labor",
+        "hunting",
+        "performance",
+        "riding",
+        "air support",
+        "steal",
+        "liberate",
+        "serve",
+        "rear a wild animal",
+        "domesticated animal"
+      ]
+    },
+    {
+      "id": "handle_animal_cha_trained_only_action",
+      "title": "Handle Animal (Cha; Trained Only): Action, Retry?",
+      "anchor_heading": "### Action {#action}",
+      "description": "Specifies the actions needed for Handle Animal: handling is a move action, pushing is a full-round action, and druids and rangers act faster with animal companions. Also covers the time that must be spent before the check for teaching, rearing, or training, and the retry rule (allowed except for rearing).",
+      "keywords": [
+        "Handle Animal action",
+        "handle animal move action",
+        "push animal full-round action",
+        "animal companion free action",
+        "training time",
+        "3 hours per day",
+        "Handle Animal retry",
+        "Retry",
+        "Action"
+      ],
+      "end_at_heading": "### Modifiers {#modifiers}"
+    },
+    {
+      "id": "handle_animal_cha_trained_only_modifiers",
+      "title": "Handle Animal (Cha; Trained Only): Modifiers",
+      "anchor_heading": "### Modifiers {#modifiers}",
+      "description": "Modifiers to Handle Animal checks: using the skill on non-animal creatures with Intelligence 1 or 2 raises the DC by 5. Druids and rangers get a +4 circumstance bonus with animal companions, which also know bonus tricks that need no training.",
+      "keywords": [
+        "Handle Animal modifiers",
+        "low Intelligence non-animals",
+        "animal companion bonus tricks",
+        "+4 circumstance bonus",
+        "druid",
+        "ranger",
+        "Modifiers"
+      ]
+    },
+    {
+      "id": "handle_animal_cha_trained_only_special",
+      "title": "Handle Animal (Cha; Trained Only): Special",
+      "anchor_heading": "### Special {#special}",
+      "description": "Special rules for Handle Animal: untrained characters can use a Charisma check to handle and push domestic animals but cannot teach, rear, or train. Also covers the Unchained skill unlocks at 5, 10, 15, and 20 ranks, such as Will save bonuses, faster trick teaching, and speech understood by animals.",
+      "keywords": [
+        "Handle Animal untrained",
+        "Charisma check",
+        "Handle Animal Unchained",
+        "skill unlocks",
+        "Signature Skill",
+        "5 ranks",
+        "10 ranks",
+        "15 ranks",
+        "20 ranks",
+        "Will save bonus",
+        "speak with animals",
+        "Special"
+      ]
+    },
+    {
+      "id": "feats_for_animal_companions",
+      "title": "Feats for Animal Companions",
+      "anchor_heading": "### Feats for Animal Companions {#feats_for_animal_companions}",
+      "description": "Lists animal companion feats, such as Intercept Blow, Ferocious Beast, Tenacious Hunter, and Well-Trained, with links to their pages. The section gives no rules text itself.",
+      "keywords": [
+        "Feats for Animal Companions",
+        "animal companion feats",
+        "Intercept Blow",
+        "Forceful Charge",
+        "Tenacious Hunter",
+        "Valiant Steed",
+        "Well-Trained"
       ]
     }
   ],

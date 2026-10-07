@@ -6,7 +6,10 @@ from pathlib import Path
 
 import anthropic
 
-from .prompts import format_prompt, format_summarize_prompt, format_class_features_prompt
+from .prompts import (
+    format_prompt, format_summarize_prompt, format_class_features_prompt,
+    MAX_SECTION_CHARS, heading_sizes,
+)
 
 # Mapping of source filenames to descriptive names for context
 # These names help the LLM understand what kind of rules each source contains
@@ -45,6 +48,8 @@ CATEGORY_DESCRIPTION_TEMPLATES = {
     "Spells": "Full description of the spell {title}, including casting time, components, range, and effects.",
     "Feats": "Complete rules for the feat {title}, including prerequisites and benefits.",
     "Archetypes": "Complete description of the {title} archetype, including altered or replaced class features.",
+    "Wondrous Items": "Full description of the wondrous item {title}, including aura, caster level, slot, price, and effects.",
+    "Weapons": "Statistics and description of the weapon {title}, including cost, damage, critical, range, weight, type, and special qualities.",
 }
 
 
@@ -77,6 +82,17 @@ def get_source_name(source_path: str) -> str:
 
     # Fallback: capitalize and remove extension
     return filename.replace(".md", "").replace("-", " ").title()
+
+
+def response_text_of(message) -> str:
+    """Join the text blocks of an API response.
+
+    Responses may lead with thinking blocks, so ``content[0].text`` is not
+    safe; concatenate every text block instead.
+    """
+    return "".join(
+        block.text for block in message.content if getattr(block, "type", None) == "text"
+    )
 
 
 def extract_json_from_response(text: str) -> dict:
@@ -134,6 +150,8 @@ def process_markdown_full(
         json.JSONDecodeError: If response is not valid JSON
         ValueError: If response is missing required fields
     """
+    import sys
+
     # Use basename for filename context
     filename = source_path.rstrip("/").split("/")[-1]
     if not filename.endswith(".md"):
@@ -141,18 +159,16 @@ def process_markdown_full(
 
     # Format the prompt
     prompt = format_prompt(content, filename, source_path)
+    messages = [{"role": "user", "content": prompt}]
 
     # Call Claude API
     message = client.messages.create(
         model=model,
         max_tokens=16384,
         timeout=timeout,
-        messages=[
-            {"role": "user", "content": prompt}
-        ]
+        messages=messages,
     )
-
-    response_text = message.content[0].text
+    response_text = response_text_of(message)
 
     # Extract and parse JSON
     manifest = extract_json_from_response(response_text)
@@ -161,12 +177,61 @@ def process_markdown_full(
     if "sections" not in manifest:
         raise ValueError("Response missing 'sections' field")
 
+    # Chapter-scale sections are split deterministically afterwards (see
+    # splitter.py); asking the LLM to redo them lost coverage in practice.
+    oversized = find_oversized_sections(content, manifest["sections"])
+    if oversized:
+        names = ", ".join(f"{title} ({size:,} chars)" for title, size in oversized)
+        print(f"  Oversized sections (will be split): {names}", file=sys.stderr)
+
     # Ensure metadata is set correctly
     manifest["file"] = filename
     manifest["source_path"] = source_path
     manifest["source_name"] = get_source_name(source_path)
 
     return manifest
+
+
+def find_oversized_sections(
+    markdown: str,
+    sections: list[dict],
+    max_chars: int = MAX_SECTION_CHARS,
+) -> list[tuple[str, int]]:
+    """Find manifest sections that are over the size limit and splittable.
+
+    A section is reported when the content under its anchor heading exceeds
+    ``max_chars`` and that heading has sub-headings to split at. Sections
+    whose anchor cannot be found are ignored (the extractor reports those).
+
+    Args:
+        markdown: The source markdown the manifest was built from
+        sections: Manifest section dicts with 'anchor_heading'
+
+    Returns:
+        List of (title, size_in_chars) for offending sections
+    """
+    sizes = {
+        heading_line.strip(): (size, has_sub)
+        for _, heading_line, size, has_sub in heading_sizes(markdown)
+    }
+    oversized = []
+    for section in sections:
+        anchor = section.get("anchor_heading", "").strip()
+        if anchor in sizes:
+            size, has_sub = sizes[anchor]
+        else:
+            # Anchor may be given without a trailing {#id}; match on text
+            stripped = re.sub(r'\s*\{#[^}]+\}\s*$', '', anchor)
+            candidates = [
+                v for k, v in sizes.items()
+                if re.sub(r'\s*\{#[^}]+\}\s*$', '', k) == stripped
+            ]
+            if not candidates:
+                continue
+            size, has_sub = candidates[0]
+        if size > max_chars and has_sub and not section.get("end_at_heading"):
+            oversized.append((section.get("title", anchor), size))
+    return oversized
 
 
 def extract_title_from_markdown(content: str) -> tuple[str, str]:
@@ -256,7 +321,7 @@ def process_markdown_simple(
         ]
     )
 
-    response_text = message.content[0].text
+    response_text = response_text_of(message)
 
     # Extract and parse JSON
     result = extract_json_from_response(response_text)
@@ -689,7 +754,7 @@ def process_markdown_class(
             messages=[{"role": "user", "content": prompt}]
         )
 
-        response_text = message.content[0].text
+        response_text = response_text_of(message)
         result = extract_json_from_response(response_text)
         feature_metadata = result.get('features', {})
 

@@ -66,7 +66,7 @@ pfruleslawyer/
 │
 ├── data/                        # Generated/runtime data
 │   ├── manifests/               # Section manifests (JSON)
-│   └── vectordb/                # ChromaDB + metadata_only.json
+│   └── vectordb/                # ChromaDB passages + sections.json + lemmatized indices
 │
 ├── tests/                       # Test suite
 │   ├── unit/                    # Unit tests

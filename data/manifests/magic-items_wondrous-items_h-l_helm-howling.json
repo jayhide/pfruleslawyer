@@ -1,0 +1,15 @@
+{
+  "file": "helm-howling.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/h-l/helm-howling/",
+  "source_name": "Wondrous Item: Helm, Howling",
+  "sections": [
+    {
+      "id": "helm_howling",
+      "title": "Helm, Howling",
+      "anchor_heading": "# Helm, Howling",
+      "description": "Full description of the wondrous item Helm, Howling, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

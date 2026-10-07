@@ -26,27 +26,72 @@
         "#### Prevent Fast Healing",
         "#### Erode Willpower"
       ],
-      "description": "Rules for the Heal skill, covering medical treatment, first aid, treating poison and disease, deadly wounds care, and alternative torture uses.",
+      "description": "Introduction and table of contents for the Heal skill (Wisdom), which covers tending the ailments of others. It lists the skill's checks, actions, common uses, and modifiers.",
       "keywords": [
-        "heal skill",
-        "first aid",
-        "treat poison",
-        "treat disease",
-        "treat deadly wounds",
-        "long-term care",
-        "caltrops",
-        "spike growth",
-        "spike stones",
-        "healer's kit",
-        "torture",
-        "prevent recovery",
-        "deep hurting",
-        "prevent fast healing",
-        "erode willpower",
-        "heal unchained",
+        "Heal",
+        "Heal skill",
+        "Wisdom skill",
+        "tending ailments"
+      ],
+      "end_at_heading": "### Check {#check}"
+    },
+    {
+      "id": "heal_wis_check",
+      "title": "Heal (Wis): Check, Action",
+      "anchor_heading": "### Check {#check}",
+      "description": "Gives the Heal check basics and the action time for each task: first aid, treating wounds or poison (standard action), treating disease or spike wounds (10 minutes), treating deadly wounds (1 hour), and long-term care (8 hours). Includes a table of DCs, attack of opportunity provocation, and time per task.",
+      "keywords": [
+        "Heal check",
+        "Heal action",
+        "Heal DC table",
+        "first aid DC 15",
+        "treat deadly wounds DC 20",
+        "attack of opportunity",
+        "standard action",
+        "Heal (Wis): Check",
+        "Heal (Wis): Action"
+      ],
+      "end_at_heading": "### Common Uses {#common_uses}"
+    },
+    {
+      "id": "common_uses",
+      "title": "Common Uses",
+      "anchor_heading": "### Common Uses {#common_uses}",
+      "description": "Describes the common uses of Heal: identify drugs/pharmaceuticals, first aid to stabilize dying characters and stop bleed, long-term care for doubled recovery of hit points and ability damage, treating deadly wounds with healer's kit uses, treating disease for a +4 competence bonus on saves, and treating poison. Includes action time and retry rules for each use.",
+      "keywords": [
+        "Common Uses",
+        "identify drugs",
         "pharmaceuticals",
-        "ability damage",
-        "nonlethal damage"
+        "provide first aid",
+        "stabilize dying character",
+        "stop bleed",
+        "long-term care",
+        "ability damage recovery",
+        "treat deadly wounds",
+        "healer's kit",
+        "treat disease",
+        "+4 competence bonus on save",
+        "treat poison",
+        "Heal retry"
+      ]
+    },
+    {
+      "id": "heal_wis_modifiers",
+      "title": "Heal (Wis): Modifiers",
+      "anchor_heading": "### Modifiers {#modifiers}",
+      "description": "Lists modifiers to Heal checks: the Self-Sufficient feat (+2, or +4 with 10+ ranks) and a healer's kit (+2 circumstance bonus). Also covers the Pathfinder Unchained skill unlocks for Heal at 5, 10, 15, and 20 ranks, which boost deadly wounds treatment, and the start of the Villains: Rebirth section on using Heal for nefarious purposes.",
+      "keywords": [
+        "Heal (Wis): Modifiers",
+        "Self-Sufficient feat",
+        "healer's kit bonus",
+        "circumstance bonus",
+        "Heal Unchained",
+        "skill unlocks",
+        "Signature Skill",
+        "treat deadly wounds unlock",
+        "New Uses for Old Skills",
+        "prevent recovery",
+        "torture"
       ]
     }
   ],

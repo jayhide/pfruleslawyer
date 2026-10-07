@@ -1,0 +1,15 @@
+{
+  "file": "gnome-pincher.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/gnome-pincher/",
+  "source_name": "Weapon: Gnome Pincher",
+  "sections": [
+    {
+      "id": "gnome_pincher",
+      "title": "Gnome Pincher",
+      "anchor_heading": "# Gnome Pincher",
+      "description": "Statistics and description of the weapon Gnome Pincher, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

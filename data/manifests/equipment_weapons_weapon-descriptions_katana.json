@@ -1,0 +1,15 @@
+{
+  "file": "katana.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/katana/",
+  "source_name": "Weapon: Katana",
+  "sections": [
+    {
+      "id": "katana",
+      "title": "Katana",
+      "anchor_heading": "# Katana",
+      "description": "Statistics and description of the weapon Katana, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

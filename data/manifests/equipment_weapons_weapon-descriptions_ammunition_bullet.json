@@ -1,0 +1,15 @@
+{
+  "file": "bullet.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/ammunition/bullet/",
+  "source_name": "Weapon: Ammunition (Firearms): Bullet",
+  "sections": [
+    {
+      "id": "bullet",
+      "title": "Ammunition (Firearms): Bullet",
+      "anchor_heading": "# Ammunition (Firearms): Bullet",
+      "description": "Statistics and description of the weapon Ammunition (Firearms): Bullet, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

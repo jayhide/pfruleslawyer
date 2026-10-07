@@ -48,8 +48,10 @@ def extract_section_content(
     """Extract content for a section starting at the anchor heading.
 
     Extracts all content from the anchor heading until the next heading
-    at the same or higher level (fewer # symbols), or until end_at_heading
-    if specified.
+    at the same or higher level (fewer # symbols). If end_at_heading is
+    given, the section instead runs until that heading (or a heading of
+    strictly higher level than the anchor), which allows a section to span
+    several sibling headings.
 
     Args:
         markdown: The full markdown content
@@ -66,51 +68,64 @@ def extract_section_content(
     if anchor_level is None:
         return None
 
-    # Normalize the anchor heading for comparison (strip {#id} suffix)
-    anchor_text = anchor_heading.lstrip('#').strip()
-    anchor_text, _ = strip_anchor_id(anchor_text)
+    # Normalize the anchor heading for comparison. A {#id} suffix, when
+    # present, identifies the heading uniquely even if its text repeats.
+    anchor_text, anchor_id = strip_anchor_id(anchor_heading.lstrip('#').strip())
 
     # Parse end_at_heading if provided
     end_at_text = None
+    end_at_id = None
     end_at_level = None
     if end_at_heading:
         end_at_level = get_heading_level(end_at_heading)
-        end_at_text = end_at_heading.lstrip('#').strip()
-        end_at_text, _ = strip_anchor_id(end_at_text)
+        end_at_text, end_at_id = strip_anchor_id(end_at_heading.lstrip('#').strip())
+
+    def _find_heading(text: str, heading_id: str | None, level: int | None, start: int) -> int | None:
+        """Index of the first line from ``start`` matching the heading.
+
+        Prefers an id match when the target carries an id; falls back to a
+        text-and-level match (first occurrence) otherwise or if no line has
+        that id.
+        """
+        if heading_id is not None:
+            for i in range(start, len(lines)):
+                line_level = get_heading_level(lines[i])
+                if line_level is None:
+                    continue
+                _, line_id = strip_anchor_id(lines[i].lstrip('#').strip())
+                if line_id == heading_id:
+                    return i
+        for i in range(start, len(lines)):
+            line_level = get_heading_level(lines[i])
+            if line_level is None:
+                continue
+            line_text, _ = strip_anchor_id(lines[i].lstrip('#').strip())
+            if line_text == text and (level is None or line_level == level):
+                return i
+        return None
 
     # Find the start of the section
-    start_idx = None
-    for i, line in enumerate(lines):
-        line_level = get_heading_level(line)
-        if line_level is not None:
-            line_text = line.lstrip('#').strip()
-            # Strip anchor ID suffix for comparison (handles {#id} syntax)
-            line_text_clean, _ = strip_anchor_id(line_text)
-            if line_text_clean == anchor_text and line_level == anchor_level:
-                start_idx = i
-                break
-
+    start_idx = _find_heading(anchor_text, anchor_id, anchor_level, 0)
     if start_idx is None:
         return None
 
     # Find the end of the section
     end_idx = len(lines)
+    end_at_idx = None
+    if end_at_text:
+        end_at_idx = _find_heading(end_at_text, end_at_id, end_at_level, start_idx + 1)
     for i in range(start_idx + 1, len(lines)):
+        if end_at_idx is not None and i == end_at_idx:
+            end_idx = i
+            break
         line_level = get_heading_level(lines[i])
-        if line_level is not None:
-            line_text = lines[i].lstrip('#').strip()
-            line_text_clean, _ = strip_anchor_id(line_text)
-
-            # Check for end_at_heading match
-            if end_at_text and line_text_clean == end_at_text:
-                if end_at_level is None or line_level == end_at_level:
-                    end_idx = i
-                    break
-
-            # Check for same or higher level heading
-            if line_level <= anchor_level:
-                end_idx = i
-                break
+        if line_level is None:
+            continue
+        # Without an explicit end, stop at the next same-or-higher level
+        # heading; with one, only a strictly higher heading cuts it short
+        if line_level < anchor_level or (end_at_idx is None and line_level == anchor_level):
+            end_idx = i
+            break
 
     # Extract and return the content
     section_lines = lines[start_idx:end_idx]

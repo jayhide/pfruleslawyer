@@ -1,0 +1,15 @@
+{
+  "file": "chain-spear.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/chain-spear/",
+  "source_name": "Weapon: Chain Spear",
+  "sections": [
+    {
+      "id": "chain_spear",
+      "title": "Chain Spear",
+      "anchor_heading": "# Chain Spear",
+      "description": "Statistics and description of the weapon Chain Spear, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

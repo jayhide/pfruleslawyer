@@ -1,0 +1,15 @@
+{
+  "file": "stone-horse.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/r-z/stone-horse/",
+  "source_name": "Wondrous Item: Stone Horse",
+  "sections": [
+    {
+      "id": "stone_horse",
+      "title": "Stone Horse",
+      "anchor_heading": "# Stone Horse",
+      "description": "Full description of the wondrous item Stone Horse, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

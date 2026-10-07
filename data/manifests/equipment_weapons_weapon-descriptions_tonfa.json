@@ -1,0 +1,15 @@
+{
+  "file": "tonfa.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/tonfa/",
+  "source_name": "Weapon: Tonfa",
+  "sections": [
+    {
+      "id": "tonfa",
+      "title": "Tonfa",
+      "anchor_heading": "# Tonfa",
+      "description": "Statistics and description of the weapon Tonfa, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "buckler-gun.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/buckler-gun/",
+  "source_name": "Weapon: Buckler Gun",
+  "sections": [
+    {
+      "id": "buckler_gun",
+      "title": "Buckler Gun",
+      "anchor_heading": "# Buckler Gun",
+      "description": "Statistics and description of the weapon Buckler Gun, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -32,12 +32,21 @@
       "title": "Supernatural Abilities (Su)",
       "anchor_heading": "### Supernatural Abilities (Su)",
       "includes_subheadings": [],
-      "description": "Rules for magical abilities that are not spell-like, including comparison table of ability types",
+      "description": "Defines supernatural (Su) abilities as magical but not spell-like: they ignore spell resistance, cannot be dispelled or counterspelled, and do not work in antimagic fields or other areas where magic is suppressed. Includes a table comparing extraordinary, spell-like, and supernatural abilities on dispelling, spell resistance, antimagic suppression, and attacks of opportunity.",
       "keywords": [
-        "supernatural abilities",
-        "magical",
-        "enhancement bonus"
-      ]
+        "Supernatural Abilities (Su)",
+        "supernatural ability",
+        "Su",
+        "Special Ability Types",
+        "spell resistance",
+        "antimagic field",
+        "dispel magic",
+        "counterspell",
+        "attacks of opportunity",
+        "extraordinary ability",
+        "spell-like ability"
+      ],
+      "end_at_heading": "#### Blindsight {#blindsight}"
     },
     {
       "id": "blindsight",

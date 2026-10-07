@@ -1,0 +1,15 @@
+{
+  "file": "crossbow-light.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/crossbow-light/",
+  "source_name": "Weapon: Crossbow, Light",
+  "sections": [
+    {
+      "id": "crossbow_light",
+      "title": "Crossbow, Light",
+      "anchor_heading": "# Crossbow, Light",
+      "description": "Statistics and description of the weapon Crossbow, Light, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "hammer-light.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/hammer-light/",
+  "source_name": "Weapon: Hammer, Light",
+  "sections": [
+    {
+      "id": "hammer_light",
+      "title": "Hammer, Light",
+      "anchor_heading": "# Hammer, Light",
+      "description": "Statistics and description of the weapon Hammer, Light, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

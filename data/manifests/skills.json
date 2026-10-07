@@ -24,18 +24,27 @@
       "title": "Skill Checks",
       "anchor_heading": "### Skill Checks",
       "includes_subheadings": [],
-      "description": "Core mechanics of making skill checks, bonuses, penalties, opposed checks, taking 10, and taking 20",
+      "description": "Explains how to make a skill check (1d20 + ranks + ability modifier, +3 class skill bonus, untrained use), compare it to a DC or an opposed check, and how taking 10 and taking 20 work, including when each is allowed. Also notes that take 10 and take 20 apply to ability checks but not to concentration or caster level checks.",
       "keywords": [
+        "Skill Checks",
         "skill check",
+        "skill ranks",
+        "class skill bonus",
+        "untrained skill use",
+        "ability score modifier",
         "difficulty class",
-        "opposed check",
-        "ability modifier",
-        "trained",
-        "untrained",
+        "DC",
+        "opposed skill check",
         "taking 10",
+        "take 10",
         "taking 20",
-        "routine tasks"
-      ]
+        "take 20",
+        "ability checks",
+        "concentration checks",
+        "caster level checks",
+        "skill check bonuses"
+      ],
+      "end_at_heading": "#### Aid Another {#aid_another}"
     },
     {
       "id": "aid_another",

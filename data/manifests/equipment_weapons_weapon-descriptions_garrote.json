@@ -1,0 +1,15 @@
+{
+  "file": "garrote.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/garrote/",
+  "source_name": "Weapon: Garrote",
+  "sections": [
+    {
+      "id": "garrote",
+      "title": "Garrote",
+      "anchor_heading": "# Garrote",
+      "description": "Statistics and description of the weapon Garrote, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

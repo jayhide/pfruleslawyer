@@ -1,0 +1,15 @@
+{
+  "file": "musket.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/musket/",
+  "source_name": "Weapon: Musket",
+  "sections": [
+    {
+      "id": "musket",
+      "title": "Musket",
+      "anchor_heading": "# Musket",
+      "description": "Statistics and description of the weapon Musket, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

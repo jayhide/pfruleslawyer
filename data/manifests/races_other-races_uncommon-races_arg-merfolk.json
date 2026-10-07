@@ -82,11 +82,45 @@
       "title": "Merfolk Favored Class Options",
       "anchor_heading": "### Favored Class Options",
       "category": "Races",
-      "description": "Favored class options available for Merfolk characters, providing bonuses when leveling in their favored class.",
+      "description": "Lists the merfolk racial favored class options from Blood of the Sea for core and other Paizo classes: bard, druid, mesmerist, monk, oracle, ranger, skald, sorcerer and witch. Each gives a small per-selection bonus, such as animal companion hit points, grapple/trip bonuses, extra spells known, or extended range for water-descriptor spells.",
       "keywords": [
+        "Merfolk Favored Class Options",
+        "favored class option",
         "merfolk",
-        "favored class",
-        "favored class options"
+        "bard bardic masterpiece",
+        "druid animal companion hit points",
+        "mesmerist trick",
+        "monk grapple trip bonus",
+        "oracle spell known",
+        "ranger animal companion hit points",
+        "skald spell known",
+        "sorcerer water descriptor spell range",
+        "witch caster level"
+      ],
+      "end_at_heading": "#### 3rd Party Publisher Favored Class Options {#3rd_party_publisher_favored_class_options}"
+    },
+    {
+      "id": "3rd_party_publisher_favored_class_options",
+      "title": "3rd Party Publisher Favored Class Options",
+      "anchor_heading": "#### 3rd Party Publisher Favored Class Options {#3rd_party_publisher_favored_class_options}",
+      "description": "Lists third-party (Jon Brazer Enterprises, Book of Heroic Races Advanced Favored Class Options) merfolk favored class options for many classes, including aegis, alchemist, antipaladin, arcanist, barbarian, bard, bloodrager, brawler, cavalier, cleric, cryptic, dread, fighter, gunslinger and hunter. Notes that speed and range bonuses only take effect in increments of 5 selections.",
+      "keywords": [
+        "3rd Party Publisher Favored Class Options",
+        "favored class option",
+        "merfolk",
+        "Book of Heroic Races",
+        "aegis base land speed",
+        "alchemist mutagen duration",
+        "antipaladin detect good range",
+        "arcanist spellbook spell",
+        "barbarian temporary hit points rage",
+        "bloodrager swim speed",
+        "brawler unarmed damage",
+        "cavalier Diplomacy Ride",
+        "cleric channel energy",
+        "fighter CMD grapple Escape Artist",
+        "gunslinger dodge deed",
+        "hunter wild empathy"
       ]
     }
   ]

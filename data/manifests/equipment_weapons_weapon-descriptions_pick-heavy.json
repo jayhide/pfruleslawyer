@@ -1,0 +1,15 @@
+{
+  "file": "pick-heavy.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/pick-heavy/",
+  "source_name": "Weapon: Pick, Heavy",
+  "sections": [
+    {
+      "id": "pick_heavy",
+      "title": "Pick, Heavy",
+      "anchor_heading": "# Pick, Heavy",
+      "description": "Statistics and description of the weapon Pick, Heavy, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

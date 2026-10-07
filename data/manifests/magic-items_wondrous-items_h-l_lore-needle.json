@@ -1,0 +1,15 @@
+{
+  "file": "lore-needle.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/h-l/lore-needle/",
+  "source_name": "Wondrous Item: Lore Needle",
+  "sections": [
+    {
+      "id": "lore_needle",
+      "title": "Lore Needle",
+      "anchor_heading": "# Lore Needle",
+      "description": "Full description of the wondrous item Lore Needle, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

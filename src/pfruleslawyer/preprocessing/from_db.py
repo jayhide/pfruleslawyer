@@ -193,6 +193,10 @@ def extract_title_from_markdown(content: str) -> str:
     return "Unknown"
 
 
+# Modes whose manifests get oversized sections split at sub-headings
+SPLIT_MODES = {"full", "simple", "class"}
+
+
 def process_url(
     client: anthropic.Anthropic | None,
     db: HtmlCacheDB,
@@ -277,6 +281,13 @@ def process_url(
 
         # Store category for search weight customization
         manifest["category"] = category
+
+        # Split chapter-scale sections at their sub-headings. Template/FAQ/race
+        # entries are looked up by title and delivered whole, so only the
+        # prose modes are split.
+        if mode in SPLIT_MODES:
+            from .splitter import split_manifest
+            split_manifest(manifest, markdown, client, model=model, timeout=timeout, verbose=verbose)
 
         # Save manifest
         with open(output_path, "w", encoding="utf-8") as f:

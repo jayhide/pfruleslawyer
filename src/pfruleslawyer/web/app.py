@@ -61,7 +61,7 @@ async def stats() -> StatsResponse:
     if _store is None:
         return StatsResponse(total_sections=0, index_loaded=False)
 
-    count = _store.collection.count()
+    count = _store.get_stats()["section_count"]
     return StatsResponse(total_sections=count, index_loaded=True)
 
 

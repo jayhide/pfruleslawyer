@@ -1,0 +1,15 @@
+{
+  "file": "cestus.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/cestus/",
+  "source_name": "Weapon: Cestus",
+  "sections": [
+    {
+      "id": "cestus",
+      "title": "Cestus",
+      "anchor_heading": "# Cestus",
+      "description": "Statistics and description of the weapon Cestus, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "pistol.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/pistol/",
+  "source_name": "Weapon: Pistol",
+  "sections": [
+    {
+      "id": "pistol",
+      "title": "Pistol",
+      "anchor_heading": "# Pistol",
+      "description": "Statistics and description of the weapon Pistol, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -202,29 +202,134 @@
       "id": "unchained_monk_ki_power_su",
       "title": "*Ki* Power (Su) (Unchained Monk)",
       "anchor_heading": "#### *Ki* Power (Su) {#ki_power_su}",
-      "description": "Monks select ki powers every 2 levels starting at 4th level that grant mystical abilities by spending ki points. Powers have level requirements and cannot be changed once selected.",
+      "description": "Explains how the unchained monk picks a ki power at 4th level and every 2 levels after, paying from the ki pool. Powers cannot be changed or taken twice unless noted, and some have level prerequisites. Lists the powers with no level requirement: empty body, feather balance, high jump, ki metabolism, ki range, ki sunder, and qinggong power.",
       "keywords": [
-        "ki power",
-        "ki points",
-        "mystical abilities",
-        "level requirements",
-        "cannot change",
+        "Ki Power",
+        "ki pool",
+        "ki power selection",
         "Empty Body",
-        "etherealness",
         "Feather Balance",
         "High Jump",
         "Ki Metabolism",
-        "suspended animation",
+        "Ki Range",
+        "Ki Sunder",
+        "Qinggong Power",
+        "etherealness",
+        "suspended animation"
+      ],
+      "end_at_heading": "##### 6th level required:"
+    },
+    {
+      "id": "6th_level_required_unchained_monk",
+      "title": "6th level required (Unchained Monk)",
+      "anchor_heading": "##### 6th level required:",
+      "description": "Unchained monk ki powers that require 6th level: action before thought, diamond mind, elemental fury, ki guardian, ki mount, and racing current. Gives ki costs, action types and effects for each.",
+      "keywords": [
+        "6th level required",
+        "Action Before Thought",
+        "Diamond Mind",
+        "Elemental Fury",
+        "Ki Guardian",
+        "Ki Mount",
+        "Racing Current",
+        "initiative",
+        "remove fear",
+        "slipstream"
+      ]
+    },
+    {
+      "id": "7th_level_required_unchained_monk",
+      "title": "7th level required (Unchained Monk)",
+      "anchor_heading": "##### 7th level required:",
+      "description": "Unchained monk ki powers that require 7th level: formless mastery and furious defense. They give dodge bonuses to AC and, for formless mastery, attack and damage bonuses against opponents in a style feat stance. Both can be activated with one immediate action for 3 ki points.",
+      "keywords": [
+        "7th level required",
+        "Formless Mastery",
+        "Furious Defense",
+        "style feat",
+        "dodge bonus",
+        "immediate action"
+      ]
+    },
+    {
+      "id": "8th_level_required_unchained_monk",
+      "title": "8th level required (Unchained Monk)",
+      "anchor_heading": "##### 8th level required:",
+      "description": "Unchained monk ki powers that require 8th level: abundant step, bare-hand block, breaking-down koan, building-up koan, and diamond body. Covers ki costs, prerequisites, save DCs and effects such as dimension door, sundering weapons, and confusion.",
+      "keywords": [
+        "8th level required",
         "Abundant Step",
-        "dimension door",
+        "Bare-Hand Block",
+        "Breaking-Down Koan",
+        "Building-Up Koan",
         "Diamond Body",
-        "neutralize poison",
-        "Wholeness of Body",
-        "healing",
-        "Quivering Palm",
-        "death effect",
+        "dimension door",
+        "sunder",
+        "confused",
+        "koan"
+      ]
+    },
+    {
+      "id": "10th_level_required_unchained_monk",
+      "title": "10th level required (Unchained Monk)",
+      "anchor_heading": "##### 10th level required:",
+      "description": "Unchained monk ki powers that require 10th level: ki blocker, ki hurricane, and ki visions. Covers raising a foe's ki costs, moving up to twice speed while spending ki on flurry of blows attacks, and gaining divination benefits at the cost of next day's ki.",
+      "keywords": [
+        "10th level required",
+        "Ki Blocker",
+        "Ki Hurricane",
+        "Ki Visions",
+        "flurry of blows",
+        "sudden speed",
+        "divination",
+        "increase ki cost"
+      ]
+    },
+    {
+      "id": "12th_level_required_unchained_monk",
+      "title": "12th level required (Unchained Monk)",
+      "anchor_heading": "##### 12th level required:",
+      "description": "Unchained monk ki powers that require 12th level: cobra breath, diamond resilience, diamond soul, master-thought koan, and one touch. Covers releasing poison as a ranged touch attack, scaling DR, spell resistance, enhanced koans, and a touch-attack unarmed strike.",
+      "keywords": [
+        "12th level required",
+        "Cobra Breath",
+        "Diamond Resilience",
         "Diamond Soul",
-        "spell resistance"
+        "Master-Thought Koan",
+        "One Touch",
+        "damage reduction",
+        "spell resistance",
+        "poison",
+        "touch attack"
+      ]
+    },
+    {
+      "id": "16th_level_required_unchained_monk",
+      "title": "16th level required (Unchained Monk)",
+      "anchor_heading": "##### 16th level required:",
+      "description": "Unchained monk ki powers that require 16th level: ki volley, which returns a spell that failed against diamond soul spell resistance as spell turning, and quivering palm, a 4-ki standard action that sets up a delayed death effect with a Fortitude save.",
+      "keywords": [
+        "16th level required",
+        "Ki Volley",
+        "Quivering Palm",
+        "spell turning",
+        "diamond soul",
+        "Fortitude save",
+        "delayed death"
+      ]
+    },
+    {
+      "id": "18th_level_required_unchained_monk",
+      "title": "18th level required (Unchained Monk)",
+      "anchor_heading": "##### 18th level required:",
+      "description": "Unchained monk ki power requiring 18th level and elemental fury: elemental burst, a 4-ki, 30-foot cone dealing 20d6 energy damage with a Reflex save for half.",
+      "keywords": [
+        "18th level required",
+        "Elemental Burst",
+        "elemental fury",
+        "30-foot cone",
+        "20d6 energy damage",
+        "Reflex save"
       ]
     },
     {

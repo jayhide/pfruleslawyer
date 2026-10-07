@@ -1,0 +1,15 @@
+{
+  "file": "grave-salt.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/e-g/grave-salt/",
+  "source_name": "Wondrous Item: Grave Salt",
+  "sections": [
+    {
+      "id": "grave_salt",
+      "title": "Grave Salt",
+      "anchor_heading": "# Grave Salt",
+      "description": "Full description of the wondrous item Grave Salt, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

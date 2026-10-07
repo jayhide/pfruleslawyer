@@ -1,0 +1,15 @@
+{
+  "file": "iron-brush.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/iron-brush/",
+  "source_name": "Weapon: Iron Brush",
+  "sections": [
+    {
+      "id": "iron_brush",
+      "title": "Iron Brush",
+      "anchor_heading": "# Iron Brush",
+      "description": "Statistics and description of the weapon Iron Brush, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

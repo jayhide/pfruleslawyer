@@ -1,0 +1,15 @@
+{
+  "file": "machete.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/machete/",
+  "source_name": "Weapon: Machete",
+  "sections": [
+    {
+      "id": "machete",
+      "title": "Machete",
+      "anchor_heading": "# Machete",
+      "description": "Statistics and description of the weapon Machete, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

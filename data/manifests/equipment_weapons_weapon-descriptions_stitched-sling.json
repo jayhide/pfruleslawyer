@@ -1,0 +1,15 @@
+{
+  "file": "stitched-sling.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/stitched-sling/",
+  "source_name": "Weapon: Sling, Stitched",
+  "sections": [
+    {
+      "id": "stitched_sling",
+      "title": "Sling, Stitched",
+      "anchor_heading": "# Sling, Stitched",
+      "description": "Statistics and description of the weapon Sling, Stitched, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "lucky-rock.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/h-l/lucky-rock/",
+  "source_name": "Wondrous Item: Lucky Rock",
+  "sections": [
+    {
+      "id": "lucky_rock",
+      "title": "Lucky Rock",
+      "anchor_heading": "# Lucky Rock",
+      "description": "Full description of the wondrous item Lucky Rock, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

@@ -6,6 +6,10 @@ Fast unit tests that don't require external resources (database, vector store, A
 
 - `test_disambiguation.py` - Tests for title disambiguation in vector store
 - `test_preprocess_sections.py` - Tests for source name generation and suffix stripping
+- `test_lemmatizer.py` - Tests for lemmatizer normalization (markdown escapes, known-word lemmas, stemmer fallback)
+- `test_passages.py` - Tests for `split_into_passages()` (heading boundaries, forward merging, size limits)
+- `test_splitter.py` - Tests for deterministic manifest splitting and extractor end-heading/id matching
+- `test_link_tables.py` - Tests for compact delivery of link-heavy reference sections
 - `test_reranker.py` - Tests for reranker module (LLM and cross-encoder)
 - `test_rules_lawyer_dedup.py` - Tests for search result deduplication
 
@@ -26,6 +30,29 @@ Tests for `pfruleslawyer.preprocessing.processor`:
 - `TestStripFeatSuffix` - Feat type suffix removal: (Combat), (Combat, Style), (Achievement), etc.
 - `TestStripAbilityTypeSuffix` - Ability type suffix removal: (Ex), (Su), (Sp)
 
+### test_lemmatizer.py
+
+Tests for `pfruleslawyer.search.lemmatizer` (loads the spaCy model, no index needed):
+
+- `TestMarkdownEscapes` - Escaped markdown (`\*`) in titles no longer drops the preceding word
+- `TestKnownWordsUseSpacyLemma` - Known words keep spaCy's lemma, so divine/divination stay distinct while grappled/grapple collapse
+- `TestUnknownWordsFallBackToStemmer` - Domain terms (polymorph, spellcaster, cantrip) are stemmed consistently
+- `TestQueryVsTitleAgreement` - Query text and indexed titles normalize to the same keys
+
+### test_passages.py
+
+Tests for `pfruleslawyer.search.vector_store.split_into_passages`:
+
+- `TestHeadingBoundaries` - Splits at headings, records the heading, merges short lead-ins forward
+- `TestSizeLimits` - Paragraph and long-line splitting under the size cap, no text lost
+
+### test_splitter.py
+
+Tests for `pfruleslawyer.preprocessing.splitter` and `extraction.extractor`:
+
+- `TestSplitting` - Oversized sections replaced by children without text loss, tiny siblings merged, existing children kept, definition lists left whole, duplicate heading text resolved by id
+- `TestExtractorEndHeading` - `end_at_heading` spans sibling headings; without it extraction stops at the next sibling
+
 ### test_reranker.py
 
 Tests for `pfruleslawyer.search.reranker`:
@@ -33,8 +60,8 @@ Tests for `pfruleslawyer.search.reranker`:
 - `TestExtractScoresFromResponse` - LLM response parsing (JSON, regex fallback, clamping)
 - `TestFormatDocForLlm` - Document formatting for LLM prompt
 - `TestRerankWithLlm` - LLM reranking with mocked Anthropic client
-- `TestComputeCombinedScores` - Score normalization and weighted combination
-- `TestRerankDispatch` - Dispatch logic between LLM and cross-encoder
+- `TestComputeCombinedScores` - Score normalization (sigmoid for cross-encoder logits, fixed range for LLM) and weighted combination
+- `TestRerankDispatch` - Dispatch logic between LLM and cross-encoder, including scoring against the original question
 - `TestRerankerModelRegistry` - Model registry validation
 
 ## Running

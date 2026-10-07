@@ -1,0 +1,15 @@
+{
+  "file": "klar.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/klar/",
+  "source_name": "Weapon: Klar",
+  "sections": [
+    {
+      "id": "klar",
+      "title": "Klar",
+      "anchor_heading": "# Klar",
+      "description": "Statistics and description of the weapon Klar, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "ammunition.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/ammunition/",
+  "source_name": "Weapon: Ammunition",
+  "sections": [
+    {
+      "id": "ammunition",
+      "title": "Ammunition",
+      "anchor_heading": "# Ammunition",
+      "description": "Statistics and description of the weapon Ammunition, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

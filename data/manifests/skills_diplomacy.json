@@ -29,22 +29,44 @@
         "### Trade Goods",
         "### Using Magic to Bargain"
       ],
-      "description": "Covers the Diplomacy skill mechanics including gathering information, influencing attitudes, making requests, bargaining rules, and skill unlock abilities at higher ranks.",
+      "description": "Covers the Diplomacy skill's common uses: gathering information (1d4 hours, DC 10+), and influencing NPC attitudes by one or more steps. Includes DCs by starting attitude plus the target's Charisma modifier, failure effects, duration, retry limits, and restrictions such as Intelligence 3 or less, no shared language, or hostile creatures in combat.",
       "keywords": [
         "Diplomacy",
+        "Diplomacy (Cha)",
         "gather information",
         "influence attitude",
-        "make request",
-        "suggest course of action",
-        "bargaining",
-        "skill unlocks",
-        "Diplomacy Unchained",
-        "attitude adjustment",
-        "valuation",
-        "undercut percentage",
-        "collector NPCs",
-        "trade goods",
-        "flooding the market"
+        "starting attitude",
+        "attitude steps",
+        "Hostile",
+        "Unfriendly",
+        "Indifferent",
+        "Friendly",
+        "Helpful",
+        "Diplomacy DC",
+        "Charisma modifier",
+        "Diplomacy retry"
+      ],
+      "end_at_heading": "## Bargaining {#bargaining}"
+    },
+    {
+      "id": "diplomacy_cha_bargaining",
+      "title": "Diplomacy (Cha): Bargaining",
+      "anchor_heading": "## Bargaining {#bargaining}",
+      "description": "Optional Ultimate Campaign rules for bargaining over the sale of items. Covers valuation, the default rule of selling items for half their listed price, and when the GM should allow bargaining. Also covers the first steps of the process: the seller sets an asking price (refused above 150% of actual value, with a minimum of 75% of the asking price), and the buyer evaluates the item with Appraise or Sense Motive against Bluff. The Undercut step begins at the end of the section.",
+      "keywords": [
+        "Diplomacy (Cha): Bargaining",
+        "Bargaining",
+        "Valuation",
+        "Appraise",
+        "sell for half",
+        "Asking Price",
+        "Seller Sets the Asking Price",
+        "Evaluate Item",
+        "Sense Motive vs. Bluff",
+        "Determine Undercut",
+        "Undercut Percentage",
+        "Wealth by Level",
+        "Knowledge substitution"
       ]
     }
   ],

@@ -1,0 +1,15 @@
+{
+  "file": "orc-ram.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/orc-ram/",
+  "source_name": "Weapon: Orc Ram",
+  "sections": [
+    {
+      "id": "orc_ram",
+      "title": "Orc Ram",
+      "anchor_heading": "# Orc Ram",
+      "description": "Statistics and description of the weapon Orc Ram, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

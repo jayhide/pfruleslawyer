@@ -1,0 +1,15 @@
+{
+  "file": "fire-lance.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/fire-lance/",
+  "source_name": "Weapon: Fire Lance",
+  "sections": [
+    {
+      "id": "fire_lance",
+      "title": "Fire Lance",
+      "anchor_heading": "# Fire Lance",
+      "description": "Statistics and description of the weapon Fire Lance, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "spear.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spear/",
+  "source_name": "Weapon: Spear",
+  "sections": [
+    {
+      "id": "spear",
+      "title": "Spear",
+      "anchor_heading": "# Spear",
+      "description": "Statistics and description of the weapon Spear, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

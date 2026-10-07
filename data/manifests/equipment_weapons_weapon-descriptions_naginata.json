@@ -1,0 +1,15 @@
+{
+  "file": "naginata.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/naginata/",
+  "source_name": "Weapon: Naginata",
+  "sections": [
+    {
+      "id": "naginata",
+      "title": "Naginata",
+      "anchor_heading": "# Naginata",
+      "description": "Statistics and description of the weapon Naginata, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

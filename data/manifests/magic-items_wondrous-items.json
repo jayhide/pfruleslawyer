@@ -12,15 +12,220 @@
         "#### Intelligent Wondrous Items",
         "#### Activation"
       ],
-      "description": "General rules for wondrous items including slotted vs slotless items, activation methods, and intelligent items",
+      "description": "Introduction and index for the Wondrous Items page. It links to the random-generation tables for each body slot, split by power tier (lesser/greater minor, medium, major), and to the full list of Paizo wondrous items.",
       "keywords": [
-        "wondrous items",
-        "slotted",
-        "slotless",
+        "Wondrous Items",
+        "Wondrous Items Overview",
         "magic item slots",
-        "command word",
-        "use-activated",
-        "intelligent items"
+        "lesser minor",
+        "greater minor",
+        "lesser medium",
+        "greater medium",
+        "lesser major",
+        "greater major",
+        "random magic item tables"
+      ],
+      "end_at_heading": "### Extradimensional Spaces"
+    },
+    {
+      "id": "table_belt_slot_wondrous_items",
+      "title": "Table: Belt Slot Wondrous Items",
+      "anchor_heading": "### Table: Belt Slot Wondrous Items",
+      "description": "Random d% table of belt-slot wondrous items with prices, grouped by power tier from lesser minor up. Includes belts of giant strength, incredible dexterity, mighty constitution, physical might, and similar items.",
+      "keywords": [
+        "Belt Slot Wondrous Items",
+        "belt slot",
+        "belt of giant strength",
+        "belt of incredible dexterity",
+        "belt of mighty constitution",
+        "belt of physical might",
+        "belt of tumbling",
+        "belt of dwarvenkind",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_body_slot_wondrous_items",
+      "title": "Table: Body Slot Wondrous Items",
+      "anchor_heading": "### Table: Body Slot Wondrous Items",
+      "description": "Random d% table of body-slot wondrous items with prices, grouped by power tier. Mostly robes, vestments, and bodywraps such as robe of useful items, monk's robe, and bodywrap of mighty strikes.",
+      "keywords": [
+        "Body Slot Wondrous Items",
+        "body slot",
+        "robe of useful items",
+        "robe of blending",
+        "monk's robe",
+        "bodywrap of mighty strikes",
+        "robe of scintillating colors",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_chest_slot_wondrous_items",
+      "title": "Table: Chest Slot Wondrous Items",
+      "anchor_heading": "### Table: Chest Slot Wondrous Items",
+      "description": "Random d% table of chest-slot wondrous items with prices, grouped by power tier. Includes vests, shirts, tunics, jackets, bandoliers, baldrics, and mantles.",
+      "keywords": [
+        "Chest Slot Wondrous Items",
+        "chest slot",
+        "vest",
+        "tunic",
+        "bandolier",
+        "baldric",
+        "mantle of immortality",
+        "poisoner's jacket",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_eyes_slot_wondrous_items",
+      "title": "Table: Eyes Slot Wondrous Items",
+      "anchor_heading": "### Table: Eyes Slot Wondrous Items",
+      "description": "Random d% table of eyes-slot wondrous items with prices, grouped by power tier. Includes goggles, lenses, eyes of the eagle, eyes of doom, and eyes of charming.",
+      "keywords": [
+        "Eyes Slot Wondrous Items",
+        "eyes slot",
+        "goggles",
+        "lenses",
+        "eyes of the eagle",
+        "goggles of night",
+        "goggles of elvenkind",
+        "eyes of charming",
+        "eyes of doom",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_feet_slot_wondrous_items",
+      "title": "Table: Feet Slot Wondrous Items",
+      "anchor_heading": "### Table: Feet Slot Wondrous Items",
+      "description": "Random d% table of feet-slot wondrous items with prices, grouped by power tier. Includes boots, slippers, sandals, and horseshoes such as boots of elvenkind, boots of levitation, and slippers of spider climbing.",
+      "keywords": [
+        "Feet Slot Wondrous Items",
+        "feet slot",
+        "boots of elvenkind",
+        "boots of levitation",
+        "boots of striding and springing",
+        "slippers of spider climbing",
+        "horseshoes",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_hand_slot_wondrous_items",
+      "title": "Table: Hand Slot Wondrous Items",
+      "anchor_heading": "### Table: Hand Slot Wondrous Items",
+      "description": "Random d% table of hand-slot wondrous items with prices, grouped by power tier. Includes gloves, gauntlets, and similar hand items such as gloves of arrow snaring, glove of storing, and gauntlet of rust.",
+      "keywords": [
+        "Hand Slot Wondrous Items",
+        "hand slot",
+        "gloves",
+        "gauntlets",
+        "gloves of arrow snaring",
+        "glove of storing",
+        "gauntlet of rust",
+        "gloves of swimming and climbing",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_head_slot_wondrous_items",
+      "title": "Table: Head Slot Wondrous Items",
+      "anchor_heading": "### Table: Head Slot Wondrous Items",
+      "description": "Random d% table of head-slot wondrous items with prices, grouped by power tier. Includes hats, caps, helms, masks, crowns, and circlets such as hat of disguise, circlet of persuasion, and helm of comprehend languages and read magic.",
+      "keywords": [
+        "Head Slot Wondrous Items",
+        "head slot",
+        "hat of disguise",
+        "circlet of persuasion",
+        "helm of comprehend languages and read magic",
+        "mask",
+        "crown",
+        "cap",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_headband_slot_wondrous_items",
+      "title": "Table: Headband Slot Wondrous Items",
+      "anchor_heading": "### Table: Headband Slot Wondrous Items",
+      "description": "Random d% table of headband-slot wondrous items with prices, grouped by power tier. Includes mental-ability headbands (alluring charisma, inspired wisdom, vast intelligence, mental prowess) and phylacteries.",
+      "keywords": [
+        "Headband Slot Wondrous Items",
+        "headband slot",
+        "headband of alluring charisma",
+        "headband of inspired wisdom",
+        "headband of vast intelligence",
+        "headband of mental prowess",
+        "phylactery",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_neck_slot_wondrous_items",
+      "title": "Table: Neck Slot Wondrous Items",
+      "anchor_heading": "### Table: Neck Slot Wondrous Items",
+      "description": "Random d% table of neck-slot wondrous items with prices, grouped by power tier. Includes amulets, necklaces, periapts, brooches, and medallions such as amulet of natural armor, amulet of mighty fists, necklace of fireballs, and periapt of health.",
+      "keywords": [
+        "Neck Slot Wondrous Items",
+        "neck slot",
+        "amulet of natural armor",
+        "amulet of mighty fists",
+        "necklace of fireballs",
+        "periapt of health",
+        "brooch of shielding",
+        "amulet of bullet protection",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_shoulders_slot_wondrous_items",
+      "title": "Table: Shoulders Slot Wondrous Items",
+      "anchor_heading": "### Table: Shoulders Slot Wondrous Items",
+      "description": "Random d% table of shoulders-slot wondrous items with prices, grouped by power tier. Includes cloaks, capes, shawls, and pauldrons such as cloak of resistance, cloak of elvenkind, and eagle cape.",
+      "keywords": [
+        "Shoulders Slot Wondrous Items",
+        "shoulders slot",
+        "cloak of resistance",
+        "cloak of elvenkind",
+        "cape",
+        "pauldrons",
+        "stone cloak",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_wrists_slot_wondrous_items",
+      "title": "Table: Wrists Slot Wondrous Items",
+      "anchor_heading": "### Table: Wrists Slot Wondrous Items",
+      "description": "Random d% table of wrists-slot wondrous items with prices, grouped by power tier. Includes bracers, vambraces, bracelets, and manacles such as bracers of armor, bracers of archery, and vambraces of defense.",
+      "keywords": [
+        "Wrists Slot Wondrous Items",
+        "wrists slot",
+        "bracers of armor",
+        "bracers of archery",
+        "vambraces",
+        "bracelet",
+        "manacles of cooperation",
+        "item price"
+      ]
+    },
+    {
+      "id": "table_slotless_wondrous_items",
+      "title": "Table: Slotless Wondrous Items",
+      "anchor_heading": "### Table: Slotless Wondrous Items",
+      "description": "Random d% table of slotless wondrous items with prices, starting at the least minor tier. These items need no body slot and include feather tokens, elixirs, dusts, oils, and other consumables and trinkets.",
+      "keywords": [
+        "Slotless Wondrous Items",
+        "slotless",
+        "least minor",
+        "feather token",
+        "elixir",
+        "universal solvent",
+        "dust of tracelessness",
+        "oil of silence",
+        "bottle of messages",
+        "item price"
       ]
     },
     {

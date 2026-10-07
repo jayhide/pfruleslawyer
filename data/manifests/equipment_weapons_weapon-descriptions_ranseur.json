@@ -1,0 +1,15 @@
+{
+  "file": "ranseur.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/ranseur/",
+  "source_name": "Weapon: Ranseur",
+  "sections": [
+    {
+      "id": "ranseur",
+      "title": "Ranseur",
+      "anchor_heading": "# Ranseur",
+      "description": "Statistics and description of the weapon Ranseur, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

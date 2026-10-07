@@ -6,18 +6,30 @@
       "id": "potions_general_rules",
       "title": "Potions General Rules",
       "anchor_heading": "# Potions",
-      "description": "Core rules for potions and oils including what they are, spell requirements, random generation tables, physical properties, identification methods, and activation mechanics",
+      "description": "Introduces potions and magic oils: single-use magic items that duplicate a spell of up to 3rd level with a casting time under 1 minute that targets creatures or objects. Includes the table for random potion generation by minor/medium/major category, spell level and caster level, and the base potion costs by spell level and caster class.",
       "keywords": [
+        "potions",
         "potion",
         "oil",
-        "magic liquid",
-        "imbibed",
-        "vial",
-        "standard action",
-        "incorporeal",
-        "unconscious",
-        "spell level",
-        "caster level"
+        "magic oil",
+        "potion cost",
+        "price of potions",
+        "random potion table",
+        "potion caster level",
+        "potion spell level",
+        "imbibe"
+      ],
+      "end_at_heading": "### Price of Potions {#price_of_potions}"
+    },
+    {
+      "id": "3rd_party_potions_oils",
+      "title": "3rd Party Potions & Oils",
+      "anchor_heading": "### [3rd Party Potions & Oils](3rd-party-magic-items/3rd-party-potions-oils) {#3rd_party_potions_oils}",
+      "description": "Heading and link for third-party publisher potions and oils. It contains no rules content of its own.",
+      "keywords": [
+        "3rd Party Potions & Oils",
+        "third-party potions",
+        "third-party oils"
       ]
     },
     {
@@ -38,17 +50,23 @@
       "id": "potion_and_oil_reference_guide",
       "title": "Potion and Oil Reference Guide",
       "anchor_heading": "### Potion and Oil Reference Guide",
-      "description": "Spell requirements for potion creation and comprehensive lists of common potions and oils organized by spell level with prices",
+      "description": "States the criteria a spell must meet to be made into a potion or oil: 3rd level or lower, casting time under 1 minute, targets creatures or objects, and range not personal. Lists commonly made potions and oils by spell level with base prices, starting with 0-level and 1st-level spells, and marks with an asterisk those usually made as oils.",
       "keywords": [
-        "spell requirements",
-        "casting time",
-        "range",
-        "target",
-        "0-level",
-        "1st-level",
-        "2nd-level",
-        "3rd-level"
-      ]
+        "Potion and Oil Reference Guide",
+        "potion criteria",
+        "oil criteria",
+        "spells made into potions",
+        "spells made into oils",
+        "specific potions and oils",
+        "potion price",
+        "oil price",
+        "0-level potions",
+        "1st-level potions",
+        "base cost",
+        "casting time less than 1 minute",
+        "range personal"
+      ],
+      "end_at_heading": "#### Table: Specific Potions and Oils {#table_specific_potions_and_oils}"
     },
     {
       "id": "table_specific_potions_and_oils",

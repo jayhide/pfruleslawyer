@@ -1,0 +1,15 @@
+{
+  "file": "brass-knuckles.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/brass-knuckles/",
+  "source_name": "Weapon: Brass Knuckles",
+  "sections": [
+    {
+      "id": "brass_knuckles",
+      "title": "Brass Knuckles",
+      "anchor_heading": "# Brass Knuckles",
+      "description": "Statistics and description of the weapon Brass Knuckles, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

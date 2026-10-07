@@ -1,0 +1,15 @@
+{
+  "file": "trophy-box.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/r-z/trophy-box/",
+  "source_name": "Wondrous Item: Trophy Box",
+  "sections": [
+    {
+      "id": "trophy_box",
+      "title": "Trophy Box",
+      "anchor_heading": "# Trophy Box",
+      "description": "Full description of the wondrous item Trophy Box, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

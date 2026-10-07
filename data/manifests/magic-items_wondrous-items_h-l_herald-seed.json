@@ -1,0 +1,15 @@
+{
+  "file": "herald-seed.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/h-l/herald-seed/",
+  "source_name": "Wondrous Item: Herald Seed",
+  "sections": [
+    {
+      "id": "herald_seed",
+      "title": "Herald Seed",
+      "anchor_heading": "# Herald Seed",
+      "description": "Full description of the wondrous item Herald Seed, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

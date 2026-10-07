@@ -1,0 +1,15 @@
+{
+  "file": "gossip-glass.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/e-g/gossip-glass/",
+  "source_name": "Wondrous Item: Gossip Glass",
+  "sections": [
+    {
+      "id": "gossip_glass",
+      "title": "Gossip Glass",
+      "anchor_heading": "# Gossip Glass",
+      "description": "Full description of the wondrous item Gossip Glass, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

@@ -19,26 +19,82 @@
         "#### High Jump",
         "#### Hop Up"
       ],
-      "description": "Rules for the Acrobatics skill including crossing narrow surfaces, moving through threatened squares, jumping mechanics, falling damage reduction, and skill unlock abilities.",
+      "description": "Introduction to the Acrobatics skill (Dex, armor check penalty), used to balance on treacherous surfaces and to dive, jump, and roll. Includes the table of DC modifiers for obstructed, slippery, sloped, and unsteady surfaces, and for moving at full speed on narrow or uneven surfaces.",
       "keywords": [
         "Acrobatics",
-        "balance",
-        "jump",
+        "Acrobatics modifiers",
+        "Misc. Acrobatics Modifiers",
+        "obstructed surface",
+        "slippery surface",
+        "sloped surface",
+        "unsteady surface",
+        "full speed on narrow surface",
+        "armor check penalty"
+      ],
+      "end_at_heading": "### Common Uses {#common_uses}"
+    },
+    {
+      "id": "common_uses",
+      "title": "Common Uses",
+      "anchor_heading": "### Common Uses {#common_uses}",
+      "description": "Covers the three uses of Acrobatics. Crossing narrow surfaces and uneven ground (half speed, flat-footed, base DCs by width, balancing pole). Moving through threatened squares or enemy spaces without provoking attacks of opportunity (DC set by CMD, +10 for full speed). Jumping and falling (jump DCs, running start, Reflex save to grab the edge after a failed jump).",
+      "keywords": [
+        "Common Uses",
+        "Cross Narrow Surfaces",
+        "Uneven Ground",
+        "narrow surface DC",
+        "balancing pole",
+        "flat-footed",
+        "Move Through Threatened Squares",
+        "attack of opportunity",
+        "Combat Maneuver Defense",
+        "move through enemy's space",
+        "Jumping and Falling",
+        "jump DC",
+        "running start",
+        "Acrobatics jump",
+        "soften a fall"
+      ]
+    },
+    {
+      "id": "acrobatics_dex_armor_check_penalty_modifiers",
+      "title": "Acrobatics (Dex; Armor Check Penalty): Modifiers",
+      "anchor_heading": "### Modifiers {#modifiers}",
+      "description": "Bonuses tied to Acrobatics: 3 or more ranks improve the dodge bonus to AC when fighting defensively or using total defense, and the Acrobatic feat grants a bonus on checks. Also gives the optional Pathfinder Unchained skill unlocks at 5, 10, 15, and 20 ranks, including cheaper full-speed movement through threatened squares and using Acrobatics in place of CMD against trip or a Reflex save to avoid falling.",
+      "keywords": [
+        "Acrobatics Modifiers",
+        "Acrobatic feat",
+        "fighting defensively",
+        "total defense",
+        "dodge bonus",
+        "Acrobatics Unchained",
+        "skill unlocks",
+        "Signature Skill",
+        "unchained rogue",
+        "5 ranks",
+        "10 ranks",
+        "15 ranks",
+        "trip CMD",
+        "reduce falling damage"
+      ]
+    },
+    {
+      "id": "time_machine",
+      "title": "Time Machine!",
+      "anchor_heading": "### Time Machine! {#time_machine}",
+      "description": "Unofficial rules from the earlier Jump and Balance skills, to be used at GM discretion. Includes the long jump (horizontal, with a DC 15 Reflex save to grab the edge on a near miss), the high jump (vertical reach by size, running start doubling the DC), and hopping up onto waist-high objects with a DC 10 check.",
+      "keywords": [
+        "Time Machine",
         "long jump",
         "high jump",
         "hop up",
-        "narrow surfaces",
-        "threatened squares",
-        "attack of opportunity",
-        "falling",
-        "diving",
-        "flat-footed",
-        "combat maneuver defense",
-        "CMD",
-        "skill unlock",
+        "vertical reach",
+        "creature size vertical reach",
         "running start",
-        "pole vault",
-        "balancing pole"
+        "grab the far edge",
+        "quadrupedal vertical reach",
+        "DC 10 Acrobatics jump",
+        "unofficial rules"
       ]
     }
   ],

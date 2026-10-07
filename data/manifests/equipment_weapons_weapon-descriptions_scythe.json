@@ -1,0 +1,15 @@
+{
+  "file": "scythe.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scythe/",
+  "source_name": "Weapon: Scythe",
+  "sections": [
+    {
+      "id": "scythe",
+      "title": "Scythe",
+      "anchor_heading": "# Scythe",
+      "description": "Statistics and description of the weapon Scythe, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

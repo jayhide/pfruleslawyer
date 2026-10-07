@@ -1,0 +1,15 @@
+{
+  "file": "planson.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/planson/",
+  "source_name": "Weapon: Planson",
+  "sections": [
+    {
+      "id": "planson",
+      "title": "Planson",
+      "anchor_heading": "# Planson",
+      "description": "Statistics and description of the weapon Planson, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

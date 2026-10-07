@@ -1,0 +1,15 @@
+{
+  "file": "glaive.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/glaive/",
+  "source_name": "Weapon: Glaive",
+  "sections": [
+    {
+      "id": "glaive",
+      "title": "Glaive",
+      "anchor_heading": "# Glaive",
+      "description": "Statistics and description of the weapon Glaive, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

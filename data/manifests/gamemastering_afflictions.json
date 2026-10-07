@@ -7,14 +7,20 @@
       "title": "Afflictions Overview",
       "anchor_heading": "# Afflictions",
       "includes_subheadings": [],
-      "description": "Basic rules for how all afflictions work, including saving throws, onset, frequency, effects, and cure conditions",
+      "description": "Introduces the basic system shared by all afflictions (curses, diseases, poisons, etc.): an initial saving throw to avoid contracting it, repeated saves over time, consecutive successes to cure, and some supernatural afflictions needing powerful magic. Also explains the affliction stat block entries (Name, Type, Save).",
       "keywords": [
+        "Afflictions Overview",
         "affliction",
-        "saving throw",
-        "onset",
-        "frequency",
-        "cure"
-      ]
+        "affliction stat block",
+        "affliction saving throw",
+        "consecutive saves",
+        "curse",
+        "disease",
+        "poison",
+        "affliction type",
+        "contact, ingestion, inhalation, injury"
+      ],
+      "end_at_heading": "## Diseases and Poisons Optional Rules {#diseases_and_poisons_optional_rules}"
     },
     {
       "id": "diseases_poisons_optional_rules",
@@ -23,11 +29,65 @@
       "includes_subheadings": [
         "#### Progression and End States"
       ],
-      "description": "Alternative system for diseases and poisons using progression tracks instead of ability damage",
+      "description": "Introduces an optional system of progression tracks for diseases and poisons. It addresses problems with the standard rules, such as easy cures with lesser restoration, afflictions that can't kill unless they hit Constitution, and ability damage that is too powerful against low-Intelligence creatures.",
       "keywords": [
+        "Diseases and Poisons Optional Rules",
+        "optional disease rules",
+        "optional poison rules",
+        "progression track",
+        "lesser restoration",
+        "ability damage"
+      ],
+      "end_at_heading": "#### Progression and End States {#progression_and_end_states}"
+    },
+    {
+      "id": "progression_and_end_states",
+      "title": "Progression and End States",
+      "anchor_heading": "#### Progression and End States {#progression_and_end_states}",
+      "description": "Explains how victims move along disease and poison progression tracks. A failed save moves the victim one step down the track, with cumulative effects. A victim starts at latent/carrier (disease) or weakened (poison). Disease cures move the victim back toward healthy, while poison cures stop the poison but the victim recovers one step per day of bed rest. Covers end states, the default end state of dead, how Heal checks, neutralize poison, remove disease, heal, miracle, and wish interact, and how track conditions differ from normal conditions.",
+      "keywords": [
+        "Progression and End States",
         "progression track",
         "end state",
-        "optional rules"
+        "latent/carrier",
+        "weakened",
+        "healthy",
+        "cumulative effects",
+        "disease track",
+        "poison track",
+        "recovery from poison",
+        "bed rest",
+        "neutralize poison",
+        "remove disease",
+        "miracle",
+        "wish",
+        "Heal check",
+        "Cure entry",
+        "condition immunity"
+      ]
+    },
+    {
+      "id": "sample_diseases",
+      "title": "Sample Diseases",
+      "anchor_heading": "#### Sample Diseases {#sample_diseases}",
+      "description": "Introduces example diseases that use the optional progression tracks. A disease without a specified effect imposes only the effects of the victim's current state on its track.",
+      "keywords": [
+        "Sample Diseases",
+        "example diseases",
+        "disease progression track",
+        "disease state effects"
+      ]
+    },
+    {
+      "id": "sample_poisons",
+      "title": "Sample Poisons",
+      "anchor_heading": "#### Sample Poisons {#sample_poisons}",
+      "description": "Introduces example poisons that use the optional progression tracks. A poison without a specified effect imposes only the effects of the victim's current state on its track.",
+      "keywords": [
+        "Sample Poisons",
+        "example poisons",
+        "poison progression track",
+        "poison state effects"
       ]
     },
     {

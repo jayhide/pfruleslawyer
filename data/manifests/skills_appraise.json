@@ -25,24 +25,41 @@
         "### Trade Goods",
         "### Using Magic to Bargain"
       ],
-      "description": "Covers the Appraise skill mechanics for determining item values, including skill unlocks and detailed bargaining rules for buying and selling items with NPCs.",
+      "description": "Covers the Appraise skill: a DC 20 check to determine an item's value (and possibly detect magic properties), the outcomes of failure, finding the most valuable item in a hoard, action cost, and no-retry rule. Also lists racial and familiar bonuses and introduces the Pathfinder Unchained skill unlock option for Appraise.",
       "keywords": [
         "Appraise",
-        "appraise skill",
-        "item value",
-        "treasure valuation",
-        "bargaining",
-        "selling items",
-        "buying items",
+        "Appraise (Int)",
+        "appraise value of item",
+        "DC 20 Appraise check",
+        "treasure hoard",
+        "detect magic item with Appraise",
+        "Appraise retry",
+        "dwarf Appraise bonus",
+        "raven familiar",
+        "Appraise Unchained",
         "skill unlocks",
-        "appraise unchained",
-        "collector NPCs",
-        "trade goods",
-        "flooding the market",
+        "Signature Skill"
+      ],
+      "end_at_heading": "## Bargaining {#bargaining}"
+    },
+    {
+      "id": "appraise_int_bargaining",
+      "title": "Appraise (Int): Bargaining",
+      "anchor_heading": "## Bargaining {#bargaining}",
+      "description": "Optional bargaining rules for selling or buying items. Covers the default of selling at half listed price, when the GM should allow bargaining, and the first steps: the seller's asking price (refused above 150% of value, minimum 75%), evaluating the item with Appraise or Sense Motive vs. Bluff, and determining the Undercut Percentage.",
+      "keywords": [
+        "Appraise (Int): Bargaining",
+        "bargaining",
+        "valuation",
+        "sell for half price",
         "asking price",
-        "final offer",
-        "initial offer",
-        "undercut percentage"
+        "Step 1: Seller Sets the Asking Price",
+        "Step 2: Evaluate Item",
+        "Step 3: Determine Undercut",
+        "Undercut Percentage",
+        "Sense Motive vs. Bluff",
+        "selling items",
+        "Wealth by Level"
       ]
     }
   ],

@@ -1,0 +1,15 @@
+{
+  "file": "claw-blades.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/claw-blades/",
+  "source_name": "Weapon: Claw Blades",
+  "sections": [
+    {
+      "id": "claw_blades",
+      "title": "Claw Blades",
+      "anchor_heading": "# Claw Blades",
+      "description": "Statistics and description of the weapon Claw Blades, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "axe-throwing.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/axe-throwing/",
+  "source_name": "Weapon: Axe, Throwing",
+  "sections": [
+    {
+      "id": "axe_throwing",
+      "title": "Axe, Throwing",
+      "anchor_heading": "# Axe, Throwing",
+      "description": "Statistics and description of the weapon Axe, Throwing, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

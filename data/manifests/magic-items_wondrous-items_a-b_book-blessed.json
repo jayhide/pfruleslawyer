@@ -1,0 +1,15 @@
+{
+  "file": "book-blessed.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/a-b/book-blessed/",
+  "source_name": "Wondrous Item: Book, Blessed",
+  "sections": [
+    {
+      "id": "book_blessed",
+      "title": "Book, Blessed",
+      "anchor_heading": "# Book, Blessed",
+      "description": "Full description of the wondrous item Book, Blessed, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

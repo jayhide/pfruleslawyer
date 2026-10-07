@@ -35,52 +35,297 @@
         "#### Arrow, Trip",
         "### Making Craft Work [Alternative Crafting Rules]",
         "### Overview",
-        "#### Examples\u2026",
+        "#### Examples…",
         "#### Item Complexity",
         "#### Time Unit",
         "#### DC Modifier",
         "### Crafting Masterwork Items",
         "### Working with Special Materials",
-        "### Using Tools (or Not\u2026)",
+        "### Using Tools (or Not…)",
         "### Failing a Check",
         "### Exceptional Craft Check Results",
         "### Taking the Bizarre Out of Those Examples"
       ],
-      "description": "Covers the Craft skill rules for creating items, including crafting times, DCs, masterwork items, alchemy, spontaneous alchemy, fungal grafts, alchemical arrows, and alternative crafting systems.",
+      "description": "Introduction to the Craft skill, which is a group of separate skills (alchemy, armor, bows, weapons, etc.) each focused on creating a specific kind of item. If nothing is created, the activity is a Profession skill.",
       "keywords": [
-        "Craft",
-        "crafting",
-        "alchemy",
-        "masterwork",
-        "artisan's tools",
+        "Craft (Int)",
+        "Craft skill",
+        "Craft alchemy",
+        "Craft armor",
+        "Craft weapons",
+        "Craft bows",
+        "Profession skill"
+      ],
+      "end_at_heading": "### Common Uses {#common_uses}"
+    },
+    {
+      "id": "common_uses",
+      "title": "Common Uses",
+      "anchor_heading": "### Common Uses {#common_uses}",
+      "description": "Explains how to practice a trade to earn gold per week and how to make an item. Making an item covers raw material cost (1/3 price), weekly Craft check × DC progress against price in silver pieces, and retry/failure effects (fail by 4 or less: no progress; by 5 or more: ruin half the materials).",
+      "keywords": [
+        "Common Uses",
+        "Practice a Trade",
+        "Make Something",
+        "Craft check",
+        "raw material cost",
+        "item price in silver pieces",
+        "weekly progress",
+        "check result × DC",
+        "Craft DC",
+        "retry",
+        "ruined raw materials",
+        "crafting time"
+      ]
+    },
+    {
+      "id": "craft_int_modifiers",
+      "title": "Craft (Int): Modifiers",
+      "anchor_heading": "### Modifiers {#modifiers}",
+      "description": "Modifiers to Craft checks: improvised tools (–2) and masterwork artisan's tools (+2 circumstance bonus), interaction with the fabricate, ironwood and minor creation spells, and progress by the day. Includes the Craft Skills and DCs table for items such as acid, alchemist's fire, armor, bows and firearms.",
+      "keywords": [
+        "Modifiers",
+        "Craft Skills and DCs table",
+        "improvised tools",
+        "masterwork artisan's tools",
+        "circumstance bonus",
         "fabricate",
-        "spontaneous alchemy",
-        "alchemical mishaps",
-        "fungal grafts",
-        "alchemical archery",
-        "arrows",
-        "bleeding arrow",
-        "durable arrow",
-        "dye arrow",
-        "lodestone arrow",
-        "pheromone arrow",
-        "raining arrow",
-        "slow burn arrow",
-        "splintercloud arrow",
-        "tangleshot arrow",
-        "trip arrow",
-        "fungal eyes",
-        "reaching vines",
-        "unchained crafting",
-        "skill unlock",
-        "alternative crafting rules",
-        "item complexity",
+        "ironwood",
+        "minor creation",
+        "progress by the day",
+        "Craft DC",
+        "armor DC",
+        "bow DC",
+        "firearm DC",
+        "alchemical item DC"
+      ]
+    },
+    {
+      "id": "other_special_situations_modifiers",
+      "title": "Other Special Situations & Modifiers, Expanded Alchemy Options",
+      "anchor_heading": "### Other Special Situations & Modifiers {#other_special_situations_modifiers}",
+      "description": "Additional Craft situations: accelerated crafting (+10 DC for faster progress), alchemical equipment and alchemist's lab (+2 circumstance bonus) required for Craft (alchemy), the gnome racial bonus, and Craft (mechanical) for technological items. Also covers the Unchained skill unlock system, which grants bonuses at 5, 10, 15, and 20 ranks, such as doubling the check result for weekly progress at 5 ranks.",
+      "keywords": [
+        "Other Special Situations & Modifiers",
+        "Expanded Alchemy Options",
+        "accelerated crafting",
+        "+10 DC",
+        "alchemical equipment",
+        "alchemist's lab",
+        "gnome Craft bonus",
+        "Craft (mechanical)",
+        "technological items",
+        "Technologist feat",
+        "Unchained Crafting",
+        "skill unlocks",
+        "Signature Skill",
+        "5 ranks",
+        "10 ranks"
+      ],
+      "end_at_heading": "### Spontaneous Alchemy {#spontaneous_alchemy}"
+    },
+    {
+      "id": "spontaneous_alchemy",
+      "title": "Spontaneous Alchemy",
+      "anchor_heading": "### Spontaneous Alchemy {#spontaneous_alchemy}",
+      "description": "Optional subsystem letting characters rapidly craft alchemical items by tracking and combining specific reagents with processes and crafting tools instead of ordinary Craft (alchemy) progress. Explains how to read recipes (Recipe, Craft DC, Time, Tools, Type), costs about 10-20% above market price, and that a failed check risks a mishap.",
+      "keywords": [
+        "Spontaneous Alchemy",
+        "alchemical reagents",
+        "recipe",
+        "alchemical process",
+        "crafting tools",
+        "Craft (alchemy)",
+        "Eschew Materials",
+        "alchemical remedies",
+        "alchemical tools",
+        "alchemical weapons",
+        "improvised crafting tool",
+        "reagent tracking"
+      ]
+    },
+    {
+      "id": "alchemical_mishaps",
+      "title": "Alchemical Mishaps",
+      "anchor_heading": "### Alchemical Mishaps {#alchemical_mishaps}",
+      "description": "Failing a spontaneous alchemy Craft (alchemy) check by 4 or less just fails and allows a retry with the same reagents, while failing by 5 or more causes a mishap determined by rolling on a table.",
+      "keywords": [
+        "Alchemical Mishaps",
+        "mishap",
+        "spontaneous alchemy failure",
+        "Craft (alchemy) check",
+        "fail by 5 or more",
+        "mishap table"
+      ]
+    },
+    {
+      "id": "fungal_grafts",
+      "title": "Fungal Grafts",
+      "anchor_heading": "### Fungal Grafts {#fungal_grafts}",
+      "description": "Rules for growing and grafting fungal grafts using Craft (alchemy) ranks instead of an item creation feat, including cultivation time and cost, the Craft (alchemy) check, a 1-hour surgery with a Heal check, 1d4 Constitution damage, slot use, and removal. Includes fungal eyes (blindsight 30 ft.) and reaching vines (two secondary vine attacks with 10 ft. reach and pull).",
+      "keywords": [
+        "Fungal Grafts",
+        "fungal graft",
+        "Fungal Eyes",
+        "Reaching Vines",
+        "grafting surgery",
+        "Heal check",
+        "Craft (alchemy) ranks",
+        "Constitution damage",
+        "blindsight",
+        "pull",
+        "magic item slot",
+        "cultivation requirements",
+        "graft removal"
+      ]
+    },
+    {
+      "id": "alchemical_archery",
+      "title": "Alchemical Archery",
+      "anchor_heading": "### Alchemical Archery {#alchemical_archery}",
+      "description": "Alchemical arrows and other piercing ammunition infused with plant-based alchemical effects, usable by any alchemist. Includes costs, a masterwork surcharge of 6 gp, one-shot effect, and the recipe format. Lists arrows such as bleeding (1 bleed damage) and durable (reusable); other arrows listed are dye, lodestone, pheromone, raining, slow burn, splintercloud, tangleshot, and trip.",
+      "keywords": [
+        "Alchemical Archery",
+        "alchemical arrows",
+        "Arrow, Bleeding",
+        "Arrow, Durable",
+        "Arrow, Dye",
+        "Arrow, Lodestone",
+        "Arrow, Pheromone",
+        "Arrow, Raining",
+        "Arrow, Slow Burn",
+        "Arrow, Splintercloud",
+        "Arrow, Tangleshot",
+        "Arrow, Trip",
+        "alchemical ammunition",
+        "bleed damage",
+        "masterwork arrow cost",
+        "Craft (alchemy) DC",
+        "firearm ammunition exclusion"
+      ]
+    },
+    {
+      "id": "making_craft_work_alternative_crafting_rules",
+      "title": "Making Craft Work [Alternative Crafting Rules]",
+      "anchor_heading": "### Making Craft Work [Alternative Crafting Rules] {#making_craft_work_alternative_crafting_rules}",
+      "description": "Introduction to the third-party alternative crafting rules from Making Craft Work (Spes Magna Games), which replace the standard Craft skill rules that many find unsatisfying.",
+      "keywords": [
+        "Making Craft Work",
+        "Alternative Crafting Rules",
+        "Spes Magna Games",
+        "alternative Craft rules",
+        "third-party crafting rules"
+      ]
+    },
+    {
+      "id": "craft_int_overview",
+      "title": "Craft (Int): Overview",
+      "anchor_heading": "### Overview {#overview}",
+      "description": "Recaps the standard Craft procedure and shows through examples why it gives odd results (price rather than complexity drives time). The alternative system instead uses item complexity, which sets a time unit and DC modifier: very simple 8 hours +0, simple 2 days +2, moderate 4 days +4, complex 1 week +8, very complex 2 weeks +10.",
+      "keywords": [
+        "Overview",
+        "Examples",
+        "Item Complexity",
+        "Time Unit",
+        "DC Modifier",
+        "very simple",
+        "simple",
+        "moderate",
+        "complex",
+        "very complex",
+        "Item Complexity Time Units & DC Modifiers table",
+        "alternative crafting time"
+      ]
+    },
+    {
+      "id": "crafting_masterwork_items",
+      "title": "Crafting Masterwork Items",
+      "anchor_heading": "### Crafting Masterwork Items {#crafting_masterwork_items}",
+      "description": "Under the alternative crafting rules, a masterwork item has its time unit increased by 50% and its Craft DC increased by +4, replacing the standard masterwork crafting rules.",
+      "keywords": [
+        "Crafting Masterwork Items",
+        "masterwork item",
+        "time unit +50%",
+        "Craft DC +4",
+        "masterwork longsword"
+      ]
+    },
+    {
+      "id": "working_with_special_materials",
+      "title": "Working with Special Materials",
+      "anchor_heading": "### Working with Special Materials {#working_with_special_materials}",
+      "description": "Under the alternative crafting rules, working with unusual materials increases the time unit by 50% (stacking with masterwork) and raises the DC by a material-specific modifier (adamantine +6, darkwood +2, dragonhide +4, cold iron +2, mithral +4, alchemical silver +2).",
+      "keywords": [
+        "Working with Special Materials",
+        "Special Materials Modifiers",
         "adamantine",
-        "mithral",
         "darkwood",
-        "cold iron",
         "dragonhide",
-        "alchemical silver"
+        "cold iron",
+        "mithral",
+        "alchemical silver",
+        "material DC modifier",
+        "time unit increase"
+      ]
+    },
+    {
+      "id": "using_tools_or_not",
+      "title": "Using Tools (or Not…)",
+      "anchor_heading": "### Using Tools (or Not…) {#using_tools_or_not8230}",
+      "description": "Alternative-rules restatement that crafting requires artisan's tools: improvised tools impose a –2 penalty, and masterwork artisan's tools grant a +2 circumstance bonus on the Craft check.",
+      "keywords": [
+        "Using Tools (or Not…)",
+        "artisan's tools",
+        "improvised tools",
+        "masterwork artisan's tools",
+        "–2 penalty",
+        "+2 circumstance bonus"
+      ]
+    },
+    {
+      "id": "failing_a_check",
+      "title": "Failing a Check",
+      "anchor_heading": "### Failing a Check {#failing_a_check}",
+      "description": "Alternative-rules consequences of a failed Craft check: the item is not completed and you work another time unit; failing by 5 or more ruins half the raw materials; failing by 10 or more with Craft (alchemy) explodes the laboratory, requiring a DC 10 Reflex save to avoid 1d6 fire damage.",
+      "keywords": [
+        "Failing a Check",
+        "failed Craft check",
+        "fail by 5 or more",
+        "fail by 10 or more",
+        "ruined raw materials",
+        "laboratory explodes",
+        "Craft (alchemy)",
+        "DC 10 Reflex save",
+        "1d6 fire damage"
+      ]
+    },
+    {
+      "id": "exceptional_craft_check_results",
+      "title": "Exceptional Craft Check Results",
+      "anchor_heading": "### Exceptional Craft Check Results {#exceptional_craft_check_results}",
+      "description": "Under the alternative crafting rules, for every 5 points by which the Craft check exceeds the item's DC, the time unit is halved, but no more than twice.",
+      "keywords": [
+        "Exceptional Craft Check Results",
+        "halve time unit",
+        "exceed DC by 5",
+        "faster crafting",
+        "time unit limit"
+      ]
+    },
+    {
+      "id": "taking_the_bizarre_out_of_those_examples",
+      "title": "Taking the Bizarre Out of Those Examples",
+      "anchor_heading": "### Taking the Bizarre Out of Those Examples {#taking_the_bizarre_out_of_those_examples}",
+      "description": "Summarizes the revised Craft procedure: determine item complexity, pay one-third of the cost including masterwork and special-material increases, then make a Craft check to finish in one time unit. Reworks the earlier examples (silver and gold balls, full plate, box versus crowbar) and suggests adjusting DCs and time units as needed.",
+      "keywords": [
+        "Taking the Bizarre Out of Those Examples",
+        "revised Craft system",
+        "item complexity",
+        "raw materials cost one-third",
+        "time unit",
+        "full plate crafting",
+        "Craft check",
+        "adjusting DCs"
       ]
     }
   ],

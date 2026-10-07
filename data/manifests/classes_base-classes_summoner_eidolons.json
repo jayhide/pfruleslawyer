@@ -6,15 +6,18 @@
       "id": "eidolon_statistics_table",
       "title": "Eidolon Base Statistics and Progression",
       "anchor_heading": "# Eidolons",
-      "description": "Core eidolon statistics table showing progression by summoner level, plus explanations of each column including class level, HD, BAB, saves, skills, feats, armor bonus, ability bonuses, evolution pool, and max attacks",
+      "description": "Table of contents for the Eidolons chapter. It lists the eidolon class-level progression columns (HD, BAB, saves, skills, feats, armor bonus, Str/Dex bonus, evolution pool, max attacks, special abilities), the six base forms, and all evolutions grouped by point cost.",
       "keywords": [
         "eidolon",
-        "base statistics",
+        "eidolon base statistics",
+        "eidolon progression",
         "evolution pool",
-        "hit dice",
-        "base attack bonus",
-        "armor bonus"
-      ]
+        "eidolon base forms",
+        "evolution list",
+        "max attacks",
+        "Eidolon Base Statistics and Progression"
+      ],
+      "end_at_heading": "## Eidolon Base Forms {#eidolon_base_forms}"
     },
     {
       "id": "eidolon_special_abilities",
@@ -121,14 +124,18 @@
       "id": "evolutions_overview",
       "title": "Evolutions System Overview",
       "anchor_heading": "## Evolutions",
-      "description": "How evolutions work, including evolution points, natural attacks, primary vs secondary attacks, and how evolutions are organized by point cost",
+      "description": "Explains how evolution points are spent on eidolon abilities, when they can be changed, and that points cannot be saved. Defines primary, secondary, and single natural attack attack bonus and Strength damage modifiers, and says evolutions are grouped by cost and are normally selectable only once.",
       "keywords": [
-        "evolution",
+        "evolutions",
         "evolution points",
-        "natural attacks",
-        "primary attack",
-        "secondary attack"
-      ]
+        "primary natural attack",
+        "secondary natural attack",
+        "single natural attack",
+        "evolution prerequisites",
+        "base form requirement",
+        "Evolutions System Overview"
+      ],
+      "end_at_heading": "### 1-Point Evolutions {#1-point_evolutions}"
     },
     {
       "id": "one_point_evolutions",
@@ -148,33 +155,596 @@
       ]
     },
     {
-      "id": "two_point_evolutions",
-      "title": "2-Point Evolutions",
-      "anchor_heading": "### 2-Point Evolutions",
-      "description": "All evolutions that cost 2 evolution points, including ability increase, energy attacks, flight, grab, immunity, limbs, and others",
+      "id": "ability_increase",
+      "title": "Ability Increase",
+      "anchor_heading": "#### Ability Increase (Ex) {#ability_increase_ex}",
+      "description": "2-point evolution giving +2 to one eidolon ability score. It can be taken multiple times, but only once per ability score, plus one additional time for every 6 summoner levels.",
       "keywords": [
-        "2-point evolution",
-        "ability increase",
-        "energy attacks",
-        "flight",
-        "grab",
-        "immunity",
-        "limbs",
-        "poison"
+        "Ability Increase",
+        "ability score increase",
+        "eidolon ability score",
+        "+2 ability score",
+        "2-point evolution"
       ]
     },
     {
-      "id": "three_point_evolutions",
-      "title": "3-Point Evolutions",
-      "anchor_heading": "### 3-Point Evolutions",
-      "description": "All evolutions that cost 3 evolution points, including blindsense, burrow, damage reduction, frightful presence, and swallow whole",
+      "id": "3pp_absorb_occult_energy",
+      "title": "[3PP] Absorb Occult Energy",
+      "anchor_heading": "#### [3PP] Absorb Occult Energy (Su) {#3pp_absorb_occult_energy_su}",
+      "description": "Third-party 2-point evolution. When the eidolon hits with an unarmed, natural, or touch attack, the target makes a Will save or has a random minor granted ability stolen for 24 hours. The eidolon uses the ability for 1d4 minutes. It cannot steal vestigial companions.",
       "keywords": [
-        "3-point evolution",
-        "blindsense",
-        "burrow",
+        "Absorb Occult Energy",
+        "steal granted ability",
+        "minor granted ability",
+        "Will save",
+        "Pact Magic Unbound",
+        "3PP evolution",
+        "2-point evolution"
+      ]
+    },
+    {
+      "id": "alignment_smite",
+      "title": "Alignment Smite",
+      "anchor_heading": "#### Alignment Smite (Su) {#alignment_smite_su}",
+      "description": "2-point evolution letting the eidolon smite a target of a chosen alignment component opposing the summoner's. It is usable once per day as a swift action and adds +1d6 damage, with attacks treated as good-aligned against DR. A second daily use is available at 10th level for 1 more point. It requires summoner level 5 and cannot be taken by evil or true neutral summoners.",
+      "keywords": [
+        "Alignment Smite",
+        "smite",
+        "swift action",
+        "opposed alignment",
+        "+1d6 damage",
         "damage reduction",
-        "frightful presence",
-        "swallow whole"
+        "summoner level 5",
+        "2-point evolution"
+      ]
+    },
+    {
+      "id": "channel_resistance",
+      "title": "Channel Resistance",
+      "anchor_heading": "#### Channel Resistance (Ex) {#channel_resistance_ex}",
+      "description": "2-point evolution giving the eidolon +2 on saves against channel energy, including effects like Command Undead. It can rise to +4 at 7th level for 2 more points. It requires the undead appearance evolution.",
+      "keywords": [
+        "Channel Resistance",
+        "channel energy",
+        "save bonus",
+        "undead appearance",
+        "Command Undead",
+        "2-point evolution"
+      ]
+    },
+    {
+      "id": "2point_evolutions_constrict",
+      "title": "2-Point Evolutions: Constrict",
+      "anchor_heading": "#### Constrict (Ex) {#constrict_ex}",
+      "description": "2-point evolution that adds damage when the eidolon grapples with the grab evolution, equal to the damage of the attack used for grab. It is only available to serpentine eidolons.",
+      "keywords": [
+        "Constrict",
+        "grab",
+        "grapple damage",
+        "serpentine base form",
+        "2-point evolution",
+        "2-Point Evolutions: Constrict"
+      ]
+    },
+    {
+      "id": "energy_attacks",
+      "title": "Energy Attacks, Extra Feat",
+      "anchor_heading": "#### Energy Attacks (Su) {#energy_attacks_su}",
+      "description": "Covers two 2-point evolutions. Energy Attacks makes all natural attacks deal an extra 1d6 acid, cold, electricity, or fire damage (summoner level 5). Extra Feat gives the eidolon a bonus feat whose prerequisites it must meet.",
+      "keywords": [
+        "Energy Attacks",
+        "Extra Feat",
+        "1d6 energy damage",
+        "acid",
+        "cold",
+        "electricity",
+        "fire",
+        "bonus feat",
+        "feat prerequisites",
+        "2-point evolution"
+      ],
+      "end_at_heading": "#### Flight (Ex or Su) {#flight_ex_or_su}"
+    },
+    {
+      "id": "flight_ex_or_su",
+      "title": "Flight (Ex or Su)",
+      "anchor_heading": "#### Flight (Ex or Su) {#flight_ex_or_su}",
+      "description": "2-point evolution granting a fly speed equal to base speed through wings, with maneuverability determined by size. For 2 more points the flight becomes magical and supernatural with perfect maneuverability. Extra points add 20 ft. of fly speed each. It requires summoner level 5.",
+      "keywords": [
+        "Flight",
+        "fly speed",
+        "wings",
+        "maneuverability",
+        "perfect maneuverability",
+        "supernatural flight",
+        "summoner level 5",
+        "2-point evolution"
+      ]
+    },
+    {
+      "id": "2point_evolutions_gore",
+      "title": "2-Point Evolutions: Gore",
+      "anchor_heading": "#### Gore (Ex) {#gore_ex}",
+      "description": "2-point evolution granting a primary gore attack from horns. It deals 1d6 damage, 1d8 if Large, or 2d6 if Huge.",
+      "keywords": [
+        "Gore",
+        "gore attack",
+        "horns",
+        "primary attack",
+        "natural attack",
+        "2-point evolution",
+        "2-Point Evolutions: Gore"
+      ]
+    },
+    {
+      "id": "2point_evolutions_grab",
+      "title": "2-Point Evolutions: Grab",
+      "anchor_heading": "#### Grab (Ex) {#grab_ex}",
+      "description": "2-point evolution giving the grab ability on a chosen attack type (bite, claw, pincers, slam, tail slap, or tentacle). A successful hit allows a free combat maneuver check to grapple a target one size smaller or less. The eidolon gets +4 on CMB checks to grapple.",
+      "keywords": [
+        "Grab",
+        "grapple",
+        "combat maneuver check",
+        "+4 CMB",
+        "free combat maneuver",
+        "2-point evolution",
+        "2-Point Evolutions: Grab"
+      ]
+    },
+    {
+      "id": "2point_evolutions_head",
+      "title": "2-Point Evolutions: Head",
+      "anchor_heading": "#### Head (Ex) {#head_ex}",
+      "description": "2-point evolution adding an extra head, which gives no attacks itself but allows additional head-based evolutions such as bite, gore, or breath weapon. It can be selected multiple times.",
+      "keywords": [
+        "Head",
+        "additional head",
+        "extra head",
+        "bite",
+        "gore",
+        "breath weapon",
+        "2-point evolution",
+        "2-Point Evolutions: Head"
+      ]
+    },
+    {
+      "id": "2point_evolutions_immunity",
+      "title": "2-Point Evolutions: Immunity",
+      "anchor_heading": "#### Immunity (Su) {#immunity_su}",
+      "description": "2-point evolution granting immunity to one energy type (acid, cold, electricity, fire, or sonic). It can be taken repeatedly for different types and requires summoner level 7.",
+      "keywords": [
+        "Immunity",
+        "energy immunity",
+        "acid",
+        "cold",
+        "electricity",
+        "fire",
+        "sonic",
+        "summoner level 7",
+        "2-point evolution",
+        "2-Point Evolutions: Immunity"
+      ]
+    },
+    {
+      "id": "keen_scent",
+      "title": "Keen Scent",
+      "anchor_heading": "#### Keen Scent (Ex) {#keen_scent_ex}",
+      "description": "2-point evolution extending the eidolon's scent to a 180-foot radius underwater and letting it detect blood in water up to a mile away. It requires the gills and scent evolutions.",
+      "keywords": [
+        "Keen Scent",
+        "scent",
+        "underwater scent",
+        "detect blood",
+        "gills",
+        "2-point evolution"
+      ]
+    },
+    {
+      "id": "2point_evolutions_limbs",
+      "title": "2-Point Evolutions: Limbs",
+      "anchor_heading": "#### Limbs (Ex) {#limbs_ex}",
+      "description": "2-point evolution adding a pair of limbs, either legs (+10 ft. base speed per pair) or arms with hands. Arms can wield weapons and support other attack evolutions but give no attacks themselves. It can be selected multiple times.",
+      "keywords": [
+        "Limbs",
+        "additional legs",
+        "additional arms",
+        "base speed increase",
+        "wield weapons",
+        "2-point evolution",
+        "2-Point Evolutions: Limbs"
+      ]
+    },
+    {
+      "id": "minor_magic",
+      "title": "Minor Magic",
+      "anchor_heading": "#### Minor Magic (Sp) {#minor_magic_sp}",
+      "description": "2-point evolution letting the eidolon cast one chosen spell from a list of low-level spells as a spell-like ability once per day. At 7th level, 2 more points raise this to three times per day. Caster level is HD – 2, and it requires Charisma 11, basic magic, and summoner level 4. It can be taken repeatedly for new spells.",
+      "keywords": [
+        "Minor Magic",
+        "spell-like ability",
+        "eidolon spell list",
+        "basic magic",
+        "caster level HD – 2",
+        "Charisma 11",
+        "summoner level 4",
+        "2-point evolution"
+      ]
+    },
+    {
+      "id": "2point_evolutions_poison",
+      "title": "2-Point Evolutions: Poison",
+      "anchor_heading": "#### Poison (Ex) {#poison_ex}",
+      "description": "2-point evolution making a bite or sting attack poisonous. Eidolon poison deals 1d4 Str damage over 4 rounds with a Fort save DC of 10 + 1/2 HD + Con modifier. For 2 more points it deals Con damage. It requires summoner level 7.",
+      "keywords": [
+        "Poison",
+        "eidolon poison",
+        "bite",
+        "sting",
+        "Strength damage",
+        "Constitution damage",
+        "Fortitude save DC",
+        "summoner level 7",
+        "2-point evolution",
+        "2-Point Evolutions: Poison"
+      ]
+    },
+    {
+      "id": "2point_evolutions_rake",
+      "title": "2-Point Evolutions: Rake",
+      "anchor_heading": "#### Rake (Ex) {#rake_ex}",
+      "description": "2-point evolution giving two primary rake attacks against a grappled foe each time the eidolon succeeds on a grapple check. Damage is 1d4 (1d6 Large, 1d8 Huge). It is available only to quadrupeds, counts as one natural attack toward the maximum, and requires summoner level 4.",
+      "keywords": [
+        "Rake",
+        "rake attacks",
+        "grappled foe",
+        "quadruped base form",
+        "summoner level 4",
+        "2-point evolution",
+        "2-Point Evolutions: Rake"
+      ]
+    },
+    {
+      "id": "2point_evolutions_rend",
+      "title": "2-Point Evolutions: Rend",
+      "anchor_heading": "#### Rend (Ex) {#rend_ex}",
+      "description": "2-point evolution dealing extra damage when two claw attacks hit the same target in a round. The extra damage is one claw's damage plus 1-1/2 times Strength modifier. It requires the claws evolution and summoner level 6.",
+      "keywords": [
+        "Rend",
+        "claw attacks",
+        "extra damage",
+        "claws evolution",
+        "summoner level 6",
+        "2-point evolution",
+        "2-Point Evolutions: Rend"
+      ]
+    },
+    {
+      "id": "rider_bond",
+      "title": "Rider Bond",
+      "anchor_heading": "#### Rider Bond (Ex) {#rider_bond_ex}",
+      "description": "2-point evolution giving the summoner a Ride bonus equal to half summoner level and Mounted Combat as a bonus feat while riding the eidolon. It requires the mount evolution. A note says shadow blend and shadow form are common among fetchling summoners but available to any summoner.",
+      "keywords": [
+        "Rider Bond",
+        "Ride bonus",
+        "Mounted Combat",
+        "mount evolution",
+        "riding eidolon",
+        "2-point evolution"
+      ]
+    },
+    {
+      "id": "shadow_blend",
+      "title": "Shadow Blend",
+      "anchor_heading": "#### Shadow Blend (Su)\\* {#shadow_blend_su}",
+      "description": "2-point evolution giving the eidolon 20% concealment in any lighting other than bright light, or 50% total concealment if it also has shadow form. It can be suspended or resumed as a free action.",
+      "keywords": [
+        "Shadow Blend",
+        "concealment",
+        "20% miss chance",
+        "50% miss chance",
+        "shadow form",
+        "free action",
+        "2-point evolution"
+      ]
+    },
+    {
+      "id": "shadow_form",
+      "title": "Shadow Form",
+      "anchor_heading": "#### Shadow Form (Su)\\* {#shadow_form_su}",
+      "description": "2-point evolution making the eidolon shadowy, granting constant 20% concealment and melee attacks that affect incorporeal creatures as ghost touch. Its melee attacks deal only half damage to corporeal creatures.",
+      "keywords": [
+        "Shadow Form",
+        "concealment",
+        "incorporeal",
+        "ghost touch",
+        "half damage to corporeal",
+        "2-point evolution"
+      ]
+    },
+    {
+      "id": "shared_slot",
+      "title": "Shared Slot",
+      "anchor_heading": "#### Shared Slot (Su) {#shared_slot_su}",
+      "description": "2-point evolution letting a magic item worn in a chosen slot by the eidolon stay active even if the summoner wears an item in that slot. It can be selected multiple times, each for a new slot.",
+      "keywords": [
+        "Shared Slot",
+        "magic item slot",
+        "eidolon magic items",
+        "shared item slot",
+        "2-point evolution"
+      ]
+    },
+    {
+      "id": "2point_evolutions_sickening",
+      "title": "2-Point Evolutions: Sickening",
+      "anchor_heading": "#### Sickening (Ex) {#sickening_ex}",
+      "description": "2-point evolution creating a 20-foot aura that sickens living creatures other than the summoner for 1 round unless they pass a Fortitude save (DC 10 + 1/2 HD + Con modifier). Creatures that save are immune for 24 hours.",
+      "keywords": [
+        "Sickening",
+        "sickened",
+        "20-foot aura",
+        "Fortitude save",
+        "24 hour immunity",
+        "2-point evolution",
+        "2-Point Evolutions: Sickening"
+      ]
+    },
+    {
+      "id": "2point_evolutions_trample",
+      "title": "2-Point Evolutions: Trample",
+      "anchor_heading": "#### Trample (Ex) {#trample_ex}",
+      "description": "2-point evolution letting the eidolon trample smaller creatures as a full-round action like an overrun without a check. Damage is 1d6 (1d8 Large, 2d6 Huge) plus 1-1/2 Str modifier, and targets may take attacks of opportunity at –4 or make a Reflex save for half. It is only available to biped or quadruped forms.",
+      "keywords": [
+        "Trample",
+        "overrun",
+        "full-round action",
+        "Reflex save for half",
+        "attack of opportunity –4",
+        "biped",
+        "quadruped",
+        "2-point evolution",
+        "2-Point Evolutions: Trample"
+      ]
+    },
+    {
+      "id": "2point_evolutions_tremorsense",
+      "title": "2-Point Evolutions: Tremorsense",
+      "anchor_heading": "#### Tremorsense (Ex) {#tremorsense_ex}",
+      "description": "Eidolon evolution granting tremorsense out to 30 feet. It works like blindsense, but only if both the eidolon and the creature being pinpointed are touching the ground. Requires summoner level 7.",
+      "keywords": [
+        "Tremorsense",
+        "tremorsense evolution",
+        "eidolon evolution",
+        "2-point evolution",
+        "pinpoint creatures",
+        "blindsense",
+        "summoner level 7"
+      ]
+    },
+    {
+      "id": "2point_evolutions_trip",
+      "title": "2-Point Evolutions: Trip",
+      "anchor_heading": "#### Trip (Ex) {#trip_ex}",
+      "description": "Eidolon evolution that gives a bite attack a free trip combat maneuver check on a hit, knocking the target prone. Failure does not trip the eidolon in return. Works only on creatures the eidolon's size or smaller and requires the bite evolution.",
+      "keywords": [
+        "Trip",
+        "trip evolution",
+        "eidolon evolution",
+        "2-point evolution",
+        "bite attack",
+        "free combat maneuver",
+        "prone",
+        "knocked prone"
+      ]
+    },
+    {
+      "id": "undead_appearance",
+      "title": "Undead Appearance",
+      "anchor_heading": "#### Undead Appearance (Ex) {#undead_appearance_ex}",
+      "description": "Eidolon evolution that makes the eidolon look undead. Negative energy heals it, positive energy harms it, undead-targeting spells affect it, and it gains +2 saves against disease, exhaustion, fatigue, paralysis, poison, sleep, and stunning. The bonus rises to +4 at 7th level and immunity at 12th level for extra points, and the eidolon remains an outsider.",
+      "keywords": [
+        "Undead Appearance",
+        "eidolon evolution",
+        "2-point evolution",
+        "negative energy heals",
+        "positive energy harms",
+        "channel energy",
+        "command undead",
+        "save bonus",
+        "immunity upgrade",
+        "outsider"
+      ]
+    },
+    {
+      "id": "weapon_training",
+      "title": "Weapon Training",
+      "anchor_heading": "#### Weapon Training (Ex) {#weapon_training_ex}",
+      "description": "Eidolon evolution granting Simple Weapon Proficiency as a bonus feat. Spending 2 more evolution points adds proficiency with all martial weapons.",
+      "keywords": [
+        "Weapon Training",
+        "eidolon evolution",
+        "2-point evolution",
+        "Simple Weapon Proficiency",
+        "martial weapons proficiency",
+        "bonus feat"
+      ]
+    },
+    {
+      "id": "3point_evolutions_blindsense",
+      "title": "3-Point Evolutions: Blindsense",
+      "anchor_heading": "#### Blindsense (Ex) {#blindsense_ex}",
+      "description": "Eidolon evolution granting blindsense out to 30 feet. It pinpoints unseen creatures without a Perception check, but they keep total concealment and the eidolon still loses its Dexterity bonus to AC against them. Requires summoner level 9.",
+      "keywords": [
+        "Blindsense",
+        "blindsense evolution",
+        "eidolon evolution",
+        "3-point evolution",
+        "pinpoint unseen creatures",
+        "total concealment",
+        "summoner level 9"
+      ]
+    },
+    {
+      "id": "3point_evolutions_burrow",
+      "title": "3-Point Evolutions: Burrow",
+      "anchor_heading": "#### Burrow (Ex) {#burrow_ex}",
+      "description": "Eidolon evolution granting a burrow speed equal to half its base speed through dirt, clay, sand, and earth, leaving no tunnel or surface trace. Requires summoner level 9.",
+      "keywords": [
+        "Burrow",
+        "burrow speed",
+        "eidolon evolution",
+        "3-point evolution",
+        "burrowing",
+        "summoner level 9"
+      ]
+    },
+    {
+      "id": "celestial_appearance",
+      "title": "Celestial Appearance",
+      "anchor_heading": "#### Celestial Appearance (Ex) {#celestial_appearance_ex}",
+      "description": "Good-aligned eidolon evolution that makes the eidolon look celestial. Effects keyed to the good subtype affect it, it gains +2 saves against disease, petrification, poison, and electricity, and it gains spell resistance against evil spells. Upgrades at 7th level (+4 saves, SR against evil creatures) and 12th level (immunity, SR 11 + HD).",
+      "keywords": [
+        "Celestial Appearance",
+        "eidolon evolution",
+        "3-point evolution",
+        "good alignment prerequisite",
+        "good subtype",
+        "spell resistance",
+        "save bonus",
+        "immunity upgrade",
+        "evil descriptor"
+      ]
+    },
+    {
+      "id": "damage_reduction",
+      "title": "Damage Reduction",
+      "anchor_heading": "#### Damage Reduction (Su) {#damage_reduction_su}",
+      "description": "Eidolon evolution granting DR 5 that is bypassed by weapons of a chosen alignment (chaotic, evil, good, or lawful) opposite one of the eidolon's own. It rises to DR 10 at 12th level for 2 more points. Requires summoner level 9.",
+      "keywords": [
+        "Damage Reduction",
+        "DR 5",
+        "DR 10",
+        "eidolon evolution",
+        "3-point evolution",
+        "alignment damage reduction",
+        "bypassed by alignment",
+        "summoner level 9"
+      ]
+    },
+    {
+      "id": "fiendish_appearance",
+      "title": "Fiendish Appearance",
+      "anchor_heading": "#### Fiendish Appearance (Ex) {#fiendish_appearance_ex}",
+      "description": "Evil-aligned eidolon evolution that makes the eidolon look fiendish. Effects keyed to the evil subtype affect it, it gains +2 saves against acid, disease, fire, and poison, and it gains spell resistance against good spells. Upgrades at 7th level (+4 saves, SR against good creatures) and 12th level (immunity, SR 11 + HD).",
+      "keywords": [
+        "Fiendish Appearance",
+        "eidolon evolution",
+        "3-point evolution",
+        "evil alignment prerequisite",
+        "evil subtype",
+        "spell resistance",
+        "save bonus",
+        "immunity upgrade",
+        "good descriptor"
+      ]
+    },
+    {
+      "id": "frightful_presence",
+      "title": "Frightful Presence",
+      "anchor_heading": "#### Frightful Presence (Ex) {#frightful_presence_ex}",
+      "description": "Eidolon evolution granting frightful presence as part of an offensive action. Opponents within 30 feet must make a Will save or be shaken for 3d6 rounds, or frightened if the eidolon has at least 4 more HD. Foes with more HD are immune. Requires summoner level 11.",
+      "keywords": [
+        "Frightful Presence",
+        "eidolon evolution",
+        "3-point evolution",
+        "shaken",
+        "frightened",
+        "Will save",
+        "save DC",
+        "summoner level 11"
+      ]
+    },
+    {
+      "id": "major_magic",
+      "title": "Major Magic",
+      "anchor_heading": "#### Major Magic (Sp) {#major_magic_sp}",
+      "description": "Eidolon evolution granting one spell-like ability from a list (acid arrow, cure moderate wounds, darkness, invisibility, scorching ray, etc.), usable once per day or three times per day at 10th level for extra points. Caster level is HD − 2. Requires Charisma 12, minor magic, and summoner level 7. It can be taken multiple times, each for a new spell.",
+      "keywords": [
+        "Major Magic",
+        "eidolon evolution",
+        "3-point evolution",
+        "spell-like ability",
+        "spell list",
+        "minor magic prerequisite",
+        "caster level",
+        "save DC",
+        "Charisma 12",
+        "summoner level 7"
+      ]
+    },
+    {
+      "id": "3point_evolutions_sacrifice",
+      "title": "3-Point Evolutions: Sacrifice",
+      "anchor_heading": "#### Sacrifice (Su) {#sacrifice_su}",
+      "description": "Eidolon evolution letting it spend a standard action to sacrifice up to 2 hit points per Hit Die and touch a creature, healing that creature for half the amount sacrificed.",
+      "keywords": [
+        "Sacrifice",
+        "eidolon evolution",
+        "3-point evolution",
+        "heal another creature",
+        "sacrifice hit points",
+        "touch",
+        "standard action"
+      ]
+    },
+    {
+      "id": "see_in_darkness",
+      "title": "See in Darkness",
+      "anchor_heading": "#### See in Darkness (Su) {#see_in_darkness_su}",
+      "description": "Eidolon evolution letting it see perfectly in darkness of any kind, including deeper darkness. Requires summoner level 9.",
+      "keywords": [
+        "See in Darkness",
+        "eidolon evolution",
+        "3-point evolution",
+        "deeper darkness",
+        "magical darkness",
+        "summoner level 9"
+      ]
+    },
+    {
+      "id": "swallow_whole",
+      "title": "Swallow Whole",
+      "anchor_heading": "#### Swallow Whole (Ex) {#swallow_whole_ex}",
+      "description": "Eidolon evolution that lets it swallow a creature it has grappled with its bite, using a combat maneuver check on a target up to one size smaller. Swallowed creatures take bite damage plus 1d6 bludgeoning each round and can cut free with a light slashing or piercing weapon or escape the grapple. Requires the grab evolution on a bite and summoner level 9.",
+      "keywords": [
+        "Swallow Whole",
+        "eidolon evolution",
+        "3-point evolution",
+        "grab evolution",
+        "bite attack",
+        "grappled",
+        "cut free",
+        "combat maneuver",
+        "swallowed creature",
+        "summoner level 9"
+      ]
+    },
+    {
+      "id": "3point_evolutions_web",
+      "title": "3-Point Evolutions: Web",
+      "anchor_heading": "#### Web (Ex) {#web_ex}",
+      "description": "Eidolon evolution granting webs: it can support itself and one same-size creature, climb its webs, and throw webbing 8 times per day as a ranged touch attack that entangles a creature up to one size larger. Escape Artist or Strength check DCs, web hit points, and range are given. Requires the climb evolution and summoner level 7.",
+      "keywords": [
+        "Web",
+        "eidolon evolution",
+        "3-point evolution",
+        "spinnerets",
+        "webbing",
+        "entangled",
+        "ranged touch attack",
+        "Escape Artist",
+        "climb evolution",
+        "summoner level 7"
       ]
     },
     {
@@ -195,15 +765,17 @@
       "id": "eidolon_models_overview",
       "title": "Eidolon Models Overview",
       "anchor_heading": "## Eidolon Models",
-      "description": "Introduction to pre-built eidolon models that provide shortcuts for creating eidolons with specific themes and appearances",
+      "description": "Introduces eidolon models, pre-built examples of base forms and evolutions for building an eidolon with a given look or theme. Models do not change the eidolon's type or grant unique abilities. Explains the Base Form, Primary Evolutions, and Additional Evolutions entries and the evolution point totals.",
       "keywords": [
-        "eidolon models",
-        "pre-built",
-        "theme",
-        "appearance",
+        "Eidolon Models",
+        "Eidolon Models Overview",
+        "base form",
         "primary evolutions",
-        "secondary evolutions"
-      ]
+        "additional evolutions",
+        "evolution points",
+        "eidolon build shortcut"
+      ],
+      "end_at_heading": "#### Aboleth {#aboleth}"
     },
     {
       "id": "aboleth_model",

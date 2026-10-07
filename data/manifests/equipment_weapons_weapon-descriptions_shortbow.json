@@ -1,0 +1,15 @@
+{
+  "file": "shortbow.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/shortbow/",
+  "source_name": "Weapon: Shortbow",
+  "sections": [
+    {
+      "id": "shortbow",
+      "title": "Shortbow",
+      "anchor_heading": "# Shortbow",
+      "description": "Statistics and description of the weapon Shortbow, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

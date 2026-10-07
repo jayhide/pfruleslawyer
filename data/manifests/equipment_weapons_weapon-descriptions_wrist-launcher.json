@@ -1,0 +1,15 @@
+{
+  "file": "wrist-launcher.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/wrist-launcher/",
+  "source_name": "Weapon: Wrist Launcher",
+  "sections": [
+    {
+      "id": "wrist_launcher",
+      "title": "Wrist Launcher",
+      "anchor_heading": "# Wrist Launcher",
+      "description": "Statistics and description of the weapon Wrist Launcher, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

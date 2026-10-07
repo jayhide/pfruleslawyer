@@ -1,0 +1,15 @@
+{
+  "file": "bill.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/bill/",
+  "source_name": "Weapon: Bill",
+  "sections": [
+    {
+      "id": "bill",
+      "title": "Bill",
+      "anchor_heading": "# Bill",
+      "description": "Statistics and description of the weapon Bill, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

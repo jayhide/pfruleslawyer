@@ -1,0 +1,15 @@
+{
+  "file": "boarding-pike.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/boarding-pike/",
+  "source_name": "Weapon: Pike, Boarding",
+  "sections": [
+    {
+      "id": "boarding_pike",
+      "title": "Pike, Boarding",
+      "anchor_heading": "# Pike, Boarding",
+      "description": "Statistics and description of the weapon Pike, Boarding, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

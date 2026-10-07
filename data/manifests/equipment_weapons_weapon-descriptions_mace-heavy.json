@@ -1,0 +1,15 @@
+{
+  "file": "mace-heavy.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/mace-heavy/",
+  "source_name": "Weapon: Mace, Heavy",
+  "sections": [
+    {
+      "id": "mace_heavy",
+      "title": "Mace, Heavy",
+      "anchor_heading": "# Mace, Heavy",
+      "description": "Statistics and description of the weapon Mace, Heavy, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

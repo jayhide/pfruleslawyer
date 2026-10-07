@@ -10,7 +10,7 @@ from chromadb.utils import embedding_functions
 from pfruleslawyer.core import Section
 from pfruleslawyer.extraction import SectionExtractor
 from .lemmatizer import Lemmatizer
-from .reranker import Reranker, RERANK_WEIGHT, DEFAULT_RERANKER
+from .reranker import Reranker, RERANK_WEIGHT, RERANK_CANDIDATES, DEFAULT_RERANKER
 
 # Default embedding model for ChromaDB's default function
 DEFAULT_MODEL = "all-MiniLM-L6-v2"
@@ -25,9 +25,23 @@ DEFAULT_PERSIST_DIR = Path(__file__).parent.parent.parent.parent / "data" / "vec
 DEFAULT_MANIFESTS_DIR = Path(__file__).parent.parent.parent.parent / "data" / "manifests"
 DEFAULT_CONFIG_PATH = Path(__file__).parent.parent.parent.parent / "config" / "preprocess_config.yaml"
 
+# All sections (metadata + full content), written at build time
+SECTIONS_FILENAME = "sections.json"
+
+# Passage splitting. The default embedder (all-MiniLM-L6-v2 via ONNX) truncates
+# at 256 tokens, roughly 1000 characters, so each section is embedded as a set
+# of passages around that size and collapsed back to its parent section at
+# query time. The section remains the unit that is returned and delivered.
+PASSAGE_TARGET_CHARS = 1000
+PASSAGE_MAX_CHARS = 1400
+PASSAGE_MIN_CHARS = 150
+PASSAGE_OVERLAP_CHARS = 150
+
 # Precomputed lemmatized indices
 LEMMATIZED_INDICES_FILENAME = "lemmatized_indices.json"
-LEMMATIZED_INDICES_VERSION = 1
+# Bump when lemmatization rules change so stale indices are rebuilt.
+# v2: spaCy lemma for known words, Porter only for unknown; markdown escapes stripped.
+LEMMATIZED_INDICES_VERSION = 2
 
 
 def strip_markdown_links(text: str) -> str:
@@ -124,8 +138,173 @@ def extract_headings_from_content(content: str) -> list[tuple[str, str | None]]:
     return headings
 
 
+def _heading_text(line: str) -> str | None:
+    """Return the heading text of a markdown heading line, else None."""
+    match = re.match(r'^#{1,6}\s+(.+?)\s*$', line)
+    if not match:
+        return None
+    text = match.group(1)
+    text = re.sub(r'\{#[^}]+\}\s*$', '', text).strip()
+    return text.strip('* ')
+
+
+def _split_long_line(line: str, max_chars: int) -> list[str]:
+    """Split a single overlong line at sentence ends, else at spaces."""
+    pieces: list[str] = []
+    rest = line
+    while len(rest) > max_chars:
+        window = rest[:max_chars]
+        cut = max(window.rfind('. '), window.rfind('! '), window.rfind('? '), window.rfind('| '))
+        if cut < max_chars // 2:
+            cut = window.rfind(' ')
+        if cut <= 0:
+            cut = max_chars
+        else:
+            cut += 1
+        pieces.append(rest[:cut].rstrip())
+        rest = rest[cut:].lstrip()
+    if rest:
+        pieces.append(rest)
+    return pieces
+
+
+def _hard_split(text: str, max_chars: int, overlap: int) -> list[str]:
+    """Split oversized text on line boundaries with a small overlap.
+
+    Lines longer than ``max_chars`` (single-line paragraphs, long table
+    rows) are first broken at sentence boundaries.
+    """
+    lines: list[str] = []
+    for line in text.split('\n'):
+        if len(line) > max_chars:
+            lines.extend(_split_long_line(line, max_chars))
+        else:
+            lines.append(line)
+
+    pieces: list[str] = []
+    current: list[str] = []
+    size = 0
+    for line in lines:
+        if size + len(line) + 1 > max_chars and current:
+            pieces.append('\n'.join(current))
+            # Carry over trailing lines as overlap for continuity
+            carried: list[str] = []
+            carried_size = 0
+            for prev in reversed(current):
+                if carried_size + len(prev) + 1 > overlap:
+                    break
+                carried.insert(0, prev)
+                carried_size += len(prev) + 1
+            current = carried
+            size = carried_size
+        current.append(line)
+        size += len(line) + 1
+    if current:
+        pieces.append('\n'.join(current))
+    return pieces
+
+
+def split_into_passages(
+    content: str,
+    target_chars: int = PASSAGE_TARGET_CHARS,
+    max_chars: int = PASSAGE_MAX_CHARS,
+    min_chars: int = PASSAGE_MIN_CHARS,
+    overlap: int = PASSAGE_OVERLAP_CHARS,
+) -> list[dict]:
+    """Split section content into embedding-sized passages.
+
+    Boundaries come from the markdown structure: first at headings, then at
+    paragraph breaks, and only as a last resort at line boundaries. Each
+    passage records the heading it falls under so the best-matching passage
+    can be reported alongside its parent section.
+
+    Args:
+        content: Full markdown content of a section
+        target_chars: Preferred passage size
+        max_chars: Size above which a block is split further
+        min_chars: Passages shorter than this are merged into the previous one
+        overlap: Characters carried over when splitting on line boundaries
+
+    Returns:
+        List of {"heading": str | None, "text": str}, in document order
+    """
+    # 1. Split at headings
+    blocks: list[tuple[str | None, list[str]]] = []
+    heading: str | None = None
+    lines: list[str] = []
+    for line in content.split('\n'):
+        h = _heading_text(line)
+        if h is not None:
+            if lines:
+                blocks.append((heading, lines))
+            heading = h
+            lines = [line]
+        else:
+            lines.append(line)
+    if lines:
+        blocks.append((heading, lines))
+
+    # 2. Split oversized blocks at paragraph breaks, then lines
+    passages: list[dict] = []
+    for heading, block_lines in blocks:
+        text = '\n'.join(block_lines).strip()
+        if not text:
+            continue
+        if len(text) <= max_chars:
+            passages.append({"heading": heading, "text": text})
+            continue
+
+        paragraphs = [p for p in re.split(r'\n\s*\n', text) if p.strip()]
+        current: list[str] = []
+        size = 0
+        for para in paragraphs:
+            if len(para) > max_chars:
+                if current:
+                    passages.append({"heading": heading, "text": '\n\n'.join(current)})
+                    current, size = [], 0
+                for piece in _hard_split(para, max_chars, overlap):
+                    passages.append({"heading": heading, "text": piece})
+                continue
+            if size + len(para) + 2 > target_chars and current:
+                passages.append({"heading": heading, "text": '\n\n'.join(current)})
+                current, size = [], 0
+            current.append(para)
+            size += len(para) + 2
+        if current:
+            passages.append({"heading": heading, "text": '\n\n'.join(current)})
+
+    # 3. Merge fragments too small to be meaningful on their own. Small
+    #    fragments are usually a heading plus a one-line lead-in, so they are
+    #    merged forward into what follows them rather than back into the
+    #    previous heading's text.
+    merged: list[dict] = []
+    pending: dict | None = None
+    for passage in passages:
+        if pending is not None:
+            passage = {
+                "heading": passage["heading"] or pending["heading"],
+                "text": pending["text"] + '\n\n' + passage["text"],
+            }
+            pending = None
+        if len(passage["text"]) < min_chars:
+            pending = passage
+        else:
+            merged.append(passage)
+    if pending is not None:
+        if merged:
+            merged[-1]["text"] += '\n\n' + pending["text"]
+        else:
+            merged.append(pending)
+    return merged
+
+
 class RulesVectorStore:
-    """Vector store for Pathfinder rules sections."""
+    """Vector store for Pathfinder rules sections.
+
+    Sections are embedded as multiple passages (see ``split_into_passages``)
+    and collapsed back to their parent section at query time, so the unit of
+    retrieval is a passage but the unit of ranking and delivery is a section.
+    """
 
     def __init__(
         self,
@@ -179,10 +358,12 @@ class RulesVectorStore:
         # Disambiguation rules for title matching
         self._disambiguation_rules: dict[str, dict] | None = None
 
-        # Metadata-only sections (categories with semantic_weight=0)
-        # These are not embedded, only stored for title/keyword matching
-        self._metadata_only_sections: dict[str, dict] | None = None
-        self._metadata_only_path = self.persist_dir / "metadata_only.json"
+        # All sections with full content, keyed by unique_id. Written at build
+        # time; the ChromaDB collection holds only passages and their parent ids.
+        # Sections from categories with semantic_weight=0 have no passages and
+        # are marked ``embedded: False``.
+        self._sections: dict[str, dict] | None = None
+        self._sections_path = self.persist_dir / SECTIONS_FILENAME
 
         # Path to precomputed lemmatized indices
         self._lemmatized_indices_path = self.persist_dir / LEMMATIZED_INDICES_FILENAME
@@ -242,23 +423,19 @@ class RulesVectorStore:
             return self._category_weights[category]
         return self._category_weights["_default"]
 
-    def _load_metadata_only_sections(self) -> None:
-        """Load metadata-only sections from persistence.
+    def _load_sections(self) -> dict[str, dict]:
+        """Load the section store (metadata + content for every section)."""
+        if self._sections is not None:
+            return self._sections
 
-        These are sections from categories with semantic_weight=0 that don't
-        need embeddings but still need to be searchable by title/keyword.
-        """
-        if self._metadata_only_sections is not None:
-            return
-
-        self._metadata_only_sections = {}
-
-        if self._metadata_only_path.exists():
-            try:
-                with open(self._metadata_only_path, encoding="utf-8") as f:
-                    self._metadata_only_sections = json.load(f)
-            except (json.JSONDecodeError, IOError):
-                pass  # Start with empty dict if file is invalid
+        if not self._sections_path.exists():
+            raise FileNotFoundError(
+                f"{self._sections_path} not found. The index format changed to "
+                f"passage embeddings; run `pfrules-vectordb --build` to rebuild."
+            )
+        with open(self._sections_path, encoding="utf-8") as f:
+            self._sections = json.load(f)
+        return self._sections
 
     def _load_keyword_index(self) -> None:
         """Load keyword and subheading indices.
@@ -406,15 +583,8 @@ class RulesVectorStore:
                     if base_url not in self._anchor_id_index:
                         self._anchor_id_index[base_url] = {}
 
-                    # Get content from ChromaDB or metadata-only storage
-                    self._load_metadata_only_sections()
-                    content = ""
-                    if unique_id in self._metadata_only_sections:
-                        content = self._metadata_only_sections[unique_id].get("content", "")
-                    else:
-                        result = self.collection.get(ids=[unique_id], include=["metadatas"])
-                        if result["ids"] and result["metadatas"]:
-                            content = result["metadatas"][0].get("content", "")
+                    # Get content from the section store
+                    content = self._load_sections().get(unique_id, {}).get("content", "")
 
                     if content:
                         # Extract headings with anchor IDs from content
@@ -433,6 +603,15 @@ class RulesVectorStore:
                             if heading_lemma not in self._subheading_index:
                                 self._subheading_index[heading_lemma] = []
                             self._subheading_index[heading_lemma].append(unique_id)
+
+    def rebuild_lemmatized_indices(self) -> None:
+        """Rebuild and persist the lemmatized indices without re-embedding.
+
+        Use this after a change to lemmatization rules; it is much faster than
+        a full ``--build`` because the ChromaDB embeddings are left untouched.
+        """
+        self._build_lemmatized_indices()
+        self._save_lemmatized_indices()
 
     def _save_lemmatized_indices(self) -> None:
         """Persist precomputed lemmatized indices to disk.
@@ -480,9 +659,16 @@ class RulesVectorStore:
 
         # Check if we have this URL in our index
         if base_url not in self._url_index:
-            # Try without trailing slash
+            # Try without trailing slash, then with a duplicated path
+            # segment collapsed (old site links like
+            # /wondrous-items/wondrous-items/e-g/feather-token)
             alt_url = base_url.rstrip("/")
-            if alt_url + "/" not in self._url_index and alt_url not in self._url_index:
+            collapsed = re.sub(r'/([^/]+)/\1/', r'/\1/', alt_url) + "/"
+            for candidate in (alt_url + "/", alt_url, collapsed, collapsed.rstrip("/")):
+                if candidate in self._url_index:
+                    base_url = candidate
+                    break
+            else:
                 return {"error": "URL not in database", "url": url}
 
         section_ids = self._url_index.get(base_url, [])
@@ -546,17 +732,11 @@ class RulesVectorStore:
         if not metadata:
             return {"error": "Section not found", "id": unique_id}
 
-        # Get full content from ChromaDB
-        result = self.collection.get(
-            ids=[unique_id],
-            include=["metadatas"]
-        )
-
-        if not result["ids"]:
+        # Get full content (original with links) from the section store
+        record = self._load_sections().get(unique_id)
+        if record is None:
             return {"error": "Section not in vector store", "id": unique_id}
-
-        # Return content from metadata (original with links)
-        content = result["metadatas"][0].get("content", "")
+        content = record.get("content", "")
 
         return {
             "id": unique_id,
@@ -666,15 +846,17 @@ class RulesVectorStore:
 
         return matches
 
-    def index_sections(self, sections: list[Section], batch_size: int = 50) -> int:
+    def index_sections(self, sections: list[Section], batch_size: int = 100) -> int:
         """Index sections into the vector store.
 
-        Sections from categories with semantic_weight=0 are stored as metadata-only
-        (no embeddings computed), while other sections are embedded in ChromaDB.
+        Every section is written to the section store. Sections from
+        categories with semantic_weight > 0 are additionally split into
+        passages which are embedded in ChromaDB with a ``parent_id`` pointing
+        back at the section.
 
         Args:
             sections: List of Section objects to index
-            batch_size: Number of sections to add at a time
+            batch_size: Number of passages to add at a time
 
         Returns:
             Number of sections indexed
@@ -682,89 +864,88 @@ class RulesVectorStore:
         # Load category weights to determine which sections need embeddings
         self._load_category_weights()
 
-        # Split sections by whether they need semantic embeddings
-        semantic_sections = []
-        metadata_only_sections = []
-
-        for section in sections:
-            weights = self._get_weights_for_category(section.category)
-            if weights.get("semantic_weight", 1.0) == 0:
-                metadata_only_sections.append(section)
-            else:
-                semantic_sections.append(section)
-
-        print(f"Indexing {len(sections)} sections ({len(semantic_sections)} semantic, {len(metadata_only_sections)} metadata-only)...")
-
         # Clear existing ChromaDB data
         existing = self.collection.count()
         if existing > 0:
-            print(f"Clearing {existing} existing documents from ChromaDB...")
+            print(f"Clearing {existing} existing passages from ChromaDB...")
             all_ids = self.collection.get()["ids"]
-            if all_ids:
-                self.collection.delete(ids=all_ids)
+            for i in range(0, len(all_ids), 5000):
+                self.collection.delete(ids=all_ids[i:i + 5000])
 
-        # Clear existing metadata-only sections
-        self._metadata_only_sections = {}
+        self._sections = {}
 
-        # Index semantic sections to ChromaDB (with embeddings)
-        for i in range(0, len(semantic_sections), batch_size):
-            batch = semantic_sections[i:i + batch_size]
+        # Build section store and passage list
+        passage_ids: list[str] = []
+        passage_docs: list[str] = []
+        passage_metas: list[dict] = []
+        embedded_count = 0
 
-            ids = []
-            documents = []
-            metadatas = []
-
-            for section in batch:
-                keywords_str = ", ".join(section.keywords)
-                stripped_content = strip_markdown_links(section.content)
-                doc_text = f"""Title: {section.title}
-Description: {section.description}
-Keywords: {keywords_str}
-
-{stripped_content}"""
-
-                unique_id = f"{section.source_file}::{section.id}"
-                ids.append(unique_id)
-                documents.append(doc_text)
-                metadatas.append({
-                    "title": section.title,
-                    "description": section.description,
-                    "keywords": keywords_str,
-                    "source_file": section.source_file,
-                    "source_name": section.source_name,
-                    "anchor_heading": section.anchor_heading,
-                    "content": section.content,
-                    "content_length": len(section.content),
-                    "category": section.category
-                })
-
-            self.collection.add(
-                ids=ids,
-                documents=documents,
-                metadatas=metadatas
-            )
-
-            print(f"  Indexed {min(i + batch_size, len(semantic_sections))}/{len(semantic_sections)}")
-
-        # Store metadata-only sections (no embedding computation)
-        print(f"Storing {len(metadata_only_sections)} metadata-only sections...")
-        for section in metadata_only_sections:
+        for section in sections:
+            weights = self._get_weights_for_category(section.category)
+            embedded = weights.get("semantic_weight", 1.0) != 0
             unique_id = f"{section.source_file}::{section.id}"
-            self._metadata_only_sections[unique_id] = {
+            keywords_str = ", ".join(section.keywords)
+
+            self._sections[unique_id] = {
                 "title": section.title,
                 "description": section.description,
-                "keywords": ", ".join(section.keywords),
+                "keywords": keywords_str,
                 "source_file": section.source_file,
                 "source_name": section.source_name,
                 "anchor_heading": section.anchor_heading,
                 "content": section.content,
                 "content_length": len(section.content),
-                "category": section.category
+                "category": section.category,
+                "embedded": embedded,
             }
+            if not embedded:
+                continue
+            embedded_count += 1
 
-        # Persist metadata-only sections to disk
-        with open(self._metadata_only_path, "w", encoding="utf-8") as f:
-            json.dump(self._metadata_only_sections, f)
+            for idx, passage in enumerate(split_into_passages(section.content)):
+                text = strip_markdown_links(passage["text"])
+                if idx == 0:
+                    doc_text = (
+                        f"Title: {section.title}\n"
+                        f"Description: {section.description}\n"
+                        f"Keywords: {keywords_str}\n\n{text}"
+                    )
+                else:
+                    heading = passage["heading"] or section.title
+                    doc_text = f"Title: {section.title}\nSection: {heading}\n\n{text}"
+
+                passage_ids.append(f"{unique_id}#p{idx}")
+                passage_docs.append(doc_text)
+                passage_metas.append({
+                    "parent_id": unique_id,
+                    "passage_index": idx,
+                    "heading": passage["heading"] or "",
+                    "title": section.title,
+                    "category": section.category,
+                    # Raw passage (links intact) for reranking and display
+                    "text": passage["text"],
+                })
+
+        print(
+            f"Indexing {len(sections)} sections "
+            f"({embedded_count} embedded as {len(passage_ids)} passages, "
+            f"{len(sections) - embedded_count} metadata-only)..."
+        )
+
+        for i in range(0, len(passage_ids), batch_size):
+            self.collection.add(
+                ids=passage_ids[i:i + batch_size],
+                documents=passage_docs[i:i + batch_size],
+                metadatas=passage_metas[i:i + batch_size],
+            )
+            done = min(i + batch_size, len(passage_ids))
+            if done % 1000 < batch_size or done == len(passage_ids):
+                print(f"  Embedded {done}/{len(passage_ids)} passages")
+
+        # Persist the section store
+        with open(self._sections_path, "w", encoding="utf-8") as f:
+            json.dump(self._sections, f)
+        print(f"Saved {len(self._sections)} sections to {self._sections_path}")
 
         # Build and persist lemmatized indices for fast loading at query time
         print("Building lemmatized indices...")
@@ -785,8 +966,11 @@ Keywords: {keywords_str}
     ) -> list[dict]:
         """Query the vector store for relevant sections.
 
-        Combines semantic vector search with exact keyword/subheading matching.
-        Optionally uses a cross-encoder to rerank results for better relevance.
+        Semantic search runs over passages; each section's semantic score is
+        the best score among its passages, and the matching passage is
+        returned as ``best_passage`` for reranking and display. Exact
+        keyword/subheading/title matches add boosts, and a reranker can
+        reorder the top candidates.
 
         Args:
             query_text: The search query
@@ -794,27 +978,38 @@ Keywords: {keywords_str}
             include_content: Whether to include full content in results
             rerank: Whether to use cross-encoder reranking (default True)
             reranker_model: Reranker model to use (default: ms-marco)
-            original_query: The original user question (for LLM reranker context
+            original_query: The original user question (for reranker context
                            when the search query differs from the original question)
 
         Returns:
             List of result dicts with id, title, description, score, and optionally content.
             If rerank=True, results include 'rerank_score' and are sorted by it.
         """
+        sections = self._load_sections()
+
         # Get exact keyword/subheading matches
         exact_matches = self._find_exact_matches(query_text)
 
-        # Fetch enough vector results to include most keyword matches
-        # More results = better chance keyword matches have real semantic scores
-        vector_n = max(n_results * 3, len(exact_matches) + n_results, 20)
+        # Fetch enough passages that the top sections are well represented;
+        # several passages of one section can land in the top results.
+        section_n = max(n_results * 3, len(exact_matches) + n_results, 20)
+        passage_n = min(section_n * 5, 300, max(self.collection.count(), 1))
         results = self.collection.query(
             query_texts=[query_text],
-            n_results=vector_n,
-            include=["documents", "metadatas", "distances"]
+            n_results=passage_n,
+            include=["metadatas", "distances"]
         )
 
-        # Build results dict keyed by ID for deduplication
-        results_by_id = {}
+        # Collapse passages to parents, keeping the best passage per section
+        best_by_parent: dict[str, dict] = {}
+        for meta, distance in zip(results["metadatas"][0], results["distances"][0]):
+            parent = meta["parent_id"]
+            if parent not in best_by_parent or distance < best_by_parent[parent]["distance"]:
+                best_by_parent[parent] = {
+                    "distance": distance,
+                    "text": meta.get("text", ""),
+                    "heading": meta.get("heading") or None,
+                }
 
         def _get_raw_matches(uid: str) -> dict[str, float]:
             """Get raw match counts for a uid, defaulting to zeros."""
@@ -841,113 +1036,77 @@ Keywords: {keywords_str}
             final_score = weighted_semantic + keyword_boost + subheading_boost + title_boost
             return final_score, weighted_semantic, keyword_boost, subheading_boost, title_boost
 
-        for i in range(len(results["ids"][0])):
-            uid = results["ids"][0][i]
-            raw_semantic_score = 1 / (1 + results["distances"][0][i])
-            category = results["metadatas"][0][i].get("category", "Uncategorized")
-
-            # Apply category-specific weights
-            raw_matches = _get_raw_matches(uid)
+        def _make_result(uid: str, distance: float, best: dict | None) -> dict | None:
+            record = sections.get(uid)
+            if record is None:
+                return None
+            category = record.get("category", "Uncategorized")
+            raw_semantic_score = 0.0 if distance == float("inf") else 1 / (1 + distance)
             final_score, weighted_semantic, keyword_boost, subheading_boost, title_boost = _apply_category_weights(
-                raw_semantic_score, raw_matches, category
+                raw_semantic_score, _get_raw_matches(uid), category
             )
-
-            results_by_id[uid] = {
+            return {
                 "id": uid,
-                "title": results["metadatas"][0][i]["title"],
-                "description": results["metadatas"][0][i]["description"],
-                "keywords": results["metadatas"][0][i]["keywords"],
-                "source_file": results["metadatas"][0][i]["source_file"],
-                "source_name": results["metadatas"][0][i].get("source_name") or self._fallback_source_name(results["metadatas"][0][i]["source_file"]),
+                "title": record["title"],
+                "description": record["description"],
+                "keywords": record["keywords"],
+                "source_file": record["source_file"],
+                "source_name": record.get("source_name") or self._fallback_source_name(record["source_file"]),
                 "category": category,
-                "distance": results["distances"][0][i],
+                "distance": distance,
                 "score": final_score,
                 "semantic_score": weighted_semantic,
                 "keyword_boost": keyword_boost,
                 "subheading_boost": subheading_boost,
                 "title_boost": title_boost,
-                # Return original content with links from metadata
-                "content": results["metadatas"][0][i].get("content") if include_content else None
+                "best_passage": best["text"] if best else None,
+                "best_passage_heading": best["heading"] if best else None,
+                # Original content with links from the section store
+                "content": record.get("content") if include_content else None,
             }
 
-        # Add any exact matches not in vector results
-        missing_ids = [uid for uid in exact_matches if uid not in results_by_id]
+        results_by_id: dict[str, dict] = {}
+        for uid, best in best_by_parent.items():
+            result = _make_result(uid, best["distance"], best)
+            if result is not None:
+                results_by_id[uid] = result
+
+        # Add any exact matches not reached by the passage search
+        missing_ids = [uid for uid in exact_matches if uid not in results_by_id and uid in sections]
         if missing_ids:
-            # Load metadata-only sections
-            self._load_metadata_only_sections()
+            embedded_ids = [uid for uid in missing_ids if sections[uid].get("embedded", True)]
+            metadata_only_ids = [uid for uid in missing_ids if not sections[uid].get("embedded", True)]
 
-            # Separate into metadata-only vs ChromaDB sections
-            metadata_only_ids = [uid for uid in missing_ids if uid in self._metadata_only_sections]
-            chromadb_ids = [uid for uid in missing_ids if uid not in self._metadata_only_sections]
-
-            # Handle metadata-only sections (no embedding lookup needed)
+            # Metadata-only sections carry no semantic score
             for uid in metadata_only_ids:
-                metadata = self._metadata_only_sections[uid]
-                category = metadata.get("category", "Uncategorized")
+                result = _make_result(uid, float("inf"), None)
+                if result is not None:
+                    results_by_id[uid] = result
 
-                # Apply category-specific weights (semantic_weight=0 for these)
-                raw_matches = _get_raw_matches(uid)
-                final_score, weighted_semantic, keyword_boost, subheading_boost, title_boost = _apply_category_weights(
-                    0.0, raw_matches, category  # No semantic score for metadata-only
-                )
-
-                results_by_id[uid] = {
-                    "id": uid,
-                    "title": metadata["title"],
-                    "description": metadata["description"],
-                    "keywords": metadata["keywords"],
-                    "source_file": metadata["source_file"],
-                    "source_name": metadata.get("source_name") or self._fallback_source_name(metadata["source_file"]),
-                    "category": category,
-                    "distance": float("inf"),  # No embedding distance
-                    "score": final_score,
-                    "semantic_score": weighted_semantic,
-                    "keyword_boost": keyword_boost,
-                    "subheading_boost": subheading_boost,
-                    "title_boost": title_boost,
-                    "content": metadata.get("content") if include_content else None
-                }
-
-            # Handle ChromaDB sections - compute their semantic scores
-            if chromadb_ids:
-                extra_results = self.collection.get(
-                    ids=chromadb_ids,
-                    include=["documents", "metadatas", "embeddings"]
-                )
-
-                # Get query embedding
+            # Embedded sections: score their passages against the query embedding
+            if embedded_ids:
                 query_embedding = self.embedding_fn([query_text])[0]
-
-                for i, uid in enumerate(extra_results["ids"]):
-                    # Compute cosine distance between query and document embedding
-                    doc_embedding = extra_results["embeddings"][i]
-                    distance = self._cosine_distance(query_embedding, doc_embedding)
-                    raw_semantic_score = 1 / (1 + distance)
-
-                    category = extra_results["metadatas"][i].get("category", "Uncategorized")
-
-                    # Apply category-specific weights
-                    raw_matches = _get_raw_matches(uid)
-                    final_score, weighted_semantic, keyword_boost, subheading_boost, title_boost = _apply_category_weights(
-                        raw_semantic_score, raw_matches, category
-                    )
-
-                    results_by_id[uid] = {
-                        "id": uid,
-                        "title": extra_results["metadatas"][i]["title"],
-                        "description": extra_results["metadatas"][i]["description"],
-                        "keywords": extra_results["metadatas"][i]["keywords"],
-                        "source_file": extra_results["metadatas"][i]["source_file"],
-                        "source_name": extra_results["metadatas"][i].get("source_name") or self._fallback_source_name(extra_results["metadatas"][i]["source_file"]),
-                        "category": category,
-                        "distance": distance,
-                        "score": final_score,
-                        "semantic_score": weighted_semantic,
-                        "keyword_boost": keyword_boost,
-                        "subheading_boost": subheading_boost,
-                        "title_boost": title_boost,
-                        "content": extra_results["metadatas"][i].get("content") if include_content else None
-                    }
+                extra = self.collection.get(
+                    where={"parent_id": {"$in": embedded_ids}},
+                    include=["metadatas", "embeddings"]
+                )
+                extra_best: dict[str, dict] = {}
+                for meta, embedding in zip(extra["metadatas"], extra["embeddings"]):
+                    # ChromaDB's default space is squared L2, which for unit
+                    # vectors equals 2 * cosine distance; match that scale.
+                    distance = 2 * self._cosine_distance(query_embedding, embedding)
+                    parent = meta["parent_id"]
+                    if parent not in extra_best or distance < extra_best[parent]["distance"]:
+                        extra_best[parent] = {
+                            "distance": distance,
+                            "text": meta.get("text", ""),
+                            "heading": meta.get("heading") or None,
+                        }
+                for uid in embedded_ids:
+                    best = extra_best.get(uid)
+                    result = _make_result(uid, best["distance"] if best else float("inf"), best)
+                    if result is not None:
+                        results_by_id[uid] = result
 
         # Sort by score and return top n
         sorted_results = sorted(results_by_id.values(), key=lambda x: x["score"], reverse=True)
@@ -956,8 +1115,9 @@ Keywords: {keywords_str}
         # (e.g., categories with semantic_weight=0 that had no title/keyword match)
         sorted_results = [r for r in sorted_results if r["score"] > 0]
 
-        # Take top candidates for reranking (more than n_results to give reranker options)
-        candidates = sorted_results[:n_results * 2] if rerank else sorted_results[:n_results]
+        # Take top candidates for reranking. The reranker can only promote what
+        # it sees, so hand it a pool well beyond n_results.
+        candidates = sorted_results[:max(n_results * 2, RERANK_CANDIDATES)] if rerank else sorted_results[:n_results]
 
         # Apply cross-encoder reranking if requested
         if rerank and candidates:
@@ -983,12 +1143,22 @@ Keywords: {keywords_str}
 
     def get_stats(self) -> dict:
         """Get statistics about the vector store."""
-        return {
-            "collection_name": self.collection_name,
-            "document_count": self.collection.count(),
+        passage_count = self.collection.count()
+        stats = {
+            "passage_count": passage_count,
             "embedding_model": self.embedding_model,
-            "persist_dir": str(self.persist_dir)
+            "persist_dir": str(self.persist_dir),
         }
+        if self._sections_path.exists():
+            sections = self._load_sections()
+            stats["section_count"] = len(sections)
+            stats["embedded_section_count"] = sum(1 for r in sections.values() if r.get("embedded", True))
+        else:
+            stats["section_count"] = 0
+            stats["embedded_section_count"] = 0
+        # Kept for callers that only know the old field name
+        stats["document_count"] = stats["section_count"]
+        return stats
 
 
 def build_index(

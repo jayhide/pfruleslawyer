@@ -1,0 +1,15 @@
+{
+  "file": "tongi.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/tongi/",
+  "source_name": "Weapon: Tongi",
+  "sections": [
+    {
+      "id": "tongi",
+      "title": "Tongi",
+      "anchor_heading": "# Tongi",
+      "description": "Statistics and description of the weapon Tongi, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

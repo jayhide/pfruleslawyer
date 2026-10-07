@@ -1,0 +1,15 @@
+{
+  "file": "void-dust.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/wondrous-items/r-z/void-dust/",
+  "source_name": "Wondrous Item: Void Dust",
+  "sections": [
+    {
+      "id": "void_dust",
+      "title": "Void Dust",
+      "anchor_heading": "# Void Dust",
+      "description": "Full description of the wondrous item Void Dust, including aura, caster level, slot, price, and effects.",
+      "keywords": []
+    }
+  ],
+  "category": "Wondrous Items"
+}

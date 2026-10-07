@@ -1,0 +1,15 @@
+{
+  "file": "fighting-fan.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/fighting-fan/",
+  "source_name": "Weapon: Fighting Fan",
+  "sections": [
+    {
+      "id": "fighting_fan",
+      "title": "Fighting Fan",
+      "anchor_heading": "# Fighting Fan",
+      "description": "Statistics and description of the weapon Fighting Fan, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

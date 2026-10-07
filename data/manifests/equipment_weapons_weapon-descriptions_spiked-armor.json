@@ -1,0 +1,15 @@
+{
+  "file": "spiked-armor.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spiked-armor/",
+  "source_name": "Weapon: Spiked Armor",
+  "sections": [
+    {
+      "id": "spiked_armor",
+      "title": "Spiked Armor",
+      "anchor_heading": "# Spiked Armor",
+      "description": "Statistics and description of the weapon Spiked Armor, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

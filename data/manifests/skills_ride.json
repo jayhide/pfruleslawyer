@@ -22,15 +22,28 @@
         "#### Other Animals",
         "### FYI"
       ],
-      "description": "Covers the Ride skill rules for controlling mounts in combat, including special actions like guiding with knees, staying in saddle, spurring mounts, and mounting/dismounting, plus skill unlocks and ridable creature statistics.",
+      "description": "Introduction to the Ride skill, which covers riding mounts such as horses, griffons, or pegasi. Riding a creature that is ill suited as a mount gives a –5 penalty on Ride checks.",
       "keywords": [
+        "Ride",
         "Ride skill",
         "mount",
-        "mounting",
-        "dismounting",
+        "ill-suited mount",
+        "Ride check penalty"
+      ],
+      "end_at_heading": "### Common Uses {#common_uses}"
+    },
+    {
+      "id": "common_uses",
+      "title": "Common Uses, Ride (Dex; Armor Check Penalty): Action",
+      "anchor_heading": "### Common Uses {#common_uses}",
+      "description": "Lists the Ride checks that need a roll, with action type and DC: guide with knees, stay in saddle, fight with a combat-trained mount, cover, soft fall, leap, spur mount, control mount in battle, and fast mount or dismount. Includes the Ride DC table and the action needed for mounting, dismounting, and other Ride checks.",
+      "keywords": [
+        "Ride",
+        "Common Uses",
+        "Ride DC",
         "guide with knees",
         "stay in saddle",
-        "combat-trained mount",
+        "fight with a combat-trained mount",
         "cover",
         "soft fall",
         "leap",
@@ -38,17 +51,160 @@
         "control mount in battle",
         "fast mount",
         "fast dismount",
+        "mounting",
+        "dismounting",
+        "Perform Special Action While Riding a Mount",
+        "Action"
+      ],
+      "end_at_heading": "### Modifiers {#modifiers}"
+    },
+    {
+      "id": "ride_dex_armor_check_penalty_modifiers",
+      "title": "Ride (Dex; Armor Check Penalty): Modifiers",
+      "anchor_heading": "### Modifiers {#modifiers}",
+      "description": "Modifiers to Ride checks: a –5 penalty for riding bareback, a +2 bonus (+4 with 10 or more ranks in Ride) from the Animal Affinity feat, and a +2 circumstance bonus to stay in the saddle from a military saddle.",
+      "keywords": [
+        "Ride",
+        "Modifiers",
         "bareback",
-        "military saddle",
         "Animal Affinity",
-        "Mounted Archery",
+        "military saddle",
+        "circumstance bonus",
+        "Ride check modifiers"
+      ]
+    },
+    {
+      "id": "ride_dex_armor_check_penalty_notes",
+      "title": "Ride (Dex; Armor Check Penalty): Notes",
+      "anchor_heading": "### Notes {#notes}",
+      "description": "Notes that Ride is a prerequisite for mounted combat feats. Also gives the optional Pathfinder Unchained skill unlock rules for Ride at 5, 10, 15, and 20 ranks, including bonuses to the mount's saves against fatigue, spur speed, and protection against combat maneuvers while mounted.",
+      "keywords": [
+        "Ride",
+        "Notes",
+        "Ride Unchained",
+        "skill unlocks",
+        "Signature Skill",
         "Mounted Combat",
+        "Mounted Archery",
         "Ride-By Attack",
         "Spirited Charge",
         "Trample",
-        "Ride Unchained",
-        "skill unlocks",
-        "ridable creatures"
+        "feat prerequisite",
+        "unchained rogue",
+        "rogue's edge"
+      ]
+    },
+    {
+      "id": "ridable_creatures_animals",
+      "title": "Ridable Creatures: Animals",
+      "anchor_heading": "#### Animals {#animals}",
+      "description": "Table of animals that Small or Medium humanoids can ride when reared from birth, with prices both standard and combat trained (e.g., aurochs, bison, boar, elk, lion, rhinoceros, roc, tiger).",
+      "keywords": [
+        "Animals",
+        "ridable creatures",
+        "riding animals",
+        "combat-trained",
+        "mount prices",
+        "aurochs",
+        "bison",
+        "boar",
+        "elk",
+        "giant owl",
+        "lion",
+        "rhinoceros",
+        "roc",
+        "tiger"
+      ]
+    },
+    {
+      "id": "dinosaurs_and_megafauna",
+      "title": "Dinosaurs and Megafauna",
+      "anchor_heading": "#### Dinosaurs and Megafauna {#dinosaurs_and_megafauna}",
+      "description": "Prices for dinosaurs and megafauna reared from birth as pets or mounts. Combat-trained versions are very rare and typically cost 1-1/2 times the standard price.",
+      "keywords": [
+        "Dinosaurs and Megafauna",
+        "dinosaur mounts",
+        "megafauna",
+        "combat-trained dinosaur",
+        "mount prices",
+        "allosaurus",
+        "triceratops",
+        "tyrannosaurus",
+        "pteranodon",
+        "deinonychus"
+      ]
+    },
+    {
+      "id": "aquatic_animals",
+      "title": "Aquatic Animals",
+      "anchor_heading": "#### Aquatic Animals {#aquatic_animals}",
+      "description": "Prices and availability of aquatic animals that can be purchased and trained as normal, though they are rarely sold already trained (e.g., sharks, whales, crocodiles, dolphins, giant squid).",
+      "keywords": [
+        "Aquatic Animals",
+        "aquatic mounts",
+        "whale",
+        "shark",
+        "dolphin",
+        "crocodile",
+        "giant octopus",
+        "giant squid",
+        "animal prices",
+        "trained aquatic animals"
+      ]
+    },
+    {
+      "id": "dire_animals",
+      "title": "Dire Animals",
+      "anchor_heading": "#### Dire Animals {#dire_animals}",
+      "description": "Dire animals are nearly untamable and generally unsuitable as mounts, though the GM may make exceptions. The GM may require daily wild empathy or Handle Animal checks to stop them from fleeing or attacking. Includes prices.",
+      "keywords": [
+        "Dire Animals",
+        "dire animal prices",
+        "dire animal as mount",
+        "wild empathy",
+        "Handle Animal",
+        "dire bear",
+        "dire wolf",
+        "dire lion",
+        "dire tiger",
+        "dire shark"
+      ]
+    },
+    {
+      "id": "other_animals",
+      "title": "Other Animals",
+      "anchor_heading": "#### Other Animals {#other_animals}",
+      "description": "Prices for miscellaneous reared animals that fit no other category. Some may be bought combat trained at the GM's discretion for 1-1/2 times the standard price.",
+      "keywords": [
+        "Other Animals",
+        "animal prices",
+        "combat-trained animals",
+        "cheetah",
+        "gorilla",
+        "hippopotamus",
+        "grizzly bear",
+        "wolf",
+        "giant anaconda",
+        "kangaroo"
+      ]
+    },
+    {
+      "id": "ride_dex_armor_check_penalty_fyi",
+      "title": "Ride (Dex; Armor Check Penalty): FYI",
+      "anchor_heading": "### FYI {#fyi}",
+      "description": "Lists feats designed for animals such as mounts: Jumper, Lithe Attacker, Master of Your Kind, Narrow Frame, Stable Gallop, Sure Footed, and Valiant Steed.",
+      "keywords": [
+        "Ride",
+        "FYI",
+        "animal feats",
+        "mount feats",
+        "Jumper",
+        "Lithe Attacker",
+        "Master of Your Kind",
+        "Narrow Frame",
+        "Stable Gallop",
+        "Sure Footed",
+        "Valiant Steed"
       ]
     }
   ],

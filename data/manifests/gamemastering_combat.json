@@ -180,57 +180,232 @@
         "#### Not an Action",
         "#### Restricted Activity"
       ],
-      "description": "All action types and what can be combined in a single turn",
+      "description": "Introduces the six action types (standard, move, full-round, swift, immediate, free) and how many of each can be taken in a normal round. A move action can always replace a standard action, and some situations, such as a surprise round, limit you to a single action.",
       "keywords": [
+        "Action Types",
         "standard action",
         "move action",
         "full-round action",
         "swift action",
         "immediate action",
-        "free action"
+        "free action",
+        "actions per round",
+        "surprise round"
+      ],
+      "end_at_heading": "#### Standard Action {#standard_action}"
+    },
+    {
+      "id": "standard_action",
+      "title": "Standard Action",
+      "anchor_heading": "#### Standard Action {#standard_action}",
+      "description": "Defines the standard action, the attack action, and melee attacks, and explains which combat options can be combined with each. Includes the Actions in Combat table showing which standard actions provoke attacks of opportunity.",
+      "keywords": [
+        "Standard Action",
+        "attack action",
+        "melee attack",
+        "Actions in Combat table",
+        "provokes attack of opportunity",
+        "Cleave",
+        "Vital Strike",
+        "combining combat options",
+        "Stunning Fist"
       ]
     },
     {
-      "id": "standard_actions",
-      "title": "Standard Actions",
-      "anchor_heading": "### Standard Actions",
-      "includes_subheadings": [
-        "#### Attack",
-        "##### Melee Attacks",
-        "##### Unarmed Attacks",
-        "##### Ranged Attacks",
-        "##### Shooting or Throwing into a Melee",
-        "##### Natural Attacks",
-        "##### Multiple Attacks",
-        "#### Fighting Defensively as a Standard Action",
-        "#### Critical Hits",
-        "#### Activate Magic Item",
-        "##### Spell Completion Items",
-        "##### Spell Trigger, Command Word, or Use-Activated Items",
-        "#### Cast a Spell",
-        "##### Spell Components",
-        "##### Concentration",
-        "##### Casting Time",
-        "##### Attacks of Opportunity",
-        "##### Casting on the Defensive",
-        "##### Touch Spells in Combat",
-        "##### Dismiss a Spell",
-        "#### Start/Complete Full-Round Action",
-        "#### Total Defense",
-        "#### Use Special Ability",
-        "##### Spell-Like Abilities (Sp)",
-        "##### Supernatural Abilities (Su)",
-        "##### Extraordinary Abilities (Ex)"
-      ],
-      "description": "All standard actions including attacks, spellcasting, and special abilities",
+      "id": "move_action",
+      "title": "Move Action",
+      "anchor_heading": "#### Move Action {#move_action}",
+      "description": "Covers move actions, which let you move up to your speed or do something taking similar time. A move action can replace a standard action, and if you move no distance you can take a 5-foot step.",
       "keywords": [
-        "attack",
-        "melee",
-        "ranged",
-        "critical hit",
-        "spell",
+        "Move Action",
+        "move up to speed",
+        "5-foot step",
+        "replace standard action with move action"
+      ]
+    },
+    {
+      "id": "fullround_action",
+      "title": "Full-Round Action",
+      "anchor_heading": "#### Full-Round Action {#full-round_action}",
+      "description": "Explains full-round actions, which use all your effort for the round and allow only a 5-foot step plus free and swift actions. Covers full-round actions taken as standard actions when restricted, and how options such as Spring Attack, full attack, and haste interact with attack actions.",
+      "keywords": [
+        "Full-Round Action",
+        "full-attack action",
+        "5-foot step",
+        "Spring Attack",
+        "haste extra attack",
+        "full-round action as standard action"
+      ]
+    },
+    {
+      "id": "free_action",
+      "title": "Free Action",
+      "anchor_heading": "#### Free Action {#free_action}",
+      "description": "Describes free actions, which take minimal time and can be performed in any number alongside other actions, within reasonable limits set by the GM. Some feats grant free-action attacks, such as Cleaving Finish.",
+      "keywords": [
+        "Free Action",
+        "GM limits on free actions",
+        "Cleaving Finish"
+      ]
+    },
+    {
+      "id": "swift_action",
+      "title": "Swift Action, Immediate Action, Not an Action",
+      "anchor_heading": "#### Swift Action {#swift_action}",
+      "description": "Covers swift actions (one per turn), immediate actions (usable even when it isn't your turn), and activities that are not actions at all. Includes swift-action combat options such as Channel Smite, Arcane Strike and Weapon of the Chosen.",
+      "keywords": [
+        "Swift Action",
+        "Immediate Action",
+        "Not an Action",
+        "one swift action per turn",
+        "Arcane Strike",
+        "Channel Smite",
+        "Weapon of the Chosen",
+        "nocking an arrow"
+      ],
+      "end_at_heading": "#### Restricted Activity {#restricted_activity}"
+    },
+    {
+      "id": "restricted_activity",
+      "title": "Restricted Activity",
+      "anchor_heading": "#### Restricted Activity {#restricted_activity}",
+      "description": "Rules for when you can't take a full round of actions: you are limited to a single standard or move action plus free and swift actions. You cannot take a full-round action, though you can start or complete one with a standard action.",
+      "keywords": [
+        "Restricted Activity",
+        "single standard action or move action",
+        "no full-round action",
+        "start full-round action"
+      ]
+    },
+    {
+      "id": "standard_actions_attack",
+      "title": "Standard Actions: Attack, Fighting Defensively as a Standard Action",
+      "anchor_heading": "#### Attack {#attack}",
+      "description": "Rules for making attacks as a standard action: melee reach, unarmed attacks and their attack of opportunity provocation, armed unarmed strikes, unarmed damage by size, lethal damage penalty, and ranged attacks with maximum range. Also covers the –4 penalty for shooting or throwing into a melee.",
+      "keywords": [
+        "Attack",
+        "melee attack",
+        "reach weapon",
+        "unarmed attack",
+        "armed unarmed attack",
+        "Improved Unarmed Strike",
+        "unarmed strike damage",
+        "lethal damage with unarmed strike",
+        "ranged attack",
+        "range increment",
+        "maximum range",
+        "shooting into melee",
+        "throwing into melee",
+        "engaged in melee",
+        "–4 penalty"
+      ],
+      "end_at_heading": "#### Critical Hits {#critical_hits}"
+    },
+    {
+      "id": "critical_hits",
+      "title": "Critical Hits",
+      "anchor_heading": "#### Critical Hits {#critical_hits}",
+      "description": "Explains threats and confirming critical hits: a natural 20 (or threat range) triggers a confirmation roll, and a success multiplies damage. Covers increased threat ranges and critical multipliers, damage not multiplied (precision and special weapon dice), and critical hits with spells.",
+      "keywords": [
+        "Critical Hits",
+        "critical threat",
+        "confirm critical hit",
+        "confirmation roll",
+        "threat range",
+        "critical multiplier",
+        "19–20/×2",
+        "precision damage not multiplied",
+        "sneak attack on crit",
+        "spells and critical hits",
+        "ability damage doubled"
+      ]
+    },
+    {
+      "id": "activate_magic_item",
+      "title": "Activate Magic Item",
+      "anchor_heading": "#### Activate Magic Item {#activate_magic_item}",
+      "description": "Rules for activating magic items, which is normally a standard action. Spell completion items require concentration and provoke attacks of opportunity, whereas spell trigger, command word, and use-activated items do not.",
+      "keywords": [
+        "Activate Magic Item",
+        "spell completion item",
+        "spell trigger item",
+        "command word item",
+        "use-activated item",
+        "potions",
+        "scrolls",
+        "wands",
         "concentration",
-        "total defense"
+        "attacks of opportunity",
+        "casting on the defensive"
+      ]
+    },
+    {
+      "id": "standard_actions_cast_a_spell",
+      "title": "Standard Actions: Cast a Spell",
+      "anchor_heading": "#### Cast a Spell {#cast_a_spell}",
+      "description": "Rules for casting a spell as a standard action: verbal, somatic, material, focus, and divine focus components, concentration checks, casting time, provoking attacks of opportunity, and casting defensively. Includes concentrating to maintain a spell and retaining Dexterity bonus to AC while casting.",
+      "keywords": [
+        "Cast a Spell",
+        "spell components",
+        "verbal component",
+        "somatic component",
+        "material component",
+        "focus",
+        "divine focus",
+        "concentration check",
+        "concentrating to maintain a spell",
+        "casting time",
+        "attacks of opportunity",
+        "casting on the defensive",
+        "deafened spell failure",
+        "silence"
+      ]
+    },
+    {
+      "id": "startcomplete_fullround_action",
+      "title": "Start/Complete Full-Round Action",
+      "anchor_heading": "#### Start/Complete Full-Round Action {#startcomplete_full-round_action}",
+      "description": "The standard action that lets you start a full-round action and complete it next round with another standard action. It can't be used for a full attack, charge, run, or withdraw.",
+      "keywords": [
+        "Start/Complete Full-Round Action",
+        "start full-round action",
+        "complete full-round action",
+        "full attack",
+        "charge",
+        "run",
+        "withdraw"
+      ]
+    },
+    {
+      "id": "total_defense",
+      "title": "Total Defense",
+      "anchor_heading": "#### Total Defense {#total_defense}",
+      "description": "The total defense standard action grants a +4 dodge bonus to AC for 1 round, starting immediately. It can't be combined with fighting defensively or Combat Expertise, and you can't make attacks of opportunity while using it.",
+      "keywords": [
+        "Total Defense",
+        "+4 dodge bonus to AC",
+        "fighting defensively",
+        "Combat Expertise",
+        "no attacks of opportunity"
+      ]
+    },
+    {
+      "id": "standard_actions_use_special_ability",
+      "title": "Standard Actions: Use Special Ability",
+      "anchor_heading": "#### Use Special Ability {#use_special_ability}",
+      "description": "Explains using special abilities: usually a standard action, but the ability defines its action type. Spell-like abilities need concentration, provoke attacks of opportunity and can be used defensively, supernatural abilities cannot be disrupted, and extraordinary abilities are usually not actions.",
+      "keywords": [
+        "Use Special Ability",
+        "spell-like ability",
+        "supernatural ability",
+        "extraordinary ability",
+        "Sp",
+        "Su",
+        "Ex",
+        "using spell-like ability on the defensive",
+        "concentration",
+        "attacks of opportunity",
+        "disrupted"
       ]
     },
     {
@@ -368,16 +543,106 @@
         "#### Staggered and Unconscious",
         "#### Healing Nonlethal Damage"
       ],
-      "description": "Complete rules for hit point loss, death, dying, recovery, and healing",
+      "description": "Optional rules for massive damage (a single hit of half total hit points, minimum 50, requires a DC 15 Fortitude save or death) and the Scars and Wounds variant with a d20 table of permanent scars and amputations. Also notes that you are not hindered until hit points reach 0.",
       "keywords": [
+        "Injury and Death",
+        "massive damage",
+        "DC 15 Fortitude save",
+        "Scars and Wounds",
+        "battle scar",
+        "amputation",
+        "loss of limb",
+        "regenerate",
+        "hit points"
+      ],
+      "end_at_heading": "### Loss of Hit Points {#loss_of_hit_points}"
+    },
+    {
+      "id": "loss_of_hit_points",
+      "title": "Loss of Hit Points",
+      "anchor_heading": "### Loss of Hit Points {#loss_of_hit_points}",
+      "description": "Describes what hit points represent and the effects of hit point loss: disabled at 0 hit points, dying at negative hit points below Constitution score, and dead at negative hit points equal to Constitution. Covers the restrictions of the disabled condition and automatic hit point loss while dying.",
+      "keywords": [
+        "Loss of Hit Points",
+        "what hit points represent",
         "disabled",
+        "0 hit points",
         "dying",
+        "negative hit points",
         "dead",
-        "stable",
-        "healing",
-        "nonlethal damage",
         "staggered",
-        "unconscious"
+        "unconscious",
+        "Constitution score death threshold",
+        "1 damage after standard action"
+      ]
+    },
+    {
+      "id": "stable_characters_and_recovery",
+      "title": "Stable Characters and Recovery",
+      "anchor_heading": "### Stable Characters and Recovery {#stable_characters_and_recovery}",
+      "description": "Rules for stabilizing dying characters: the DC 10 Constitution check each turn with a penalty equal to negative hit points, the DC 15 Heal check, healing effects on dying characters, continuous damage, and recovering consciousness with help.",
+      "keywords": [
+        "Stable Characters and Recovery",
+        "stable",
+        "stabilize",
+        "DC 10 Constitution check",
+        "DC 15 Heal check",
+        "dying",
+        "bleed",
+        "continuous damage",
+        "Recovering with Help",
+        "disabled",
+        "healing a dying character"
+      ]
+    },
+    {
+      "id": "injury_and_death_healing",
+      "title": "Injury and Death: Healing",
+      "anchor_heading": "### Healing {#healing}",
+      "description": "Covers recovering hit points through natural healing (per night's rest or complete bed rest) and magical healing, the limit of not exceeding your normal total, and recovery of temporary ability damage.",
+      "keywords": [
+        "Healing",
+        "natural healing",
+        "magical healing",
+        "bed rest",
+        "healing limits",
+        "healing ability damage",
+        "1 hit point per character level",
+        "ability damage recovery"
+      ]
+    },
+    {
+      "id": "temporary_hit_points",
+      "title": "Temporary Hit Points",
+      "anchor_heading": "### Temporary Hit Points\\* {#temporary_hit_points}",
+      "description": "Explains temporary hit points: they are lost first, can't be restored, vanish when their source ends, and don't stack when from the same source (but do from different sources). Also clarifies that hit points from increased Constitution are not temporary hit points.",
+      "keywords": [
+        "Temporary Hit Points",
+        "temporary hit points stacking",
+        "same source",
+        "lost first",
+        "Constitution increase hit points",
+        "energy drain",
+        "aid",
+        "vampiric touch"
+      ]
+    },
+    {
+      "id": "nonlethal_damage",
+      "title": "Nonlethal Damage",
+      "anchor_heading": "### Nonlethal Damage {#nonlethal_damage}",
+      "description": "Rules for nonlethal damage: tracked separately from hit points, staggered when it equals current hit points and unconscious when it exceeds them. Covers the –4 attack penalty for switching between lethal and nonlethal damage, nonlethal damage reaching maximum hit points, and healing rates.",
+      "keywords": [
+        "Nonlethal Damage",
+        "dealing nonlethal damage",
+        "staggered",
+        "unconscious",
+        "helpless",
+        "–4 penalty lethal to nonlethal",
+        "healing nonlethal damage",
+        "1 hit point per hour per level",
+        "regeneration",
+        "exhausted"
       ]
     },
     {
@@ -599,12 +864,131 @@
         "#### Determine Success",
         "##### Performing a Combat Maneuver"
       ],
-      "description": "General combat maneuver system including CMB and CMD calculations",
+      "description": "Introduction to combat maneuvers (bull rush, disarm, grapple, overrun, sunder, trip), which all use a similar mechanic to determine success.",
       "keywords": [
-        "combat maneuver",
+        "Combat Maneuvers",
+        "bull rush",
+        "disarm",
+        "grapple",
+        "overrun",
+        "sunder",
+        "trip"
+      ],
+      "end_at_heading": "#### Combat Maneuver Bonus {#combat_maneuver_bonus}"
+    },
+    {
+      "id": "combat_maneuver_bonus",
+      "title": "Combat Maneuver Bonus",
+      "anchor_heading": "#### Combat Maneuver Bonus {#combat_maneuver_bonus}",
+      "description": "Gives the Combat Maneuver Bonus (CMB) formula: base attack bonus + Strength modifier + special size modifier. CMB is used to perform combat maneuvers.",
+      "keywords": [
+        "Combat Maneuver Bonus",
         "CMB",
+        "base attack bonus",
+        "Strength modifier",
+        "CMB formula"
+      ]
+    },
+    {
+      "id": "combat_maneuvers_special_size_modifier",
+      "title": "Combat Maneuvers: Special Size Modifier",
+      "anchor_heading": "#### Special Size Modifier {#special_size_modifier}",
+      "description": "Gives the special size modifiers for CMB, and notes that Tiny or smaller creatures use Dexterity instead of Strength. Also explains how to perform a combat maneuver: the action required, attacks of opportunity provoked, automatic success against helpless targets, +4 against stunned targets, and rolling against CMD.",
+      "keywords": [
+        "Special Size Modifier",
+        "CMB size modifier",
+        "Performing a Combat Maneuver",
+        "Dexterity for Tiny or smaller",
+        "combat maneuver attack roll",
+        "provokes attack of opportunity",
+        "stunned +4 bonus",
+        "automatic success",
+        "Combat Maneuver Defense",
+        "concealment",
+        "natural 20"
+      ]
+    },
+    {
+      "id": "combat_maneuver_defense",
+      "title": "Combat Maneuver Defense",
+      "anchor_heading": "#### Combat Maneuver Defense {#combat_maneuver_defense}",
+      "description": "Gives the Combat Maneuver Defense (CMD) formula: 10 + base attack bonus + Strength modifier + Dexterity modifier + special size modifier + miscellaneous modifiers. CMD is the DC to resist combat maneuvers.",
+      "keywords": [
+        "Combat Maneuver Defense",
         "CMD",
-        "size modifier"
+        "CMD formula",
+        "10 + base attack bonus",
+        "Strength modifier",
+        "Dexterity modifier",
+        "resist combat maneuvers"
+      ]
+    },
+    {
+      "id": "combat_maneuvers_special_size_modifier_2",
+      "title": "Combat Maneuvers: Special Size Modifier",
+      "anchor_heading": "#### Special Size Modifier {#special_size_modifier-2}",
+      "description": "Lists the special size modifiers applied to Combat Maneuver Defense, from Fine –8 to Colossal +8. Some feats and abilities grant a bonus to CMD against specific maneuvers.",
+      "keywords": [
+        "Special Size Modifier",
+        "CMD size modifier",
+        "Combat Maneuver Defense",
+        "size modifiers Fine to Colossal",
+        "CMD bonuses vs specific maneuvers"
+      ]
+    },
+    {
+      "id": "miscellaneous_modifiers",
+      "title": "Miscellaneous Modifiers",
+      "anchor_heading": "#### Miscellaneous Modifiers {#miscellaneous_modifiers}",
+      "description": "Lists which bonuses and penalties to AC also apply to Combat Maneuver Defense (CMD). Circumstance, deflection, dodge, insight, luck, morale, profane, and sacred bonuses and all AC penalties apply, but a flat-footed creature loses its Dexterity bonus to CMD.",
+      "keywords": [
+        "Miscellaneous Modifiers",
+        "CMD",
+        "combat maneuver defense",
+        "AC bonuses applied to CMD",
+        "deflection bonus",
+        "dodge bonus",
+        "flat-footed",
+        "Dexterity bonus",
+        "AC penalties"
+      ]
+    },
+    {
+      "id": "determine_success",
+      "title": "Determine Success",
+      "anchor_heading": "#### Determine Success {#determine_success}",
+      "description": "Explains how a combat maneuver succeeds: the attack roll must equal or exceed the target's CMD. Some maneuvers have degrees of success depending on how much the roll beats CMD. A natural 20 always succeeds (except escaping bonds) and a natural 1 always fails.",
+      "keywords": [
+        "Determine Success",
+        "combat maneuver check",
+        "CMD",
+        "combat maneuver defense",
+        "attack roll",
+        "natural 20",
+        "natural 1",
+        "automatic success",
+        "automatic failure",
+        "degrees of success"
+      ]
+    },
+    {
+      "id": "combat_maneuvers_overrun",
+      "title": "Combat Maneuvers: Overrun",
+      "anchor_heading": "#### Overrun {#overrun-2}",
+      "description": "Rules for the overrun combat maneuver, a standard action during a move or charge to move through an opponent's square. It can only target creatures up to one size larger and provokes an attack of opportunity without Improved Overrun. The target may avoid you. Beating CMD by 5 or more knocks it prone, and extra legs raise the DC.",
+      "keywords": [
+        "Overrun",
+        "Combat Maneuvers: Overrun",
+        "overrun combat maneuver",
+        "Improved Overrun",
+        "charge",
+        "standard action",
+        "attack of opportunity",
+        "target avoids overrun",
+        "knocked prone",
+        "additional legs +2 DC",
+        "size category limit",
+        "CMD"
       ]
     },
     {

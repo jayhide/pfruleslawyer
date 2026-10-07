@@ -16,6 +16,7 @@ from pfruleslawyer.rag import (
     SYSTEM_PROMPT,
     USER_PROMPT_TEMPLATE,
     format_context,
+    format_section_for_judge,
     execute_search,
     Colors,
     format_score_breakdown,
@@ -346,7 +347,7 @@ async def stream_rules_question(
                         "data": {"tool": "follow_link", "found": False},
                     }
                 else:
-                    content = f"### {result['title']} (from {result['source_name']})\n\n{result['content']}"
+                    content = format_section_for_judge(result['title'], result['source_name'], result['content'])
 
                     # Check for duplicate and track
                     result_id = result.get("id")

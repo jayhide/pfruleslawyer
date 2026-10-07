@@ -1,0 +1,15 @@
+{
+  "file": "mattock.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/mattock/",
+  "source_name": "Weapon: Mattock",
+  "sections": [
+    {
+      "id": "mattock",
+      "title": "Mattock",
+      "anchor_heading": "# Mattock",
+      "description": "Statistics and description of the weapon Mattock, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

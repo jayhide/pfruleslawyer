@@ -1,0 +1,15 @@
+{
+  "file": "rope-gauntlet.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/rope-gauntlet/",
+  "source_name": "Weapon: Rope Gauntlet",
+  "sections": [
+    {
+      "id": "rope_gauntlet",
+      "title": "Rope Gauntlet",
+      "anchor_heading": "# Rope Gauntlet",
+      "description": "Statistics and description of the weapon Rope Gauntlet, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

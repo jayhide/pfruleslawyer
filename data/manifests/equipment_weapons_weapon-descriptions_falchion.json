@@ -1,0 +1,15 @@
+{
+  "file": "falchion.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/falchion/",
+  "source_name": "Weapon: Falchion",
+  "sections": [
+    {
+      "id": "falchion",
+      "title": "Falchion",
+      "anchor_heading": "# Falchion",
+      "description": "Statistics and description of the weapon Falchion, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "sling.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sling/",
+  "source_name": "Weapon: Sling",
+  "sections": [
+    {
+      "id": "sling",
+      "title": "Sling",
+      "anchor_heading": "# Sling",
+      "description": "Statistics and description of the weapon Sling, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}

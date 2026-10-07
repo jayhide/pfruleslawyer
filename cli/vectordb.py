@@ -11,6 +11,10 @@ def main():
     """Build index and run queries."""
     parser = argparse.ArgumentParser(description="Build and query the rules vector store")
     parser.add_argument("--build", action="store_true", help="Build/rebuild the index")
+    parser.add_argument(
+        "--rebuild-indices", action="store_true",
+        help="Rebuild only the lemmatized keyword/title indices (no re-embedding)"
+    )
     parser.add_argument("--query", "-q", type=str, help="Query to search for")
     parser.add_argument("--results", "-n", type=int, default=5, help="Number of results")
     parser.add_argument("--no-rerank", action="store_true", help="Disable cross-encoder reranking")
@@ -26,6 +30,11 @@ def main():
     if args.build:
         build_index()
         print()
+    elif args.rebuild_indices:
+        store = RulesVectorStore()
+        print("Rebuilding lemmatized indices...")
+        store.rebuild_lemmatized_indices()
+        print(f"Saved lemmatized indices to {store._lemmatized_indices_path}\n")
 
     if args.query:
         store = RulesVectorStore()
@@ -57,7 +66,7 @@ def main():
             print(f"   {result['description']}")
             print()
 
-    if not args.build and not args.query:
+    if not args.build and not args.rebuild_indices and not args.query:
         # Default: show stats or build if needed
         store = RulesVectorStore()
         stats = store.get_stats()

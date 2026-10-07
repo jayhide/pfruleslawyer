@@ -1,0 +1,15 @@
+{
+  "file": "tiger-fork.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/tiger-fork/",
+  "source_name": "Weapon: Tiger Fork",
+  "sections": [
+    {
+      "id": "tiger_fork",
+      "title": "Tiger Fork",
+      "anchor_heading": "# Tiger Fork",
+      "description": "Statistics and description of the weapon Tiger Fork, including cost, damage, critical, range, weight, type, and special qualities.",
+      "keywords": []
+    }
+  ],
+  "category": "Weapons"
+}
