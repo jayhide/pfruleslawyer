@@ -65,6 +65,8 @@ The transcript contains:
 - `system_prompt` - The full system prompt sent to Claude
 - `messages` - The complete messages array including user prompts with context, assistant responses, tool_use blocks, and tool_result blocks
 
+Assistant turns are the SDK's accumulated content blocks dumped to plain dicts. Current models emit signed `thinking` blocks alongside `text` and `tool_use`; these must be passed back unchanged on the next turn, so the loop never reconstructs assistant content by hand.
+
 ### Turn Complete Event
 
 The `turn_complete` event helps the frontend distinguish between reasoning (text before tool calls) and the final answer. Each agentic turn emits this event:

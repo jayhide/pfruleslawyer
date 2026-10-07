@@ -14,7 +14,7 @@ logger = logging.getLogger(__name__)
 RERANKER_MODELS = {
     "ms-marco": "cross-encoder/ms-marco-MiniLM-L-6-v2",
     "bge-large": "BAAI/bge-reranker-large",
-    "llm-haiku": "claude-3-5-haiku-latest",  # LLM-based reranker
+    "llm-haiku": "claude-haiku-4-5",  # LLM-based reranker
 }
 DEFAULT_RERANKER = "ms-marco"
 

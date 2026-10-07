@@ -202,7 +202,7 @@ def process_url(
     source_name: str | None = None,
     name_prefix: str | None = None,
     category: str = "Uncategorized",
-    model: str = "claude-sonnet-4-20250514",
+    model: str = "claude-sonnet-5-5",
     timeout: float = 300.0,
     verbose: bool = False,
     dry_run: bool = False,

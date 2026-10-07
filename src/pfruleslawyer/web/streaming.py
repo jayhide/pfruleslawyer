@@ -161,7 +161,7 @@ async def stream_rules_question(
     while True:
         kwargs = {
             "model": MODEL_IDS[model],
-            "max_tokens": 2048,
+            "max_tokens": 8192,
             "system": SYSTEM_PROMPT,
             "messages": messages,
         }
@@ -373,20 +373,15 @@ async def stream_rules_question(
                     }
                 )
 
-        # Add assistant response and tool results to messages
-        # Need to reconstruct the content blocks
-        assistant_content = []
-        if text_content:
-            assistant_content.append({"type": "text", "text": text_content})
-        for tu in tool_uses:
-            assistant_content.append(
-                {
-                    "type": "tool_use",
-                    "id": tu["id"],
-                    "name": tu["name"],
-                    "input": tu["input"],
-                }
-            )
+        # Add assistant response and tool results to messages.
+        # Use the SDK's accumulated content blocks rather than reconstructing
+        # them: current models emit signed thinking blocks that must be passed
+        # back unchanged alongside the tool_use blocks. Dump to plain dicts so
+        # the transcript stays JSON-serializable.
+        assistant_content = [
+            block.model_dump(mode="json", exclude_none=True)
+            for block in final_message.content
+        ]
 
         messages.append({"role": "assistant", "content": assistant_content})
         messages.append({"role": "user", "content": tool_results})

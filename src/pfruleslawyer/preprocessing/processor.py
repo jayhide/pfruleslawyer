@@ -113,7 +113,7 @@ def process_markdown_full(
     client: anthropic.Anthropic,
     content: str,
     source_path: str,
-    model: str = "claude-sonnet-4-20250514",
+    model: str = "claude-sonnet-5-5",
     timeout: float = 300.0
 ) -> dict:
     """Process markdown content and generate section manifest (full mode).
@@ -212,7 +212,7 @@ def process_markdown_simple(
     client: anthropic.Anthropic,
     content: str,
     source_path: str,
-    model: str = "claude-sonnet-4-20250514",
+    model: str = "claude-sonnet-5-5",
     timeout: float = 300.0
 ) -> dict:
     """Process markdown content as a single section (simple mode).
@@ -629,7 +629,7 @@ def process_markdown_class(
     markdown: str,
     source_path: str,
     source_name: str | None = None,
-    model: str = "claude-sonnet-4-20250514",
+    model: str = "claude-sonnet-5-5",
     timeout: float = 300.0
 ) -> dict:
     """Process class markdown into feature-based sections.
@@ -864,7 +864,7 @@ def process_file(
     client: anthropic.Anthropic,
     file_path: Path,
     output_dir: Path,
-    model: str = "claude-sonnet-4-20250514",
+    model: str = "claude-sonnet-5-5",
     verbose: bool = False,
     timeout: float = 300.0
 ) -> bool:
@@ -925,7 +925,7 @@ def process_file_simple(
     file_path: Path,
     rules_dir: Path,
     output_dir: Path,
-    model: str = "claude-sonnet-4-20250514",
+    model: str = "claude-sonnet-5-5",
     verbose: bool = False,
     timeout: float = 300.0
 ) -> bool:

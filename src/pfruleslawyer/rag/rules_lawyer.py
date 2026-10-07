@@ -11,9 +11,33 @@ from pfruleslawyer.search import RulesVectorStore
 load_dotenv()
 
 MODEL_IDS = {
-    "sonnet": "claude-sonnet-4-20250514",
-    "opus": "claude-opus-4-5-20251101",
+    "sonnet": "claude-sonnet-5-5",
+    "opus": "claude-opus-5-5",
 }
+
+# USD per million tokens (first-party API rates). Cache writes bill at 1.25x input.
+MODEL_PRICING = {
+    "claude-sonnet-5-5": {"input": 2.00, "output": 10.00, "cache_read": 0.20, "cache_write": 2.50},
+    "claude-opus-5-5": {"input": 4.00, "output": 20.00, "cache_read": 0.20, "cache_write": 5.00},
+}
+
+
+def summarize_cost(usages: list, model_id: str) -> str:
+    """Total token usage and USD cost across all model calls in one query."""
+    tokens = {"input": 0, "output": 0, "cache_read": 0, "cache_write": 0}
+    for u in usages:
+        tokens["input"] += u.input_tokens
+        tokens["output"] += u.output_tokens
+        tokens["cache_read"] += getattr(u, "cache_read_input_tokens", 0) or 0
+        tokens["cache_write"] += getattr(u, "cache_creation_input_tokens", 0) or 0
+    prices = MODEL_PRICING.get(model_id)
+    parts = f"{len(usages)} call(s), {tokens['input']:,} in / {tokens['output']:,} out"
+    if tokens["cache_read"] or tokens["cache_write"]:
+        parts += f", {tokens['cache_read']:,} cache read / {tokens['cache_write']:,} cache write"
+    if prices is None:
+        return f"{parts} (no pricing for {model_id})"
+    cost = sum(tokens[k] * prices[k] for k in tokens) / 1_000_000
+    return f"${cost:.4f} ({parts})"
 
 SEARCH_TOOL = {
     "name": "search_rules",
@@ -287,12 +311,19 @@ def ask_rules_question(
     max_tool_calls = 5
     tool_calls = 0
     model_turn = 0
+    usages = []
+
+    def finish():
+        print(f"{Colors.DIM}[Cost] {summarize_cost(usages, model_id)}{Colors.RESET}", file=sys.stderr)
+        if ctx:
+            print(f"\n{Colors.DIM}[Timing]{Colors.RESET}", file=sys.stderr)
+            print(ctx.summary(), file=sys.stderr)
 
     while True:
         # Call Claude (with or without tools)
         kwargs = {
             "model": model_id,
-            "max_tokens": 2048,
+            "max_tokens": 8192,
             "system": SYSTEM_PROMPT,
             "messages": messages,
         }
@@ -302,6 +333,7 @@ def ask_rules_question(
         model_turn += 1
         with optional_timing(ctx, f"Model call {model_turn}"):
             response = client.messages.create(**kwargs)
+        usages.append(response.usage)
 
         # Process response content blocks
         text_response = ""
@@ -318,19 +350,13 @@ def ask_rules_question(
 
         # If no tool use, we're done
         if response.stop_reason != "tool_use" or not tool_uses:
-            # Print timing summary if enabled
-            if ctx:
-                print(f"\n{Colors.DIM}[Timing]{Colors.RESET}", file=sys.stderr)
-                print(ctx.summary(), file=sys.stderr)
+            finish()
             return text_response
 
         # Check tool call limit
         if tool_calls >= max_tool_calls:
             print(f"{Colors.RED}[Warning] Reached max tool calls ({max_tool_calls}), returning current response{Colors.RESET}", file=sys.stderr)
-            # Print timing summary if enabled
-            if ctx:
-                print(f"\n{Colors.DIM}[Timing]{Colors.RESET}", file=sys.stderr)
-                print(ctx.summary(), file=sys.stderr)
+            finish()
             return text_response if text_response else "I was unable to complete the search. Please try rephrasing your question."
 
         # Process tool calls

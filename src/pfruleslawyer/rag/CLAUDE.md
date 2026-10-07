@@ -15,7 +15,7 @@ Main entry point for asking rules questions.
 answer = ask_rules_question(
     "How does grappling work?",
     n_results=7,      # Sections to retrieve
-    model="sonnet",   # or "opus"
+    model="sonnet",   # or "opus" - aliases map to MODEL_IDS (claude-sonnet-5-5 / claude-opus-5-5)
     verbose=False,    # Print debug info
     rerank=True,      # Use cross-encoder
     use_tools=True,   # Allow follow-up searches
@@ -38,3 +38,4 @@ The model has access to two tools:
 2. Format context and send to Claude
 3. Model can issue tool calls for more information
 4. Loop until model responds without tool use (max 5 calls)
+5. Print a `[Cost]` line to stderr with total tokens and USD across all model calls, priced from `MODEL_PRICING` (the LLM reranker's Haiku call is not included)

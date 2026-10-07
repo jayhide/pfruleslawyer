@@ -297,7 +297,7 @@ class TestRerankerModelRegistry:
     def test_llm_haiku_in_registry(self):
         """llm-haiku should be registered."""
         assert "llm-haiku" in RERANKER_MODELS
-        assert RERANKER_MODELS["llm-haiku"] == "claude-3-5-haiku-latest"
+        assert RERANKER_MODELS["llm-haiku"] == "claude-haiku-4-5"
 
     def test_invalid_model_raises_error(self):
         """Should raise ValueError for unknown model."""
