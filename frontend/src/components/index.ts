@@ -5,4 +5,5 @@ export { QueryInput } from './QueryInput';
 export { UserMessage } from './UserMessage';
 export { AssistantMessage } from './AssistantMessage';
 export { SourcesList } from './SourcesList';
+export { RulesMarkdown } from './RulesMarkdown';
 export { TranscriptModal } from './TranscriptModal';

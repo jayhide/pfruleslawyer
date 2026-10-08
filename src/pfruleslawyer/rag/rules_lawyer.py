@@ -2,6 +2,7 @@
 
 import re
 import sys
+from dataclasses import dataclass, field
 
 import anthropic
 from dotenv import load_dotenv
@@ -84,7 +85,7 @@ Guidelines:
   - Example: If you see a link like [grappled](https://...), use follow_link to read it
 - Rules are cumulative. If one rule references another, both definitions apply unless stated otherwise
 - If the context doesn't contain enough information to fully answer, say so
-- Cite specific rules when possible (e.g., "According to the Grappled condition...")
+- Every rules section you receive is headed `# SOURCE n: Title`. In your final answer, cite the sections your ruling relies on by putting their marker right after the claim they support: `[S2]`, or `[S2, S5]` when several apply. Use the number from the heading. Cite only sections that actually support the statement; a section you read but did not rely on is not a citation. Do not append a list of sources at the end; the markers are enough.
 - Be concise but thorough
 - If rules interact in complex ways, explain the interaction clearly"""
 
@@ -152,6 +153,126 @@ def compact_link_table(content: str) -> tuple[str, bool]:
     return stripped.rstrip() + note, True
 
 
+class SourceRegistry:
+    """Numbers every section delivered to the judge so the answer can cite it.
+
+    A section gets one number the first time it is delivered, whether that
+    is in the initial search, a search_rules result or a follow_link result,
+    so `# SOURCE 4` names the same section wherever it appears and `[S4]` in
+    the answer resolves unambiguously.
+    """
+
+    def __init__(self):
+        self._numbers: dict[str, int] = {}
+        self._sources: list[dict] = []
+
+    def register(self, result: dict) -> int:
+        """Return the number for a section, assigning the next one if new."""
+        key = result.get("id") or f"{result.get('source_file')}::{result.get('title')}"
+        n = self._numbers.get(key)
+        if n is None:
+            n = len(self._sources) + 1
+            self._numbers[key] = n
+            self._sources.append(source_from_result(result, n))
+        return n
+
+    def get(self, n: int) -> dict | None:
+        if 1 <= n <= len(self._sources):
+            return self._sources[n - 1]
+        return None
+
+    @property
+    def sources(self) -> list[dict]:
+        """Every delivered section, in number order."""
+        return list(self._sources)
+
+
+_HEADING_ANCHOR_RE = re.compile(r"^#{1,6}\s+(.*?)\s*\{#([^}]+)\}\s*#*\s*$", re.M)
+
+
+def section_anchor(content: str, heading: str | None = None) -> str | None:
+    """The page anchor id for a section, or for one of its sub-headings.
+
+    The scraper keeps each heading's `<span id>` as `{#anchor}` on the
+    markdown heading, and those ids exist on the live d20pfsrd page, so
+    `page#anchor` scrolls to the heading. With `heading`, the anchor of the
+    matching sub-heading is preferred; otherwise (or if it has no anchor)
+    the section's own heading, which comes first, is used.
+    """
+    first = None
+    for m in _HEADING_ANCHOR_RE.finditer(content or ""):
+        text, anchor = m.group(1).strip(), m.group(2)
+        if first is None:
+            first = anchor
+        if heading and text == heading.strip():
+            return anchor
+    return first
+
+
+def source_from_result(result: dict, n: int | None = None) -> dict:
+    """Build the source record the UI shows for a search or follow_link result.
+
+    `url` deep-links to the cited heading on d20pfsrd when the section has
+    an anchor; `page` is the bare page URL.
+    """
+    page = result.get("source_file")
+    if not page and "::" in (result.get("id") or ""):
+        # follow_link results carry no source_file; the id is url::section_id
+        page = result["id"].rsplit("::", 1)[0]
+    page = page or ""
+    heading = result.get("best_passage_heading")
+    if heading == result["title"]:
+        heading = None
+    anchor = section_anchor(result.get("content") or "", heading)
+    url = f"{page}#{anchor}" if page and anchor else page
+    return {
+        "n": n,
+        "id": result.get("id"),
+        "title": result["title"],
+        "name": result.get("source_name") or page,
+        "url": url,
+        "page": page,
+        "heading": heading,
+    }
+
+
+# `[S3]`, `[S2, S5]`, `[S2,S5]`, `[S1, 4]` all count; the number list is
+# re-parsed from the matched group.
+_CITATION_RE = re.compile(r"\[S(\d+)((?:\s*,\s*S?\d+)*)\]")
+
+
+def cited_numbers(text: str) -> list[int]:
+    """Source numbers cited in text, in order of first appearance, deduplicated."""
+    seen: list[int] = []
+    for m in _CITATION_RE.finditer(text):
+        for num in [m.group(1)] + re.findall(r"\d+", m.group(2)):
+            n = int(num)
+            if n not in seen:
+                seen.append(n)
+    return seen
+
+
+def extract_citations(text: str, registry: SourceRegistry) -> list[dict]:
+    """Resolve the `[Sn]` markers in an answer to source records.
+
+    Markers naming a number the judge never received are dropped.
+    """
+    cited = []
+    for n in cited_numbers(text):
+        source = registry.get(n)
+        if source is not None:
+            cited.append(source)
+    return cited
+
+
+@dataclass
+class RulesAnswer:
+    """A ruling plus the sources behind it."""
+    text: str
+    citations: list[dict] = field(default_factory=list)  # cited, in order of first citation
+    sources: list[dict] = field(default_factory=list)    # everything the judge received
+
+
 def format_section_for_judge(title: str, source: str, content: str, heading_prefix: str = "###",
                              best_passage_heading: str | None = None) -> str:
     """Render one section as the judge sees it, compacting link tables."""
@@ -162,18 +283,23 @@ def format_section_for_judge(title: str, source: str, content: str, heading_pref
     return f"{header}\n\n{body}"
 
 
-def format_context(results: list[dict], max_sections: int = 5) -> str:
+def format_context(results: list[dict], max_sections: int = 5,
+                   registry: SourceRegistry | None = None) -> str:
     """Format search results as context for the prompt.
 
     Args:
         results: List of search results from vector store
         max_sections: Maximum number of sections to include
+        registry: Numbers the sections for citation. Without one, sections
+            are numbered from 1 in this call only.
 
     Returns:
         Formatted context string
     """
     sections = []
     for i, result in enumerate(results[:max_sections], 1):
+        if registry is not None:
+            i = registry.register(result)
         # Extract just the content part (after the metadata header)
         content = result.get("content", "")
         # The content includes Title/Description/Keywords header, extract just the rules
@@ -254,7 +380,8 @@ def execute_search(query: str, store: RulesVectorStore, n_results: int = 5,
                    rerank: bool = True, verbose: bool = False,
                    seen_ids: set[str] | None = None,
                    reranker_model: str | None = None,
-                   original_query: str | None = None) -> tuple[str, list[str], list[dict]]:
+                   original_query: str | None = None,
+                   registry: SourceRegistry | None = None) -> tuple[str, list[str], list[dict]]:
     """Execute a search and return formatted results for tool response.
 
     Args:
@@ -266,6 +393,7 @@ def execute_search(query: str, store: RulesVectorStore, n_results: int = 5,
         seen_ids: Set of chunk IDs already retrieved this session
         reranker_model: Reranker model to use (default: jev)
         original_query: The original user question (for LLM reranker context)
+        registry: Numbers new sections consistently with earlier deliveries
 
     Returns:
         Tuple of (formatted_context, list_of_new_ids, list_of_new_results)
@@ -293,9 +421,18 @@ def execute_search(query: str, store: RulesVectorStore, n_results: int = 5,
         header = ""
 
     new_ids = [r["id"] for r in new_results]
-    formatted = format_context(new_results, max_sections=n_results)
+    formatted = format_context(new_results, max_sections=n_results, registry=registry)
 
     return header + formatted, new_ids, new_results
+
+
+def format_followed_section(result: dict, registry: SourceRegistry | None = None) -> str:
+    """Render a follow_link result for the judge, numbered like search results."""
+    prefix = "###"
+    if registry is not None:
+        prefix = f"# SOURCE {registry.register(result)}:"
+    return format_section_for_judge(result['title'], result['source_name'], result['content'],
+                                    heading_prefix=prefix)
 
 
 def ask_rules_question(
@@ -309,6 +446,27 @@ def ask_rules_question(
     timing: bool = False,
     store: RulesVectorStore | None = None,
 ) -> str:
+    """Ask a question about Pathfinder rules and return the answer text.
+
+    See answer_rules_question() for the arguments; this drops the citations.
+    """
+    return answer_rules_question(
+        question, n_results=n_results, model=model, verbose=verbose, rerank=rerank,
+        use_tools=use_tools, reranker_model=reranker_model, timing=timing, store=store,
+    ).text
+
+
+def answer_rules_question(
+    question: str,
+    n_results: int = 7,
+    model: str = "sonnet",
+    verbose: bool = False,
+    rerank: bool = True,
+    use_tools: bool = True,
+    reranker_model: str | None = None,
+    timing: bool = False,
+    store: RulesVectorStore | None = None,
+) -> RulesAnswer:
     """Ask a question about Pathfinder rules using RAG.
 
     Args:
@@ -324,7 +482,8 @@ def ask_rules_question(
             questions in a process; building one reloads the indices.
 
     Returns:
-        The answer from Claude
+        The answer text (with inline `[Sn]` markers), the sources it cites,
+        and every source the judge received.
     """
     # Initialize timing context if requested
     ctx = TimingContext() if timing else None
@@ -342,6 +501,7 @@ def ask_rules_question(
 
     # Track seen chunk IDs for deduplication across tool calls
     seen_ids = {r["id"] for r in results}
+    registry = SourceRegistry()
 
     # Print retrieved sections info
     print(f"{Colors.CYAN}Found {len(results)} relevant sections:{Colors.RESET}", file=sys.stderr)
@@ -355,7 +515,7 @@ def ask_rules_question(
     print(file=sys.stderr)
 
     # Format context and prompt
-    context = format_context(results, max_sections=n_results)
+    context = format_context(results, max_sections=n_results, registry=registry)
     user_prompt = USER_PROMPT_TEMPLATE.format(context=context, question=question)
 
     # Show context once (as sent to model) in verbose mode
@@ -376,11 +536,16 @@ def ask_rules_question(
     model_turn = 0
     usages = []
 
-    def finish():
+    def finish(text: str) -> RulesAnswer:
         print(f"{Colors.DIM}[Cost] {summarize_cost(usages, model_id)}{Colors.RESET}", file=sys.stderr)
         if ctx:
             print(f"\n{Colors.DIM}[Timing]{Colors.RESET}", file=sys.stderr)
             print(ctx.summary(), file=sys.stderr)
+        return RulesAnswer(
+            text=text,
+            citations=extract_citations(text, registry),
+            sources=registry.sources,
+        )
 
     while True:
         # Call Claude (with or without tools)
@@ -413,14 +578,12 @@ def ask_rules_question(
 
         # If no tool use, we're done
         if response.stop_reason != "tool_use" or not tool_uses:
-            finish()
-            return text_response
+            return finish(text_response)
 
         # Check tool call limit
         if tool_calls >= max_tool_calls:
             print(f"{Colors.RED}[Warning] Reached max tool calls ({max_tool_calls}), returning current response{Colors.RESET}", file=sys.stderr)
-            finish()
-            return text_response if text_response else "I was unable to complete the search. Please try rephrasing your question."
+            return finish(text_response if text_response else "I was unable to complete the search. Please try rephrasing your question.")
 
         # Process tool calls
         tool_results = []
@@ -436,7 +599,7 @@ def ask_rules_question(
                         query, store, n_results=n_results,
                         rerank=rerank, verbose=verbose,
                         seen_ids=seen_ids, reranker_model=reranker_model,
-                        original_query=question
+                        original_query=question, registry=registry,
                     )
                 seen_ids.update(new_ids)
 
@@ -463,7 +626,7 @@ def ask_rules_question(
                 else:
                     print(f"  {Colors.YELLOW}-> {result['title']}{Colors.RESET} {Colors.DIM}({result['source_name']}){Colors.RESET}", file=sys.stderr)
                     # Format similar to search results
-                    content = format_section_for_judge(result['title'], result['source_name'], result['content'])
+                    content = format_followed_section(result, registry)
 
                     # Check for duplicate and track
                     result_id = result.get("id")
@@ -482,6 +645,17 @@ def ask_rules_question(
         # Add assistant response and tool results to messages
         messages.append({"role": "assistant", "content": response.content})
         messages.append({"role": "user", "content": tool_results})
+
+
+def format_citations(citations: list[dict]) -> str:
+    """Plain-text list of cited sources for the terminal."""
+    if not citations:
+        return ""
+    lines = ["Sources cited:"]
+    for c in citations:
+        where = f" > {c['heading']}" if c.get("heading") else ""
+        lines.append(f"  [S{c['n']}] {c['title']}{where} ({c['name']}) {c['url']}")
+    return "\n".join(lines) + "\n"
 
 
 def interactive_mode(
@@ -528,11 +702,12 @@ def interactive_mode(
             break
 
         try:
-            answer = ask_rules_question(
+            answer = answer_rules_question(
                 question, n_results=n_results, model=model,
                 rerank=rerank, use_tools=use_tools, verbose=verbose,
                 reranker_model=reranker_model, timing=timing, store=store,
             )
-            print(f"\n{answer}\n")
+            print(f"\n{answer.text}\n")
+            print(format_citations(answer.citations))
         except Exception as e:
             print(f"{Colors.RED}Error: {e}{Colors.RESET}\n", file=sys.stderr)

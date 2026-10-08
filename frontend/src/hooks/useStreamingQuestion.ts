@@ -8,6 +8,7 @@ type ChatAction =
   | { type: 'APPEND_TEXT'; text: string }
   | { type: 'ADD_TOOL_CALL'; toolCall: ToolCallData }
   | { type: 'ADD_SOURCES'; sources: SourceInfo[] }
+  | { type: 'SET_CITATIONS'; citations: SourceInfo[] }
   | { type: 'TURN_COMPLETE'; isFinal: boolean }
   | { type: 'SET_ERROR'; error: string }
   | { type: 'SET_TRANSCRIPT'; transcript: Transcript }
@@ -36,6 +37,7 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
         accumulatedReasoning: '',
         currentToolCalls: [],
         currentSources: [],
+        currentCitations: [],
         currentTranscript: null,
         error: null,
       };
@@ -54,14 +56,21 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
       };
 
     case 'ADD_SOURCES': {
-      // Deduplicate sources by URL
-      const existingUrls = new Set(state.currentSources.map(s => s.url));
-      const newSources = action.sources.filter(s => !existingUrls.has(s.url));
+      // Deduplicate by source number (a re-delivered section keeps its number)
+      const key = (s: SourceInfo) => (s.n != null ? `n:${s.n}` : s.url);
+      const existing = new Set(state.currentSources.map(key));
+      const newSources = action.sources.filter(s => !existing.has(key(s)));
       return {
         ...state,
         currentSources: [...state.currentSources, ...newSources],
       };
     }
+
+    case 'SET_CITATIONS':
+      return {
+        ...state,
+        currentCitations: action.citations,
+      };
 
     case 'TURN_COMPLETE': {
       if (action.isFinal) {
@@ -109,6 +118,10 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
           state.currentSources.length > 0
             ? state.currentSources
             : undefined,
+        citations:
+          state.currentCitations.length > 0
+            ? state.currentCitations
+            : undefined,
         transcript: state.currentTranscript || undefined,
       };
       return {
@@ -119,6 +132,7 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
         accumulatedReasoning: '',
         currentToolCalls: [],
         currentSources: [],
+        currentCitations: [],
         currentTranscript: null,
       };
     }
@@ -156,6 +170,7 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
         accumulatedReasoning: '',
         currentToolCalls: [],
         currentSources: [],
+        currentCitations: [],
         currentTranscript: null,
       };
     }
@@ -207,6 +222,9 @@ export function useStreamingQuestion() {
               break;
             case 'sources':
               dispatch({ type: 'ADD_SOURCES', sources: event.data.sources });
+              break;
+            case 'citations':
+              dispatch({ type: 'SET_CITATIONS', citations: event.data.citations });
               break;
             case 'turn_complete':
               dispatch({ type: 'TURN_COMPLETE', isFinal: event.data.is_final });

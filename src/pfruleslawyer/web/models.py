@@ -32,11 +32,29 @@ class AskRequest(BaseModel):
     )
 
 
+class SourceRef(BaseModel):
+    """A rules section the judge received, numbered as it was cited."""
+
+    n: int
+    id: str | None = None
+    title: str
+    name: str
+    url: str
+    page: str = ""
+    heading: str | None = None
+
+
 class AskResponse(BaseModel):
     """Non-streaming response for a rules question."""
 
     answer: str
     question: str
+    citations: list[SourceRef] = Field(
+        default_factory=list, description="Sources the answer cites with [Sn] markers, in citation order"
+    )
+    sources: list[SourceRef] = Field(
+        default_factory=list, description="Every source the judge received, in number order"
+    )
 
 
 class HealthResponse(BaseModel):

@@ -4,7 +4,7 @@
 import argparse
 import sys
 
-from pfruleslawyer.rag import ask_rules_question, interactive_mode, Colors
+from pfruleslawyer.rag import answer_rules_question, format_citations, interactive_mode, Colors
 from pfruleslawyer.search import DEFAULT_RERANKER
 
 
@@ -61,7 +61,7 @@ def main():
     try:
         if args.question:
             # Single question mode
-            answer = ask_rules_question(
+            answer = answer_rules_question(
                 args.question,
                 n_results=args.results,
                 model=args.model,
@@ -71,7 +71,10 @@ def main():
                 reranker_model=args.reranker,
                 timing=args.timing
             )
-            print(answer)
+            print(answer.text)
+            if answer.citations:
+                print()
+                print(format_citations(answer.citations), end="")
         else:
             # Interactive mode
             interactive_mode(

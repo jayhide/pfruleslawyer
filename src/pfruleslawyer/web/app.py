@@ -9,7 +9,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from sse_starlette.sse import EventSourceResponse
 
-from pfruleslawyer.rag import ask_rules_question
+from pfruleslawyer.rag import answer_rules_question
 from pfruleslawyer.search import RulesVectorStore
 from pfruleslawyer.web.models import (
     AskRequest,
@@ -98,7 +98,7 @@ async def ask_sync(request: AskRequest) -> AskResponse:
     loop = asyncio.get_event_loop()
     answer = await loop.run_in_executor(
         None,
-        lambda: ask_rules_question(
+        lambda: answer_rules_question(
             question=request.question,
             n_results=request.n_results,
             model=request.model,
@@ -110,7 +110,12 @@ async def ask_sync(request: AskRequest) -> AskResponse:
         ),
     )
 
-    return AskResponse(answer=answer, question=request.question)
+    return AskResponse(
+        answer=answer.text,
+        question=request.question,
+        citations=answer.citations,
+        sources=answer.sources,
+    )
 
 
 # Static file serving for frontend

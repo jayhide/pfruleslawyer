@@ -1,7 +1,6 @@
 import { useState } from 'react';
-import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
 import type { ToolCallData, SourceInfo, Transcript } from '../types';
+import { RulesMarkdown } from './RulesMarkdown';
 import { SourcesList } from './SourcesList';
 import { TranscriptModal } from './TranscriptModal';
 
@@ -9,7 +8,8 @@ interface AssistantMessageProps {
   content: string;
   toolCalls?: ToolCallData[];
   reasoning?: string;
-  sources?: SourceInfo[];
+  sources?: SourceInfo[]; // every section the judge received (resolves [Sn] markers)
+  citations?: SourceInfo[]; // the subset the ruling cites
   transcript?: Transcript;
   showReasoning?: boolean;
   showTranscriptButton?: boolean;
@@ -75,6 +75,7 @@ export function AssistantMessage({
   toolCalls,
   reasoning,
   sources,
+  citations,
   transcript,
   showReasoning,
   showTranscriptButton,
@@ -116,17 +117,21 @@ export function AssistantMessage({
               {reasoningExpanded ? 'Hide reasoning' : 'Show reasoning'}
             </button>
             {reasoningExpanded && (
-              <div className="mt-2 text-sm text-gray-600 prose prose-sm max-w-none">
-                <ReactMarkdown remarkPlugins={[remarkGfm]}>{reasoning}</ReactMarkdown>
-              </div>
+              <RulesMarkdown
+                content={reasoning}
+                sources={sources}
+                className="mt-2 text-sm text-gray-600 prose prose-sm max-w-none"
+              />
             )}
           </div>
         )}
 
         {/* Content */}
-        <div className="prose prose-sm max-w-none prose-p:my-2 prose-headings:my-2 prose-ul:my-2 prose-li:my-0">
-          <ReactMarkdown remarkPlugins={[remarkGfm]}>{content}</ReactMarkdown>
-        </div>
+        <RulesMarkdown
+          content={content}
+          sources={sources}
+          className="prose prose-sm max-w-none prose-p:my-2 prose-headings:my-2 prose-ul:my-2 prose-li:my-0"
+        />
 
         {/* Streaming indicator */}
         {isStreaming && (
@@ -135,7 +140,7 @@ export function AssistantMessage({
 
         {/* Sources list (only show when not streaming) */}
         {!isStreaming && sources && sources.length > 0 && (
-          <SourcesList sources={sources} />
+          <SourcesList sources={sources} citations={citations} />
         )}
 
         {/* Transcript button */}

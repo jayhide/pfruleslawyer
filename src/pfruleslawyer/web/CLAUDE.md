@@ -35,14 +35,31 @@ Then access the web UI at `http://localhost:8000/`.
 
 The `/api/ask` endpoint uses Server-Sent Events (SSE) to stream responses as they're generated. Events:
 
+- `sources` - The initial search's sections, as source records (see below)
 - `text` - Text chunk from Claude
 - `tool_call` - Claude is calling a tool (search_rules or follow_link)
-- `tool_result` - Tool execution completed
+- `tool_result` - Tool execution completed; carries `sources` (search_rules) or `source` (follow_link) records for newly delivered sections
+- `citations` - Emitted once, just before the final `turn_complete`: the source records the answer's `[Sn]` markers name, in order of first citation
 - `timing` - Timing data for an operation (when `timing=true`)
 - `timing_summary` - Final timing summary with all operations
 - `turn_complete` - Agentic turn finished, with `is_final` flag indicating if this was the final answer or intermediate reasoning
 - `error` - An error occurred
 - `done` - Response complete (includes full API transcript for debugging)
+
+### Source records and citations
+
+Every section delivered to the judge is numbered once per question by the RAG module's `SourceRegistry` (see `rag/CLAUDE.md`), and the same number appears in the `# SOURCE n` heading the judge sees, in the `n` field of every source record the stream emits, and in the `[Sn]` markers in the answer text. A source record is:
+
+```json
+{"n": 4, "id": "https://www.d20pfsrd.com/gamemastering/combat/::miscellaneous_actions",
+ "title": "Miscellaneous Actions", "name": "Combat Rules",
+ "url": "https://www.d20pfsrd.com/gamemastering/combat/#take_5-foot_step",
+ "page": "https://www.d20pfsrd.com/gamemastering/combat/", "heading": "Take 5-Foot Step"}
+```
+
+`url` deep-links to the cited heading on d20pfsrd.com. The frontend resolves `[Sn]` markers against the records it has already received, so citations render as links while the answer is still streaming, and the `citations` event tells it which subset to list as the ruling's sources.
+
+`/api/ask/sync` returns the same records in `citations` and `sources` fields alongside `answer`.
 
 ### Done Event
 

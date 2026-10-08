@@ -25,6 +25,8 @@ poetry run pfrules --no-tools            # no follow-up searches
 poetry run pfrules                       # interactive mode
 ```
 
+The answer cites rules inline as `[S2]` markers and is followed by a `Sources cited:` list with a d20pfsrd.com link per cited section (see `src/pfruleslawyer/rag/CLAUDE.md`).
+
 ### pfrules-vectordb
 Manage the vector search index:
 ```bash

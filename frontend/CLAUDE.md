@@ -21,6 +21,8 @@ frontend/
 │   │   ├── QueryInput.tsx    # Question input textarea
 │   │   ├── UserMessage.tsx   # User message bubble
 │   │   ├── AssistantMessage.tsx # AI response with markdown
+│   │   ├── RulesMarkdown.tsx # Markdown renderer that links [Sn] citation markers
+│   │   ├── SourcesList.tsx   # Cited sources, then the rest of the retrieved sections
 │   │   ├── TranscriptModal.tsx # Debug modal for API transcript
 │   │   └── index.ts          # Component exports
 │   ├── hooks/
@@ -30,6 +32,8 @@ frontend/
 │   │   └── api.ts            # API calls and SSE streaming
 │   ├── types/
 │   │   └── index.ts          # TypeScript definitions
+│   ├── utils/
+│   │   └── citations.ts      # [Sn] marker parsing and source lookup
 │   ├── App.tsx               # Main application component
 │   ├── main.tsx              # React entry point
 │   └── index.css             # Tailwind imports and base styles
@@ -102,12 +106,18 @@ The streaming endpoint sends these event types:
 
 | Event | Data | Description |
 |-------|------|-------------|
+| `sources` | `{ sources: SourceInfo[] }` | Sections from the initial search |
 | `text` | `{ content: string }` | Text chunk from Claude |
 | `tool_call` | `{ tool: string, query?: string, url?: string }` | Tool invocation |
-| `tool_result` | `{ tool: string, ... }` | Tool result |
+| `tool_result` | `{ tool: string, sources?: SourceInfo[], source?: SourceInfo, ... }` | Tool result with any newly delivered sections |
+| `citations` | `{ citations: SourceInfo[] }` | The sections the final answer cites, in citation order |
 | `turn_complete` | `{ is_final: boolean }` | Agentic turn finished (reasoning vs final answer) |
 | `error` | `{ message: string }` | Error occurred |
 | `done` | `{ complete: boolean, transcript?: Transcript }` | Response complete with API transcript |
+
+### Citations
+
+Every `SourceInfo` carries `n`, the section's `SOURCE n` number on the server. The answer text cites sections inline as `[S2]` or `[S2, S5]`. `RulesMarkdown` rewrites those markers to `#cite-n` links before rendering and swaps in a superscript badge that links to `SourceInfo.url`, a deep link to the section heading on d20pfsrd.com (with the matched sub-heading in `heading` when there is one). The lookup uses the sources already received, so markers become links while the answer streams. `SourcesList` lists the `citations` subset first under "Cited in this ruling" and keeps the remaining retrieved sections behind a collapsed toggle. The raw text kept in state still contains the markers; only rendering changes.
 
 ## Settings
 
@@ -151,7 +161,8 @@ Slide-out drawer with:
 ### AssistantMessage
 
 Renders AI responses with:
-- Markdown formatting via react-markdown
+- Markdown formatting via react-markdown (through `RulesMarkdown`, which renders `[Sn]` citations as links)
+- Cited sources listed first, other retrieved sections collapsed (`SourcesList`)
 - Tool call badges showing searches and links
 - Collapsible reasoning section (when show_reasoning enabled)
 - "View transcript" button (when show_transcript enabled and transcript available)

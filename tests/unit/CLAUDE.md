@@ -12,6 +12,7 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_link_tables.py` - Tests for compact delivery of link-heavy reference sections
 - `test_reranker.py` - Tests for reranker module (LLM, Jev, and cross-encoder)
 - `test_rules_lawyer_dedup.py` - Tests for search result deduplication
+- `test_citations.py` - Tests for source numbering (`SourceRegistry`), `[Sn]` marker parsing, citation resolution and d20pfsrd deep-link anchors
 - `test_benchmark.py` - Tests for `cli.benchmark` case matching and pass/fail evaluation
 
 ## Test Coverage

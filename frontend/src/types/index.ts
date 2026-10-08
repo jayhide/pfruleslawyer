@@ -48,11 +48,16 @@ export interface StatsResponse {
   index_loaded: boolean;
 }
 
-// Source info for d20pfsrd.com links
+// A rules section the judge received. `n` is its SOURCE number, which the
+// answer cites as [Sn]. `url` deep-links to the section heading on
+// d20pfsrd.com when the page has an anchor for it; `page` is the bare page.
 export interface SourceInfo {
   url: string;
   name: string;
   title: string;
+  n?: number;
+  page?: string;
+  heading?: string | null; // matched sub-heading within the section, if any
 }
 
 // SSE event types
@@ -76,6 +81,11 @@ export interface ToolResultData {
 
 export interface SourcesEventData {
   sources: SourceInfo[];
+}
+
+// Sources the final answer cites with [Sn] markers, in citation order
+export interface CitationsEventData {
+  citations: SourceInfo[];
 }
 
 export interface ErrorData {
@@ -112,13 +122,14 @@ export interface TurnCompleteData {
   is_final: boolean;
 }
 
-export type SSEEventType = 'text' | 'tool_call' | 'tool_result' | 'sources' | 'turn_complete' | 'error' | 'done';
+export type SSEEventType = 'text' | 'tool_call' | 'tool_result' | 'sources' | 'citations' | 'turn_complete' | 'error' | 'done';
 
 export type SSEEvent =
   | { event: 'text'; data: TextEventData }
   | { event: 'tool_call'; data: ToolCallData }
   | { event: 'tool_result'; data: ToolResultData }
   | { event: 'sources'; data: SourcesEventData }
+  | { event: 'citations'; data: CitationsEventData }
   | { event: 'turn_complete'; data: TurnCompleteData }
   | { event: 'error'; data: ErrorData }
   | { event: 'done'; data: DoneData };
@@ -131,7 +142,8 @@ export interface Message {
   timestamp: Date;
   toolCalls?: ToolCallData[];
   reasoning?: string; // AI's reasoning text before tool calls
-  sources?: SourceInfo[]; // Source URLs for referenced content
+  sources?: SourceInfo[]; // Every section the judge received
+  citations?: SourceInfo[]; // The subset the ruling cites, in citation order
   isStreaming?: boolean;
   transcript?: Transcript; // Full API transcript for debugging
 }
@@ -143,6 +155,7 @@ export interface ChatState {
   accumulatedReasoning: string; // Reasoning from previous turns
   currentToolCalls: ToolCallData[];
   currentSources: SourceInfo[]; // Sources accumulated during streaming
+  currentCitations: SourceInfo[]; // Cited sources from the citations event
   currentTranscript: Transcript | null; // Transcript from done event
   error: string | null;
 }
@@ -154,6 +167,7 @@ export const initialChatState: ChatState = {
   accumulatedReasoning: '',
   currentToolCalls: [],
   currentSources: [],
+  currentCitations: [],
   currentTranscript: null,
   error: null,
 };

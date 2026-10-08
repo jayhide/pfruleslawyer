@@ -16,8 +16,11 @@ from pfruleslawyer.rag import (
     SYSTEM_PROMPT,
     USER_PROMPT_TEMPLATE,
     format_context,
-    format_section_for_judge,
+    format_followed_section,
     execute_search,
+    extract_citations,
+    source_from_result,
+    SourceRegistry,
     Colors,
     format_score_breakdown,
 )
@@ -150,19 +153,17 @@ async def stream_rules_question(
         yield {"event": "timing", "data": {"operation": "initial_search", "duration_ms": round(duration_ms)}}
 
     seen_ids = {r["id"] for r in results}
-
-    # Emit sources event for initial search results
-    initial_sources = [
-        {"url": r["source_file"], "name": r.get("source_name", r["source_file"]), "title": r["title"]}
-        for r in results
-    ]
-    yield {"event": "sources", "data": {"sources": initial_sources}}
+    # Numbers every delivered section so the answer's [Sn] markers resolve.
+    registry = SourceRegistry()
 
     # Log initial search results
     log_initial_search(question, results, verbose=verbose)
 
-    # Format initial context
-    context = format_context(results, max_sections=n_results)
+    # Format initial context (registers the sections, assigning their numbers)
+    context = format_context(results, max_sections=n_results, registry=registry)
+
+    # Emit sources event for initial search results
+    yield {"event": "sources", "data": {"sources": registry.sources}}
     user_prompt = USER_PROMPT_TEMPLATE.format(context=context, question=question)
     messages = [{"role": "user", "content": user_prompt}]
 
@@ -246,6 +247,10 @@ async def stream_rules_question(
             # Emit final timing summary
             if ctx:
                 yield {"event": "timing_summary", "data": ctx.as_dict()}
+            yield {
+                "event": "citations",
+                "data": {"citations": extract_citations(text_content, registry)},
+            }
             yield {"event": "turn_complete", "data": {"is_final": True}}
             yield {
                 "event": "done",
@@ -304,6 +309,7 @@ async def stream_rules_question(
                         seen_ids=seen_ids,
                         reranker_model=reranker_model,
                         original_query=question,
+                        registry=registry,
                     ),
                 )
                 if ctx:
@@ -312,11 +318,8 @@ async def stream_rules_question(
                     yield {"event": "timing", "data": {"operation": "tool_search_rules", "duration_ms": round(duration_ms)}}
                 seen_ids.update(new_ids)
 
-                # Extract source info from new results
-                sources = [
-                    {"url": r["source_file"], "name": r.get("source_name", r["source_file"]), "title": r["title"]}
-                    for r in new_results
-                ]
+                # Source info for the new results, numbered as the judge sees them
+                sources = [source_from_result(r, registry.register(r)) for r in new_results]
                 yield {
                     "event": "tool_result",
                     "data": {"tool": "search_rules", "sections_found": len(new_ids), "sources": sources},
@@ -362,7 +365,7 @@ async def stream_rules_question(
                         "data": {"tool": "follow_link", "found": False},
                     }
                 else:
-                    content = format_section_for_judge(result['title'], result['source_name'], result['content'])
+                    content = format_followed_section(result, registry)
 
                     # Check for duplicate and track
                     result_id = result.get("id")
@@ -377,7 +380,7 @@ async def stream_rules_question(
                         "data": {
                             "tool": "follow_link",
                             "found": True,
-                            "source": {"url": url, "name": result["source_name"], "title": result["title"]},
+                            "source": source_from_result(result, registry.register(result)),
                         },
                     }
 

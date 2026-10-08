@@ -63,6 +63,7 @@ export function ChatContainer({ state, showReasoning, showTranscript }: ChatCont
                 toolCalls={message.toolCalls}
                 reasoning={message.reasoning}
                 sources={message.sources}
+                citations={message.citations}
                 transcript={message.transcript}
                 showReasoning={showReasoning}
                 showTranscriptButton={showTranscript}
@@ -78,6 +79,7 @@ export function ChatContainer({ state, showReasoning, showTranscript }: ChatCont
                 <AssistantMessage
                   content=""
                   reasoning={state.accumulatedReasoning}
+                  sources={state.currentSources}
                   showReasoning={showReasoning}
                   toolCalls={state.currentToolCalls}
                 />
@@ -86,6 +88,7 @@ export function ChatContainer({ state, showReasoning, showTranscript }: ChatCont
               <AssistantMessage
                 content={state.currentTurnText || 'Thinking...'}
                 toolCalls={!state.accumulatedReasoning ? state.currentToolCalls : undefined}
+                sources={state.currentSources}
                 isStreaming
                 isPending={state.currentToolCalls.length > 0 || state.accumulatedReasoning.length > 0}
               />
