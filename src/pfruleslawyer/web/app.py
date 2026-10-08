@@ -132,9 +132,13 @@ if STATIC_DIR.exists():
         if file_path.is_file():
             return FileResponse(file_path)
 
-        # Otherwise serve index.html for SPA routing
+        # Otherwise serve index.html for SPA routing. It is sent with
+        # no-cache so a rebuild shows up on a normal reload: without a
+        # Cache-Control header browsers cache it heuristically by age, and
+        # a months-old index.html kept pointing at a stale bundle. The
+        # hashed assets it references can be cached indefinitely.
         index_path = STATIC_DIR / "index.html"
         if index_path.exists():
-            return FileResponse(index_path)
+            return FileResponse(index_path, headers={"Cache-Control": "no-cache"})
 
         raise HTTPException(status_code=404, detail="Frontend not built")
