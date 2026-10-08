@@ -11,14 +11,13 @@ from sse_starlette.sse import EventSourceResponse
 
 from pfruleslawyer.rag import ask_rules_question
 from pfruleslawyer.search import RulesVectorStore
-from pfruleslawyer.search.lemmatizer import Lemmatizer
 from pfruleslawyer.web.models import (
     AskRequest,
     AskResponse,
     HealthResponse,
     StatsResponse,
 )
-from pfruleslawyer.web.streaming import stream_rules_question
+from pfruleslawyer.web.streaming import get_store, stream_rules_question
 
 # Static files directory (built frontend)
 STATIC_DIR = Path(__file__).parent.parent.parent.parent / "data" / "static"
@@ -31,11 +30,10 @@ _store: RulesVectorStore | None = None
 async def lifespan(app: FastAPI):
     """Application lifespan manager for startup/shutdown."""
     global _store
-    # Initialize vector store on startup
-    _store = RulesVectorStore()
-    # Warm up lemmatizer and indices to avoid first-query latency
-    Lemmatizer().warmup()
-    _store._load_keyword_index()
+    # Build and warm the shared vector store (indices, lemmatizer, embedding
+    # model) so no request pays first-query latency. Streaming requests use
+    # the same instance via get_store().
+    _store = get_store()
     yield
     # Cleanup on shutdown
     _store = None
@@ -108,6 +106,7 @@ async def ask_sync(request: AskRequest) -> AskResponse:
             rerank=request.rerank,
             use_tools=request.use_tools,
             reranker_model=request.reranker_model,
+            store=_store,
         ),
     )
 

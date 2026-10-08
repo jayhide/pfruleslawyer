@@ -19,7 +19,8 @@ answer = ask_rules_question(
     verbose=False,    # Print debug info
     rerank=True,      # Use cross-encoder
     use_tools=True,   # Allow follow-up searches
-    timing=False      # Show timing breakdown
+    timing=False,     # Show timing breakdown
+    store=None,       # Reuse a RulesVectorStore across questions (interactive_mode and the web server do)
 )
 ```
 

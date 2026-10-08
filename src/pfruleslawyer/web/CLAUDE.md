@@ -6,7 +6,11 @@ FastAPI REST API for the Pathfinder Rules Lawyer with integrated frontend servin
 
 - `app.py` - FastAPI application with routes and static file serving
 - `models.py` - Pydantic request/response models
-- `streaming.py` - Async streaming logic for agentic loop
+- `streaming.py` - Async streaming logic for agentic loop; also owns the process-wide `RulesVectorStore` (`get_store()`)
+
+## Shared vector store
+
+`streaming.get_store()` builds one `RulesVectorStore`, calls `warmup()` on it (indices, lemmatizer, embedding model), and returns the same instance for every request. `app.py`'s lifespan calls it at startup so the first request is warm, and `/api/stats` and `/api/ask/sync` use the same instance. Building a store per request used to reload about 55MB of JSON and the ONNX model on every question (about 500ms).
 
 ## Frontend
 

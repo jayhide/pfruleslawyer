@@ -368,6 +368,20 @@ class RulesVectorStore:
         # Path to precomputed lemmatized indices
         self._lemmatized_indices_path = self.persist_dir / LEMMATIZED_INDICES_FILENAME
 
+    def warmup(self) -> None:
+        """Load everything a query needs so the first query pays no lazy-load cost.
+
+        Loads the section store, the lemmatized indices, the lemmatizer, and
+        the ONNX embedding model (about 700ms together). Call once at
+        server startup, and build one store per process: these loads are
+        per instance, so a store built per request pays them every time.
+        """
+        self._load_sections()
+        self._load_keyword_index()
+        self._load_category_weights()
+        Lemmatizer().warmup()
+        self.embedding_fn(["warmup"])
+
     def _load_category_weights(self) -> None:
         """Load category weights from config file.
 
@@ -773,6 +787,13 @@ class RulesVectorStore:
 
         Uses lemmatization to match word variations (e.g., "polymorphed" matches "polymorph").
 
+        Matching is a dictionary lookup of every contiguous n-gram of the
+        lemmatized query against the lemmatized keyword, subheading, and
+        title indices. The query lemmas and the index keys are both
+        space-joined alphabetic tokens, so this is the same as matching each
+        key as whole words in the query, but it costs a few hundred lookups
+        instead of one regex per key (36,000 keys; ~900ms a query).
+
         Titles and subheadings are names, and the longest matching name wins:
         a shorter name that occurs only inside a longer matching one ("Freedom"
         and "Movement" inside "Freedom of Movement", "Shield" inside "Shield
@@ -791,14 +812,13 @@ class RulesVectorStore:
             in the query() method.
         """
         self._load_keyword_index()
+        self._load_category_weights()
 
-        matches: dict[str, dict[str, float]] = {}
+        matches: dict[str, dict] = {}
 
-        # Lemmatize the query for matching against lemmatized index
-        lemmatizer = Lemmatizer()
-        query_lemmas = lemmatizer.lemmatize(query_text)
-        query_lemma_text = " ".join(query_lemmas)
-        query_lemma_words = set(query_lemmas)
+        # Lemmatize the query for matching against lemmatized indices
+        query_lemmas = Lemmatizer().lemmatize(query_text)
+        query_lower = query_text.lower()
 
         def _ensure_entry(uid: str) -> dict:
             if uid not in matches:
@@ -807,59 +827,40 @@ class RulesVectorStore:
                 }
             return matches[uid]
 
-        def _find_spans(phrase: str, text: str) -> list[tuple[int, int]]:
-            """Spans where phrase appears as whole word(s) in text, not as substring.
+        # Every contiguous n-gram of the query with the character spans where
+        # it occurs in " ".join(query_lemmas). Spans let a longer name
+        # suppress the shorter names it contains.
+        starts: list[int] = []
+        pos = 0
+        for lemma in query_lemmas:
+            starts.append(pos)
+            pos += len(lemma) + 1
+        ngram_spans: dict[str, list[tuple[int, int]]] = {}
+        for i in range(len(query_lemmas)):
+            for j in range(i + 1, len(query_lemmas) + 1):
+                phrase = " ".join(query_lemmas[i:j])
+                span = (starts[i], starts[j - 1] + len(query_lemmas[j - 1]))
+                ngram_spans.setdefault(phrase, []).append(span)
 
-            Also excludes matches that are part of hyphenated compounds like
-            'non-magical' should not match 'magical'.
-            """
-            # Use negative lookbehind/lookahead for hyphens to avoid matching
-            # parts of hyphenated words
-            pattern = r'(?<!-)' + r'\b' + re.escape(phrase) + r'\b' + r'(?!-)'
-            return [m.span() for m in re.finditer(pattern, text)]
+        # Keywords: every occurrence of a keyword phrase in the query counts once
+        for phrase in ngram_spans:
+            for uid in self._keyword_index.get(phrase, ()):
+                _ensure_entry(uid)["keyword_matches"] += 1.0
 
-        def _matches_whole_word(phrase: str, text: str) -> bool:
-            return bool(_find_spans(phrase, text))
-
-        # Check for keyword matches (keywords are already lemmatized in the index)
-        for keyword, section_ids in self._keyword_index.items():
-            # Full keyword appears in lemmatized query as whole word(s)
-            if _matches_whole_word(keyword, query_lemma_text):
-                for uid in section_ids:
-                    _ensure_entry(uid)["keyword_matches"] += 1.0
-            # Or lemmatized query word matches keyword exactly (half weight)
-            elif keyword in query_lemma_words:
-                for uid in section_ids:
-                    _ensure_entry(uid)["keyword_matches"] += 0.5
-
-        # Locate subheading and title matches (both already lemmatized in the
-        # index) before crediting them, so longer names can suppress the
-        # shorter names they contain.
-        subheading_spans: dict[str, list[tuple[int, int]]] = {}
-        for subheading in self._subheading_index:
-            spans = _find_spans(subheading, query_lemma_text)
-            if spans:
-                subheading_spans[subheading] = spans
-
-        # Load disambiguation rules if needed
-        self._load_category_weights()
-        query_lower = query_text.lower()
-
+        # Locate subheading and title matches before crediting them, so longer
+        # names can suppress the shorter names they contain.
+        subheading_spans = {
+            phrase: spans for phrase, spans in ngram_spans.items() if phrase in self._subheading_index
+        }
         title_spans: dict[str, list[tuple[int, int]]] = {}
-        for title, section_ids in self._title_index.items():
-            # Check disambiguation rules - skip if negative context detected
-            if title in self._disambiguation_rules:
-                negative_contexts = self._disambiguation_rules[title].get("negative_contexts", [])
-                if any(ctx.lower() in query_lower for ctx in negative_contexts):
-                    continue  # Skip this title entirely
-
-            spans = _find_spans(title, query_lemma_text)
-            if spans:
-                title_spans[title] = spans
-            elif title in query_lemma_words:
-                # A single word the hyphen rule kept from matching as a phrase.
-                for uid in section_ids:
-                    _ensure_entry(uid)["title_matches"] += 0.5
+        for phrase, spans in ngram_spans.items():
+            if phrase not in self._title_index:
+                continue
+            # Disambiguation rules: skip the title if a negative context is present
+            rule = self._disambiguation_rules.get(phrase)
+            if rule and any(ctx.lower() in query_lower for ctx in rule.get("negative_contexts", [])):
+                continue
+            title_spans[phrase] = spans
 
         covering = [
             (len(name), span)

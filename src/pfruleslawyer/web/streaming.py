@@ -25,6 +25,21 @@ from pfruleslawyer.search import RulesVectorStore
 
 load_dotenv()
 
+# One store per process. Building a RulesVectorStore per request reloaded
+# sections.json, lemmatized_indices.json, and the ONNX embedding model (about
+# 500ms) on every question.
+_store: RulesVectorStore | None = None
+
+
+def get_store() -> RulesVectorStore:
+    """Return the process-wide vector store, building and warming it on first use."""
+    global _store
+    if _store is None:
+        store = RulesVectorStore()
+        store.warmup()
+        _store = store
+    return _store
+
 
 def log_initial_search(question: str, results: list[dict], verbose: bool = False) -> None:
     """Log initial search results to stderr (mirrors CLI output)."""
@@ -112,7 +127,7 @@ async def stream_rules_question(
     loop = asyncio.get_event_loop()
 
     start = time.perf_counter()
-    store = await loop.run_in_executor(None, RulesVectorStore)
+    store = await loop.run_in_executor(None, get_store)
     if ctx:
         duration_ms = (time.perf_counter() - start) * 1000
         ctx.record("Vector store init", duration_ms)

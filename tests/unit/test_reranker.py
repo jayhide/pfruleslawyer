@@ -315,7 +315,7 @@ class TestRerankDispatch:
         mock_model = MagicMock()
         mock_model.predict.return_value = [0.9]
 
-        with patch("pfruleslawyer.search.reranker.CrossEncoder", return_value=mock_model):
+        with patch("sentence_transformers.CrossEncoder", return_value=mock_model):
             reranker = Reranker("ms-marco")
             reranker._model = mock_model
 
@@ -334,7 +334,7 @@ class TestRerankDispatch:
         # Two docs x two queries: [q_doc0, q_doc1, orig_doc0, orig_doc1]
         mock_model.predict.return_value = [-4.0, 1.0, 3.0, -2.0]
 
-        with patch("pfruleslawyer.search.reranker.CrossEncoder", return_value=mock_model):
+        with patch("sentence_transformers.CrossEncoder", return_value=mock_model):
             reranker = Reranker("ms-marco")
             reranker._model = mock_model
 
@@ -359,7 +359,7 @@ class TestRerankDispatch:
         mock_model = MagicMock()
         mock_model.predict.return_value = [0.5]
 
-        with patch("pfruleslawyer.search.reranker.CrossEncoder", return_value=mock_model):
+        with patch("sentence_transformers.CrossEncoder", return_value=mock_model):
             reranker = Reranker("ms-marco")
             reranker._model = mock_model
             reranker.rerank("query", [make_result("id1", "Test")], original_query="query")
@@ -455,7 +455,7 @@ class TestRerankWithJev:
 
         mock_model = MagicMock()
         mock_model.predict.return_value = [2.0]
-        with patch("pfruleslawyer.search.reranker.CrossEncoder", return_value=mock_model):
+        with patch("sentence_transformers.CrossEncoder", return_value=mock_model):
             fallback = Reranker("ms-marco")
             fallback._model = mock_model
 

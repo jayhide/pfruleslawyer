@@ -306,7 +306,8 @@ def ask_rules_question(
     rerank: bool = True,
     use_tools: bool = True,
     reranker_model: str | None = None,
-    timing: bool = False
+    timing: bool = False,
+    store: RulesVectorStore | None = None,
 ) -> str:
     """Ask a question about Pathfinder rules using RAG.
 
@@ -319,6 +320,8 @@ def ask_rules_question(
         use_tools: Whether to allow model to issue additional searches
         reranker_model: Reranker model to use (default: jev)
         timing: Whether to show timing breakdown for operations
+        store: Vector store to search. Pass one when asking several
+            questions in a process; building one reloads the indices.
 
     Returns:
         The answer from Claude
@@ -327,8 +330,9 @@ def ask_rules_question(
     ctx = TimingContext() if timing else None
 
     # Initialize vector store and client
-    with optional_timing(ctx, "Vector store init"):
-        store = RulesVectorStore()
+    if store is None:
+        with optional_timing(ctx, "Vector store init"):
+            store = RulesVectorStore()
     client = anthropic.Anthropic()
 
     # Initial search for relevant sections
@@ -505,6 +509,10 @@ def interactive_mode(
         print("(Model can issue additional searches as needed)")
     print("Ask any rules question. Type 'quit' or 'exit' to stop.\n")
 
+    # One store for the whole session; its index loads are per instance.
+    store = RulesVectorStore()
+    store.warmup()
+
     while True:
         try:
             question = input("Question: ").strip()
@@ -523,7 +531,7 @@ def interactive_mode(
             answer = ask_rules_question(
                 question, n_results=n_results, model=model,
                 rerank=rerank, use_tools=use_tools, verbose=verbose,
-                reranker_model=reranker_model, timing=timing
+                reranker_model=reranker_model, timing=timing, store=store,
             )
             print(f"\n{answer}\n")
         except Exception as e:

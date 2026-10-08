@@ -7,9 +7,12 @@ import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
+from typing import TYPE_CHECKING
 
 import anthropic
-from sentence_transformers import CrossEncoder
+
+if TYPE_CHECKING:
+    from sentence_transformers import CrossEncoder
 
 logger = logging.getLogger(__name__)
 
@@ -26,8 +29,9 @@ FALLBACK_RERANKER = "ms-marco"
 
 # Jev reranker settings. Jev answers one yes/no question per (query, candidate)
 # pair and returns the probability of "yes", so each candidate is a separate
-# HTTP call; they are issued concurrently on a thread pool.
-JEV_MAX_WORKERS = 12
+# HTTP call (90-190ms each); they are all issued at once, so the rerank
+# takes about one round trip rather than three.
+JEV_MAX_WORKERS = 30
 JEV_TIMEOUT_SECONDS = 30.0
 JEV_NEUTRAL_SCORE = 0.5
 # A section whose full text fits in this many characters (after stripping
@@ -147,7 +151,7 @@ class Reranker:
 
     _instances: dict[str, "Reranker"] = {}
     _model_name: str
-    _model: CrossEncoder | None
+    _model: "CrossEncoder | None"
     _anthropic_client: anthropic.Anthropic | None
     _typesafe_client: object | None
 
@@ -164,9 +168,16 @@ class Reranker:
             cls._instances[model] = instance
         return cls._instances[model]
 
-    def _ensure_model(self) -> CrossEncoder:
-        """Lazy load the cross-encoder model."""
+    def _ensure_model(self) -> "CrossEncoder":
+        """Lazy load the cross-encoder model.
+
+        sentence_transformers (and torch behind it) is imported here rather
+        than at module load: it costs ~2s of startup and the default Jev
+        reranker never needs it.
+        """
         if self._model is None:
+            from sentence_transformers import CrossEncoder
+
             model_id = RERANKER_MODELS[self._model_name]
             self._model = CrossEncoder(model_id)
         return self._model
