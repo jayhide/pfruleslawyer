@@ -1,0 +1,18 @@
+{
+  "file": "sea-worm-hookfang.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/sea-worm/sea-worm-hookfang/",
+  "source_name": "Monster: Sea Worm, Hookfang",
+  "sections": [
+    {
+      "id": "sea_worm_hookfang",
+      "title": "Hookfang Worm",
+      "anchor_heading": "# Sea Worm, Hookfang",
+      "description": "Monster statblock for Hookfang Worm (CR 7), N Huge vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hookfang Sea Worm"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

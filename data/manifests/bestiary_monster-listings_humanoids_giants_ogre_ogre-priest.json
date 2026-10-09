@@ -1,0 +1,16 @@
+{
+  "file": "ogre-priest.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/ogre/ogre-priest/",
+  "source_name": "Monster: Ogre Priest",
+  "sections": [
+    {
+      "id": "ogre_priest",
+      "title": "Ogre Priest",
+      "anchor_heading": "# Ogre Priest",
+      "description": "Monster statblock for Ogre Priest (CR 4), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

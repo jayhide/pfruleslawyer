@@ -1,0 +1,18 @@
+{
+  "file": "psychopomp-ahmuuth.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/psychopomp/psychopomp-ahmuuth/",
+  "source_name": "Monster: Psychopomp, Ahmuuth",
+  "sections": [
+    {
+      "id": "psychopomp_ahmuuth",
+      "title": "Ahmuuth",
+      "anchor_heading": "# Psychopomp, Ahmuuth",
+      "description": "Monster statblock for Ahmuuth (CR 4), N Medium outsider (extraplanar, psychopomp): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ahmuuth Psychopomp"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "wight-frost.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/wight/wight-frost/",
+  "source_name": "Monster: Wight, Frost",
+  "sections": [
+    {
+      "id": "wight_frost",
+      "title": "Frost Wight",
+      "anchor_heading": "# Wight, Frost",
+      "description": "Monster statblock for Frost Wight (CR 4), LE Medium undead (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

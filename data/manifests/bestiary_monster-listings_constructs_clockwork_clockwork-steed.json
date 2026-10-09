@@ -1,0 +1,18 @@
+{
+  "file": "clockwork-steed.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-steed/",
+  "source_name": "Monster: Clockwork, Steed",
+  "sections": [
+    {
+      "id": "clockwork_steed",
+      "title": "Clockwork Steed",
+      "anchor_heading": "# Clockwork, Steed",
+      "description": "Monster statblock for Clockwork Steed (CR 6), N Large construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Steed Clockwork"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

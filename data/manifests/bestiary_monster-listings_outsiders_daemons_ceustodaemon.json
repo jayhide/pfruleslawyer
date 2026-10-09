@@ -1,0 +1,18 @@
+{
+  "file": "ceustodaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/ceustodaemon/",
+  "source_name": "Monster: Daemon, Ceustodaemon",
+  "sections": [
+    {
+      "id": "ceustodaemon",
+      "title": "Ceustodaemon",
+      "anchor_heading": "# Daemon, Ceustodaemon",
+      "description": "Monster statblock for Ceustodaemon (CR 6), NE Large outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ceustodaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

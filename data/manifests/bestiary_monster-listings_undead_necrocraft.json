@@ -1,0 +1,16 @@
+{
+  "file": "necrocraft.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/necrocraft/",
+  "source_name": "Monster: Necrocraft",
+  "sections": [
+    {
+      "id": "necrocraft",
+      "title": "Necrocraft",
+      "anchor_heading": "# Necrocraft",
+      "description": "Monster statblock for Necrocraft (CR 3), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

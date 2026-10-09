@@ -1,0 +1,16 @@
+{
+  "file": "pixie-circle.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/pixie-circle/",
+  "source_name": "Monster: Pixie Circle",
+  "sections": [
+    {
+      "id": "pixie_circle",
+      "title": "Pixie Circle",
+      "anchor_heading": "# Pixie Circle",
+      "description": "Monster statblock for Pixie Circle (CR 7), N Huge plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

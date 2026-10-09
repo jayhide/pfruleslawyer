@@ -1,0 +1,16 @@
+{
+  "file": "medusa.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/medusa/",
+  "source_name": "Monster: Medusa",
+  "sections": [
+    {
+      "id": "medusa",
+      "title": "Medusa",
+      "anchor_heading": "# Medusa",
+      "description": "Monster statblock for Medusa (CR 7), LE Medium monstrous humanoid: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "blue-ringed-octopus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/octopus/blue-ringed-octopus/",
+  "source_name": "Monster: Octopus, Blue-Ringed",
+  "sections": [
+    {
+      "id": "blue_ringed_octopus",
+      "title": "Blue-Ringed Octopus",
+      "anchor_heading": "# Octopus, Blue-Ringed",
+      "description": "Monster statblock for Blue-Ringed Octopus (CR 1/2), N Tiny animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

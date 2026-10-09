@@ -1,0 +1,18 @@
+{
+  "file": "scanderig-forgefiend.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/scanderig-forgefiend/",
+  "source_name": "Monster: Scanderig (Forgefiend)",
+  "sections": [
+    {
+      "id": "scanderig_forgefiend",
+      "title": "Forgefiend",
+      "anchor_heading": "# Scanderig (Forgefiend)",
+      "description": "Monster statblock for Forgefiend (Scanderig) (CR 10), LE Large outsider (earth, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Scanderig"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

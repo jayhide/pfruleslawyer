@@ -1,0 +1,19 @@
+{
+  "file": "dire-shark.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/shark/dire-shark/",
+  "source_name": "Monster: Shark, Dire (Megalodon)",
+  "sections": [
+    {
+      "id": "dire_shark",
+      "title": "Dire Shark",
+      "anchor_heading": "# Shark, Dire (Megalodon)",
+      "description": "Monster statblock for Dire Shark (Megalodon) (CR 9), N Gargantuan animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Megalodon",
+        "Shark, Dire"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

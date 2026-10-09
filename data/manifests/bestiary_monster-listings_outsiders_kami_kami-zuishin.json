@@ -1,0 +1,18 @@
+{
+  "file": "kami-zuishin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/kami/kami-zuishin/",
+  "source_name": "Monster: Kami, Zuishin",
+  "sections": [
+    {
+      "id": "kami_zuishin",
+      "title": "Zuishin",
+      "anchor_heading": "# Kami, Zuishin",
+      "description": "Monster statblock for Zuishin (CR 10), LG Medium outsider (kami, native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Zuishin Kami"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

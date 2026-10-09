@@ -1,0 +1,16 @@
+{
+  "file": "duppy.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/duppy/",
+  "source_name": "Monster: Duppy",
+  "sections": [
+    {
+      "id": "duppy",
+      "title": "Duppy",
+      "anchor_heading": "# Duppy",
+      "description": "Monster statblock for Duppy (CR 7), CE Medium undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

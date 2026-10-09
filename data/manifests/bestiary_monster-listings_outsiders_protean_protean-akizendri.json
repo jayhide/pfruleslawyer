@@ -1,0 +1,18 @@
+{
+  "file": "protean-akizendri.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/protean/protean-akizendri/",
+  "source_name": "Monster: Protean, Akizendri",
+  "sections": [
+    {
+      "id": "protean_akizendri",
+      "title": "Akizendri",
+      "anchor_heading": "# Protean, Akizendri",
+      "description": "Monster statblock for Akizendri (CR 3), CN Small outsider (chaotic, extraplanar, protean, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Akizendri Protean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

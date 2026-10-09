@@ -1,0 +1,16 @@
+{
+  "file": "ettercap.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/ettercap/",
+  "source_name": "Monster: Ettercap",
+  "sections": [
+    {
+      "id": "ettercap",
+      "title": "Ettercap",
+      "anchor_heading": "# Ettercap",
+      "description": "Monster statblock for Ettercap (CR 3), NE Medium aberration: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

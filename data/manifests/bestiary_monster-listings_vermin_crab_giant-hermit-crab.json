@@ -1,0 +1,20 @@
+{
+  "file": "giant-hermit-crab.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/crab/giant-hermit-crab/",
+  "source_name": "Monster: Crab, Giant Hermit",
+  "sections": [
+    {
+      "id": "giant_hermit_crab",
+      "title": "Crab, Hermit (Giant)",
+      "anchor_heading": "# Crab, Giant Hermit",
+      "description": "Monster statblock for Crab, Hermit (Giant) (CR 5), N Large vermin ( aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Crab, Hermit",
+        "Hermit Crab",
+        "Giant Hermit Crab"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

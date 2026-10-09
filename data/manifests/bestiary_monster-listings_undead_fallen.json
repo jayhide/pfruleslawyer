@@ -1,0 +1,16 @@
+{
+  "file": "fallen.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/fallen/",
+  "source_name": "Monster: Fallen",
+  "sections": [
+    {
+      "id": "fallen",
+      "title": "Fallen",
+      "anchor_heading": "# Fallen",
+      "description": "Monster statblock for Fallen (CR 8), LE Medium undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

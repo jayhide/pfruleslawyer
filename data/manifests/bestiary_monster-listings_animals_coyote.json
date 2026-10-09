@@ -1,0 +1,16 @@
+{
+  "file": "coyote.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/coyote/",
+  "source_name": "Monster: Coyote",
+  "sections": [
+    {
+      "id": "coyote",
+      "title": "Coyote",
+      "anchor_heading": "# Coyote",
+      "description": "Monster statblock for Coyote (CR 1/2), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

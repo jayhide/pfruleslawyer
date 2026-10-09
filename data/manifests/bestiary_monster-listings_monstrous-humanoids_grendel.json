@@ -1,0 +1,16 @@
+{
+  "file": "grendel.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/grendel/",
+  "source_name": "Monster: Grendel",
+  "sections": [
+    {
+      "id": "grendel",
+      "title": "Grendel",
+      "anchor_heading": "# Grendel",
+      "description": "Monster statblock for Grendel (CR 19/MR 7), CE Large monstrous humanoid (Mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

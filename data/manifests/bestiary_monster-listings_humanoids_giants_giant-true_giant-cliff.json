@@ -1,0 +1,16 @@
+{
+  "file": "giant-cliff.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-cliff/",
+  "source_name": "Monster: Giant, Cliff",
+  "sections": [
+    {
+      "id": "giant_cliff",
+      "title": "Cliff Giant",
+      "anchor_heading": "# Giant, Cliff",
+      "description": "Monster statblock for Cliff Giant (CR 9), NG Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

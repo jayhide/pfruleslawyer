@@ -1,0 +1,19 @@
+{
+  "file": "worm-that-walks-locust.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/worm-that-walks-human-conjurer/worm-that-walks-locust/",
+  "source_name": "Monster: Worm That Walks, Locust",
+  "sections": [
+    {
+      "id": "worm_that_walks_locust",
+      "title": "Worm that Walks (Locust Variant)",
+      "anchor_heading": "# Worm That Walks, Locust",
+      "description": "Monster statblock for Worm that Walks (Locust Variant) (CR 8), CE Medium vermin (augmented human): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Worm that Walks",
+        "Locust Worm That Walks"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "cerberus-worm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/cerberus-worm/",
+  "source_name": "Monster: Cerberus Worm",
+  "sections": [
+    {
+      "id": "cerberus_worm",
+      "title": "Cerberus Worm",
+      "anchor_heading": "# Cerberus Worm",
+      "description": "Monster statblock for Cerberus Worm (CR 14), N Gargantuan magical beast (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

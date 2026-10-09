@@ -1,0 +1,16 @@
+{
+  "file": "leshy-cactus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/leshy-template/leshy-cactus/",
+  "source_name": "Monster: Leshy, Cactus",
+  "sections": [
+    {
+      "id": "leshy_cactus",
+      "title": "Cactus Leshy",
+      "anchor_heading": "# Leshy, Cactus",
+      "description": "Monster statblock for Cactus Leshy (CR 2), N Small plant (leshy): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

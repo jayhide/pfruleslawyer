@@ -1,0 +1,16 @@
+{
+  "file": "hive-queen.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/hive/hive-queen/",
+  "source_name": "Monster: Hive Queen",
+  "sections": [
+    {
+      "id": "hive_queen",
+      "title": "Hive Queen",
+      "anchor_heading": "# Hive Queen",
+      "description": "Monster statblock for Hive Queen (CR 10), NE Huge aberration (hive): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

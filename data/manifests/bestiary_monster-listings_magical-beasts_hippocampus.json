@@ -1,0 +1,16 @@
+{
+  "file": "hippocampus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/hippocampus/",
+  "source_name": "Monster: Hippocampus",
+  "sections": [
+    {
+      "id": "hippocampus",
+      "title": "Hippocampus",
+      "anchor_heading": "# Hippocampus",
+      "description": "Monster statblock for Hippocampus (CR 1), N Large magical beast (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

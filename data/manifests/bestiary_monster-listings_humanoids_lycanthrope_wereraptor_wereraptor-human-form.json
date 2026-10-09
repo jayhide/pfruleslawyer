@@ -1,0 +1,19 @@
+{
+  "file": "wereraptor-human-form.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lycanthrope/wereraptor/wereraptor-human-form/",
+  "source_name": "Monster: Wereraptor, Human Form",
+  "sections": [
+    {
+      "id": "wereraptor_human_form",
+      "title": "Wereraptor (Human Form)",
+      "anchor_heading": "# Wereraptor, Human Form",
+      "description": "Monster statblock for Wereraptor (Human Form) (CR 3), LN Medium humanoid (human, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Wereraptor",
+        "Human Form Wereraptor"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

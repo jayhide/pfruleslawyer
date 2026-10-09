@@ -1,0 +1,19 @@
+{
+  "file": "golem-flesh-hound.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-flesh/golem-flesh-hound/",
+  "source_name": "Monster: Golem, Flesh (Hound)",
+  "sections": [
+    {
+      "id": "golem_flesh_hound",
+      "title": "Flesh Golem Hound",
+      "anchor_heading": "# Golem, Flesh (Hound)",
+      "description": "Monster statblock for Flesh Golem Hound (CR 6), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Golem, Flesh",
+        "Flesh Golem"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

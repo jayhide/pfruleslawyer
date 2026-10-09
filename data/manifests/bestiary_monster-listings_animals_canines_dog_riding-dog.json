@@ -1,0 +1,16 @@
+{
+  "file": "riding-dog.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/canines/dog/riding-dog/",
+  "source_name": "Monster: Dog, Riding",
+  "sections": [
+    {
+      "id": "riding_dog",
+      "title": "Riding Dog",
+      "anchor_heading": "# Dog, Riding",
+      "description": "Monster statblock for Riding Dog (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "raven-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/raven-giant/",
+  "source_name": "Monster: Raven, Giant",
+  "sections": [
+    {
+      "id": "raven_giant",
+      "title": "Giant Raven",
+      "anchor_heading": "# Raven, Giant",
+      "description": "Monster statblock for Giant Raven (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "leshy-poppy.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/leshy-template/leshy-poppy/",
+  "source_name": "Monster: Leshy, Poppy",
+  "sections": [
+    {
+      "id": "leshy_poppy",
+      "title": "Poppy Leshy",
+      "anchor_heading": "# Leshy, Poppy",
+      "description": "Monster statblock for Poppy Leshy (CR 1/2), N Small plant (leshy, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

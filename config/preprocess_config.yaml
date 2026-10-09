@@ -85,6 +85,9 @@ category_weights:
   # Alternate racial traits - title-only like spells/feats
   Alternate Racial Traits: *title_only
 
+  # Monster statblocks - reached by the creature's name only (see monster mode)
+  Monsters: *title_only
+
 # =============================================================================
 # Entries
 # =============================================================================
@@ -546,3 +549,20 @@ entries:
     exclude:
       - https://www.d20pfsrd.com/races/other-races/uncommon-races/
       - "*/races/other-races/uncommon-races/*/?*/"
+
+  # ---------------------------------------------------------------------------
+  # Monsters
+  # ---------------------------------------------------------------------------
+  # Every bestiary page, filtered by content: category/index pages have no
+  # statblock, and third-party monsters are told apart by their Section 15
+  # copyright (URLs give no clue). Templates are rules, not statblocks, and
+  # summoned-creature pages are variants of a monster indexed elsewhere.
+  - pattern: https://www.d20pfsrd.com/bestiary/monster-listings/*
+    mode: monster
+    category: Monsters
+    name_prefix: Monster
+    first_party_only: true
+    require_statblock: true
+    exclude:
+      - "*/templates/*"
+      - "*/summoned-creature-*/"

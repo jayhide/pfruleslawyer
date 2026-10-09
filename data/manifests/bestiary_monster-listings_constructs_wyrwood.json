@@ -1,0 +1,18 @@
+{
+  "file": "wyrwood.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/wyrwood/",
+  "source_name": "Monster: Wyrwood Rogue 1 (CR 1/2)",
+  "sections": [
+    {
+      "id": "wyrwood",
+      "title": "Wyrwood",
+      "anchor_heading": "# Wyrwood Rogue 1 (CR 1/2)",
+      "description": "Monster statblock for Wyrwood (CR 1/2), N Small construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Wyrwood Rogue 1"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

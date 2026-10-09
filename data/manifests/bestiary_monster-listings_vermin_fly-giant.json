@@ -1,0 +1,16 @@
+{
+  "file": "fly-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/fly-giant/",
+  "source_name": "Monster: Fly, Giant",
+  "sections": [
+    {
+      "id": "fly_giant",
+      "title": "Giant Fly",
+      "anchor_heading": "# Fly, Giant",
+      "description": "Monster statblock for Giant Fly (CR 1), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "black-magga.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/black-magga/",
+  "source_name": "Monster: Black Magga",
+  "sections": [
+    {
+      "id": "black_magga",
+      "title": "Black Magga",
+      "anchor_heading": "# Black Magga",
+      "description": "Monster statblock for Black Magga (CR 15), CE Gargantuan outsider (aquatic, native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "giant-fire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-fire/",
+  "source_name": "Monster: Giant, Fire",
+  "sections": [
+    {
+      "id": "giant_fire",
+      "title": "Fire Giant",
+      "anchor_heading": "# Giant, Fire",
+      "description": "Monster statblock for Fire Giant (CR 10), LE Large humanoid (fire, giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

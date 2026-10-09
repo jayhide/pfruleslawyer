@@ -1,0 +1,18 @@
+{
+  "file": "adaro-mythic.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/adaro-mythic/",
+  "source_name": "Monster: Adaro (Mythic)",
+  "sections": [
+    {
+      "id": "adaro_mythic",
+      "title": "Mythic Adaro",
+      "anchor_heading": "# Adaro (Mythic)",
+      "description": "Monster statblock for Mythic Adaro (CR 4/MR 2), NE Medium monstrous humanoid (aquatic, mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Adaro"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

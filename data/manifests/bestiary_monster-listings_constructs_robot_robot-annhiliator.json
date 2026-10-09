@@ -1,0 +1,18 @@
+{
+  "file": "robot-annhiliator.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/robot-annhiliator/",
+  "source_name": "Monster: Robot, Annihilator",
+  "sections": [
+    {
+      "id": "robot_annhiliator",
+      "title": "Annihilator",
+      "anchor_heading": "# Robot, Annihilator",
+      "description": "Monster statblock for Annihilator (CR 16), N Gargantuan construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Annihilator Robot"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

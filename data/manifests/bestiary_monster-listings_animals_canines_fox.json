@@ -1,0 +1,16 @@
+{
+  "file": "fox.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/canines/fox/",
+  "source_name": "Monster: Fox",
+  "sections": [
+    {
+      "id": "fox",
+      "title": "Fox",
+      "anchor_heading": "# Fox",
+      "description": "Monster statblock for Fox (CR 1/4), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

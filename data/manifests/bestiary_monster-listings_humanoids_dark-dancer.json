@@ -1,0 +1,16 @@
+{
+  "file": "dark-dancer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/dark-dancer/",
+  "source_name": "Monster: Dark Dancer",
+  "sections": [
+    {
+      "id": "dark_dancer",
+      "title": "Dark Dancer",
+      "anchor_heading": "# Dark Dancer",
+      "description": "Monster statblock for Dark Dancer (CR 1), CN Small humanoid (dark folk): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

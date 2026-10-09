@@ -1,0 +1,18 @@
+{
+  "file": "kyton-cantor.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/kyton/kyton-cantor/",
+  "source_name": "Monster: Kyton, Cantor",
+  "sections": [
+    {
+      "id": "kyton_cantor",
+      "title": "Cantor",
+      "anchor_heading": "# Kyton, Cantor",
+      "description": "Monster statblock for Cantor (CR 9), LE Small outsider (evil, extraplanar, kyton, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Cantor Kyton"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

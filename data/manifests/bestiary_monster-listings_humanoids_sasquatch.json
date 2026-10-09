@@ -1,0 +1,16 @@
+{
+  "file": "sasquatch.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/sasquatch/",
+  "source_name": "Monster: Sasquatch",
+  "sections": [
+    {
+      "id": "sasquatch",
+      "title": "Sasquatch",
+      "anchor_heading": "# Sasquatch",
+      "description": "Monster statblock for Sasquatch (CR 2), N Medium humanoid (sasquatch): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

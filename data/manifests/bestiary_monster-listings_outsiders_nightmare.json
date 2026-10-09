@@ -1,0 +1,16 @@
+{
+  "file": "nightmare.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/nightmare/",
+  "source_name": "Monster: Nightmare",
+  "sections": [
+    {
+      "id": "nightmare",
+      "title": "Nightmare",
+      "anchor_heading": "# Nightmare",
+      "description": "Monster statblock for Nightmare (CR 5), NE Large outsider (evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

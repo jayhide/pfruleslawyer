@@ -1,0 +1,16 @@
+{
+  "file": "clockwork-servant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-servant/",
+  "source_name": "Monster: Clockwork Servant",
+  "sections": [
+    {
+      "id": "clockwork_servant",
+      "title": "Clockwork Servant",
+      "anchor_heading": "# Clockwork Servant",
+      "description": "Monster statblock for Clockwork Servant (CR 2), N Medium construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

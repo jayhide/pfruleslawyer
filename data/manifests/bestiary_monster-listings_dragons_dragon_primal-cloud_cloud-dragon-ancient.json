@@ -1,0 +1,18 @@
+{
+  "file": "cloud-dragon-ancient.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/primal-cloud/cloud-dragon-ancient/",
+  "source_name": "Monster: Cloud Dragon, Ancient",
+  "sections": [
+    {
+      "id": "cloud_dragon_ancient",
+      "title": "Cloud Dragon, Ancient",
+      "anchor_heading": "# Cloud Dragon, Ancient",
+      "description": "Monster statblock for Cloud Dragon, Ancient (CR 18), CN Gargantuan dragon (air, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ancient Cloud Dragon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "deinonychus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/deinonychus/",
+  "source_name": "Monster: Dinosaur, Deinonychus",
+  "sections": [
+    {
+      "id": "deinonychus",
+      "title": "Deinonychus",
+      "anchor_heading": "# Dinosaur, Deinonychus",
+      "description": "Monster statblock for Deinonychus (CR 3), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Deinonychus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

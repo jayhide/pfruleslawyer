@@ -1,0 +1,16 @@
+{
+  "file": "blood-maize.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/blood-maize/",
+  "source_name": "Monster: Blood Maize",
+  "sections": [
+    {
+      "id": "blood_maize",
+      "title": "Blood Maize",
+      "anchor_heading": "# Blood Maize",
+      "description": "Monster statblock for Blood Maize (CR 2), N Medium plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

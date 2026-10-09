@@ -1,0 +1,16 @@
+{
+  "file": "starfish-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/starfish/starfish-giant/",
+  "source_name": "Monster: Starfish, Giant",
+  "sections": [
+    {
+      "id": "starfish_giant",
+      "title": "Giant Starfish",
+      "anchor_heading": "# Starfish, Giant",
+      "description": "Monster statblock for Giant Starfish (CR 8), N Large vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

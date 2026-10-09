@@ -1,0 +1,16 @@
+{
+  "file": "veela-water.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/veela/veela-water/",
+  "source_name": "Monster: Veela, Water",
+  "sections": [
+    {
+      "id": "veela_water",
+      "title": "Water Veela",
+      "anchor_heading": "# Veela, Water",
+      "description": "Monster statblock for Water Veela (CR 7), N Medium outsider (extraplanar, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

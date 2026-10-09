@@ -1,0 +1,16 @@
+{
+  "file": "colossus-flesh.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/colossus/colossus-flesh/",
+  "source_name": "Monster: Colossus, Flesh",
+  "sections": [
+    {
+      "id": "colossus_flesh",
+      "title": "Flesh Colossus",
+      "anchor_heading": "# Colossus, Flesh",
+      "description": "Monster statblock for Flesh Colossus (CR 16/MR 6), N Gargantuan construct (colossus, Mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

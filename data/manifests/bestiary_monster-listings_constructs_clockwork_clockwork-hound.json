@@ -1,0 +1,16 @@
+{
+  "file": "clockwork-hound.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-hound/",
+  "source_name": "Monster: Clockwork Hound",
+  "sections": [
+    {
+      "id": "clockwork_hound",
+      "title": "Clockwork Hound",
+      "anchor_heading": "# Clockwork Hound",
+      "description": "Monster statblock for Clockwork Hound (CR 5), N Small construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

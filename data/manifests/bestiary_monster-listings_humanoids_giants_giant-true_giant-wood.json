@@ -1,0 +1,16 @@
+{
+  "file": "giant-wood.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-wood/",
+  "source_name": "Monster: Giant, Wood",
+  "sections": [
+    {
+      "id": "giant_wood",
+      "title": "Wood Giant",
+      "anchor_heading": "# Giant, Wood",
+      "description": "Monster statblock for Wood Giant (CR 6), CG Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

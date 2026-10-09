@@ -1,0 +1,16 @@
+{
+  "file": "banshee.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/banshee/",
+  "source_name": "Monster: Banshee",
+  "sections": [
+    {
+      "id": "banshee",
+      "title": "Banshee",
+      "anchor_heading": "# Banshee",
+      "description": "Monster statblock for Banshee (CR 13), CE Medium undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

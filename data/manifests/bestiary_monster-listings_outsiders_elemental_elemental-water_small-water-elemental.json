@@ -1,0 +1,16 @@
+{
+  "file": "small-water-elemental.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/elemental/elemental-water/small-water-elemental/",
+  "source_name": "Monster: Water Elemental, Small",
+  "sections": [
+    {
+      "id": "small_water_elemental",
+      "title": "Small Water Elemental",
+      "anchor_heading": "# Water Elemental, Small",
+      "description": "Monster statblock for Small Water Elemental (CR 1), N Small outsider (elemental, extraplanar, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

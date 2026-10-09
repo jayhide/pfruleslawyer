@@ -1,0 +1,16 @@
+{
+  "file": "ghost.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ghost/",
+  "source_name": "Monster: Ghost",
+  "sections": [
+    {
+      "id": "ghost",
+      "title": "Ghost",
+      "anchor_heading": "# Ghost",
+      "description": "Monster statblock for Ghost (CR 7), CE Medium undead (augmented humanoid, incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

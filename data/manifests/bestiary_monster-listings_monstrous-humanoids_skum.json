@@ -1,0 +1,18 @@
+{
+  "file": "skum.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/skum/",
+  "source_name": "Monster: Skum",
+  "sections": [
+    {
+      "id": "skum",
+      "title": "Skum",
+      "anchor_heading": "# Skum",
+      "description": "Monster statblock for Skum (Ulat-Kini) (CR 2), LE Medium monstrous humanoid (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ulat-Kini"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

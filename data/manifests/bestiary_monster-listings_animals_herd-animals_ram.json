@@ -1,0 +1,18 @@
+{
+  "file": "ram.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/ram/",
+  "source_name": "Monster: Herd Animal, Ram",
+  "sections": [
+    {
+      "id": "ram",
+      "title": "Ram",
+      "anchor_heading": "# Herd Animal, Ram",
+      "description": "Monster statblock for Ram (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ram Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

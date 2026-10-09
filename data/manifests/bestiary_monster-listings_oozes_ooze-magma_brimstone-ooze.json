@@ -1,0 +1,19 @@
+{
+  "file": "brimstone-ooze.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/ooze-magma/brimstone-ooze/",
+  "source_name": "Monster: Ooze, Magma (Brimstone)",
+  "sections": [
+    {
+      "id": "brimstone_ooze",
+      "title": "Brimstone Ooze",
+      "anchor_heading": "# Ooze, Magma (Brimstone)",
+      "description": "Monster statblock for Brimstone Ooze (CR 8), NE Large ooze (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ooze, Magma",
+        "Magma Ooze"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

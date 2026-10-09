@@ -1,0 +1,16 @@
+{
+  "file": "golem-sand.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-sand/",
+  "source_name": "Monster: Golem, Sand",
+  "sections": [
+    {
+      "id": "golem_sand",
+      "title": "Sand Golem",
+      "anchor_heading": "# Golem, Sand",
+      "description": "Monster statblock for Sand Golem (CR 9), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

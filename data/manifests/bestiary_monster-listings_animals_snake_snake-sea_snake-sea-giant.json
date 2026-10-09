@@ -1,0 +1,19 @@
+{
+  "file": "snake-sea-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/snake/snake-sea/snake-sea-giant/",
+  "source_name": "Monster: Snake, Sea (Giant)",
+  "sections": [
+    {
+      "id": "snake_sea_giant",
+      "title": "Giant Sea Snake",
+      "anchor_heading": "# Snake, Sea (Giant)",
+      "description": "Monster statblock for Giant Sea Snake (CR 7), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Snake, Sea",
+        "Sea Snake"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

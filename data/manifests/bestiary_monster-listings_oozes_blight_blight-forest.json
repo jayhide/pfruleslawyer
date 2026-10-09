@@ -1,0 +1,16 @@
+{
+  "file": "blight-forest.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/blight/blight-forest/",
+  "source_name": "Monster: Blight, Forest",
+  "sections": [
+    {
+      "id": "blight_forest",
+      "title": "Forest Blight",
+      "anchor_heading": "# Blight, Forest",
+      "description": "Monster statblock for Forest Blight (CR 18), CE Medium ooze (blight): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

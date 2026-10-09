@@ -1,0 +1,16 @@
+{
+  "file": "cinder-ghoul.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/cinder-ghoul/",
+  "source_name": "Monster: Cinder Ghoul",
+  "sections": [
+    {
+      "id": "cinder_ghoul",
+      "title": "Cinder Ghoul",
+      "anchor_heading": "# Cinder Ghoul",
+      "description": "Monster statblock for Cinder Ghoul (CR 7), CE Large undead (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

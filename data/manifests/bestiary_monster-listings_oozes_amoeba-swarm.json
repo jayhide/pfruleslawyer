@@ -1,0 +1,16 @@
+{
+  "file": "amoeba-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/amoeba-swarm/",
+  "source_name": "Monster: Amoeba Swarm",
+  "sections": [
+    {
+      "id": "amoeba_swarm",
+      "title": "Amoeba Swarm",
+      "anchor_heading": "# Amoeba Swarm",
+      "description": "Monster statblock for Amoeba Swarm (CR 1), N Fine ooze (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

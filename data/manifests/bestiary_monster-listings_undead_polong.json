@@ -1,0 +1,16 @@
+{
+  "file": "polong.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/polong/",
+  "source_name": "Monster: Polong",
+  "sections": [
+    {
+      "id": "polong",
+      "title": "Polong",
+      "anchor_heading": "# Polong",
+      "description": "Monster statblock for Polong (CR 8), NE Medium undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

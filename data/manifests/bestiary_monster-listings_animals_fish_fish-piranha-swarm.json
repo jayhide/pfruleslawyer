@@ -1,0 +1,18 @@
+{
+  "file": "fish-piranha-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/fish/fish-piranha-swarm/",
+  "source_name": "Monster: Fish, Piranha Swarm",
+  "sections": [
+    {
+      "id": "fish_piranha_swarm",
+      "title": "Piranha Swarm",
+      "anchor_heading": "# Fish, Piranha Swarm",
+      "description": "Monster statblock for Piranha Swarm (CR 3), N Tiny animal (aquatic, swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Piranha Swarm Fish"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

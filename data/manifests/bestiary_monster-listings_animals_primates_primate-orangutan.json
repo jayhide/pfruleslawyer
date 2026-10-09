@@ -1,0 +1,19 @@
+{
+  "file": "primate-orangutan.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/primates/primate-orangutan/",
+  "source_name": "Monster: Primate, Ape (Orangutan)",
+  "sections": [
+    {
+      "id": "primate_orangutan",
+      "title": "Orangutan",
+      "anchor_heading": "# Primate, Ape (Orangutan)",
+      "description": "Monster statblock for Orangutan (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Primate, Ape",
+        "Ape Primate"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "squid-vampire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/squid/squid-vampire/",
+  "source_name": "Monster: Squid, Vampire",
+  "sections": [
+    {
+      "id": "squid_vampire",
+      "title": "Vampire Squid",
+      "anchor_heading": "# Squid, Vampire",
+      "description": "Monster statblock for Vampire Squid (CR 1/2), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

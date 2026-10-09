@@ -1,0 +1,19 @@
+{
+  "file": "skeleton-giant-cloud.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-giant-cloud/",
+  "source_name": "Monster: Skeleton, Giant (Cloud)",
+  "sections": [
+    {
+      "id": "skeleton_giant_cloud",
+      "title": "Cloud Giant Skeleton",
+      "anchor_heading": "# Skeleton, Giant (Cloud)",
+      "description": "Monster statblock for Cloud Giant Skeleton (CR 7), NE Huge undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Skeleton, Giant",
+        "Giant Skeleton"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

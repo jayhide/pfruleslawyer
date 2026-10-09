@@ -1,0 +1,16 @@
+{
+  "file": "galvo.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/galvo/",
+  "source_name": "Monster: Galvo",
+  "sections": [
+    {
+      "id": "galvo",
+      "title": "Galvo",
+      "anchor_heading": "# Galvo",
+      "description": "Monster statblock for Galvo (CR 9), NE Medium magical beast (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

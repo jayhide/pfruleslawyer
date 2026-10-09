@@ -1,0 +1,16 @@
+{
+  "file": "giant-moon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-moon/",
+  "source_name": "Monster: Giant, Moon",
+  "sections": [
+    {
+      "id": "giant_moon",
+      "title": "Moon Giant",
+      "anchor_heading": "# Giant, Moon",
+      "description": "Monster statblock for Moon Giant (CR 15), LN Huge humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

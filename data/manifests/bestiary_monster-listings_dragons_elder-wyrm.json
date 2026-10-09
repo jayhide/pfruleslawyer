@@ -1,0 +1,16 @@
+{
+  "file": "elder-wyrm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/elder-wyrm/",
+  "source_name": "Monster: Elder Wyrm",
+  "sections": [
+    {
+      "id": "elder_wyrm",
+      "title": "Elder Wyrm",
+      "anchor_heading": "# Elder Wyrm",
+      "description": "Monster statblock for Elder Wyrm (CR 24), N Colossal dragon: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

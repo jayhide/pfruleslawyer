@@ -1,0 +1,16 @@
+{
+  "file": "troop-goblin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/troop/troop-goblin/",
+  "source_name": "Monster: Troop, Goblin",
+  "sections": [
+    {
+      "id": "troop_goblin",
+      "title": "Goblin Troop",
+      "anchor_heading": "# Troop, Goblin",
+      "description": "Monster statblock for Goblin Troop (CR 5), NE Small humanoid (goblinoid, troop): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "ant-giant-drone.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/ant/ant-giant-drone/",
+  "source_name": "Monster: Ant, Giant (Drone)",
+  "sections": [
+    {
+      "id": "ant_giant_drone",
+      "title": "Giant Ant Drone",
+      "anchor_heading": "# Ant, Giant (Drone)",
+      "description": "Monster statblock for Giant Ant Drone (CR 3), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ant, Giant",
+        "Giant Ant"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "demon-lord-dagon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-lords/demon-lord-dagon/",
+  "source_name": "Monster: Demon Lord, Dagon",
+  "sections": [
+    {
+      "id": "demon_lord_dagon",
+      "title": "Dagon",
+      "anchor_heading": "# Demon Lord, Dagon",
+      "description": "Monster statblock for Dagon (CR 28), CE Huge outsider (chaotic, demon, evil, extraplanar, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Dagon Demon Lord"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

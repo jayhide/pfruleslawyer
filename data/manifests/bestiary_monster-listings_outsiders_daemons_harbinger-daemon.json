@@ -1,0 +1,18 @@
+{
+  "file": "harbinger-daemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/harbinger-daemon/",
+  "source_name": "Monster: Daemon, Harbinger (Unique)",
+  "sections": [
+    {
+      "id": "harbinger_daemon",
+      "title": "Harbinger Daemon",
+      "anchor_heading": "# Daemon, Harbinger (Unique)",
+      "description": "Monster statblock for Harbinger Daemon (CR 21), NE Large outsider (daemon, evil, extraplanar, fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Daemon, Harbinger"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

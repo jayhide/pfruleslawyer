@@ -1,0 +1,18 @@
+{
+  "file": "skeleton-ogre.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-ogre/",
+  "source_name": "Monster: Skeleton, Ogre",
+  "sections": [
+    {
+      "id": "skeleton_ogre",
+      "title": "Armored Ogre Skeleton",
+      "anchor_heading": "# Skeleton, Ogre",
+      "description": "Monster statblock for Armored Ogre Skeleton (CR 2), NE Large undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ogre Skeleton"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "deep-one.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/deep-one/",
+  "source_name": "Monster: Deep One",
+  "sections": [
+    {
+      "id": "deep_one",
+      "title": "Deep One",
+      "anchor_heading": "# Deep One",
+      "description": "Monster statblock for Deep One (CR 1), CE Medium monstrous humanoid (aquatic, deep one): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

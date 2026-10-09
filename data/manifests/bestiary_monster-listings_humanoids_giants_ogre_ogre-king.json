@@ -1,0 +1,16 @@
+{
+  "file": "ogre-king.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/ogre/ogre-king/",
+  "source_name": "Monster: Ogre King",
+  "sections": [
+    {
+      "id": "ogre_king",
+      "title": "Ogre King",
+      "anchor_heading": "# Ogre King",
+      "description": "Monster statblock for Ogre King (CR 13), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "hydra-11-headed.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/hydra/hydra-11-headed/",
+  "source_name": "Monster: Hydra (11-headed)",
+  "sections": [
+    {
+      "id": "hydra_11_headed",
+      "title": "11-Headed Hydra",
+      "anchor_heading": "# Hydra (11-headed)",
+      "description": "Monster statblock for 11-Headed Hydra (CR 10), N Huge magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hydra"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

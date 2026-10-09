@@ -1,0 +1,16 @@
+{
+  "file": "raven.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/raven/",
+  "source_name": "Monster: Raven",
+  "sections": [
+    {
+      "id": "raven",
+      "title": "Raven",
+      "anchor_heading": "# Raven",
+      "description": "Monster statblock for Raven (CR 1/6), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "wooly-rhinoceros.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/rhinoceros/wooly-rhinoceros/",
+  "source_name": "Monster: Rhinoceros, Woolly",
+  "sections": [
+    {
+      "id": "wooly_rhinoceros",
+      "title": "Rhinoceros, Woolly",
+      "anchor_heading": "# Rhinoceros, Woolly",
+      "description": "Monster statblock for Rhinoceros, Woolly (CR 6), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Woolly Rhinoceros"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

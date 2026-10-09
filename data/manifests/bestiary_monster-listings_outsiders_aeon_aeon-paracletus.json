@@ -1,0 +1,18 @@
+{
+  "file": "aeon-paracletus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/aeon/aeon-paracletus/",
+  "source_name": "Monster: Aeon, Paracletus",
+  "sections": [
+    {
+      "id": "aeon_paracletus",
+      "title": "Paracletus",
+      "anchor_heading": "# Aeon, Paracletus",
+      "description": "Monster statblock for Paracletus (CR 2), N Small outsider (aeon, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Paracletus Aeon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "veela-earth.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/veela/veela-earth/",
+  "source_name": "Monster: Veela, Earth",
+  "sections": [
+    {
+      "id": "veela_earth",
+      "title": "Earth Veela",
+      "anchor_heading": "# Veela, Earth",
+      "description": "Monster statblock for Earth Veela (CR 7), N Medium outsider (earth, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

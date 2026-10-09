@@ -1,0 +1,16 @@
+{
+  "file": "naiad.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/naiad/",
+  "source_name": "Monster: Naiad",
+  "sections": [
+    {
+      "id": "naiad",
+      "title": "Naiad",
+      "anchor_heading": "# Naiad",
+      "description": "Monster statblock for Naiad (CR 1/2), NG Medium fey (water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

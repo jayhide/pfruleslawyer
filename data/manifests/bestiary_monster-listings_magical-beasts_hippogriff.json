@@ -1,0 +1,16 @@
+{
+  "file": "hippogriff.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/hippogriff/",
+  "source_name": "Monster: Hippogriff",
+  "sections": [
+    {
+      "id": "hippogriff",
+      "title": "Hippogriff",
+      "anchor_heading": "# Hippogriff",
+      "description": "Monster statblock for Hippogriff (CR 2), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

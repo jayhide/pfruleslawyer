@@ -1,0 +1,16 @@
+{
+  "file": "small-ice-elemental.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/elemental/elemental-ice/small-ice-elemental/",
+  "source_name": "Monster: Ice Elemental, Small",
+  "sections": [
+    {
+      "id": "small_ice_elemental",
+      "title": "Small Ice Elemental",
+      "anchor_heading": "# Ice Elemental, Small",
+      "description": "Monster statblock for Small Ice Elemental (CR 1), N Small outsider (air, cold, elemental, extraplanar, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

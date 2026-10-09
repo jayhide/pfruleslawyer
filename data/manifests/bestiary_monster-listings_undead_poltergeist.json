@@ -1,0 +1,16 @@
+{
+  "file": "poltergeist.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/poltergeist/",
+  "source_name": "Monster: Poltergeist",
+  "sections": [
+    {
+      "id": "poltergeist",
+      "title": "Poltergeist",
+      "anchor_heading": "# Poltergeist",
+      "description": "Monster statblock for Poltergeist (CR 2), LE Medium undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

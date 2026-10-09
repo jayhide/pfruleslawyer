@@ -1,0 +1,16 @@
+{
+  "file": "automaton-champion.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/automaton-champion/",
+  "source_name": "Monster: Automaton, Champion",
+  "sections": [
+    {
+      "id": "automaton_champion",
+      "title": "Champion Automaton",
+      "anchor_heading": "# Automaton, Champion",
+      "description": "Monster statblock for Champion Automaton (CR 10), LN Large construct (automaton, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

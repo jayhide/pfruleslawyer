@@ -1,0 +1,16 @@
+{
+  "file": "centipede-sewer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/centipede/centipede-sewer/",
+  "source_name": "Monster: Centipede, Sewer",
+  "sections": [
+    {
+      "id": "centipede_sewer",
+      "title": "Sewer Centipede",
+      "anchor_heading": "# Centipede, Sewer",
+      "description": "Monster statblock for Sewer Centipede (CR 1/4), N Small vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

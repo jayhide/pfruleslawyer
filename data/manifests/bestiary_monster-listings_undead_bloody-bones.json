@@ -1,0 +1,16 @@
+{
+  "file": "bloody-bones.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/bloody-bones/",
+  "source_name": "Monster: Bloody Bones",
+  "sections": [
+    {
+      "id": "bloody_bones",
+      "title": "Bloody Bones",
+      "anchor_heading": "# Bloody Bones",
+      "description": "Monster statblock for Bloody Bones (CR 10), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

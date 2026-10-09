@@ -1,0 +1,16 @@
+{
+  "file": "saurian.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/saurian/",
+  "source_name": "Monster: Saurian",
+  "sections": [
+    {
+      "id": "saurian",
+      "title": "Saurian",
+      "anchor_heading": "# Saurian",
+      "description": "Monster statblock for Saurian (CR 16), N Huge monstrous humanoid: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

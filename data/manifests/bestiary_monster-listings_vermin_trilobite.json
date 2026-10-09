@@ -1,0 +1,16 @@
+{
+  "file": "trilobite.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/trilobite/",
+  "source_name": "Monster: Trilobite",
+  "sections": [
+    {
+      "id": "trilobite",
+      "title": "Trilobite",
+      "anchor_heading": "# Trilobite",
+      "description": "Monster statblock for Trilobite (CR 1/4), N Tiny vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "zombie-hill-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/zombie/zombie-hill-giant/",
+  "source_name": "Monster: Zombie, Giant (Hill)",
+  "sections": [
+    {
+      "id": "zombie_hill_giant",
+      "title": "Zombie Hill Giant",
+      "anchor_heading": "# Zombie, Giant (Hill)",
+      "description": "Monster statblock for Zombie Hill Giant (CR 6), NE Large undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Zombie, Giant",
+        "Giant Zombie"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

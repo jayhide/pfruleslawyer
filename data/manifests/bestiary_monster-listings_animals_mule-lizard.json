@@ -1,0 +1,16 @@
+{
+  "file": "mule-lizard.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/mule-lizard/",
+  "source_name": "Monster: Mule-lizard",
+  "sections": [
+    {
+      "id": "mule_lizard",
+      "title": "Mule-lizard",
+      "anchor_heading": "# Mule-lizard",
+      "description": "Monster statblock for Mule-lizard (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

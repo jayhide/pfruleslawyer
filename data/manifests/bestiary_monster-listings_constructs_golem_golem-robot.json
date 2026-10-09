@@ -1,0 +1,16 @@
+{
+  "file": "golem-robot.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-robot/",
+  "source_name": "Monster: Golem, Robot",
+  "sections": [
+    {
+      "id": "golem_robot",
+      "title": "Robot Golem",
+      "anchor_heading": "# Golem, Robot",
+      "description": "Monster statblock for Robot Golem (CR 11), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

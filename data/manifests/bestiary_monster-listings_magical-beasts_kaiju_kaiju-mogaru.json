@@ -1,0 +1,18 @@
+{
+  "file": "kaiju-mogaru.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/kaiju/kaiju-mogaru/",
+  "source_name": "Monster: Kaiju, Mogaru",
+  "sections": [
+    {
+      "id": "kaiju_mogaru",
+      "title": "Mogaru",
+      "anchor_heading": "# Kaiju, Mogaru",
+      "description": "Monster statblock for Mogaru (CR 28), CN Colossal magical beast (kaiju, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Mogaru Kaiju"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

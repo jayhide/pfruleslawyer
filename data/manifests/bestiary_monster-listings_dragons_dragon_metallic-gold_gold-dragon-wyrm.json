@@ -1,0 +1,18 @@
+{
+  "file": "gold-dragon-wyrm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/metallic-gold/gold-dragon-wyrm/",
+  "source_name": "Monster: Gold Dragon, Wyrm",
+  "sections": [
+    {
+      "id": "gold_dragon_wyrm",
+      "title": "Gold Dragon Wyrm",
+      "anchor_heading": "# Gold Dragon, Wyrm",
+      "description": "Monster statblock for Gold Dragon Wyrm (CR 21), LG Gargantuan dragon (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Wyrm Gold Dragon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

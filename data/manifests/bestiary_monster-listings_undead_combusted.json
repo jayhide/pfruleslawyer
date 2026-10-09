@@ -1,0 +1,16 @@
+{
+  "file": "combusted.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/combusted/",
+  "source_name": "Monster: Combusted",
+  "sections": [
+    {
+      "id": "combusted",
+      "title": "Combusted",
+      "anchor_heading": "# Combusted",
+      "description": "Monster statblock for Combusted (CR 3), NE Medium undead (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

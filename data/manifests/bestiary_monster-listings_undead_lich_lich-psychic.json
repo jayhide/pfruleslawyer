@@ -1,0 +1,18 @@
+{
+  "file": "lich-psychic.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/lich/lich-psychic/",
+  "source_name": "Monster: Lich, Psychic",
+  "sections": [
+    {
+      "id": "lich_psychic",
+      "title": "Lich, Psychic",
+      "anchor_heading": "# Lich, Psychic",
+      "description": "Monster statblock for Lich, Psychic (CR 12), LE Medium undead (augmented humanoid): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Psychic Lich"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

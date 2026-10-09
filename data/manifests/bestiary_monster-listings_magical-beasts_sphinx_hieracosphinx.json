@@ -1,0 +1,18 @@
+{
+  "file": "hieracosphinx.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/sphinx/hieracosphinx/",
+  "source_name": "Monster: Sphinx, Hieracosphinx",
+  "sections": [
+    {
+      "id": "hieracosphinx",
+      "title": "Hieracosphinx",
+      "anchor_heading": "# Sphinx, Hieracosphinx",
+      "description": "Monster statblock for Hieracosphinx (CR 5), CE Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hieracosphinx Sphinx"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

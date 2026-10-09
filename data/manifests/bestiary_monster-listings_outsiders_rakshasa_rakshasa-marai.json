@@ -1,0 +1,18 @@
+{
+  "file": "rakshasa-marai.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/rakshasa/rakshasa-marai/",
+  "source_name": "Monster: Rakshasa, Marai",
+  "sections": [
+    {
+      "id": "rakshasa_marai",
+      "title": "Marai",
+      "anchor_heading": "# Rakshasa, Marai",
+      "description": "Monster statblock for Marai (CR 8), LE Medium outsider (native, rakshasa, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Marai Rakshasa"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

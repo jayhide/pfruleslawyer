@@ -1,0 +1,16 @@
+{
+  "file": "hangman-tree.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/hangman-tree/",
+  "source_name": "Monster: Hangman Tree",
+  "sections": [
+    {
+      "id": "hangman_tree",
+      "title": "Hangman Tree",
+      "anchor_heading": "# Hangman Tree",
+      "description": "Monster statblock for Hangman Tree (CR 7), NE Huge plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

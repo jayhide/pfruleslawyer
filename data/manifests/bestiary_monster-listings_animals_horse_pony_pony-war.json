@@ -1,0 +1,20 @@
+{
+  "file": "pony-war.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/horse/pony/pony-war/",
+  "source_name": "Monster: Pony, Combat Trained (or War Pony)",
+  "sections": [
+    {
+      "id": "pony_war",
+      "title": "War Pony",
+      "anchor_heading": "# Pony, Combat Trained (or War Pony)",
+      "description": "Monster statblock for War Pony (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "or War Pony",
+        "Pony, Combat Trained",
+        "Combat Trained Pony"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

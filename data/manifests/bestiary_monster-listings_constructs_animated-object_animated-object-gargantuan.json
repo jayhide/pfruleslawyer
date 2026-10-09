@@ -1,0 +1,18 @@
+{
+  "file": "animated-object-gargantuan.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/animated-object/animated-object-gargantuan/",
+  "source_name": "Monster: Animated Object (Gargantuan)",
+  "sections": [
+    {
+      "id": "animated_object_gargantuan",
+      "title": "Gargantuan Animated Object",
+      "anchor_heading": "# Animated Object (Gargantuan)",
+      "description": "Monster statblock for Gargantuan Animated Object (CR 9), N Gargantuan construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Animated Object"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

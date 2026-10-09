@@ -1,0 +1,18 @@
+{
+  "file": "gremlin-haniver.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/gremlins/gremlin-haniver/",
+  "source_name": "Monster: Gremlin, Haniver",
+  "sections": [
+    {
+      "id": "gremlin_haniver",
+      "title": "Haniver",
+      "anchor_heading": "# Gremlin, Haniver",
+      "description": "Monster statblock for Haniver (CR 1/2), N Tiny fey (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Haniver Gremlin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "feyling.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/feyling/",
+  "source_name": "Monster: Feyling",
+  "sections": [
+    {
+      "id": "feyling",
+      "title": "Feyling",
+      "anchor_heading": "# Feyling",
+      "description": "Monster statblock for Feyling (CR 1/2), CN Medium fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

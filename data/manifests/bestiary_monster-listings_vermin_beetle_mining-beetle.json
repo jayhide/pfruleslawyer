@@ -1,0 +1,16 @@
+{
+  "file": "mining-beetle.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/beetle/mining-beetle/",
+  "source_name": "Monster: Beetle, Giant Mining",
+  "sections": [
+    {
+      "id": "mining_beetle",
+      "title": "Giant Mining Beetle",
+      "anchor_heading": "# Beetle, Giant Mining",
+      "description": "Monster statblock for Giant Mining Beetle (CR 1/2), N Small vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

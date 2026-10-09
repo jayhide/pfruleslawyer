@@ -1,0 +1,19 @@
+{
+  "file": "devil-tisiphone.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil-tisiphone/",
+  "source_name": "Monster: Devil, Tisiphone",
+  "sections": [
+    {
+      "id": "devil_tisiphone",
+      "title": "Tisiphone",
+      "anchor_heading": "# Devil, Tisiphone",
+      "description": "Monster statblock for Tisiphone (Greater Fury) (CR 17), LE Medium outsider (devil, evil, extraplanar, lawful, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Greater Fury",
+        "Tisiphone Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

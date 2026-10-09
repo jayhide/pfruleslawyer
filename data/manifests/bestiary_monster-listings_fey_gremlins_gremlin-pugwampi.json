@@ -1,0 +1,18 @@
+{
+  "file": "gremlin-pugwampi.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/gremlins/gremlin-pugwampi/",
+  "source_name": "Monster: Gremlin, Pugwampi",
+  "sections": [
+    {
+      "id": "gremlin_pugwampi",
+      "title": "Gremlin, Pugwampi",
+      "anchor_heading": "# Gremlin, Pugwampi",
+      "description": "Monster statblock for Gremlin, Pugwampi (CR 1/2), NE Tiny fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Pugwampi Gremlin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "gravebound.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/gravebound/",
+  "source_name": "Monster: Gravebound",
+  "sections": [
+    {
+      "id": "gravebound",
+      "title": "Gravebound",
+      "anchor_heading": "# Gravebound",
+      "description": "Monster statblock for Gravebound (CR 4), NE Medium undead (earth): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

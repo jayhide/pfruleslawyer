@@ -1,0 +1,19 @@
+{
+  "file": "golem-carrion-stand-in.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-carrion/golem-carrion-stand-in/",
+  "source_name": "Monster: Golem, Carrion (stand-in)",
+  "sections": [
+    {
+      "id": "golem_carrion_stand_in",
+      "title": "Carrion Golem (stand-in)",
+      "anchor_heading": "# Golem, Carrion (stand-in)",
+      "description": "Monster statblock for Carrion Golem (stand-in) (CR 4), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Carrion Golem",
+        "Golem, Carrion"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

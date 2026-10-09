@@ -1,0 +1,18 @@
+{
+  "file": "vulture-advanced.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/vulture/vulture-advanced/",
+  "source_name": "Monster: Vulture, Advanced",
+  "sections": [
+    {
+      "id": "vulture_advanced",
+      "title": "\u201cGeier\u201d",
+      "anchor_heading": "# Vulture, Advanced",
+      "description": "Monster statblock for \u201cGeier\u201d (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Advanced Vulture"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

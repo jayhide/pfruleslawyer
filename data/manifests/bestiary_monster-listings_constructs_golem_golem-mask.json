@@ -1,0 +1,16 @@
+{
+  "file": "golem-mask.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-mask/",
+  "source_name": "Monster: Golem, Mask",
+  "sections": [
+    {
+      "id": "golem_mask",
+      "title": "Mask Golem",
+      "anchor_heading": "# Golem, Mask",
+      "description": "Monster statblock for Mask Golem (CR 4), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

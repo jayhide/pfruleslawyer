@@ -1,0 +1,16 @@
+{
+  "file": "glacier-toad.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/glacier-toad/",
+  "source_name": "Monster: Glacier Toad",
+  "sections": [
+    {
+      "id": "glacier_toad",
+      "title": "Glacier Toad",
+      "anchor_heading": "# Glacier Toad",
+      "description": "Monster statblock for Glacier Toad (CR 6), N Large magical beast (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

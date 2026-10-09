@@ -1,0 +1,16 @@
+{
+  "file": "mummy-swamp.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/mummy/mummy-swamp/",
+  "source_name": "Monster: Mummy, Swamp",
+  "sections": [
+    {
+      "id": "mummy_swamp",
+      "title": "Swamp Mummy",
+      "anchor_heading": "# Mummy, Swamp",
+      "description": "Monster statblock for Swamp Mummy (CR 4), LE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

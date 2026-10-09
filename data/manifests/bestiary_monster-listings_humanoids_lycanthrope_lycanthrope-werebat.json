@@ -1,0 +1,19 @@
+{
+  "file": "lycanthrope-werebat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lycanthrope/lycanthrope-werebat/",
+  "source_name": "Monster: Lycanthrope, Werebat",
+  "sections": [
+    {
+      "id": "lycanthrope_werebat",
+      "title": "Werebat (Human Form)",
+      "anchor_heading": "# Lycanthrope, Werebat",
+      "description": "Monster statblock for Werebat (Human Form) (CR 3), NE Medium humanoid (human, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Werebat",
+        "Werebat Lycanthrope"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

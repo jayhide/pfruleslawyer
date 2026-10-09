@@ -1,0 +1,18 @@
+{
+  "file": "quasit.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/quasit/",
+  "source_name": "Monster: Demon, Quasit",
+  "sections": [
+    {
+      "id": "quasit",
+      "title": "Quasit",
+      "anchor_heading": "# Demon, Quasit",
+      "description": "Monster statblock for Quasit (CR 2), CE Tiny outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Quasit Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

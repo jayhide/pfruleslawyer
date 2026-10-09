@@ -1,0 +1,16 @@
+{
+  "file": "golem-caryatid.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-caryatid/",
+  "source_name": "Monster: Golem, Caryatid",
+  "sections": [
+    {
+      "id": "golem_caryatid",
+      "title": "Caryatid Golem",
+      "anchor_heading": "# Golem, Caryatid",
+      "description": "Monster statblock for Caryatid Golem (CR 11), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

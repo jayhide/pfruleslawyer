@@ -1,0 +1,16 @@
+{
+  "file": "scorpion-cave.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-cave/",
+  "source_name": "Monster: Scorpion, Cave",
+  "sections": [
+    {
+      "id": "scorpion_cave",
+      "title": "Cave Scorpion",
+      "anchor_heading": "# Scorpion, Cave",
+      "description": "Monster statblock for Cave Scorpion (CR 1), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "aeon-othaos.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/aeon/aeon-othaos/",
+  "source_name": "Monster: Aeon, Othaos",
+  "sections": [
+    {
+      "id": "aeon_othaos",
+      "title": "Othaos",
+      "anchor_heading": "# Aeon, Othaos",
+      "description": "Monster statblock for Othaos (CR 5), N Medium outsider (aeon, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Othaos Aeon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

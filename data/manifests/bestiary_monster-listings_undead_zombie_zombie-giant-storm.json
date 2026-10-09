@@ -1,0 +1,19 @@
+{
+  "file": "zombie-giant-storm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/zombie/zombie-giant-storm/",
+  "source_name": "Monster: Zombie, Giant (Storm)",
+  "sections": [
+    {
+      "id": "zombie_giant_storm",
+      "title": "Storm Giant Zombie",
+      "anchor_heading": "# Zombie, Giant (Storm)",
+      "description": "Monster statblock for Storm Giant Zombie (CR 8), NE Huge undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Zombie, Giant",
+        "Giant Zombie"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

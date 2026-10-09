@@ -1,0 +1,18 @@
+{
+  "file": "aeon-pleroma.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/aeon/aeon-pleroma/",
+  "source_name": "Monster: Aeon, Pleroma",
+  "sections": [
+    {
+      "id": "aeon_pleroma",
+      "title": "Pleroma",
+      "anchor_heading": "# Aeon, Pleroma",
+      "description": "Monster statblock for Pleroma (CR 20), N Large outsider (aeon, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Pleroma Aeon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

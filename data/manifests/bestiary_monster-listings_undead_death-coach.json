@@ -1,0 +1,16 @@
+{
+  "file": "death-coach.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/death-coach/",
+  "source_name": "Monster: Death Coach",
+  "sections": [
+    {
+      "id": "death_coach",
+      "title": "Death Coach",
+      "anchor_heading": "# Death Coach",
+      "description": "Monster statblock for Death Coach (CR 14), NE Huge undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

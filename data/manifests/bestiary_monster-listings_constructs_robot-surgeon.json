@@ -1,0 +1,16 @@
+{
+  "file": "robot-surgeon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot-surgeon/",
+  "source_name": "Monster: Robot, Surgeon",
+  "sections": [
+    {
+      "id": "robot_surgeon",
+      "title": "Surgeon Robot",
+      "anchor_heading": "# Robot, Surgeon",
+      "description": "Monster statblock for Surgeon Robot (CR 14), N Medium construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "elephant-mastodon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/elephant/elephant-mastodon/",
+  "source_name": "Monster: Elephant, Mastodon",
+  "sections": [
+    {
+      "id": "elephant_mastodon",
+      "title": "Mastodon",
+      "anchor_heading": "# Elephant, Mastodon",
+      "description": "Monster statblock for Mastodon (CR 9), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Mastodon Elephant"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

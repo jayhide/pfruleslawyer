@@ -1,0 +1,18 @@
+{
+  "file": "skull-swarm-clacking.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/beheaded/skull-swarm-clacking/",
+  "source_name": "Monster: Beheaded, Clacking Skull Swarm",
+  "sections": [
+    {
+      "id": "skull_swarm_clacking",
+      "title": "Clacking Skull Swarm",
+      "anchor_heading": "# Beheaded, Clacking Skull Swarm",
+      "description": "Monster statblock for Clacking Skull Swarm (CR 10), NE Tiny undead (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Clacking Skull Swarm Beheaded"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "norn.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/norn/",
+  "source_name": "Monster: Norn",
+  "sections": [
+    {
+      "id": "norn",
+      "title": "Norn",
+      "anchor_heading": "# Norn",
+      "description": "Monster statblock for Norn (CR 18), LN Large fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

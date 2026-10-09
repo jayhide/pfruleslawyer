@@ -1,0 +1,16 @@
+{
+  "file": "automaton-stalker.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/automaton-champion/automaton-stalker/",
+  "source_name": "Monster: Automaton, Stalker",
+  "sections": [
+    {
+      "id": "automaton_stalker",
+      "title": "Stalker Automaton",
+      "anchor_heading": "# Automaton, Stalker",
+      "description": "Monster statblock for Stalker Automaton (CR 5), LN Medium construct (automaton, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

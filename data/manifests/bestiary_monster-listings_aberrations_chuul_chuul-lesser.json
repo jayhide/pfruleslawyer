@@ -1,0 +1,18 @@
+{
+  "file": "chuul-lesser.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/chuul/chuul-lesser/",
+  "source_name": "Monster: Chuul, Lesser",
+  "sections": [
+    {
+      "id": "chuul_lesser",
+      "title": "Chuul, Lesser",
+      "anchor_heading": "# Chuul, Lesser",
+      "description": "Monster statblock for Chuul, Lesser (CR 4), CE Medium aberration (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Lesser Chuul"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

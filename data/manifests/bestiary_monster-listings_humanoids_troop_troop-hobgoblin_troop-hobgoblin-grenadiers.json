@@ -1,0 +1,18 @@
+{
+  "file": "troop-hobgoblin-grenadiers.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/troop/troop-hobgoblin/troop-hobgoblin-grenadiers/",
+  "source_name": "Monster: Troop, Hobgoblin Grenadiers",
+  "sections": [
+    {
+      "id": "troop_hobgoblin_grenadiers",
+      "title": "Grenadier Troop",
+      "anchor_heading": "# Troop, Hobgoblin Grenadiers",
+      "description": "Monster statblock for Grenadier Troop (CR 8), LE Medium humanoid (goblinoid, troop): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hobgoblin Grenadiers Troop"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

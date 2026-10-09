@@ -1,0 +1,16 @@
+{
+  "file": "skull-ripper.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/skull-ripper/",
+  "source_name": "Monster: Skull Ripper",
+  "sections": [
+    {
+      "id": "skull_ripper",
+      "title": "Skull Ripper",
+      "anchor_heading": "# Skull Ripper",
+      "description": "Monster statblock for Skull Ripper (CR 9), CN Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

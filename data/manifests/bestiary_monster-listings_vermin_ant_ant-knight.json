@@ -1,0 +1,19 @@
+{
+  "file": "ant-knight.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/ant/ant-knight/",
+  "source_name": "Monster: Ant, Giant (Knight)",
+  "sections": [
+    {
+      "id": "ant_knight",
+      "title": "Knight Ant",
+      "anchor_heading": "# Ant, Giant (Knight)",
+      "description": "Monster statblock for Knight Ant (CR 4), N Large vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ant, Giant",
+        "Giant Ant"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "linnorm-sea.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/linnorm/linnorm-sea/",
+  "source_name": "Monster: Linnorm, Sea",
+  "sections": [
+    {
+      "id": "linnorm_sea",
+      "title": "Sea Linnorm",
+      "anchor_heading": "# Linnorm, Sea",
+      "description": "Monster statblock for Sea Linnorm (CR 22), NE Colossal dragon (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

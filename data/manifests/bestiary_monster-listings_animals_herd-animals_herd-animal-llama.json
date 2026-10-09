@@ -1,0 +1,18 @@
+{
+  "file": "herd-animal-llama.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/herd-animal-llama/",
+  "source_name": "Monster: Herd Animal, Llama",
+  "sections": [
+    {
+      "id": "herd_animal_llama",
+      "title": "Llama",
+      "anchor_heading": "# Herd Animal, Llama",
+      "description": "Monster statblock for Llama (CR 1/2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Llama Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

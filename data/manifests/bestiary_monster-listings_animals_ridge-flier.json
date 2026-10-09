@@ -1,0 +1,16 @@
+{
+  "file": "ridge-flier.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/ridge-flier/",
+  "source_name": "Monster: Ridge Flier",
+  "sections": [
+    {
+      "id": "ridge_flier",
+      "title": "Ridge Flier",
+      "anchor_heading": "# Ridge Flier",
+      "description": "Monster statblock for Ridge Flier (CR 1), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

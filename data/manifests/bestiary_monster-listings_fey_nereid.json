@@ -1,0 +1,16 @@
+{
+  "file": "nereid.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/nereid/",
+  "source_name": "Monster: Nereid",
+  "sections": [
+    {
+      "id": "nereid",
+      "title": "Nereid",
+      "anchor_heading": "# Nereid",
+      "description": "Monster statblock for Nereid (CR 10), CN Medium fey (water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

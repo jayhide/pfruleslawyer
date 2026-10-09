@@ -1,0 +1,16 @@
+{
+  "file": "crypt-thing.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/crypt-thing/",
+  "source_name": "Monster: Crypt Thing",
+  "sections": [
+    {
+      "id": "crypt_thing",
+      "title": "Crypt Thing",
+      "anchor_heading": "# Crypt Thing",
+      "description": "Monster statblock for Crypt Thing (CR 5), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

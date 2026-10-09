@@ -1,0 +1,16 @@
+{
+  "file": "orc-mutant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/orc-mutant/",
+  "source_name": "Monster: Orc, Mutant",
+  "sections": [
+    {
+      "id": "orc_mutant",
+      "title": "Mutant Orc",
+      "anchor_heading": "# Orc, Mutant",
+      "description": "Monster statblock for Mutant Orc (CR 7), CE Medium aberration (augmented orc): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

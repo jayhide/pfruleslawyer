@@ -1,0 +1,16 @@
+{
+  "file": "pegasus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/pegasus/",
+  "source_name": "Monster: Pegasus",
+  "sections": [
+    {
+      "id": "pegasus",
+      "title": "Pegasus",
+      "anchor_heading": "# Pegasus",
+      "description": "Monster statblock for Pegasus (CR 3), CG Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

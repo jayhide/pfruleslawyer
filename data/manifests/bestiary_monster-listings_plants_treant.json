@@ -1,0 +1,16 @@
+{
+  "file": "treant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/treant/",
+  "source_name": "Monster: Treant",
+  "sections": [
+    {
+      "id": "treant",
+      "title": "Treant",
+      "anchor_heading": "# Treant",
+      "description": "Monster statblock for Treant (CR 8), NG Huge plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

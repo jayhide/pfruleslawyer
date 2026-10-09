@@ -1,0 +1,16 @@
+{
+  "file": "troll-sewer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/troll/troll-sewer/",
+  "source_name": "Monster: Troll, Sewer",
+  "sections": [
+    {
+      "id": "troll_sewer",
+      "title": "Sewer Troll",
+      "anchor_heading": "# Troll, Sewer",
+      "description": "Monster statblock for Sewer Troll (CR 2), CE Medium humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

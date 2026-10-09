@@ -1,0 +1,16 @@
+{
+  "file": "bat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/bat/bat/",
+  "source_name": "Monster: Bat, Common",
+  "sections": [
+    {
+      "id": "bat",
+      "title": "Common Bat",
+      "anchor_heading": "# Bat, Common",
+      "description": "Monster statblock for Common Bat (CR 1/8), N Diminutive animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

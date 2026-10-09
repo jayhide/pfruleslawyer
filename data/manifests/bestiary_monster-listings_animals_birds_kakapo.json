@@ -1,0 +1,16 @@
+{
+  "file": "kakapo.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/kakapo/",
+  "source_name": "Monster: Kakapo",
+  "sections": [
+    {
+      "id": "kakapo",
+      "title": "Kakapo",
+      "anchor_heading": "# Kakapo",
+      "description": "Monster statblock for Kakapo (CR 1/8), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "goblin-dog.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/canines/dog/goblin-dog/",
+  "source_name": "Monster: Dog, Goblin",
+  "sections": [
+    {
+      "id": "goblin_dog",
+      "title": "Goblin Dog",
+      "anchor_heading": "# Dog, Goblin",
+      "description": "Monster statblock for Goblin Dog (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

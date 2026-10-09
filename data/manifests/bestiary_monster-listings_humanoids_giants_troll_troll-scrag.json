@@ -1,0 +1,19 @@
+{
+  "file": "troll-scrag.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/troll/troll-scrag/",
+  "source_name": "Monster: Troll, Scrag",
+  "sections": [
+    {
+      "id": "troll_scrag",
+      "title": "Scrag",
+      "anchor_heading": "# Troll, Scrag",
+      "description": "Monster statblock for Scrag (Aquatic Troll) (CR 5), CE Large humanoid (giant, aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Aquatic Troll",
+        "Scrag Troll"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "sprite-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/sprite/sprite-swarm/",
+  "source_name": "Monster: Sprite Swarm",
+  "sections": [
+    {
+      "id": "sprite_swarm",
+      "title": "Sprite Swarm",
+      "anchor_heading": "# Sprite Swarm",
+      "description": "Monster statblock for Sprite Swarm (CR 5), CN Diminutive fey (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

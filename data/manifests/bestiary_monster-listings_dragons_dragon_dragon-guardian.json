@@ -1,0 +1,16 @@
+{
+  "file": "dragon-guardian.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/dragon-guardian/",
+  "source_name": "Monster: Dragon, Guardian",
+  "sections": [
+    {
+      "id": "dragon_guardian",
+      "title": "Guardian Dragon",
+      "anchor_heading": "# Dragon, Guardian",
+      "description": "Monster statblock for Guardian Dragon (CR 24/MR 10), N Gargantuan dragon (aquatic, Mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

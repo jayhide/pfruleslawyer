@@ -1,0 +1,20 @@
+{
+  "file": "snake-king-cobra.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/snake/snake-king-cobra/",
+  "source_name": "Monster: Snake, Cobra (King)",
+  "sections": [
+    {
+      "id": "snake_king_cobra",
+      "title": "Giant Venomous Snake",
+      "anchor_heading": "# Snake, Cobra (King)",
+      "description": "Monster statblock for Giant Venomous Snake (King Cobra) (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "King Cobra",
+        "Snake, Cobra",
+        "Cobra Snake"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "cockroach-common.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/cockroach/cockroach-common/",
+  "source_name": "Monster: Cockroach, Common",
+  "sections": [
+    {
+      "id": "cockroach_common",
+      "title": "Cockroach",
+      "anchor_heading": "# Cockroach, Common",
+      "description": "Monster statblock for Cockroach (CR 1/8), N Diminutive vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Common Cockroach"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

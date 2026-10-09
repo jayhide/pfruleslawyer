@@ -1,0 +1,18 @@
+{
+  "file": "giant-crab.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/crab/giant-crab/",
+  "source_name": "Monster: Crab, Giant",
+  "sections": [
+    {
+      "id": "giant_crab",
+      "title": "Crab, Giant",
+      "anchor_heading": "# Crab, Giant",
+      "description": "Monster statblock for Crab, Giant (CR 2), N Medium vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giant Crab"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

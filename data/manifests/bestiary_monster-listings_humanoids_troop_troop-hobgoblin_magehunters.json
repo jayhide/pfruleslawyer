@@ -1,0 +1,18 @@
+{
+  "file": "magehunters.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/troop/troop-hobgoblin/magehunters/",
+  "source_name": "Monster: Troop, Hobgoblin Magehunters",
+  "sections": [
+    {
+      "id": "magehunters",
+      "title": "Iron Magehunter Troop",
+      "anchor_heading": "# Troop, Hobgoblin Magehunters",
+      "description": "Monster statblock for Iron Magehunter Troop (CR 14), LE Medium humanoid (goblinoid, troop): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hobgoblin Magehunters Troop"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

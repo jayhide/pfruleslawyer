@@ -1,0 +1,18 @@
+{
+  "file": "kaiju-vorgozen.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/kaiju/kaiju-vorgozen/",
+  "source_name": "Monster: Kaiju, Vorgozen",
+  "sections": [
+    {
+      "id": "kaiju_vorgozen",
+      "title": "Vorgozen",
+      "anchor_heading": "# Kaiju, Vorgozen",
+      "description": "Monster statblock for Vorgozen (CR 29), CN Colossal ooze (kaiju, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Vorgozen Kaiju"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

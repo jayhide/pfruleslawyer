@@ -1,0 +1,16 @@
+{
+  "file": "weasel-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/weasel/weasel-giant/",
+  "source_name": "Monster: Weasel, Giant",
+  "sections": [
+    {
+      "id": "weasel_giant",
+      "title": "Giant Weasel",
+      "anchor_heading": "# Weasel, Giant",
+      "description": "Monster statblock for Giant Weasel (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

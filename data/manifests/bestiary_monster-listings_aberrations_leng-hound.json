@@ -1,0 +1,16 @@
+{
+  "file": "leng-hound.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/leng-hound/",
+  "source_name": "Monster: Leng Hound",
+  "sections": [
+    {
+      "id": "leng_hound",
+      "title": "Leng Hound",
+      "anchor_heading": "# Leng Hound",
+      "description": "Monster statblock for Leng Hound (CR 10), CE Medium aberration (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

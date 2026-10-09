@@ -1,0 +1,16 @@
+{
+  "file": "giant-leech.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/leech/giant-leech/",
+  "source_name": "Monster: Leech, Giant",
+  "sections": [
+    {
+      "id": "giant_leech",
+      "title": "Giant Leech",
+      "anchor_heading": "# Leech, Giant",
+      "description": "Monster statblock for Giant Leech (CR 2), N Medium vermin ( aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

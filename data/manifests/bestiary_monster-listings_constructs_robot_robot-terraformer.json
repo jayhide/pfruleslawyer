@@ -1,0 +1,18 @@
+{
+  "file": "robot-terraformer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/robot-terraformer/",
+  "source_name": "Monster: Robot, Terraformer",
+  "sections": [
+    {
+      "id": "robot_terraformer",
+      "title": "Terraformer",
+      "anchor_heading": "# Robot, Terraformer",
+      "description": "Monster statblock for Terraformer (CR 7), N Large construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Terraformer Robot"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

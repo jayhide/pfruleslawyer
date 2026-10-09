@@ -1,0 +1,16 @@
+{
+  "file": "gelatinous-cube.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/gelatinous-cube/",
+  "source_name": "Monster: Gelatinous Cube",
+  "sections": [
+    {
+      "id": "gelatinous_cube",
+      "title": "Gelatinous Cube",
+      "anchor_heading": "# Gelatinous Cube",
+      "description": "Monster statblock for Gelatinous Cube (CR 3), N Large ooze: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

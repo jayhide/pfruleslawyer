@@ -1,0 +1,18 @@
+{
+  "file": "pest-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/pest-swarm/",
+  "source_name": "Monster: Pest Swarm (Dragon)",
+  "sections": [
+    {
+      "id": "pest_swarm",
+      "title": "Pest Drake Swarm",
+      "anchor_heading": "# Pest Swarm (Dragon)",
+      "description": "Monster statblock for Pest Drake Swarm (CR 9), N Diminutive dragon (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Pest Swarm"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

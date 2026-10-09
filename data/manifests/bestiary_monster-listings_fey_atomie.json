@@ -1,0 +1,16 @@
+{
+  "file": "atomie.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/atomie/",
+  "source_name": "Monster: Atomie",
+  "sections": [
+    {
+      "id": "atomie",
+      "title": "Atomie",
+      "anchor_heading": "# Atomie",
+      "description": "Monster statblock for Atomie (CR 1), CN Diminutive fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

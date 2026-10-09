@@ -1,0 +1,16 @@
+{
+  "file": "sea-cat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/sea-cat/",
+  "source_name": "Monster: Sea Cat",
+  "sections": [
+    {
+      "id": "sea_cat",
+      "title": "Sea Cat",
+      "anchor_heading": "# Sea Cat",
+      "description": "Monster statblock for Sea Cat (CR 4), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "protean-oshageros.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/protean/protean-oshageros/",
+  "source_name": "Monster: Protean, Oshageros",
+  "sections": [
+    {
+      "id": "protean_oshageros",
+      "title": "Oshageros",
+      "anchor_heading": "# Protean, Oshageros",
+      "description": "Monster statblock for Oshageros (CR 13), CN Medium outsider (chaotic, extraplanar, protean, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Oshageros Protean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

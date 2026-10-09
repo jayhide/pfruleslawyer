@@ -1,0 +1,16 @@
+{
+  "file": "ectoplasmic-human.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ectoplasmic-human/",
+  "source_name": "Monster: Ectoplasmic Human",
+  "sections": [
+    {
+      "id": "ectoplasmic_human",
+      "title": "Ectoplasmic Human",
+      "anchor_heading": "# Ectoplasmic Human",
+      "description": "Monster statblock for Ectoplasmic Human (CR 1/2), N Medium undead (human with Ectoplasmic Creature Template): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "mortic-etioling.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/mortic/mortic-etioling/",
+  "source_name": "Monster: Mortic, Etioling",
+  "sections": [
+    {
+      "id": "mortic_etioling",
+      "title": "Etioling",
+      "anchor_heading": "# Mortic, Etioling",
+      "description": "Monster statblock for Etioling (CR 10), CN Small humanoid (gnome, mortic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Etioling Mortic"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

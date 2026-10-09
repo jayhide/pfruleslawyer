@@ -1,0 +1,16 @@
+{
+  "file": "flotsam-terror.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/flotsam-terror/",
+  "source_name": "Monster: Flotsam Terror",
+  "sections": [
+    {
+      "id": "flotsam_terror",
+      "title": "Flotsam Terror",
+      "anchor_heading": "# Flotsam Terror",
+      "description": "Monster statblock for Flotsam Terror (CR 4), NE Small undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

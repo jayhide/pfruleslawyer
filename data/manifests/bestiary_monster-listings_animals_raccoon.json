@@ -1,0 +1,16 @@
+{
+  "file": "raccoon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/raccoon/",
+  "source_name": "Monster: Raccoon",
+  "sections": [
+    {
+      "id": "raccoon",
+      "title": "Raccoon",
+      "anchor_heading": "# Raccoon",
+      "description": "Monster statblock for Raccoon (CR 1/2), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

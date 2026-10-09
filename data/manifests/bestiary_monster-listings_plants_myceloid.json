@@ -1,0 +1,16 @@
+{
+  "file": "myceloid.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/myceloid/",
+  "source_name": "Monster: Myceloid",
+  "sections": [
+    {
+      "id": "myceloid",
+      "title": "Myceloid",
+      "anchor_heading": "# Myceloid",
+      "description": "Monster statblock for Myceloid (CR 4), NE Medium plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

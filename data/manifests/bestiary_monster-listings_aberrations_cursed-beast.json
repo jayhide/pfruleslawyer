@@ -1,0 +1,16 @@
+{
+  "file": "cursed-beast.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/cursed-beast/",
+  "source_name": "Monster: Cursed Beast",
+  "sections": [
+    {
+      "id": "cursed_beast",
+      "title": "Cursed Beast",
+      "anchor_heading": "# Cursed Beast",
+      "description": "Monster statblock for Cursed Beast (CR 15), NE Gargantuan aberration (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

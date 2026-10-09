@@ -1,0 +1,16 @@
+{
+  "file": "cetus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/cetus/",
+  "source_name": "Monster: Cetus",
+  "sections": [
+    {
+      "id": "cetus",
+      "title": "Cetus",
+      "anchor_heading": "# Cetus",
+      "description": "Monster statblock for Cetus (CR 13), CN Colossal dragon (aquatic, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "spriggan.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/spriggan/",
+  "source_name": "Monster: Spriggan",
+  "sections": [
+    {
+      "id": "spriggan",
+      "title": "Spriggan",
+      "anchor_heading": "# Spriggan",
+      "description": "Monster statblock for Spriggan (CR 3), CE Small humanoid (gnome): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

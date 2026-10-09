@@ -147,7 +147,7 @@ def compact_link_table(content: str) -> tuple[str, bool]:
     link_count = len(_MD_LINK_RE.findall(content))
     note = (
         f"\n\n*{link_count} links were removed from this reference list to save space. "
-        f"Items, weapons, spells and feats named here are indexed by name: use search_rules "
+        f"Items, weapons, spells, feats and monsters named here are indexed by name: use search_rules "
         f"with the exact name to read one.*"
     )
     return stripped.rstrip() + note, True

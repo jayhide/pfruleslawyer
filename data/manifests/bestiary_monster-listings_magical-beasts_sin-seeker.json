@@ -1,0 +1,16 @@
+{
+  "file": "sin-seeker.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/sin-seeker/",
+  "source_name": "Monster: Sin Seeker",
+  "sections": [
+    {
+      "id": "sin_seeker",
+      "title": "Sin Seeker",
+      "anchor_heading": "# Sin Seeker",
+      "description": "Monster statblock for Sin Seeker (CR 2), N Tiny magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

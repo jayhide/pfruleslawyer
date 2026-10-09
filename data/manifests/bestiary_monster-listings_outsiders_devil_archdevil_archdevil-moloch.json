@@ -1,0 +1,18 @@
+{
+  "file": "archdevil-moloch.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/archdevil/archdevil-moloch/",
+  "source_name": "Monster: Archdevil, Moloch",
+  "sections": [
+    {
+      "id": "archdevil_moloch",
+      "title": "Moloch",
+      "anchor_heading": "# Archdevil, Moloch",
+      "description": "Monster statblock for Moloch (CR 29), LE Huge outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Moloch Archdevil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

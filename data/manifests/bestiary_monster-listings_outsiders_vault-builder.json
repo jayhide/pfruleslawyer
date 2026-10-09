@@ -1,0 +1,16 @@
+{
+  "file": "vault-builder.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/vault-builder/",
+  "source_name": "Monster: Vault Builder",
+  "sections": [
+    {
+      "id": "vault_builder",
+      "title": "Vault Builder",
+      "anchor_heading": "# Vault Builder",
+      "description": "Monster statblock for Vault Builder (CR 20/MR 8), LN Medium outsider (earth, elemental, extraplanar, mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

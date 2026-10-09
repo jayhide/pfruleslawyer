@@ -1,0 +1,16 @@
+{
+  "file": "giant-owl.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/giant-owl/",
+  "source_name": "Monster: Giant Owl",
+  "sections": [
+    {
+      "id": "giant_owl",
+      "title": "Giant Owl",
+      "anchor_heading": "# Giant Owl",
+      "description": "Monster statblock for Giant Owl (CR 5), LN Huge magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

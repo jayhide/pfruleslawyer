@@ -1,0 +1,16 @@
+{
+  "file": "skeleton-medium.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/",
+  "source_name": "Monster: Skeleton",
+  "sections": [
+    {
+      "id": "skeleton_medium",
+      "title": "Medium Skeleton",
+      "anchor_heading": "# Skeleton",
+      "description": "Monster statblock for Medium Skeleton (CR 1/3), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

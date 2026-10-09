@@ -1,0 +1,16 @@
+{
+  "file": "razor-fern.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/razor-fern/",
+  "source_name": "Monster: Razor Fern",
+  "sections": [
+    {
+      "id": "razor_fern",
+      "title": "Razor Fern",
+      "anchor_heading": "# Razor Fern",
+      "description": "Monster statblock for Razor Fern (CR 1/4), N Tiny plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

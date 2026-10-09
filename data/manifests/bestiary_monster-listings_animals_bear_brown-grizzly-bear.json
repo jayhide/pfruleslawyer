@@ -1,0 +1,19 @@
+{
+  "file": "brown-grizzly-bear.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/bear/brown-grizzly-bear/",
+  "source_name": "Monster: Bear, Brown (Grizzly)",
+  "sections": [
+    {
+      "id": "brown_grizzly_bear",
+      "title": "Brown Bear (or Grizzly, Kodiak, Russian Brown)",
+      "anchor_heading": "# Bear, Brown (Grizzly)",
+      "description": "Monster statblock for Brown Bear (or Grizzly, Kodiak, Russian Brown) (CR 4), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Brown Bear",
+        "Bear, Brown"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

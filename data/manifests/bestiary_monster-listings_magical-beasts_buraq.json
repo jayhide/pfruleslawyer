@@ -1,0 +1,16 @@
+{
+  "file": "buraq.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/buraq/",
+  "source_name": "Monster: Buraq",
+  "sections": [
+    {
+      "id": "buraq",
+      "title": "Buraq",
+      "anchor_heading": "# Buraq",
+      "description": "Monster statblock for Buraq (CR 5), NG Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

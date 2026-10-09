@@ -1,0 +1,18 @@
+{
+  "file": "nogitsune.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/oni/nogitsune/",
+  "source_name": "Monster: Oni, Nogitsune",
+  "sections": [
+    {
+      "id": "nogitsune",
+      "title": "Nogitsune",
+      "anchor_heading": "# Oni, Nogitsune",
+      "description": "Monster statblock for Nogitsune (CR 7), NE Medium outsider (kitsune, native, oni, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Nogitsune Oni"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

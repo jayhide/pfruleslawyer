@@ -1,0 +1,19 @@
+{
+  "file": "golem-alchemical-embalming.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-alchemical/golem-alchemical-embalming/",
+  "source_name": "Monster: Golem, Alchemical (Embalming)",
+  "sections": [
+    {
+      "id": "golem_alchemical_embalming",
+      "title": "Embalming Golem",
+      "anchor_heading": "# Golem, Alchemical (Embalming)",
+      "description": "Monster statblock for Embalming Golem (CR 9), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Golem, Alchemical",
+        "Alchemical Golem"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "kitsune.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/kitsune/",
+  "source_name": "Monster: Kitsune",
+  "sections": [
+    {
+      "id": "kitsune",
+      "title": "Kitsune",
+      "anchor_heading": "# Kitsune",
+      "description": "Monster statblock for Kitsune (CR 1/2), N Medium humanoid (kitsune, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

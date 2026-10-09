@@ -1,0 +1,16 @@
+{
+  "file": "robot-evaluator.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot-evaluator/",
+  "source_name": "Monster: Robot, Evaluator",
+  "sections": [
+    {
+      "id": "robot_evaluator",
+      "title": "Evaluator Robot",
+      "anchor_heading": "# Robot, Evaluator",
+      "description": "Monster statblock for Evaluator Robot (CR 12), N Medium construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

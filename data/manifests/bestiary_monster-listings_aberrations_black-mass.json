@@ -1,0 +1,16 @@
+{
+  "file": "black-mass.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/black-mass/",
+  "source_name": "Monster: Black Mass",
+  "sections": [
+    {
+      "id": "black_mass",
+      "title": "Black Mass",
+      "anchor_heading": "# Black Mass",
+      "description": "Monster statblock for Black Mass (CR 11), CE Large aberration (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

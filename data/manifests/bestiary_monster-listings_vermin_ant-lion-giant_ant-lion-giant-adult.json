@@ -1,0 +1,19 @@
+{
+  "file": "ant-lion-giant-adult.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/ant-lion-giant/ant-lion-giant-adult/",
+  "source_name": "Monster: Ant Lion, Giant Adult (Lacewing)",
+  "sections": [
+    {
+      "id": "ant_lion_giant_adult",
+      "title": "Giant Adult Ant Lion",
+      "anchor_heading": "# Ant Lion, Giant Adult (Lacewing)",
+      "description": "Monster statblock for Giant Adult Ant Lion (CR 6), N Huge vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Lacewing",
+        "Ant Lion, Giant Adult"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

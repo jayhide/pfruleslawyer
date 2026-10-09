@@ -1,0 +1,16 @@
+{
+  "file": "purple-worm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/purple-worm/",
+  "source_name": "Monster: Purple Worm",
+  "sections": [
+    {
+      "id": "purple_worm",
+      "title": "Purple Worm",
+      "anchor_heading": "# Purple Worm",
+      "description": "Monster statblock for Purple Worm (CR 12), N Gargantuan magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "homunculus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/homunculus/",
+  "source_name": "Monster: Homunculus",
+  "sections": [
+    {
+      "id": "homunculus",
+      "title": "Homunculus",
+      "anchor_heading": "# Homunculus",
+      "description": "Monster statblock for Homunculus (CR 1), Tiny construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

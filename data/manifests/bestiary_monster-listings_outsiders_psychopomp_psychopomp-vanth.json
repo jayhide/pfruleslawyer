@@ -1,0 +1,18 @@
+{
+  "file": "psychopomp-vanth.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/psychopomp/psychopomp-vanth/",
+  "source_name": "Monster: Psychopomp, Vanth",
+  "sections": [
+    {
+      "id": "psychopomp_vanth",
+      "title": "Vanth",
+      "anchor_heading": "# Psychopomp, Vanth",
+      "description": "Monster statblock for Vanth (CR 7), N Medium outsider (extraplanar, psychopomp): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Vanth Psychopomp"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

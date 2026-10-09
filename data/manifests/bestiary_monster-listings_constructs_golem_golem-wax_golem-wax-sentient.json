@@ -1,0 +1,19 @@
+{
+  "file": "golem-wax-sentient.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-wax/golem-wax-sentient/",
+  "source_name": "Monster: Golem, Wax (Sentient)",
+  "sections": [
+    {
+      "id": "golem_wax_sentient",
+      "title": "Sentient Wax Golem",
+      "anchor_heading": "# Golem, Wax (Sentient)",
+      "description": "Monster statblock for Sentient Wax Golem (CR 4), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Golem, Wax",
+        "Wax Golem"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

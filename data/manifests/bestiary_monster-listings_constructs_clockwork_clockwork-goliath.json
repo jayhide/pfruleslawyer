@@ -1,0 +1,16 @@
+{
+  "file": "clockwork-goliath.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-goliath/",
+  "source_name": "Monster: Clockwork Goliath",
+  "sections": [
+    {
+      "id": "clockwork_goliath",
+      "title": "Clockwork Goliath",
+      "anchor_heading": "# Clockwork Goliath",
+      "description": "Monster statblock for Clockwork Goliath (CR 19), N Gargantuan construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

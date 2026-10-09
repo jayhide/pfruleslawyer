@@ -1,0 +1,16 @@
+{
+  "file": "thin-man.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/thin-man/",
+  "source_name": "Monster: Thin Man",
+  "sections": [
+    {
+      "id": "thin_man",
+      "title": "Thin Man",
+      "anchor_heading": "# Thin Man",
+      "description": "Monster statblock for Thin Man (CR 4), CN Medium fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

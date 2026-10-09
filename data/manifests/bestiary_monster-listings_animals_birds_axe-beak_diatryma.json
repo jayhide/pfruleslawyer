@@ -1,0 +1,18 @@
+{
+  "file": "diatryma.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/axe-beak/diatryma/",
+  "source_name": "Monster: Axe Beak, Diatryma",
+  "sections": [
+    {
+      "id": "diatryma",
+      "title": "Diatryma",
+      "anchor_heading": "# Axe Beak, Diatryma",
+      "description": "Monster statblock for Diatryma (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Diatryma Axe Beak"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

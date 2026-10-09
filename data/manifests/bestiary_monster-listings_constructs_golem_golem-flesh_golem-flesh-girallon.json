@@ -1,0 +1,20 @@
+{
+  "file": "golem-flesh-girallon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-flesh/golem-flesh-girallon/",
+  "source_name": "Monster: Golem, Flesh (Girallon; Advanced)",
+  "sections": [
+    {
+      "id": "golem_flesh_girallon",
+      "title": "Guardian of the Tower",
+      "anchor_heading": "# Golem, Flesh (Girallon; Advanced)",
+      "description": "Monster statblock for Guardian of the Tower (CR 8), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Girallon; Advanced",
+        "Golem, Flesh",
+        "Flesh Golem"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

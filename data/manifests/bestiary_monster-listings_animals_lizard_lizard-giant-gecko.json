@@ -1,0 +1,18 @@
+{
+  "file": "lizard-giant-gecko.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/lizard/lizard-giant-gecko/",
+  "source_name": "Monster: Lizard, Giant Gecko",
+  "sections": [
+    {
+      "id": "lizard_giant_gecko",
+      "title": "Giant Gecko",
+      "anchor_heading": "# Lizard, Giant Gecko",
+      "description": "Monster statblock for Giant Gecko (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giant Gecko Lizard"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

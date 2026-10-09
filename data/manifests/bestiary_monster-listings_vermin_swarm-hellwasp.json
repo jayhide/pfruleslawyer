@@ -1,0 +1,16 @@
+{
+  "file": "swarm-hellwasp.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/swarm-hellwasp/",
+  "source_name": "Monster: Hellwasp Swarm",
+  "sections": [
+    {
+      "id": "swarm_hellwasp",
+      "title": "Hellwasp Swarm",
+      "anchor_heading": "# Hellwasp Swarm",
+      "description": "Monster statblock for Hellwasp Swarm (CR 8), LE Diminutive vermin (extraplanar, swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

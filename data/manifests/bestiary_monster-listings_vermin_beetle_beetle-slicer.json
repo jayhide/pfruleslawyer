@@ -1,0 +1,18 @@
+{
+  "file": "beetle-slicer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/beetle/beetle-slicer/",
+  "source_name": "Monster: Beetle, Giant Slicer",
+  "sections": [
+    {
+      "id": "beetle_slicer",
+      "title": "Slicer Beetle",
+      "anchor_heading": "# Beetle, Giant Slicer",
+      "description": "Monster statblock for Slicer Beetle (CR 4), N Large vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giant Slicer Beetle"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

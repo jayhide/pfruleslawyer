@@ -1,0 +1,16 @@
+{
+  "file": "golem-stone.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-stone/",
+  "source_name": "Monster: Golem, Stone",
+  "sections": [
+    {
+      "id": "golem_stone",
+      "title": "Stone Golem",
+      "anchor_heading": "# Golem, Stone",
+      "description": "Monster statblock for Stone Golem (CR 11), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

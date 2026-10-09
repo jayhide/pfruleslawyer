@@ -1,0 +1,16 @@
+{
+  "file": "small-mud-elemental.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/elemental/elemental-mud/small-mud-elemental/",
+  "source_name": "Monster: Mud Elemental, Small",
+  "sections": [
+    {
+      "id": "small_mud_elemental",
+      "title": "Small Mud Elemental",
+      "anchor_heading": "# Mud Elemental, Small",
+      "description": "Monster statblock for Small Mud Elemental (CR 1), N Small outsider (earth, elemental, extraplanar, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

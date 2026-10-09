@@ -1,0 +1,16 @@
+{
+  "file": "dark-slayer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/dark-slayer/",
+  "source_name": "Monster: Dark Slayer",
+  "sections": [
+    {
+      "id": "dark_slayer",
+      "title": "Dark Slayer",
+      "anchor_heading": "# Dark Slayer",
+      "description": "Monster statblock for Dark Slayer (CR 3), CE Small humanoid (dark folk): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

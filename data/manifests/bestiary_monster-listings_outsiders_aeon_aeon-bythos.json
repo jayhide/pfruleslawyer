@@ -1,0 +1,18 @@
+{
+  "file": "aeon-bythos.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/aeon/aeon-bythos/",
+  "source_name": "Monster: Aeon, Bythos",
+  "sections": [
+    {
+      "id": "aeon_bythos",
+      "title": "Bythos",
+      "anchor_heading": "# Aeon, Bythos",
+      "description": "Monster statblock for Bythos (CR 16), N Large outsider (aeon, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Bythos Aeon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

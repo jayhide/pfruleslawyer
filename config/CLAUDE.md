@@ -104,9 +104,10 @@ category_weights:
   Archetypes: *title_only
   Wondrous Items: *title_only   # 1,668 item pages, template mode
   Weapons: *title_only          # 371 weapon description pages, template mode
+  Monsters: *title_only         # 3,086 statblock pages, monster mode
 ```
 
-Title-only categories are not embedded and are reached by exact title match. They are the right choice for large sets of short, individually named pages (spells, feats, items, weapons) whose names are what a question would contain. The wondrous item and weapon pages exist so the chapter-scale link tables on the overview pages can be delivered without URLs (see `src/pfruleslawyer/rag/CLAUDE.md`).
+Title-only categories are not embedded and are reached by exact title match. They are the right choice for large sets of short, individually named pages (spells, feats, items, weapons, monsters) whose names are what a question would contain. The wondrous item and weapon pages exist so the chapter-scale link tables on the overview pages can be delivered without URLs (see `src/pfruleslawyer/rag/CLAUDE.md`).
 
 Setting `semantic_weight: 0` makes sections metadata-only (faster indexing, title-based retrieval).
 
@@ -150,6 +151,8 @@ entries:
 | `name_prefix` | Prefix prepended to page title (e.g., "Skill: Acrobatics") |
 | `exclude` | URLs or patterns to exclude from pattern matches |
 | `exclude_index_pages` | Auto-exclude single-char index pages (e.g., /a/, /b/) |
+| `first_party_only` | Drop pages whose Section 15 copyright names no Paizo product, or whose title/breadcrumbs say "3pp" (content filter) |
+| `require_statblock` | Drop pages without a DEFENSE/OFFENSE/STATISTICS statblock (content filter) |
 
 #### Processing Modes
 
@@ -161,6 +164,11 @@ entries:
 | `faq` | Q&A pair extraction from FAQ pages | No |
 | `class` | Class feature extraction with TOC | Yes |
 | `race` | Race page extraction (traits, favored class) | No |
+| `monster` | Bestiary statblock page, titled by the creature's name | No |
+
+#### Content Filters
+
+`first_party_only` and `require_statblock` look inside the cached page rather than at its URL, because the bestiary gives no URL-level clue: `/outsiders/demon/nalfeshnee/` is Paizo and `/aberrations/adherer-tohc/` is Tome of Horrors, and category pages (`/outsiders/devil/`) sit at the same depths as statblocks. They are applied in `get_urls_to_process()` after pattern matching, so `--stats` reports the filtered count (about 8s for the 6,500 bestiary pages). Relative excludes handle the rest of the bestiary: `*/templates/*` (templates are rules, not statblocks) and `*/summoned-creature-*/` (variants of a monster indexed elsewhere).
 
 #### Exclude Patterns
 

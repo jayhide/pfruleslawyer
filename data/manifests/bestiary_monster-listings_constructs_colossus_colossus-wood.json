@@ -1,0 +1,16 @@
+{
+  "file": "colossus-wood.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/colossus/colossus-wood/",
+  "source_name": "Monster: Colossus, Wood",
+  "sections": [
+    {
+      "id": "colossus_wood",
+      "title": "Wood Colossus",
+      "anchor_heading": "# Colossus, Wood",
+      "description": "Monster statblock for Wood Colossus (CR 17/MR 6), N Gargantuan construct (colossus, mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

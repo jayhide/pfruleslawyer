@@ -1,0 +1,16 @@
+{
+  "file": "adult-blue-dragon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/chromatic-blue/adult-blue-dragon/",
+  "source_name": "Monster: Blue Dragon, Adult",
+  "sections": [
+    {
+      "id": "adult_blue_dragon",
+      "title": "Adult Blue Dragon",
+      "anchor_heading": "# Blue Dragon, Adult",
+      "description": "Monster statblock for Adult Blue Dragon (CR 13), LE Huge dragon (earth): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

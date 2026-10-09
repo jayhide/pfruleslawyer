@@ -1,0 +1,16 @@
+{
+  "file": "cold-rider.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/cold-rider/",
+  "source_name": "Monster: Cold Rider",
+  "sections": [
+    {
+      "id": "cold_rider",
+      "title": "Cold Rider",
+      "anchor_heading": "# Cold Rider",
+      "description": "Monster statblock for Cold Rider (CR 8), CE Medium fey (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

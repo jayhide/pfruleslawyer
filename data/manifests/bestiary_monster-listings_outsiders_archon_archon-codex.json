@@ -1,0 +1,16 @@
+{
+  "file": "archon-codex.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/archon/archon-codex/",
+  "source_name": "Monster: Archon, Codex",
+  "sections": [
+    {
+      "id": "archon_codex",
+      "title": "Codex Archon",
+      "anchor_heading": "# Archon, Codex",
+      "description": "Monster statblock for Codex Archon (CR 5), LG Medium outsider (archon, extraplanar, good, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

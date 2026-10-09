@@ -1,0 +1,16 @@
+{
+  "file": "mummy-unhallowed.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/mummy/mummy-unhallowed/",
+  "source_name": "Monster: Mummy, Unhallowed",
+  "sections": [
+    {
+      "id": "mummy_unhallowed",
+      "title": "Unhallowed Mummy",
+      "anchor_heading": "# Mummy, Unhallowed",
+      "description": "Monster statblock for Unhallowed Mummy (CR 5), LE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

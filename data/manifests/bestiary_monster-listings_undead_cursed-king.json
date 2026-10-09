@@ -1,0 +1,16 @@
+{
+  "file": "cursed-king.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/cursed-king/",
+  "source_name": "Monster: Cursed King",
+  "sections": [
+    {
+      "id": "cursed_king",
+      "title": "Cursed King",
+      "anchor_heading": "# Cursed King",
+      "description": "Monster statblock for Cursed King (CR 10), CE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

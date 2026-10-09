@@ -1,0 +1,16 @@
+{
+  "file": "hedgehog.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/hedgehog/",
+  "source_name": "Monster: Hedgehog",
+  "sections": [
+    {
+      "id": "hedgehog",
+      "title": "Hedgehog",
+      "anchor_heading": "# Hedgehog",
+      "description": "Monster statblock for Hedgehog (CR 1/8), N Diminutive animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

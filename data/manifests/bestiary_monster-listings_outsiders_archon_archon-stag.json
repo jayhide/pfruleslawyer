@@ -1,0 +1,16 @@
+{
+  "file": "archon-stag.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/archon/archon-stag/",
+  "source_name": "Monster: Archon, Stag",
+  "sections": [
+    {
+      "id": "archon_stag",
+      "title": "Stag Archon",
+      "anchor_heading": "# Archon, Stag",
+      "description": "Monster statblock for Stag Archon (CR 4), LG Medium outsider (archon, extraplanar, good, lawful, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "flowering-lattice.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/flowering-lattice/",
+  "source_name": "Monster: Flowering Lattice",
+  "sections": [
+    {
+      "id": "flowering_lattice",
+      "title": "Flowering Lattice",
+      "anchor_heading": "# Flowering Lattice",
+      "description": "Monster statblock for Flowering Lattice (CR 1/6), N Diminutive plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

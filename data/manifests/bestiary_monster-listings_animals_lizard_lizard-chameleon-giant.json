@@ -1,0 +1,19 @@
+{
+  "file": "lizard-chameleon-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/lizard/lizard-chameleon-giant/",
+  "source_name": "Monster: Lizard, Chameleon (Giant)",
+  "sections": [
+    {
+      "id": "lizard_chameleon_giant",
+      "title": "Giant Chameleon",
+      "anchor_heading": "# Lizard, Chameleon (Giant)",
+      "description": "Monster statblock for Giant Chameleon (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Lizard, Chameleon",
+        "Chameleon Lizard"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "minotaur-labyrinth.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/minotaur/minotaur-labyrinth/",
+  "source_name": "Monster: Minotaur, Labyrinth",
+  "sections": [
+    {
+      "id": "minotaur_labyrinth",
+      "title": "Labyrinth Minotaur",
+      "anchor_heading": "# Minotaur, Labyrinth",
+      "description": "Monster statblock for Labyrinth Minotaur (CR 16), CE Large outsider (chaotic, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

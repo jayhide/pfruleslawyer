@@ -1,0 +1,16 @@
+{
+  "file": "tiefling.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/tiefling/",
+  "source_name": "Monster: Tiefling",
+  "sections": [
+    {
+      "id": "tiefling",
+      "title": "Tiefling",
+      "anchor_heading": "# Tiefling",
+      "description": "Monster statblock for Tiefling (CR 1/2), NE Medium outsider (native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "nightwave.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/nightshade/nightwave/",
+  "source_name": "Monster: Nightshade, Nightwave",
+  "sections": [
+    {
+      "id": "nightwave",
+      "title": "Nightwave",
+      "anchor_heading": "# Nightshade, Nightwave",
+      "description": "Monster statblock for Nightwave (CR 20), CE Colossal undead (aquatic, extraplanar, nightshade): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Nightwave Nightshade"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

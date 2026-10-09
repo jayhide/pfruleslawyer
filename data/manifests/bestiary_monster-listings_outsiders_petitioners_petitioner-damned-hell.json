@@ -1,0 +1,19 @@
+{
+  "file": "petitioner-damned-hell.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/petitioners/petitioner-damned-hell/",
+  "source_name": "Monster: Petitioner, Damned (Hell)",
+  "sections": [
+    {
+      "id": "petitioner_damned_hell",
+      "title": "Damned",
+      "anchor_heading": "# Petitioner, Damned (Hell)",
+      "description": "Monster statblock for Damned (CR 1), LE Medium outsider (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Petitioner, Damned",
+        "Damned Petitioner"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

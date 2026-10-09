@@ -1,0 +1,18 @@
+{
+  "file": "bat-mobat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/bat-mobat/",
+  "source_name": "Monster: Bat, Mobat",
+  "sections": [
+    {
+      "id": "bat_mobat",
+      "title": "Mobat",
+      "anchor_heading": "# Bat, Mobat",
+      "description": "Monster statblock for Mobat (CR 3), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Mobat Bat"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

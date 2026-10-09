@@ -1,0 +1,16 @@
+{
+  "file": "strix.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/strix/",
+  "source_name": "Monster: Strix",
+  "sections": [
+    {
+      "id": "strix",
+      "title": "Strix",
+      "anchor_heading": "# Strix",
+      "description": "Monster statblock for Strix (CR 1/3), N Medium humanoid (strix): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

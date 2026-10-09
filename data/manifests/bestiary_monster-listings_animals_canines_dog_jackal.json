@@ -1,0 +1,16 @@
+{
+  "file": "jackal.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/canines/dog/jackal/",
+  "source_name": "Monster: Jackal",
+  "sections": [
+    {
+      "id": "jackal",
+      "title": "Jackal",
+      "anchor_heading": "# Jackal",
+      "description": "Monster statblock for Jackal (CR 1/2), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

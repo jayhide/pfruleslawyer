@@ -1,0 +1,18 @@
+{
+  "file": "great-ghul.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ghul/great-ghul/",
+  "source_name": "Monster: Great Ghul (Efreeti)",
+  "sections": [
+    {
+      "id": "great_ghul",
+      "title": "Great Ghul",
+      "anchor_heading": "# Great Ghul (Efreeti)",
+      "description": "Monster statblock for Great Ghul (CR 6), CE Medium undead (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Efreeti"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

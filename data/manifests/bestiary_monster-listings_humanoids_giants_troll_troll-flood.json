@@ -1,0 +1,16 @@
+{
+  "file": "troll-flood.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/troll/troll-flood/",
+  "source_name": "Monster: Troll, Flood",
+  "sections": [
+    {
+      "id": "troll_flood",
+      "title": "Flood Troll",
+      "anchor_heading": "# Troll, Flood",
+      "description": "Monster statblock for Flood Troll (CR 2), CE Medium humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

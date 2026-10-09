@@ -1,0 +1,16 @@
+{
+  "file": "boreal-wolf.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/boreal-wolf/",
+  "source_name": "Monster: Boreal Wolf",
+  "sections": [
+    {
+      "id": "boreal_wolf",
+      "title": "Boreal Wolf",
+      "anchor_heading": "# Boreal Wolf",
+      "description": "Monster statblock for Boreal Wolf (CR 2), N Medium magical beast (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

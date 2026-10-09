@@ -1,0 +1,16 @@
+{
+  "file": "tengu.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/tengu/",
+  "source_name": "Monster: Tengu",
+  "sections": [
+    {
+      "id": "tengu",
+      "title": "Tengu",
+      "anchor_heading": "# Tengu",
+      "description": "Monster statblock for Tengu (CR 1/2), N Medium humanoid (tengu): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

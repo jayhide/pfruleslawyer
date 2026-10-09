@@ -1,0 +1,16 @@
+{
+  "file": "mephit-earth.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/mephit/mephit-earth/",
+  "source_name": "Monster: Mephit, Earth",
+  "sections": [
+    {
+      "id": "mephit_earth",
+      "title": "Earth Mephit",
+      "anchor_heading": "# Mephit, Earth",
+      "description": "Monster statblock for Earth Mephit (CR 3), N Small outsider (earth): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "agathion-cetaceal.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/agathion/agathion-cetaceal/",
+  "source_name": "Monster: Agathion, Cetaceal",
+  "sections": [
+    {
+      "id": "agathion_cetaceal",
+      "title": "Cetaceal",
+      "anchor_heading": "# Agathion, Cetaceal",
+      "description": "Monster statblock for Cetaceal (CR 15), NG Medium outsider (agathion, aquatic, extraplanar, good): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Cetaceal Agathion"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "demon-vavakia.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-vavakia/",
+  "source_name": "Monster: Demon, Vavakia",
+  "sections": [
+    {
+      "id": "demon_vavakia",
+      "title": "Vavakia",
+      "anchor_heading": "# Demon, Vavakia",
+      "description": "Monster statblock for Vavakia (CR 18), CE Huge outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Vavakia Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

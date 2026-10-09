@@ -1,0 +1,16 @@
+{
+  "file": "giant-stone.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-stone/",
+  "source_name": "Monster: Giant, Stone",
+  "sections": [
+    {
+      "id": "giant_stone",
+      "title": "Stone Giant",
+      "anchor_heading": "# Giant, Stone",
+      "description": "Monster statblock for Stone Giant (CR 8), N Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

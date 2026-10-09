@@ -1,0 +1,16 @@
+{
+  "file": "oblivion.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/oblivion/",
+  "source_name": "Monster: Oblivion",
+  "sections": [
+    {
+      "id": "oblivion",
+      "title": "Oblivion",
+      "anchor_heading": "# Oblivion",
+      "description": "Monster statblock for Oblivion (CR 20), NE Colossal ooze: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

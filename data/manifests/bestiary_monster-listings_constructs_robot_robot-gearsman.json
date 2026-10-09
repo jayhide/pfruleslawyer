@@ -1,0 +1,18 @@
+{
+  "file": "robot-gearsman.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/robot-gearsman/",
+  "source_name": "Monster: Robot, Gearsman",
+  "sections": [
+    {
+      "id": "robot_gearsman",
+      "title": "Gearsman",
+      "anchor_heading": "# Robot, Gearsman",
+      "description": "Monster statblock for Gearsman (CR 4), N Medium construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Gearsman Robot"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

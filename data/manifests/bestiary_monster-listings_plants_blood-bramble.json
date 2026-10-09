@@ -1,0 +1,16 @@
+{
+  "file": "blood-bramble.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/blood-bramble/",
+  "source_name": "Monster: Blood Bramble",
+  "sections": [
+    {
+      "id": "blood_bramble",
+      "title": "Blood Bramble",
+      "anchor_heading": "# Blood Bramble",
+      "description": "Monster statblock for Blood Bramble (CR 10), N Large plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

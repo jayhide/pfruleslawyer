@@ -1,0 +1,18 @@
+{
+  "file": "ankylosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/ankylosaurus/",
+  "source_name": "Monster: Dinosaur, Ankylosaurus",
+  "sections": [
+    {
+      "id": "ankylosaurus",
+      "title": "Ankylosaurus",
+      "anchor_heading": "# Dinosaur, Ankylosaurus",
+      "description": "Monster statblock for Ankylosaurus (CR 6), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ankylosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

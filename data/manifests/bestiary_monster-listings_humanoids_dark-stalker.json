@@ -1,0 +1,16 @@
+{
+  "file": "dark-stalker.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/dark-stalker/",
+  "source_name": "Monster: Dark Stalker",
+  "sections": [
+    {
+      "id": "dark_stalker",
+      "title": "Dark Stalker",
+      "anchor_heading": "# Dark Stalker",
+      "description": "Monster statblock for Dark Stalker (CR 4), CN Medium humanoid (dark folk): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

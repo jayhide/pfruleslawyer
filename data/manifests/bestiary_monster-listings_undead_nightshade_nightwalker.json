@@ -1,0 +1,18 @@
+{
+  "file": "nightwalker.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/nightshade/nightwalker/",
+  "source_name": "Monster: Nightshade, Nightwalker",
+  "sections": [
+    {
+      "id": "nightwalker",
+      "title": "Nightwalker",
+      "anchor_heading": "# Nightshade, Nightwalker",
+      "description": "Monster statblock for Nightwalker (CR 16), CE Huge undead (extraplanar, nightshade): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Nightwalker Nightshade"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

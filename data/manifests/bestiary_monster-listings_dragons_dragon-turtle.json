@@ -1,0 +1,16 @@
+{
+  "file": "dragon-turtle.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon-turtle/",
+  "source_name": "Monster: Dragon Turtle",
+  "sections": [
+    {
+      "id": "dragon_turtle",
+      "title": "Dragon Turtle",
+      "anchor_heading": "# Dragon Turtle",
+      "description": "Monster statblock for Dragon Turtle (CR 9), N Huge dragon (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

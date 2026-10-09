@@ -1,0 +1,16 @@
+{
+  "file": "adamantine-cobra.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/cobra-constructs/adamantine-cobra/",
+  "source_name": "Monster: Cobra, Adamantine",
+  "sections": [
+    {
+      "id": "adamantine_cobra",
+      "title": "Adamantine Cobra",
+      "anchor_heading": "# Cobra, Adamantine",
+      "description": "Monster statblock for Adamantine Cobra (CR 3), N Small construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

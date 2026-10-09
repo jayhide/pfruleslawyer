@@ -1,0 +1,18 @@
+{
+  "file": "centipede-hissing.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/centipede/centipede-hissing/",
+  "source_name": "Monster: Centipede, Hissing",
+  "sections": [
+    {
+      "id": "centipede_hissing",
+      "title": "Centipede, Hissing",
+      "anchor_heading": "# Centipede, Hissing",
+      "description": "Monster statblock for Centipede, Hissing (CR 1), N Large vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hissing Centipede"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

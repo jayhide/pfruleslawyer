@@ -1,0 +1,16 @@
+{
+  "file": "ocean-lion.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/ocean-lion/",
+  "source_name": "Monster: Ocean Lion",
+  "sections": [
+    {
+      "id": "ocean_lion",
+      "title": "Ocean Lion",
+      "anchor_heading": "# Ocean Lion",
+      "description": "Monster statblock for Ocean Lion (CR 4), N Large magical beast (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "daemon-obcisidaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/daemon-obcisidaemon/",
+  "source_name": "Monster: Daemon, Obcisidaemon",
+  "sections": [
+    {
+      "id": "daemon_obcisidaemon",
+      "title": "Obcisidaemon",
+      "anchor_heading": "# Daemon, Obcisidaemon",
+      "description": "Monster statblock for Obcisidaemon (CR 19), NE Gargantuan outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Obcisidaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

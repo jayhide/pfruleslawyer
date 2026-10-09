@@ -1,0 +1,18 @@
+{
+  "file": "azata-thyrlien.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/azata/azata-thyrlien/",
+  "source_name": "Monster: Azata, Thyrlien",
+  "sections": [
+    {
+      "id": "azata_thyrlien",
+      "title": "Thyrlien",
+      "anchor_heading": "# Azata, Thyrlien",
+      "description": "Monster statblock for Thyrlien (CR 4), CG Small outsider (azata, chaotic, extraplanar, good, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Thyrlien Azata"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

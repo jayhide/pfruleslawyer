@@ -1,0 +1,16 @@
+{
+  "file": "frog-father.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/frog-father/",
+  "source_name": "Monster: Frog Father",
+  "sections": [
+    {
+      "id": "frog_father",
+      "title": "Frog Father",
+      "anchor_heading": "# Frog Father",
+      "description": "Monster statblock for Frog Father (CR 5), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

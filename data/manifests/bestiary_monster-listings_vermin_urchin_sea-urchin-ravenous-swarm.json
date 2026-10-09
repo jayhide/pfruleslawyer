@@ -1,0 +1,18 @@
+{
+  "file": "sea-urchin-ravenous-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/urchin/sea-urchin-ravenous-swarm/",
+  "source_name": "Monster: Sea Urchin, Ravenous Swarm",
+  "sections": [
+    {
+      "id": "sea_urchin_ravenous_swarm",
+      "title": "Ravenous Urchin Swarm",
+      "anchor_heading": "# Sea Urchin, Ravenous Swarm",
+      "description": "Monster statblock for Ravenous Urchin Swarm (CR 2), NE Tiny vermin (aquatic, swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ravenous Swarm Sea Urchin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

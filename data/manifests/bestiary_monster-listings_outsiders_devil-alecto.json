@@ -1,0 +1,19 @@
+{
+  "file": "devil-alecto.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil-alecto/",
+  "source_name": "Monster: Devil, Alecto",
+  "sections": [
+    {
+      "id": "devil_alecto",
+      "title": "Alecto",
+      "anchor_heading": "# Devil, Alecto",
+      "description": "Monster statblock for Alecto (Lesser Fury) (CR 4), LN Medium outsider (devil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Lesser Fury",
+        "Alecto Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "skeleton-burning.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-burning/",
+  "source_name": "Monster: Skeleton, Burning",
+  "sections": [
+    {
+      "id": "skeleton_burning",
+      "title": "Burning Skeleton",
+      "anchor_heading": "# Skeleton, Burning",
+      "description": "Monster statblock for Burning Skeleton (CR 1/2), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

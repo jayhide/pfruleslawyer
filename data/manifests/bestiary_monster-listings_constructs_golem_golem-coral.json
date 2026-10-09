@@ -1,0 +1,16 @@
+{
+  "file": "golem-coral.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-coral/",
+  "source_name": "Monster: Golem, Coral",
+  "sections": [
+    {
+      "id": "golem_coral",
+      "title": "Coral Golem",
+      "anchor_heading": "# Golem, Coral",
+      "description": "Monster statblock for Coral Golem (CR 9), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "griffon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/griffon/",
+  "source_name": "Monster: Griffon",
+  "sections": [
+    {
+      "id": "griffon",
+      "title": "Griffon",
+      "anchor_heading": "# Griffon",
+      "description": "Monster statblock for Griffon (CR 4), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

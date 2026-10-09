@@ -1,0 +1,16 @@
+{
+  "file": "tarrasque.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/spawn-of-destruction/tarrasque/",
+  "source_name": "Monster: Tarrasque",
+  "sections": [
+    {
+      "id": "tarrasque",
+      "title": "Tarrasque",
+      "anchor_heading": "# Tarrasque",
+      "description": "Monster statblock for Tarrasque (CR 25), N Colossal magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

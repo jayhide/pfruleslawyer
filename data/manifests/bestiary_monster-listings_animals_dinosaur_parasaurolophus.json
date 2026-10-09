@@ -1,0 +1,18 @@
+{
+  "file": "parasaurolophus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/parasaurolophus/",
+  "source_name": "Monster: Dinosaur, Parasaurolophus",
+  "sections": [
+    {
+      "id": "parasaurolophus",
+      "title": "Parasaurolophus",
+      "anchor_heading": "# Dinosaur, Parasaurolophus",
+      "description": "Monster statblock for Parasaurolophus (CR 4), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Parasaurolophus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

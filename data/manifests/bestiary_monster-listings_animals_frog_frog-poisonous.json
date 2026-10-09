@@ -1,0 +1,18 @@
+{
+  "file": "frog-poisonous.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/frog/frog-poisonous/",
+  "source_name": "Monster: Frog, Poisonous",
+  "sections": [
+    {
+      "id": "frog_poisonous",
+      "title": "Frog, Poisonous",
+      "anchor_heading": "# Frog, Poisonous",
+      "description": "Monster statblock for Frog, Poisonous (CR 1/2), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Poisonous Frog"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

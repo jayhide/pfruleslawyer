@@ -1,0 +1,16 @@
+{
+  "file": "foo-dog.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/foo-dog/",
+  "source_name": "Monster: Foo Dog",
+  "sections": [
+    {
+      "id": "foo_dog",
+      "title": "Foo Dog",
+      "anchor_heading": "# Foo Dog",
+      "description": "Monster statblock for Foo Dog (CR 2), NG Medium outsider (augmented, good, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

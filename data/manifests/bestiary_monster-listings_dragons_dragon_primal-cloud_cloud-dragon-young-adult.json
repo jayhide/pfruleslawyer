@@ -1,0 +1,18 @@
+{
+  "file": "cloud-dragon-young-adult.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/primal-cloud/cloud-dragon-young-adult/",
+  "source_name": "Monster: Cloud Dragon, Young Adult",
+  "sections": [
+    {
+      "id": "cloud_dragon_young_adult",
+      "title": "Cloud Dragon, Young Adult",
+      "anchor_heading": "# Cloud Dragon, Young Adult",
+      "description": "Monster statblock for Cloud Dragon, Young Adult (CR 12), CN Huge dragon (air): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Young Adult Cloud Dragon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "fish-pufferfish.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/fish/fish-pufferfish/",
+  "source_name": "Monster: Fish, Pufferfish",
+  "sections": [
+    {
+      "id": "fish_pufferfish",
+      "title": "Pufferfish",
+      "anchor_heading": "# Fish, Pufferfish",
+      "description": "Monster statblock for Pufferfish (CR 1/4), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Pufferfish Fish"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "rock-crab.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/crab/rock-crab/",
+  "source_name": "Monster: Crab, Rock",
+  "sections": [
+    {
+      "id": "rock_crab",
+      "title": "Rock Crab",
+      "anchor_heading": "# Crab, Rock",
+      "description": "Monster statblock for Rock Crab (CR 4), N Large vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

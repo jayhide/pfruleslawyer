@@ -1,0 +1,16 @@
+{
+  "file": "mephit-salt.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/mephit/mephit-salt/",
+  "source_name": "Monster: Mephit, Salt",
+  "sections": [
+    {
+      "id": "mephit_salt",
+      "title": "Salt Mephit",
+      "anchor_heading": "# Mephit, Salt",
+      "description": "Monster statblock for Salt Mephit (CR 3), N Small outsider (earth): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

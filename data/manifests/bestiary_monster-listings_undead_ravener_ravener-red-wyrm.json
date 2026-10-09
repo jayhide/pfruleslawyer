@@ -1,0 +1,20 @@
+{
+  "file": "ravener-red-wyrm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ravener/ravener-red-wyrm/",
+  "source_name": "Monster: Ravener, Red Dragon (Wyrm)",
+  "sections": [
+    {
+      "id": "ravener_red_wyrm",
+      "title": "Red Wyrm Ravener",
+      "anchor_heading": "# Ravener, Red Dragon (Wyrm)",
+      "description": "Monster statblock for Red Wyrm Ravener (CR 22), CE Gargantuan undead (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Wyrm",
+        "Ravener, Red Dragon",
+        "Red Dragon Ravener"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

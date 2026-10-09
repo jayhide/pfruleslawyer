@@ -1,0 +1,16 @@
+{
+  "file": "encantado.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/encantado/",
+  "source_name": "Monster: Encantado",
+  "sections": [
+    {
+      "id": "encantado",
+      "title": "Encantado",
+      "anchor_heading": "# Encantado",
+      "description": "Monster statblock for Encantado (CR 8), CN Medium fey (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

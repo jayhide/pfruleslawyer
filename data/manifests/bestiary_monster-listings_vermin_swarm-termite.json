@@ -1,0 +1,16 @@
+{
+  "file": "swarm-termite.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/swarm-termite/",
+  "source_name": "Monster: Swarm, Termite",
+  "sections": [
+    {
+      "id": "swarm_termite",
+      "title": "Termite Swarm",
+      "anchor_heading": "# Swarm, Termite",
+      "description": "Monster statblock for Termite Swarm (CR 6), N Fine vermin (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

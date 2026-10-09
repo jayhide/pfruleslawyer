@@ -1,0 +1,18 @@
+{
+  "file": "dinosaur-ceratosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/dinosaur-ceratosaurus/",
+  "source_name": "Monster: Dinosaur, Ceratosaurus",
+  "sections": [
+    {
+      "id": "dinosaur_ceratosaurus",
+      "title": "Ceratosaurus",
+      "anchor_heading": "# Dinosaur, Ceratosaurus",
+      "description": "Monster statblock for Ceratosaurus (CR 5), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ceratosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

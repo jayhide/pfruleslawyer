@@ -1,0 +1,16 @@
+{
+  "file": "yurei.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/yurei/",
+  "source_name": "Monster: Yurei",
+  "sections": [
+    {
+      "id": "yurei",
+      "title": "Yurei",
+      "anchor_heading": "# Yurei",
+      "description": "Monster statblock for Yurei (CR 12), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

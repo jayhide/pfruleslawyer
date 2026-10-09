@@ -1,0 +1,16 @@
+{
+  "file": "rat-king.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/rat-king/",
+  "source_name": "Monster: Rat King",
+  "sections": [
+    {
+      "id": "rat_king",
+      "title": "Rat King",
+      "anchor_heading": "# Rat King",
+      "description": "Monster statblock for Rat King (CR 5), N Small magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

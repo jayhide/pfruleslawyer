@@ -1,0 +1,18 @@
+{
+  "file": "marsupial-thylacine.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/marsupial/marsupial-thylacine/",
+  "source_name": "Monster: Marsupial, Thylacine",
+  "sections": [
+    {
+      "id": "marsupial_thylacine",
+      "title": "Thylacine",
+      "anchor_heading": "# Marsupial, Thylacine",
+      "description": "Monster statblock for Thylacine (CR 1/2), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Thylacine Marsupial"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

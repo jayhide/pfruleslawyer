@@ -1,0 +1,16 @@
+{
+  "file": "skeleton-exploding.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-exploding/",
+  "source_name": "Monster: Skeleton, Exploding",
+  "sections": [
+    {
+      "id": "skeleton_exploding",
+      "title": "Exploding Skeleton",
+      "anchor_heading": "# Skeleton, Exploding",
+      "description": "Monster statblock for Exploding Skeleton (CR 1/3), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

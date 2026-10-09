@@ -1,0 +1,16 @@
+{
+  "file": "octopus-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/octopus/octopus-giant/",
+  "source_name": "Monster: Octopus, Giant",
+  "sections": [
+    {
+      "id": "octopus_giant",
+      "title": "Giant Octopus",
+      "anchor_heading": "# Octopus, Giant",
+      "description": "Monster statblock for Giant Octopus (CR 8), N Large animal ( aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

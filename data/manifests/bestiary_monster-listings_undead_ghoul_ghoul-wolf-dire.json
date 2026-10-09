@@ -1,0 +1,19 @@
+{
+  "file": "ghoul-wolf-dire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ghoul/ghoul-wolf-dire/",
+  "source_name": "Monster: Ghoul, Wolf (Dire)",
+  "sections": [
+    {
+      "id": "ghoul_wolf_dire",
+      "title": "Dire Ghoul Wolf",
+      "anchor_heading": "# Ghoul, Wolf (Dire)",
+      "description": "Monster statblock for Dire Ghoul Wolf (CR 6), NE Large undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ghoul, Wolf",
+        "Wolf Ghoul"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

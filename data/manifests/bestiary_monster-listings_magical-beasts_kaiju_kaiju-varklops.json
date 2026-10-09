@@ -1,0 +1,18 @@
+{
+  "file": "kaiju-varklops.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/kaiju/kaiju-varklops/",
+  "source_name": "Monster: Kaiju, Varklops",
+  "sections": [
+    {
+      "id": "kaiju_varklops",
+      "title": "Varklops",
+      "anchor_heading": "# Kaiju, Varklops",
+      "description": "Monster statblock for Varklops (CR 30), CE Colossal magical beast (fire, kaiju): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Varklops Kaiju"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

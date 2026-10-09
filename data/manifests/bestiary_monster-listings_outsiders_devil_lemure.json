@@ -1,0 +1,18 @@
+{
+  "file": "lemure.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/lemure/",
+  "source_name": "Monster: Devil, Lemure",
+  "sections": [
+    {
+      "id": "lemure",
+      "title": "Lemure",
+      "anchor_heading": "# Devil, Lemure",
+      "description": "Monster statblock for Lemure (CR 1), LE Medium outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Lemure Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "ningen.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/ningen/",
+  "source_name": "Monster: Ningen",
+  "sections": [
+    {
+      "id": "ningen",
+      "title": "Ningen",
+      "anchor_heading": "# Ningen",
+      "description": "Monster statblock for Ningen (CR 16), N Colossal monstrous humanoid: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

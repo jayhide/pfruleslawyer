@@ -1,0 +1,16 @@
+{
+  "file": "sard.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/sard/",
+  "source_name": "Monster: Sard",
+  "sections": [
+    {
+      "id": "sard",
+      "title": "Sard",
+      "anchor_heading": "# Sard",
+      "description": "Monster statblock for Sard (CR 19), CE Colossal plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

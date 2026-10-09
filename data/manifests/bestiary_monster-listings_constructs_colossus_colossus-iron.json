@@ -1,0 +1,16 @@
+{
+  "file": "colossus-iron.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/colossus/colossus-iron/",
+  "source_name": "Monster: Colossus, Iron",
+  "sections": [
+    {
+      "id": "colossus_iron",
+      "title": "Iron Colossus",
+      "anchor_heading": "# Colossus, Iron",
+      "description": "Monster statblock for Iron Colossus (CR 21/MR 8), N Colossal construct (colossus, mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

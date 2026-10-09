@@ -1,0 +1,18 @@
+{
+  "file": "aquatic-insect-belostomatid.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/aquatic-insect-belostomatid/",
+  "source_name": "Monster: Aquatic Insect, Belostomatid",
+  "sections": [
+    {
+      "id": "aquatic_insect_belostomatid",
+      "title": "Giant Belostomatid",
+      "anchor_heading": "# Aquatic Insect, Belostomatid",
+      "description": "Monster statblock for Giant Belostomatid (CR 3), N Large vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Belostomatid Aquatic Insect"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

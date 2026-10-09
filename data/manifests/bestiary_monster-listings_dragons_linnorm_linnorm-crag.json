@@ -1,0 +1,18 @@
+{
+  "file": "linnorm-crag.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/linnorm/linnorm-crag/",
+  "source_name": "Monster: Linnorm, Crag",
+  "sections": [
+    {
+      "id": "linnorm_crag",
+      "title": "Linnorm, Crag",
+      "anchor_heading": "# Linnorm, Crag",
+      "description": "Monster statblock for Linnorm, Crag (CR 14), CE Gargantuan dragon: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Crag Linnorm"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

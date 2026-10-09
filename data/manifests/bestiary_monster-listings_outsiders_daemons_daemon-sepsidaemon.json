@@ -1,0 +1,18 @@
+{
+  "file": "daemon-sepsidaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/daemon-sepsidaemon/",
+  "source_name": "Monster: Daemon, Sepsidaemon",
+  "sections": [
+    {
+      "id": "daemon_sepsidaemon",
+      "title": "Sepsidaemon",
+      "anchor_heading": "# Daemon, Sepsidaemon",
+      "description": "Monster statblock for Sepsidaemon (CR 7), NE Medium outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Sepsidaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "elder-thing.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/elder-thing/",
+  "source_name": "Monster: Elder Thing",
+  "sections": [
+    {
+      "id": "elder_thing",
+      "title": "Elder Thing",
+      "anchor_heading": "# Elder Thing",
+      "description": "Monster statblock for Elder Thing (CR 5), LN Medium aberration (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

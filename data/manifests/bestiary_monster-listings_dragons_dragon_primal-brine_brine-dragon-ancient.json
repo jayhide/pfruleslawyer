@@ -1,0 +1,18 @@
+{
+  "file": "brine-dragon-ancient.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/primal-brine/brine-dragon-ancient/",
+  "source_name": "Monster: Brine Dragon, Ancient",
+  "sections": [
+    {
+      "id": "brine_dragon_ancient",
+      "title": "Brine Dragon, Ancient",
+      "anchor_heading": "# Brine Dragon, Ancient",
+      "description": "Monster statblock for Brine Dragon, Ancient (CR 16), LN Huge dragon (extraplanar, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ancient Brine Dragon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

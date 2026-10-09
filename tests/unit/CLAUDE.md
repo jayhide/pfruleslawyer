@@ -14,6 +14,7 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_rules_lawyer_dedup.py` - Tests for search result deduplication
 - `test_citations.py` - Tests for source numbering (`SourceRegistry`), `[Sn]` marker parsing, citation resolution and d20pfsrd deep-link anchors
 - `test_benchmark.py` - Tests for `cli.benchmark` case matching and pass/fail evaluation
+- `test_monsters.py` - Tests for bestiary statblock parsing, monster titles/aliases, third-party detection and the entry content filters
 
 ## Test Coverage
 
@@ -38,6 +39,16 @@ Tests for `pfruleslawyer.preprocessing.processor`:
 - `TestGetSourceName` - Source name generation from file paths (mapped names, category templates, fallbacks)
 - `TestStripFeatSuffix` - Feat type suffix removal: (Combat), (Combat, Style), (Achievement), etc.
 - `TestStripAbilityTypeSuffix` - Ability type suffix removal: (Ex), (Su), (Sp)
+
+### test_monsters.py
+
+Tests for `pfruleslawyer.preprocessing.monsters`, `preprocessing.filters` and the content filters in `preprocessing.from_db`:
+
+- `TestHasStatblock` / `TestParseStatblockHeader` - Statblock detection and the name/CR/type-line header in each format d20pfsrd uses (one line, split lines, parenthesized CR, sub-heading with anchor id, table row, crammed table cell, mythic rank)
+- `TestNameHelpers` / `TestTitleAndAliases` - Parenthetical splitting, comma flips, alternate-name vs qualifier decisions (with a stand-in for `Lemmatizer.is_known_word`), and the resulting title and aliases
+- `TestProcessMarkdownMonster` - The one-section manifest: statblock name as title, H1 as anchor, description with CR and type, H1 fallback, rejection of pages without a statblock
+- `TestThirdPartyDetection` - Paizo vs non-Paizo copyright blocks, sidebar text ignored, last marker wins over a TOC entry, no block means first-party, "3pp" in title or breadcrumb
+- `TestContentFilters` / `TestBestiaryExcludes` - `first_party_only`, `require_statblock`, fail-closed on a missing page, and the `*/templates/*` and `*/summoned-creature-*/` excludes
 
 ### test_lemmatizer.py
 

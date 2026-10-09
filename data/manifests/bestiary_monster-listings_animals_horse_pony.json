@@ -1,0 +1,16 @@
+{
+  "file": "pony.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/horse/pony/",
+  "source_name": "Monster: Pony",
+  "sections": [
+    {
+      "id": "pony",
+      "title": "Pony",
+      "anchor_heading": "# Pony",
+      "description": "Monster statblock for Pony (CR 1/2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

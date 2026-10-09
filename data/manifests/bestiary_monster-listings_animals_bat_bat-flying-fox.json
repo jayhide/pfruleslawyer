@@ -1,0 +1,18 @@
+{
+  "file": "bat-flying-fox.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/bat/bat-flying-fox/",
+  "source_name": "Monster: Bat, Flying Fox",
+  "sections": [
+    {
+      "id": "bat_flying_fox",
+      "title": "Flying Fox",
+      "anchor_heading": "# Bat, Flying Fox",
+      "description": "Monster statblock for Flying Fox (CR 1/3), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Flying Fox Bat"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

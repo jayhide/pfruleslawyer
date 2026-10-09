@@ -1,0 +1,18 @@
+{
+  "file": "aeon-akhana.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/aeon/aeon-akhana/",
+  "source_name": "Monster: Aeon, Akhana",
+  "sections": [
+    {
+      "id": "aeon_akhana",
+      "title": "Akhana",
+      "anchor_heading": "# Aeon, Akhana",
+      "description": "Monster statblock for Akhana (CR 12), N Medium outsider (aeon, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Akhana Aeon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

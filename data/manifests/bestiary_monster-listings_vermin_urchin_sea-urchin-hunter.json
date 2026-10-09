@@ -1,0 +1,18 @@
+{
+  "file": "sea-urchin-hunter.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/urchin/sea-urchin-hunter/",
+  "source_name": "Monster: Sea Urchin, Hunter",
+  "sections": [
+    {
+      "id": "sea_urchin_hunter",
+      "title": "Hunter Urchin",
+      "anchor_heading": "# Sea Urchin, Hunter",
+      "description": "Monster statblock for Hunter Urchin (CR 1), N Medium vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hunter Sea Urchin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

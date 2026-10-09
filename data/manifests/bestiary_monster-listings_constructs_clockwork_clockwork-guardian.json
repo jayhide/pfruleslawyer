@@ -1,0 +1,16 @@
+{
+  "file": "clockwork-guardian.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-guardian/",
+  "source_name": "Monster: Clockwork Guardian",
+  "sections": [
+    {
+      "id": "clockwork_guardian",
+      "title": "Clockwork Guardian",
+      "anchor_heading": "# Clockwork Guardian",
+      "description": "Monster statblock for Clockwork Guardian (CR 8), N Medium construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

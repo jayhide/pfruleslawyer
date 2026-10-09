@@ -1,0 +1,18 @@
+{
+  "file": "cinder-scourge.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/argorth/cinder-scourge/",
+  "source_name": "Monster: Cinder Scourge",
+  "sections": [
+    {
+      "id": "cinder_scourge",
+      "title": "Argorth, Cinder scourge",
+      "anchor_heading": "# Cinder Scourge",
+      "description": "Monster statblock for Argorth, Cinder scourge (CR 12), CE Huge aberration: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Cinder scourge Argorth"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

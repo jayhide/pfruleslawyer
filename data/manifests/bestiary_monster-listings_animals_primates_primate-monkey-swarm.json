@@ -1,0 +1,18 @@
+{
+  "file": "primate-monkey-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/primates/primate-monkey-swarm/",
+  "source_name": "Monster: Primate, Monkey Swarm",
+  "sections": [
+    {
+      "id": "primate_monkey_swarm",
+      "title": "Monkey Swarm",
+      "anchor_heading": "# Primate, Monkey Swarm",
+      "description": "Monster statblock for Monkey Swarm (CR 2), N Tiny animal (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Monkey Swarm Primate"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

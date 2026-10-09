@@ -1,0 +1,16 @@
+{
+  "file": "fish-tiger.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/fish/fish-tiger/",
+  "source_name": "Monster: Fish, Tiger",
+  "sections": [
+    {
+      "id": "fish_tiger",
+      "title": "Tiger Fish",
+      "anchor_heading": "# Fish, Tiger",
+      "description": "Monster statblock for Tiger Fish (CR 1), N Medium animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

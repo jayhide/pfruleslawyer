@@ -1,0 +1,18 @@
+{
+  "file": "dire-bear.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/bear/dire-bear/",
+  "source_name": "Monster: Bear, Dire",
+  "sections": [
+    {
+      "id": "dire_bear",
+      "title": "Dire Bear",
+      "anchor_heading": "# Bear, Dire",
+      "description": "Monster statblock for Dire (or Cave) Bear (CR 7), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "or Cave"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

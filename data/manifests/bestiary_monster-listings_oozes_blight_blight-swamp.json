@@ -1,0 +1,16 @@
+{
+  "file": "blight-swamp.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/blight/blight-swamp/",
+  "source_name": "Monster: Blight, Swamp",
+  "sections": [
+    {
+      "id": "blight_swamp",
+      "title": "Swamp Blight",
+      "anchor_heading": "# Blight, Swamp",
+      "description": "Monster statblock for Swamp Blight (CR 17), LE Medium ooze (aquatic, blight): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

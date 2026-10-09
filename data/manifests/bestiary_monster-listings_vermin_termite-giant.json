@@ -1,0 +1,16 @@
+{
+  "file": "termite-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/termite-giant/",
+  "source_name": "Monster: Termite, Giant",
+  "sections": [
+    {
+      "id": "termite_giant",
+      "title": "Giant Termite",
+      "anchor_heading": "# Termite, Giant",
+      "description": "Monster statblock for Giant Termite (CR 3), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

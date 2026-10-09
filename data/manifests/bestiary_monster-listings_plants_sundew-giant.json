@@ -1,0 +1,16 @@
+{
+  "file": "sundew-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/sundew-giant/",
+  "source_name": "Monster: Sundew, Giant",
+  "sections": [
+    {
+      "id": "sundew_giant",
+      "title": "Giant Sundew",
+      "anchor_heading": "# Sundew, Giant",
+      "description": "Monster statblock for Giant Sundew (CR 12), N Huge plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

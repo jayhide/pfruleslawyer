@@ -1,0 +1,16 @@
+{
+  "file": "swarm-scarab.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/swarm-scarab/",
+  "source_name": "Monster: Swarm, Scarab",
+  "sections": [
+    {
+      "id": "swarm_scarab",
+      "title": "Scarab Swarm",
+      "anchor_heading": "# Swarm, Scarab",
+      "description": "Monster statblock for Scarab Swarm (CR 3), N Fine vermin (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

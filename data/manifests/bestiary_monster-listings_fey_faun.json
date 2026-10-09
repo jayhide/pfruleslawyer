@@ -1,0 +1,16 @@
+{
+  "file": "faun.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/faun/",
+  "source_name": "Monster: Faun",
+  "sections": [
+    {
+      "id": "faun",
+      "title": "Faun",
+      "anchor_heading": "# Faun",
+      "description": "Monster statblock for Faun (CR 1), CG Medium fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

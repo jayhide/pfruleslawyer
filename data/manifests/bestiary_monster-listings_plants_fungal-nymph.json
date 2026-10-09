@@ -1,0 +1,16 @@
+{
+  "file": "fungal-nymph.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/fungal-nymph/",
+  "source_name": "Monster: Fungal Nymph",
+  "sections": [
+    {
+      "id": "fungal_nymph",
+      "title": "Fungal Nymph",
+      "anchor_heading": "# Fungal Nymph",
+      "description": "Monster statblock for Fungal Nymph (CR 8), CG Medium plant (augmented fey): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

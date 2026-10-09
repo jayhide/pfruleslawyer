@@ -1,0 +1,16 @@
+{
+  "file": "hodag.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/hodag/",
+  "source_name": "Monster: Hodag",
+  "sections": [
+    {
+      "id": "hodag",
+      "title": "Hodag",
+      "anchor_heading": "# Hodag",
+      "description": "Monster statblock for Hodag (CR 6), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

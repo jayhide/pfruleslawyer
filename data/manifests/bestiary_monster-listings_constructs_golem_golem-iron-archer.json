@@ -1,0 +1,18 @@
+{
+  "file": "golem-iron-archer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-iron-archer/",
+  "source_name": "Monster: Golem, Iron Archer",
+  "sections": [
+    {
+      "id": "golem_iron_archer",
+      "title": "Iron Golem Archer",
+      "anchor_heading": "# Golem, Iron Archer",
+      "description": "Monster statblock for Iron Golem Archer (CR 13), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Iron Archer Golem"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

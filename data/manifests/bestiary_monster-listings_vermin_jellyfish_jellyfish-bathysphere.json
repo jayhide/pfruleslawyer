@@ -1,0 +1,16 @@
+{
+  "file": "jellyfish-bathysphere.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/jellyfish/jellyfish-bathysphere/",
+  "source_name": "Monster: Jellyfish Bathysphere",
+  "sections": [
+    {
+      "id": "jellyfish_bathysphere",
+      "title": "Bathysphere Jellyfish",
+      "anchor_heading": "# Jellyfish Bathysphere",
+      "description": "Monster statblock for Bathysphere Jellyfish (CR 1/2), N Tiny vermin (aquatic, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

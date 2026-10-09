@@ -1,0 +1,16 @@
+{
+  "file": "red-reaver.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/red-reaver/",
+  "source_name": "Monster: Red Reaver",
+  "sections": [
+    {
+      "id": "red_reaver",
+      "title": "Red Reaver",
+      "anchor_heading": "# Red Reaver",
+      "description": "Monster statblock for Red Reaver (CR 13), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

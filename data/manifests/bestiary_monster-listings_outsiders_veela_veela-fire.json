@@ -1,0 +1,16 @@
+{
+  "file": "veela-fire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/veela/veela-fire/",
+  "source_name": "Monster: Veela, Fire",
+  "sections": [
+    {
+      "id": "veela_fire",
+      "title": "Fire Veela",
+      "anchor_heading": "# Veela, Fire",
+      "description": "Monster statblock for Fire Veela (CR 7), N Medium outsider (extraplanar, fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

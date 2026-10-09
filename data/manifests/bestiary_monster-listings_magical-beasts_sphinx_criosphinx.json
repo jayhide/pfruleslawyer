@@ -1,0 +1,18 @@
+{
+  "file": "criosphinx.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/sphinx/criosphinx/",
+  "source_name": "Monster: Sphinx, Criosphinx",
+  "sections": [
+    {
+      "id": "criosphinx",
+      "title": "Criosphinx",
+      "anchor_heading": "# Sphinx, Criosphinx",
+      "description": "Monster statblock for Criosphinx (CR 7), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Criosphinx Sphinx"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "human-juju-zombie.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/human-juju-zombie/",
+  "source_name": "Monster: Human Juju Zombie",
+  "sections": [
+    {
+      "id": "human_juju_zombie",
+      "title": "Human Juju zombie",
+      "anchor_heading": "# Human Juju Zombie",
+      "description": "Monster statblock for Human Juju zombie (CR 2), NE Medium undead (augmented humanoid): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

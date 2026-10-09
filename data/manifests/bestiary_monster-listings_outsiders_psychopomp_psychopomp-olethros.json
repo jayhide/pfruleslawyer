@@ -1,0 +1,18 @@
+{
+  "file": "psychopomp-olethros.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/psychopomp/psychopomp-olethros/",
+  "source_name": "Monster: Psychopomp, Olethros",
+  "sections": [
+    {
+      "id": "psychopomp_olethros",
+      "title": "Olethros",
+      "anchor_heading": "# Psychopomp, Olethros",
+      "description": "Monster statblock for Olethros (CR 17), N Medium outsider (extraplanar, psychopomp): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Olethros Psychopomp"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

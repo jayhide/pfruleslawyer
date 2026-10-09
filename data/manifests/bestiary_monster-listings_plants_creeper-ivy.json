@@ -1,0 +1,16 @@
+{
+  "file": "creeper-ivy.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/creeper-ivy/",
+  "source_name": "Monster: Creeper Ivy",
+  "sections": [
+    {
+      "id": "creeper_ivy",
+      "title": "Creeper Ivy",
+      "anchor_heading": "# Creeper Ivy",
+      "description": "Monster statblock for Creeper Ivy (CR 1/4), N Tiny plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

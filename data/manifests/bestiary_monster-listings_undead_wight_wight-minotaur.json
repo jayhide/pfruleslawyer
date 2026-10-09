@@ -1,0 +1,18 @@
+{
+  "file": "wight-minotaur.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/wight/wight-minotaur/",
+  "source_name": "Monster: Wight, Minotaur",
+  "sections": [
+    {
+      "id": "wight_minotaur",
+      "title": "Wight Minotaur",
+      "anchor_heading": "# Wight, Minotaur",
+      "description": "Monster statblock for Wight Minotaur (CR 5), LE Large undead ( augmented monstrous humanoid ): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Minotaur Wight"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

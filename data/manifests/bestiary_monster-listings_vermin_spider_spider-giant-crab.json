@@ -1,0 +1,18 @@
+{
+  "file": "spider-giant-crab.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/spider/spider-giant-crab/",
+  "source_name": "Monster: Spider, Giant Crab (Small)",
+  "sections": [
+    {
+      "id": "spider_giant_crab",
+      "title": "Giant Crab Spider",
+      "anchor_heading": "# Spider, Giant Crab (Small)",
+      "description": "Monster statblock for Giant Crab Spider (CR 1/2), N Small vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Spider, Giant Crab"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

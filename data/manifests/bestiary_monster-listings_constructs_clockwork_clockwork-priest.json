@@ -1,0 +1,16 @@
+{
+  "file": "clockwork-priest.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-priest/",
+  "source_name": "Monster: Clockwork Priest",
+  "sections": [
+    {
+      "id": "clockwork_priest",
+      "title": "Clockwork Priest",
+      "anchor_heading": "# Clockwork Priest",
+      "description": "Monster statblock for Clockwork Priest (CR 11), N Medium construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

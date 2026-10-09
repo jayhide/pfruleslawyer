@@ -1,0 +1,18 @@
+{
+  "file": "archon-star.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/archon/archon-star/",
+  "source_name": "Monster: Archon, Star",
+  "sections": [
+    {
+      "id": "archon_star",
+      "title": "Archon, Star",
+      "anchor_heading": "# Archon, Star",
+      "description": "Monster statblock for Archon, Star (CR 19), LG Large outsider (archon, extraplanar, good, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Star Archon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

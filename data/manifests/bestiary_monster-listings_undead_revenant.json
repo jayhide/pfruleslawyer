@@ -1,0 +1,16 @@
+{
+  "file": "revenant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/revenant/",
+  "source_name": "Monster: Revenant",
+  "sections": [
+    {
+      "id": "revenant",
+      "title": "Revenant",
+      "anchor_heading": "# Revenant",
+      "description": "Monster statblock for Revenant (CR 6), LE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

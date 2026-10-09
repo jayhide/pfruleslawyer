@@ -1,0 +1,16 @@
+{
+  "file": "rat-common.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/rat/rat-common/",
+  "source_name": "Monster: Rat",
+  "sections": [
+    {
+      "id": "rat_common",
+      "title": "Rat",
+      "anchor_heading": "# Rat",
+      "description": "Monster statblock for Rat (CR 1/4), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

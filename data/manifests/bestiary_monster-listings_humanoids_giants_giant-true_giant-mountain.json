@@ -1,0 +1,16 @@
+{
+  "file": "giant-mountain.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-mountain/",
+  "source_name": "Monster: Giant, Mountain",
+  "sections": [
+    {
+      "id": "giant_mountain",
+      "title": "Mountain Giant",
+      "anchor_heading": "# Giant, Mountain",
+      "description": "Monster statblock for Mountain Giant (CR 18), CE Gargantuan humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

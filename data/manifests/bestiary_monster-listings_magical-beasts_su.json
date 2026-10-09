@@ -1,0 +1,16 @@
+{
+  "file": "su.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/su/",
+  "source_name": "Monster: Su",
+  "sections": [
+    {
+      "id": "su",
+      "title": "Su",
+      "anchor_heading": "# Su",
+      "description": "Monster statblock for Su (CR 8), CE Medium magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

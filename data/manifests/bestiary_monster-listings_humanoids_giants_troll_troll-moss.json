@@ -1,0 +1,16 @@
+{
+  "file": "troll-moss.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/troll/troll-moss/",
+  "source_name": "Monster: Troll, Moss",
+  "sections": [
+    {
+      "id": "troll_moss",
+      "title": "Moss Troll",
+      "anchor_heading": "# Troll, Moss",
+      "description": "Monster statblock for Moss Troll (CR 3), CE Large humanoid (giant, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

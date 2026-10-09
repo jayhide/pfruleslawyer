@@ -1,0 +1,16 @@
+{
+  "file": "smokeshade.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/smokeshade/",
+  "source_name": "Monster: Smokeshade",
+  "sections": [
+    {
+      "id": "smokeshade",
+      "title": "Smokeshade",
+      "anchor_heading": "# Smokeshade",
+      "description": "Monster statblock for Smokeshade (CR 2), NE Tiny aberration (extraplanar, incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

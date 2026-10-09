@@ -1,0 +1,16 @@
+{
+  "file": "troops-inquisitor.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/troop/troops-inquisitor/",
+  "source_name": "Monster: Troop, Inquisitor",
+  "sections": [
+    {
+      "id": "troops_inquisitor",
+      "title": "Inquisitor Troop",
+      "anchor_heading": "# Troop, Inquisitor",
+      "description": "Monster statblock for Inquisitor Troop (CR 9), LE Medium humanoid (human, troop): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

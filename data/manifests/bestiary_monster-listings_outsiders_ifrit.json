@@ -1,0 +1,16 @@
+{
+  "file": "ifrit.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/ifrit/",
+  "source_name": "Monster: Ifrit",
+  "sections": [
+    {
+      "id": "ifrit",
+      "title": "Ifrit",
+      "anchor_heading": "# Ifrit",
+      "description": "Monster statblock for Ifrit (CR 1/2), N Medium outsider (native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

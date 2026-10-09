@@ -126,6 +126,17 @@ class Lemmatizer:
         # Return normalized forms for words (skip punctuation, spaces)
         return [self._normalize_word(token) for token in doc if token.is_alpha]
 
+    def is_known_word(self, word: str) -> bool:
+        """True when spaCy lists the word's lemma as an English base form.
+
+        Names such as "Barbazu" or "Kayal" are unknown; "giant", "envy" and
+        "human" are known. Used to tell an alternate name from a qualifier.
+        """
+        nlp = self._ensure_model()
+        known = self._known_lemmas or frozenset()
+        doc = nlp(self._clean_text(word))
+        return any(token.lemma_.lower() in known for token in doc if token.is_alpha)
+
     def lemmatize_word(self, word: str) -> str:
         """Lemmatize a single word.
 

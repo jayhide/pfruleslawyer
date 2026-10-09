@@ -1,0 +1,18 @@
+{
+  "file": "dinosaur-plesiosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/dinosaur-plesiosaurus/",
+  "source_name": "Monster: Dinosaur, Plesiosaurus",
+  "sections": [
+    {
+      "id": "dinosaur_plesiosaurus",
+      "title": "Plesiosaurus",
+      "anchor_heading": "# Dinosaur, Plesiosaurus",
+      "description": "Monster statblock for Plesiosaurus (CR 2), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Plesiosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

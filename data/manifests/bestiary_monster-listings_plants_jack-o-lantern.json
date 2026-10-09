@@ -1,0 +1,16 @@
+{
+  "file": "jack-o-lantern.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/jack-o-lantern/",
+  "source_name": "Monster: Jack-o\u2019-Lantern",
+  "sections": [
+    {
+      "id": "jack_o_lantern",
+      "title": "Jack-o\u2019-Lantern",
+      "anchor_heading": "# Jack-o\u2019-Lantern",
+      "description": "Monster statblock for Jack-o\u2019-Lantern (CR 1), NE Medium plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

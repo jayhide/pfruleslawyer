@@ -1,0 +1,16 @@
+{
+  "file": "manticore-boreal.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/manticore/manticore-boreal/",
+  "source_name": "Monster: Manticore, Boreal",
+  "sections": [
+    {
+      "id": "manticore_boreal",
+      "title": "Boreal Manticore",
+      "anchor_heading": "# Manticore, Boreal",
+      "description": "Monster statblock for Boreal Manticore (CR 6), LE Large magical beast (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

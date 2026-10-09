@@ -1,0 +1,18 @@
+{
+  "file": "troop-imperial-archers.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/troop/troop-imperial-archers/",
+  "source_name": "Monster: Troop, Imperial Archers",
+  "sections": [
+    {
+      "id": "troop_imperial_archers",
+      "title": "Imperial Archers",
+      "anchor_heading": "# Troop, Imperial Archers",
+      "description": "Monster statblock for Imperial Archers (CR 10), LN Medium humanoid (human, troop): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Imperial Archers Troop"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

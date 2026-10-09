@@ -1,0 +1,18 @@
+{
+  "file": "spider-ogre.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/spider/spider-ogre/",
+  "source_name": "Monster: Spider, Ogre (Huge)",
+  "sections": [
+    {
+      "id": "spider_ogre",
+      "title": "Ogre Spider",
+      "anchor_heading": "# Spider, Ogre (Huge)",
+      "description": "Monster statblock for Ogre Spider (CR 5), N Huge vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Spider, Ogre"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

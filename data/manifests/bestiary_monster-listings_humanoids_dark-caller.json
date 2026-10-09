@@ -1,0 +1,16 @@
+{
+  "file": "dark-caller.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/dark-caller/",
+  "source_name": "Monster: Dark Caller",
+  "sections": [
+    {
+      "id": "dark_caller",
+      "title": "Dark Caller",
+      "anchor_heading": "# Dark Caller",
+      "description": "Monster statblock for Dark Caller (CR 5), CE Medium humanoid (dark folk): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

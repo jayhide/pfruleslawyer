@@ -1,0 +1,20 @@
+{
+  "file": "noble-djinn.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/genie/djinni/noble-djinn/",
+  "source_name": "Monster: Vizier (Noble Djinn)",
+  "sections": [
+    {
+      "id": "noble_djinn",
+      "title": "Noble Djinni (Vizier)",
+      "anchor_heading": "# Vizier (Noble Djinn)",
+      "description": "Monster statblock for Noble Djinni (Vizier) (CR 8), CG Large outsider (air, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Noble Djinni",
+        "Noble Djinn",
+        "Vizier"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "balor.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/balor/",
+  "source_name": "Monster: Demon, Balor",
+  "sections": [
+    {
+      "id": "balor",
+      "title": "Balor",
+      "anchor_heading": "# Demon, Balor",
+      "description": "Monster statblock for Balor (CR 20), CE Large outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Balor Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "badger-dire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/badger/badger-dire/",
+  "source_name": "Monster: Badger, Dire",
+  "sections": [
+    {
+      "id": "badger_dire",
+      "title": "Dire Badger",
+      "anchor_heading": "# Badger, Dire",
+      "description": "Monster statblock for Dire Badger (CR 2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "mite.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/mite/",
+  "source_name": "Monster: Mite",
+  "sections": [
+    {
+      "id": "mite",
+      "title": "Mite",
+      "anchor_heading": "# Mite",
+      "description": "Monster statblock for Mite (CR 1/4), LE Small fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

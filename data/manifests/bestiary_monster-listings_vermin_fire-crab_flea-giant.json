@@ -1,0 +1,16 @@
+{
+  "file": "flea-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/fire-crab/flea-giant/",
+  "source_name": "Monster: Flea, Giant",
+  "sections": [
+    {
+      "id": "flea_giant",
+      "title": "Giant Flea",
+      "anchor_heading": "# Flea, Giant",
+      "description": "Monster statblock for Giant Flea (CR 1/2), N Small vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

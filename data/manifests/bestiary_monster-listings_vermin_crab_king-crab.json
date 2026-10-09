@@ -1,0 +1,16 @@
+{
+  "file": "king-crab.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/crab/king-crab/",
+  "source_name": "Monster: Crab, King",
+  "sections": [
+    {
+      "id": "king_crab",
+      "title": "King Crab",
+      "anchor_heading": "# Crab, King",
+      "description": "Monster statblock for King Crab (CR 1/4), N Tiny vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

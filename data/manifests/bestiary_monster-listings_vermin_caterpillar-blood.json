@@ -1,0 +1,16 @@
+{
+  "file": "caterpillar-blood.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/caterpillar-blood/",
+  "source_name": "Monster: Caterpillar, Blood",
+  "sections": [
+    {
+      "id": "caterpillar_blood",
+      "title": "Blood Caterpillar",
+      "anchor_heading": "# Caterpillar, Blood",
+      "description": "Monster statblock for Blood Caterpillar (CR 4), N Large vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

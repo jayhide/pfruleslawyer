@@ -1,0 +1,16 @@
+{
+  "file": "bone-ship.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/bone-ship/",
+  "source_name": "Monster: Bone Ship",
+  "sections": [
+    {
+      "id": "bone_ship",
+      "title": "Bone Ship",
+      "anchor_heading": "# Bone Ship",
+      "description": "Monster statblock for Bone Ship (CR 18), CE Colossal undead (water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

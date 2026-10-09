@@ -1,0 +1,18 @@
+{
+  "file": "dire-lion.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/felines/cat-great/lion/dire-lion/",
+  "source_name": "Monster: Dire Lion (Cat, Great)",
+  "sections": [
+    {
+      "id": "dire_lion",
+      "title": "Dire (Spotted) Lion",
+      "anchor_heading": "# Dire Lion (Cat, Great)",
+      "description": "Monster statblock for Dire (Spotted) Lion (CR 5), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Dire Lion"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

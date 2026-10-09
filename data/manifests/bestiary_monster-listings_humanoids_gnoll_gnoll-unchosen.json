@@ -1,0 +1,16 @@
+{
+  "file": "gnoll-unchosen.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/gnoll/gnoll-unchosen/",
+  "source_name": "Monster: Gnoll, Unchosen",
+  "sections": [
+    {
+      "id": "gnoll_unchosen",
+      "title": "Unchosen Gnoll",
+      "anchor_heading": "# Gnoll, Unchosen",
+      "description": "Monster statblock for Unchosen Gnoll (CR 4), CE Large Humanoid ( gnoll): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

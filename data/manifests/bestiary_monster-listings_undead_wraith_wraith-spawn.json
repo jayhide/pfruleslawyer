@@ -1,0 +1,18 @@
+{
+  "file": "wraith-spawn.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/wraith/wraith-spawn/",
+  "source_name": "Monster: Wraith, Spawn",
+  "sections": [
+    {
+      "id": "wraith_spawn",
+      "title": "Broken Child",
+      "anchor_heading": "# Wraith, Spawn",
+      "description": "Monster statblock for Broken Child (CR 4), LE Small undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Spawn Wraith"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "frog-goliath.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/frog/frog-goliath/",
+  "source_name": "Monster: Frog, Goliath",
+  "sections": [
+    {
+      "id": "frog_goliath",
+      "title": "Goliath Frog",
+      "anchor_heading": "# Frog, Goliath",
+      "description": "Monster statblock for Goliath Frog (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

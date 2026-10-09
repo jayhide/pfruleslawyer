@@ -1,0 +1,16 @@
+{
+  "file": "blight-sewer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/blight/blight-sewer/",
+  "source_name": "Monster: Blight, Sewer",
+  "sections": [
+    {
+      "id": "blight_sewer",
+      "title": "Sewer Blight",
+      "anchor_heading": "# Blight, Sewer",
+      "description": "Monster statblock for Sewer Blight (CR 15), CE Medium ooze (blight): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

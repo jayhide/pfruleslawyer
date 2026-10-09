@@ -1,0 +1,16 @@
+{
+  "file": "mosquito-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/mosquito-giant/",
+  "source_name": "Monster: Mosquito, Giant",
+  "sections": [
+    {
+      "id": "mosquito_giant",
+      "title": "Giant Mosquito",
+      "anchor_heading": "# Mosquito, Giant",
+      "description": "Monster statblock for Giant Mosquito (CR 6), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

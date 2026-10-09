@@ -1,0 +1,16 @@
+{
+  "file": "zombie-crocodile.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/zombie/zombie-crocodile/",
+  "source_name": "Monster: Zombie, Crocodile",
+  "sections": [
+    {
+      "id": "zombie_crocodile",
+      "title": "Crocodile Zombie",
+      "anchor_heading": "# Zombie, Crocodile",
+      "description": "Monster statblock for Crocodile Zombie (CR 2), NE Large undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "ecorche.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ecorche/",
+  "source_name": "Monster: Ecorche",
+  "sections": [
+    {
+      "id": "ecorche",
+      "title": "Ecorche",
+      "anchor_heading": "# Ecorche",
+      "description": "Monster statblock for Ecorche (CR 16), CE Large undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

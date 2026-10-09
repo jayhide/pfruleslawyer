@@ -1,0 +1,18 @@
+{
+  "file": "efreeti.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/genie/efreeti/",
+  "source_name": "Monster: Genie, Efreeti",
+  "sections": [
+    {
+      "id": "efreeti",
+      "title": "Efreeti",
+      "anchor_heading": "# Genie, Efreeti",
+      "description": "Monster statblock for Efreeti (CR 8), LE Large outsider (extraplanar, fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Efreeti Genie"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

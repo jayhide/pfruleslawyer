@@ -1,0 +1,20 @@
+{
+  "file": "hill-giant-runeslave.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-hill/hill-giant-runeslave/",
+  "source_name": "Monster: Giant, Hill (Runeslave)",
+  "sections": [
+    {
+      "id": "hill_giant_runeslave",
+      "title": "Runeslave Hill Giant",
+      "anchor_heading": "# Giant, Hill (Runeslave)",
+      "description": "Monster statblock for Runeslave Hill Giant (CR 8), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Runeslave",
+        "Giant, Hill",
+        "Hill Giant"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

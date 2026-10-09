@@ -7,6 +7,8 @@ LLM-powered section extraction and manifest generation.
 - `prompts.py` - Prompt templates for LLM-based section extraction
 - `processor.py` - Processing functions for different content types
 - `splitter.py` - Deterministic splitting of oversized sections
+- `monsters.py` - Bestiary statblock pages: header parsing, aliases, the `monster` mode
+- `filters.py` - Content filters an entry can ask for (`first_party_only`, `require_statblock`)
 - `from_db.py` - Config-driven batch processing from database
 
 ## Processing Modes
@@ -19,6 +21,15 @@ LLM-powered section extraction and manifest generation.
 | `faq` | Q&A pair extraction from FAQ pages | No |
 | `class` | Class feature extraction with TOC | Yes |
 | `race` | Race page extraction (traits, favored class) | No |
+| `monster` | One title-only section per bestiary statblock page | No |
+
+## Monster Statblocks
+
+The 6,536 pages under `/bestiary/monster-listings/` are a mix: 3,000-odd first-party statblocks, 2,900 third-party monsters at indistinguishable URLs, category and parent pages without a statblock, 537 templates, and summoned-creature variants. The config entry keeps the first group with two content filters (`filters.py`): `first_party_only` reads the page's Section 15 copyright block from the cached HTML and drops it when no Paizo product is named (also "3pp" in the title or breadcrumbs; pages with no copyright block at all are the core Bestiary and count as first-party), and `require_statblock` wants the DEFENSE/OFFENSE/STATISTICS dividers in the markdown. The copyright check uses the last occurrence of the marker (it can also appear in a page's table of contents) and is a string scan rather than an HTML parse; it gives the same verdict as pfscraper's BeautifulSoup version on all 6,536 bestiary pages and takes under a second for them instead of two minutes.
+
+`monster` mode (`monsters.py`) builds one section per page with no LLM call. The section title is the name printed on the statblock ("Nalfeshnee"), not the page H1 ("Demon, Nalfeshnee"), because a question says the former; the H1 stays the anchor heading, so the whole page is delivered and the H1 is indexed as a second title. `parse_statblock_header()` handles the formats d20pfsrd uses for that header line: "Wolf CR 1", name and "CR 15" on separate lines, "Ettin (CR 6)", a two-cell table row, a sub-heading, and a mythic "CR 4/MR 1"; it agrees with the HTML `p.title` element on 4,759 of 4,817 pages that have one (the rest differ only in HTML entities), and a page with no header line (animal companion statblocks) falls back to the H1. The description carries the CR and the type line ("CE Huge outsider (chaotic, demon, evil, extraplanar)") for the rerankers and the judge.
+
+`monster_title_and_aliases()` adds the other names a question might use as `aliases`, which the title index also answers to: the comma-flipped H1 ("Nalfeshnee Demon", "Giant Crab"), a parenthetical that is an alternate name ("Barbazu" for "Bearded Devil (Barbazu)", which then becomes the title "Bearded Devil"), and a name minus its qualifier. A parenthetical counts as an alternate name when it has no digits or commas, no form/variant word, and, if a single word, is not an English word spaCy knows (`Lemmatizer.is_known_word()`): "Barbazu" and "Kayal" are names, "(Giant)", "(Envy)" and "(Human Form)" are qualifiers and stay in the title. 805 of the 3,086 monsters have aliases. 39 titles are shared by two pages (the same monster at two URLs after a site reorganization, or a variant page whose statblock keeps the base name); both are returned on a match.
 
 ## Section Size Limit and Deterministic Splitting
 
@@ -59,12 +70,23 @@ The chunking prompt also receives a **Document Outline** (each heading with its 
 - `process_markdown_race()` - Race page processing (standard traits, alternate traits, favored class)
 - `get_source_name()` - Generate human-readable source names
 
+### monsters.py
+- `has_statblock()` - DEFENSE/OFFENSE/STATISTICS dividers present
+- `parse_statblock_header()` - Creature name, CR and type line from the top of a statblock
+- `monster_title_and_aliases()` - Indexed title plus alternate names (comma flips, parenthetical names)
+- `process_markdown_monster()` - One title-only section for a bestiary page (`monster` mode)
+
+### filters.py
+- `copyright_text()` - Text of the page's Section 15 block from cached HTML
+- `is_third_party_html()` - "3pp" in title/breadcrumbs, or a copyright block naming no Paizo product
+
 ### from_db.py
 - `load_config()` - Load config from YAML file
 - `process_url()` - Process single URL to manifest
 - `get_urls_to_process()` - Resolve URLs from config patterns
 - `is_index_page()` - Check if URL is an index page for auto-exclusion
 - `matches_relative_exclude()` - Check if URL matches a relative exclude pattern
+- `passes_content_filters()` / `filter_matched_by_content()` - Apply an entry's `first_party_only` / `require_statblock` filters to the cached pages
 
 ## Configuration
 

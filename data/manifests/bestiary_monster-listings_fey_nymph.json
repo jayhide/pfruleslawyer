@@ -1,0 +1,16 @@
+{
+  "file": "nymph.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/nymph/",
+  "source_name": "Monster: Nymph",
+  "sections": [
+    {
+      "id": "nymph",
+      "title": "Nymph",
+      "anchor_heading": "# Nymph",
+      "description": "Monster statblock for Nymph (CR 7), CG Medium fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

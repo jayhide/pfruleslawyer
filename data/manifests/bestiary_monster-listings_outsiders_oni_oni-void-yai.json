@@ -1,0 +1,18 @@
+{
+  "file": "oni-void-yai.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/oni/oni-void-yai/",
+  "source_name": "Monster: Oni, Void Yai",
+  "sections": [
+    {
+      "id": "oni_void_yai",
+      "title": "Void Yai",
+      "anchor_heading": "# Oni, Void Yai",
+      "description": "Monster statblock for Void Yai (CR 20), LE Huge outsider (giant, native, oni, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Void Yai Oni"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

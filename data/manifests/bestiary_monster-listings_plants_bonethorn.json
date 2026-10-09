@@ -1,0 +1,16 @@
+{
+  "file": "bonethorn.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/bonethorn/",
+  "source_name": "Monster: Bonethorn",
+  "sections": [
+    {
+      "id": "bonethorn",
+      "title": "Bonethorn",
+      "anchor_heading": "# Bonethorn",
+      "description": "Monster statblock for Bonethorn (CR 12), N Medium plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

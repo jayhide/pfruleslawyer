@@ -1,0 +1,20 @@
+{
+  "file": "petitioner-mutilated-shadow-plane.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/petitioners/petitioner-mutilated-shadow-plane/",
+  "source_name": "Monster: Petitioner, Mutilated (Shadow Plane)",
+  "sections": [
+    {
+      "id": "petitioner_mutilated_shadow_plane",
+      "title": "Mutilated",
+      "anchor_heading": "# Petitioner, Mutilated (Shadow Plane)",
+      "description": "Monster statblock for Mutilated (CR 1), LE Medium outsider (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Shadow Plane",
+        "Petitioner, Mutilated",
+        "Mutilated Petitioner"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "pterosaur-pteranodon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/pterosaur/pterosaur-pteranodon/",
+  "source_name": "Monster: Pterosaur, Pteranodon",
+  "sections": [
+    {
+      "id": "pterosaur_pteranodon",
+      "title": "Pteranodon",
+      "anchor_heading": "# Pterosaur, Pteranodon",
+      "description": "Monster statblock for Pteranodon (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Pteranodon Pterosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

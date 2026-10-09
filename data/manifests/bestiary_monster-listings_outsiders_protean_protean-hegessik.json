@@ -1,0 +1,18 @@
+{
+  "file": "protean-hegessik.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/protean/protean-hegessik/",
+  "source_name": "Monster: Protean, Hegessik",
+  "sections": [
+    {
+      "id": "protean_hegessik",
+      "title": "Hegessik",
+      "anchor_heading": "# Protean, Hegessik",
+      "description": "Monster statblock for Hegessik (CR 15), CN Large outsider (chaotic, extraplanar, protean, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hegessik Protean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

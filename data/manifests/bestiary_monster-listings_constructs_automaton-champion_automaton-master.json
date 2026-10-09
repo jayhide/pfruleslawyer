@@ -1,0 +1,16 @@
+{
+  "file": "automaton-master.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/automaton-champion/automaton-master/",
+  "source_name": "Monster: Automaton, Master",
+  "sections": [
+    {
+      "id": "automaton_master",
+      "title": "Master Automaton",
+      "anchor_heading": "# Automaton, Master",
+      "description": "Monster statblock for Master Automaton (CR 20), LN Huge construct (automaton, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "elk.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/elk/",
+  "source_name": "Monster: Herd Animal, Elk",
+  "sections": [
+    {
+      "id": "elk",
+      "title": "Elk",
+      "anchor_heading": "# Herd Animal, Elk",
+      "description": "Monster statblock for Elk (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Elk Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

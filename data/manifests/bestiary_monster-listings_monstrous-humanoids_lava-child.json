@@ -1,0 +1,16 @@
+{
+  "file": "lava-child.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/lava-child/",
+  "source_name": "Monster: Lava Child",
+  "sections": [
+    {
+      "id": "lava_child",
+      "title": "Lava Child",
+      "anchor_heading": "# Lava Child",
+      "description": "Monster statblock for Lava Child (CR 3), N Medium monstrous humanoid (earth, fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

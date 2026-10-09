@@ -1,0 +1,16 @@
+{
+  "file": "giant-eclipse.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-eclipse/",
+  "source_name": "Monster: Giant, Eclipse",
+  "sections": [
+    {
+      "id": "giant_eclipse",
+      "title": "Eclipse Giant",
+      "anchor_heading": "# Giant, Eclipse",
+      "description": "Monster statblock for Eclipse Giant (CR 19), N Gargantuan humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "goblin-runewarped.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/goblin-runewarped/",
+  "source_name": "Monster: Goblin, Runewarped",
+  "sections": [
+    {
+      "id": "goblin_runewarped",
+      "title": "Runewarped Goblin",
+      "anchor_heading": "# Goblin, Runewarped",
+      "description": "Monster statblock for Runewarped Goblin (CR 5), NE Small aberration (augmented humanoid): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

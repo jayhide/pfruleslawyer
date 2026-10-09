@@ -1,0 +1,16 @@
+{
+  "file": "troglodyte.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/troglodyte/",
+  "source_name": "Monster: Troglodyte",
+  "sections": [
+    {
+      "id": "troglodyte",
+      "title": "Troglodyte",
+      "anchor_heading": "# Troglodyte",
+      "description": "Monster statblock for Troglodyte (CR 1), CE Medium humanoid (reptilian): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

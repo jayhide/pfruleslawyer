@@ -1,0 +1,18 @@
+{
+  "file": "sphinx-gynosphinx.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/sphinx/sphinx-gynosphinx/",
+  "source_name": "Monster: Sphinx, Gynosphinx",
+  "sections": [
+    {
+      "id": "sphinx_gynosphinx",
+      "title": "Gynosphinx",
+      "anchor_heading": "# Sphinx, Gynosphinx",
+      "description": "Monster statblock for Gynosphinx (CR 8), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Gynosphinx Sphinx"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

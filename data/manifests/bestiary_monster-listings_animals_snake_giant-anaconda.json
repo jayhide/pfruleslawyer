@@ -1,0 +1,19 @@
+{
+  "file": "giant-anaconda.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/snake/giant-anaconda/",
+  "source_name": "Monster: Snake, Constrictor (Giant Anaconda)",
+  "sections": [
+    {
+      "id": "giant_anaconda",
+      "title": "Giant Anaconda",
+      "anchor_heading": "# Snake, Constrictor (Giant Anaconda)",
+      "description": "Monster statblock for Giant Anaconda (CR 10), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Snake, Constrictor",
+        "Constrictor Snake"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

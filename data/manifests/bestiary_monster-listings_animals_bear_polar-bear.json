@@ -1,0 +1,16 @@
+{
+  "file": "polar-bear.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/bear/polar-bear/",
+  "source_name": "Monster: Bear, Polar",
+  "sections": [
+    {
+      "id": "polar_bear",
+      "title": "Polar Bear",
+      "anchor_heading": "# Bear, Polar",
+      "description": "Monster statblock for Polar Bear (CR 5), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

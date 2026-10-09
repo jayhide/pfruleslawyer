@@ -1,0 +1,16 @@
+{
+  "file": "iron-wight.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/iron-wight/",
+  "source_name": "Monster: Iron Wight",
+  "sections": [
+    {
+      "id": "iron_wight",
+      "title": "Iron Wight",
+      "anchor_heading": "# Iron Wight",
+      "description": "Monster statblock for Iron Wight (CR 10), CE Large undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

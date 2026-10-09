@@ -1,0 +1,16 @@
+{
+  "file": "otter.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/otter/",
+  "source_name": "Monster: Otter",
+  "sections": [
+    {
+      "id": "otter",
+      "title": "Otter",
+      "anchor_heading": "# Otter",
+      "description": "Monster statblock for Otter (CR 1/4), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

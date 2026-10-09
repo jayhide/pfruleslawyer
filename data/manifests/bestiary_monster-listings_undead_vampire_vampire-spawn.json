@@ -1,0 +1,16 @@
+{
+  "file": "vampire-spawn.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/vampire/vampire-spawn/",
+  "source_name": "Monster: Vampire Spawn",
+  "sections": [
+    {
+      "id": "vampire_spawn",
+      "title": "Vampire Spawn",
+      "anchor_heading": "# Vampire Spawn",
+      "description": "Monster statblock for Vampire Spawn (CR 4), LE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

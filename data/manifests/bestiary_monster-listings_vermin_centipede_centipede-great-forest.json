@@ -1,0 +1,18 @@
+{
+  "file": "centipede-great-forest.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/centipede/centipede-great-forest/",
+  "source_name": "Monster: Centipede, Great Forest",
+  "sections": [
+    {
+      "id": "centipede_great_forest",
+      "title": "Centipede, Great Forest",
+      "anchor_heading": "# Centipede, Great Forest",
+      "description": "Monster statblock for Centipede, Great Forest (CR 6), N Gargantuan vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Great Forest Centipede"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "animated-object-tiny.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/animated-object/animated-object-tiny/",
+  "source_name": "Monster: Animated Object (Tiny)",
+  "sections": [
+    {
+      "id": "animated_object_tiny",
+      "title": "Tiny Animated Object",
+      "anchor_heading": "# Animated Object (Tiny)",
+      "description": "Monster statblock for Tiny Animated Object (CR 1/2), N Tiny construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Animated Object"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "giant-eagle.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/giant-eagle/",
+  "source_name": "Monster: Giant Eagle",
+  "sections": [
+    {
+      "id": "giant_eagle",
+      "title": "Giant Eagle",
+      "anchor_heading": "# Giant Eagle",
+      "description": "Monster statblock for Giant Eagle (CR 3), NG Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

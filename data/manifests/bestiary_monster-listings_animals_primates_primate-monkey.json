@@ -1,0 +1,18 @@
+{
+  "file": "primate-monkey.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/primates/primate-monkey/",
+  "source_name": "Monster: Primate, Monkey",
+  "sections": [
+    {
+      "id": "primate_monkey",
+      "title": "Monkey",
+      "anchor_heading": "# Primate, Monkey",
+      "description": "Monster statblock for Monkey (CR 1/4), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Monkey Primate"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

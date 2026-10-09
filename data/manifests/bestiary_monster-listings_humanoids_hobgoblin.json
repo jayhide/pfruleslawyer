@@ -1,0 +1,16 @@
+{
+  "file": "hobgoblin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/hobgoblin/",
+  "source_name": "Monster: Hobgoblin",
+  "sections": [
+    {
+      "id": "hobgoblin",
+      "title": "Hobgoblin",
+      "anchor_heading": "# Hobgoblin",
+      "description": "Monster statblock for Hobgoblin (CR 1/2), LE Medium humanoid (goblinoid): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

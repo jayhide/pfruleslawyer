@@ -1,0 +1,18 @@
+{
+  "file": "herd-animal-mountain-auroch.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/aurochs/herd-animal-mountain-auroch/",
+  "source_name": "Monster: Herd Animal, Mountain Aurochs",
+  "sections": [
+    {
+      "id": "herd_animal_mountain_auroch",
+      "title": "Mountain Aurochs",
+      "anchor_heading": "# Herd Animal, Mountain Aurochs",
+      "description": "Monster statblock for Mountain Aurochs (CR 4), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Mountain Aurochs Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "ratfolk.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/ratfolk/",
+  "source_name": "Monster: Ratfolk",
+  "sections": [
+    {
+      "id": "ratfolk",
+      "title": "Ratfolk",
+      "anchor_heading": "# Ratfolk",
+      "description": "Monster statblock for Ratfolk (CR 1/3), N Small humanoid (ratfolk): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

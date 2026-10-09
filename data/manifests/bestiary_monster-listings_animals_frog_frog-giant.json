@@ -1,0 +1,16 @@
+{
+  "file": "frog-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/frog/frog-giant/",
+  "source_name": "Monster: Frog, Giant",
+  "sections": [
+    {
+      "id": "frog_giant",
+      "title": "Giant Frog",
+      "anchor_heading": "# Frog, Giant",
+      "description": "Monster statblock for Giant Frog (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

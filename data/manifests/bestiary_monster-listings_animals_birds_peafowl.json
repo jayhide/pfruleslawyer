@@ -1,0 +1,16 @@
+{
+  "file": "peafowl.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/peafowl/",
+  "source_name": "Monster: Peafowl",
+  "sections": [
+    {
+      "id": "peafowl",
+      "title": "Peafowl",
+      "anchor_heading": "# Peafowl",
+      "description": "Monster statblock for Peafowl (CR 1/4), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

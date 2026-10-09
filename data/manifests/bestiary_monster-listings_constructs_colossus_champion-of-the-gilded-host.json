@@ -1,0 +1,18 @@
+{
+  "file": "champion-of-the-gilded-host.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/colossus/champion-of-the-gilded-host/",
+  "source_name": "Monster: Colossus, Gold",
+  "sections": [
+    {
+      "id": "champion_of_the_gilded_host",
+      "title": "Golden Colossus",
+      "anchor_heading": "# Colossus, Gold",
+      "description": "Monster statblock for Golden Colossus (CR 18/MR 7), N Colossal construct (colossus, mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Gold Colossus"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

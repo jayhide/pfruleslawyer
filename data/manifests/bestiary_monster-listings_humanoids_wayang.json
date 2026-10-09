@@ -1,0 +1,16 @@
+{
+  "file": "wayang.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/wayang/",
+  "source_name": "Monster: Wayang",
+  "sections": [
+    {
+      "id": "wayang",
+      "title": "Wayang",
+      "anchor_heading": "# Wayang",
+      "description": "Monster statblock for Wayang (CR 1/2), CN Small humanoid (wayang): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

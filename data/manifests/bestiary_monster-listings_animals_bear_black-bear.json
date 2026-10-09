@@ -1,0 +1,16 @@
+{
+  "file": "black-bear.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/bear/black-bear/",
+  "source_name": "Monster: Bear, Black",
+  "sections": [
+    {
+      "id": "black_bear",
+      "title": "Black Bear",
+      "anchor_heading": "# Bear, Black",
+      "description": "Monster statblock for Black Bear (CR 3), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

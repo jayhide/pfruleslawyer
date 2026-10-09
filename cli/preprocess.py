@@ -213,7 +213,7 @@ def main():
         if args.category:
             print(f"No URLs matched for category: {args.category}")
         elif args.no_llm:
-            print("No URLs matched for non-LLM modes (template, faq)")
+            print("No URLs matched for non-LLM modes (template, faq, race, monster)")
         else:
             print("No URLs matched any config entries")
         return

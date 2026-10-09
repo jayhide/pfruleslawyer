@@ -1,0 +1,18 @@
+{
+  "file": "nightskitter.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/nightshade/nightskitter/",
+  "source_name": "Monster: Nightshade, Nightskitter",
+  "sections": [
+    {
+      "id": "nightskitter",
+      "title": "Nightskitter",
+      "anchor_heading": "# Nightshade, Nightskitter",
+      "description": "Monster statblock for Nightskitter (CR 12), CE Huge undead (extraplanar, nightshade): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Nightskitter Nightshade"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

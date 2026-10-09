@@ -1,0 +1,16 @@
+{
+  "file": "shadow-mastiff.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/shadow-mastiff/",
+  "source_name": "Monster: Shadow Mastiff",
+  "sections": [
+    {
+      "id": "shadow_mastiff",
+      "title": "Shadow Mastiff",
+      "anchor_heading": "# Shadow Mastiff",
+      "description": "Monster statblock for Shadow Mastiff (CR 5), NE Medium outsider (evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

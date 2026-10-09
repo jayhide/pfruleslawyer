@@ -1,0 +1,16 @@
+{
+  "file": "watcher.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/watcher/",
+  "source_name": "Monster: Watcher",
+  "sections": [
+    {
+      "id": "watcher",
+      "title": "Watcher",
+      "anchor_heading": "# Watcher",
+      "description": "Monster statblock for Watcher (CR 22), LN Gargantuan outsider: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

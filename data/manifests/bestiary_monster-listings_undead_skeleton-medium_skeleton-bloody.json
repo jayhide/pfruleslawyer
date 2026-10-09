@@ -1,0 +1,16 @@
+{
+  "file": "skeleton-bloody.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-bloody/",
+  "source_name": "Monster: Skeleton, Bloody",
+  "sections": [
+    {
+      "id": "skeleton_bloody",
+      "title": "Bloody Skeleton",
+      "anchor_heading": "# Skeleton, Bloody",
+      "description": "Monster statblock for Bloody Skeleton (CR 1/2), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

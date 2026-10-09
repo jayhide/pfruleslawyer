@@ -1,0 +1,16 @@
+{
+  "file": "drow-noble.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/drow-common/drow-noble/",
+  "source_name": "Monster: Drow Noble",
+  "sections": [
+    {
+      "id": "drow_noble",
+      "title": "Drow Noble",
+      "anchor_heading": "# Drow Noble",
+      "description": "Monster statblock for Drow Noble (CR 3), CE Medium humanoid (elf): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "ravener-green-ancient.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ravener/ravener-green-ancient/",
+  "source_name": "Monster: Ravener, Green Dragon (Ancient)",
+  "sections": [
+    {
+      "id": "ravener_green_ancient",
+      "title": "Ancient Green Dragon Ravener",
+      "anchor_heading": "# Ravener, Green Dragon (Ancient)",
+      "description": "Monster statblock for Ancient Green Dragon Ravener (CR 19), LE Gargantuan undead (air): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ravener, Green Dragon",
+        "Green Dragon Ravener"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

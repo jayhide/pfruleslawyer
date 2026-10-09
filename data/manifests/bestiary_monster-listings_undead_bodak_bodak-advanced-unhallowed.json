@@ -1,0 +1,18 @@
+{
+  "file": "bodak-advanced-unhallowed.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/bodak/bodak-advanced-unhallowed/",
+  "source_name": "Monster: Bodak, Unhallowed Advanced",
+  "sections": [
+    {
+      "id": "bodak_advanced_unhallowed",
+      "title": "Advanced Unhallowed Bodak",
+      "anchor_heading": "# Bodak, Unhallowed Advanced",
+      "description": "Monster statblock for Advanced Unhallowed Bodak (CR 9), CE Medium undead (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Unhallowed Advanced Bodak"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

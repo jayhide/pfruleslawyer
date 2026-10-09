@@ -1,0 +1,18 @@
+{
+  "file": "animated-object-large.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/animated-object/animated-object-large/",
+  "source_name": "Monster: Animated Object (Large)",
+  "sections": [
+    {
+      "id": "animated_object_large",
+      "title": "Large Animated Object",
+      "anchor_heading": "# Animated Object (Large)",
+      "description": "Monster statblock for Large Animated Object (CR 5), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Animated Object"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

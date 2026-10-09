@@ -1,0 +1,16 @@
+{
+  "file": "preceptor-archon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/archon/preceptor-archon/",
+  "source_name": "Monster: Archon, Preceptor",
+  "sections": [
+    {
+      "id": "preceptor_archon",
+      "title": "Preceptor Archon",
+      "anchor_heading": "# Archon, Preceptor",
+      "description": "Monster statblock for Preceptor Archon (CR 9), LG Medium outsider (archon, extraplanar, good, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

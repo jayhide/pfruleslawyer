@@ -1,0 +1,16 @@
+{
+  "file": "hyena.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/hyena/",
+  "source_name": "Monster: Hyena",
+  "sections": [
+    {
+      "id": "hyena",
+      "title": "Hyena",
+      "anchor_heading": "# Hyena",
+      "description": "Monster statblock for Hyena (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

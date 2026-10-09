@@ -1,0 +1,18 @@
+{
+  "file": "deinotherium.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/megafauna/deinotherium/",
+  "source_name": "Monster: Megafauna, Deinotherium",
+  "sections": [
+    {
+      "id": "deinotherium",
+      "title": "Deinotherium",
+      "anchor_heading": "# Megafauna, Deinotherium",
+      "description": "Monster statblock for Deinotherium (CR 7), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Deinotherium Megafauna"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

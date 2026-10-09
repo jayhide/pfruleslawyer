@@ -1,0 +1,18 @@
+{
+  "file": "ghost-prana.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ghost/ghost-prana/",
+  "source_name": "Monster: Ghost, Prana (Half-elf Hydrokineticist 11)",
+  "sections": [
+    {
+      "id": "ghost_prana",
+      "title": "Prana Ghost",
+      "anchor_heading": "# Ghost, Prana (Half-elf Hydrokineticist 11)",
+      "description": "Monster statblock for Prana Ghost (CR 11), NG Medium outsider (augmented humanoid, elf, extraplanar, human, incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ghost, Prana"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

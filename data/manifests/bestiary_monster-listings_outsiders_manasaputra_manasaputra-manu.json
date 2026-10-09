@@ -1,0 +1,18 @@
+{
+  "file": "manasaputra-manu.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/manasaputra/manasaputra-manu/",
+  "source_name": "Monster: Manasaputra, Manu",
+  "sections": [
+    {
+      "id": "manasaputra_manu",
+      "title": "Manu",
+      "anchor_heading": "# Manasaputra, Manu",
+      "description": "Monster statblock for Manu (CR 12), LG Medium outsider (extraplanar, good, lawful, manasaputra): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Manu Manasaputra"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

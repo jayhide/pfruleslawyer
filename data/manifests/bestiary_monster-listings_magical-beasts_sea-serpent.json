@@ -1,0 +1,16 @@
+{
+  "file": "sea-serpent.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/sea-serpent/",
+  "source_name": "Monster: Sea Serpent",
+  "sections": [
+    {
+      "id": "sea_serpent",
+      "title": "Sea Serpent",
+      "anchor_heading": "# Sea Serpent",
+      "description": "Monster statblock for Sea Serpent (CR 12), N Gargantuan magical beast ( aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

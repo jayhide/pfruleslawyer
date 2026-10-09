@@ -1,0 +1,16 @@
+{
+  "file": "quickling.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/quickling/",
+  "source_name": "Monster: Quickling",
+  "sections": [
+    {
+      "id": "quickling",
+      "title": "Quickling",
+      "anchor_heading": "# Quickling",
+      "description": "Monster statblock for Quickling (CR 3), CE Small fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

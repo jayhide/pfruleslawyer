@@ -1,0 +1,16 @@
+{
+  "file": "leshy-flytrap.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/leshy-template/leshy-flytrap/",
+  "source_name": "Monster: Leshy, Flytrap",
+  "sections": [
+    {
+      "id": "leshy_flytrap",
+      "title": "Flytrap Leshy",
+      "anchor_heading": "# Leshy, Flytrap",
+      "description": "Monster statblock for Flytrap Leshy (CR 4), N Small plant (leshy, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

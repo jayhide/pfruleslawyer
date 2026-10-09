@@ -1,0 +1,18 @@
+{
+  "file": "kaiju-yarthoon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/kaiju/kaiju-yarthoon/",
+  "source_name": "Monster: Kaiju, Yarthoon",
+  "sections": [
+    {
+      "id": "kaiju_yarthoon",
+      "title": "Yarthoon",
+      "anchor_heading": "# Kaiju, Yarthoon",
+      "description": "Monster statblock for Yarthoon (CR 25), CN Colossal magical beast (air, kaiju): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Yarthoon Kaiju"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

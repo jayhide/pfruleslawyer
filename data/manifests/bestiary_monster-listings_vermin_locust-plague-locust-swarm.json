@@ -1,0 +1,18 @@
+{
+  "file": "locust-plague-locust-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/locust-plague-locust-swarm/",
+  "source_name": "Monster: Locust, Plague Locust Swarm",
+  "sections": [
+    {
+      "id": "locust_plague_locust_swarm",
+      "title": "Plague Locust Swarm",
+      "anchor_heading": "# Locust, Plague Locust Swarm",
+      "description": "Monster statblock for Plague Locust Swarm (CR 8): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Plague Locust Swarm Locust"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

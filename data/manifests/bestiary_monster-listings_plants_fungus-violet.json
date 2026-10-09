@@ -1,0 +1,16 @@
+{
+  "file": "fungus-violet.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/fungus-violet/",
+  "source_name": "Monster: Fungus, Violet",
+  "sections": [
+    {
+      "id": "fungus_violet",
+      "title": "Violet Fungus",
+      "anchor_heading": "# Fungus, Violet",
+      "description": "Monster statblock for Violet Fungus (CR 3), N Medium plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

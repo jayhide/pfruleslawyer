@@ -1,0 +1,20 @@
+{
+  "file": "ant-megapon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/ant/ant-megapon/",
+  "source_name": "Monster: Ant, Giant (Megapon)",
+  "sections": [
+    {
+      "id": "ant_megapon",
+      "title": "Megapon Ant",
+      "anchor_heading": "# Ant, Giant (Megapon)",
+      "description": "Monster statblock for Megapon Ant (CR 6), N Huge vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Megapon",
+        "Ant, Giant",
+        "Giant Ant"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

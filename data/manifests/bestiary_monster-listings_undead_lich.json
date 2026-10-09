@@ -1,0 +1,16 @@
+{
+  "file": "lich.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/lich/",
+  "source_name": "Monster: Lich",
+  "sections": [
+    {
+      "id": "lich",
+      "title": "Lich",
+      "anchor_heading": "# Lich",
+      "description": "Monster statblock for Lich (CR 12), NE Medium undead (augmented humanoid): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

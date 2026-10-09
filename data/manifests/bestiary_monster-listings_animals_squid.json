@@ -1,0 +1,16 @@
+{
+  "file": "squid.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/squid/",
+  "source_name": "Monster: Squid",
+  "sections": [
+    {
+      "id": "squid",
+      "title": "Squid",
+      "anchor_heading": "# Squid",
+      "description": "Monster statblock for Squid (CR 1), N Medium animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

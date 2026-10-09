@@ -24,6 +24,8 @@ pfruleslawyer/
 │   ├── preprocessing/           # LLM-powered preprocessing
 │   │   ├── prompts.py           # Prompt templates
 │   │   ├── processor.py         # Processing functions
+│   │   ├── monsters.py          # Bestiary statblock pages (monster mode)
+│   │   ├── filters.py           # Content filters (first-party, has statblock)
 │   │   └── from_db.py           # Config-driven processing
 │   ├── search/                  # Vector search & retrieval
 │   │   ├── vector_store.py      # RulesVectorStore
@@ -127,7 +129,7 @@ Root `package.json` provides convenience scripts (`build`, `dev`, `type-check`, 
 
 **Scraping Pipeline** - Scripts in `scraper/` discover URLs, fetch HTML, and convert to markdown. See `scraper/CLAUDE.md`.
 
-**Preprocessing** - LLM-powered section extraction from markdown into manifests. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
+**Preprocessing** - LLM-powered section extraction from markdown into manifests. Spells, feats, items and monster statblocks are indexed title-only without an LLM. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
 
 **Vector Search** - Semantic search over rules using ChromaDB embeddings. See `src/pfruleslawyer/search/CLAUDE.md`.
 

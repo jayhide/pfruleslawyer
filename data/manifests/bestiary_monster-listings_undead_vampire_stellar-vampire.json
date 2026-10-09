@@ -1,0 +1,16 @@
+{
+  "file": "stellar-vampire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/vampire/stellar-vampire/",
+  "source_name": "Monster: Vampire, Stellar",
+  "sections": [
+    {
+      "id": "stellar_vampire",
+      "title": "Stellar Vampire",
+      "anchor_heading": "# Vampire, Stellar",
+      "description": "Monster statblock for Stellar Vampire (CR 11), LE Medium undead (augmented): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

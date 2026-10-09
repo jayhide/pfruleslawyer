@@ -1,0 +1,18 @@
+{
+  "file": "astradaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/astradaemon/",
+  "source_name": "Monster: Daemon, Astradaemon",
+  "sections": [
+    {
+      "id": "astradaemon",
+      "title": "Astradaemon",
+      "anchor_heading": "# Daemon, Astradaemon",
+      "description": "Monster statblock for Astradaemon (CR 16), NE Large outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Astradaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

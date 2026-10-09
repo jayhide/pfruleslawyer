@@ -1,0 +1,18 @@
+{
+  "file": "primate-baboon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/primates/primate-baboon/",
+  "source_name": "Monster: Primate, Baboon",
+  "sections": [
+    {
+      "id": "primate_baboon",
+      "title": "Baboon",
+      "anchor_heading": "# Primate, Baboon",
+      "description": "Monster statblock for Baboon (CR 1/2), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Baboon Primate"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

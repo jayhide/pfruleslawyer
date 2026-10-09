@@ -1,0 +1,16 @@
+{
+  "file": "rabbit.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/rabbit/",
+  "source_name": "Monster: Rabbit",
+  "sections": [
+    {
+      "id": "rabbit",
+      "title": "Rabbit",
+      "anchor_heading": "# Rabbit",
+      "description": "Monster statblock for Rabbit (CR 1/6), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

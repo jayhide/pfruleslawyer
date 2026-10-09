@@ -1,0 +1,16 @@
+{
+  "file": "jabberwock.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/jabberwock/",
+  "source_name": "Monster: Jabberwock",
+  "sections": [
+    {
+      "id": "jabberwock",
+      "title": "Jabberwock",
+      "anchor_heading": "# Jabberwock",
+      "description": "Monster statblock for Jabberwock (CR 23), CE Huge dragon (air, fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

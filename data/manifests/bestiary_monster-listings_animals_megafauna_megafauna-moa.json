@@ -1,0 +1,18 @@
+{
+  "file": "megafauna-moa.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/megafauna/megafauna-moa/",
+  "source_name": "Monster: Megafauna, Moa",
+  "sections": [
+    {
+      "id": "megafauna_moa",
+      "title": "Moa",
+      "anchor_heading": "# Megafauna, Moa",
+      "description": "Monster statblock for Moa (CR 2), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Moa Megafauna"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

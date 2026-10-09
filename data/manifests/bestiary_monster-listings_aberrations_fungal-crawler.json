@@ -1,0 +1,16 @@
+{
+  "file": "fungal-crawler.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/fungal-crawler/",
+  "source_name": "Monster: Fungal Crawler",
+  "sections": [
+    {
+      "id": "fungal_crawler",
+      "title": "Fungal Crawler",
+      "anchor_heading": "# Fungal Crawler",
+      "description": "Monster statblock for Fungal Crawler (CR 3), N Small aberration: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "redcap.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/redcap/",
+  "source_name": "Monster: Redcap",
+  "sections": [
+    {
+      "id": "redcap",
+      "title": "Redcap",
+      "anchor_heading": "# Redcap",
+      "description": "Monster statblock for Redcap (CR 6), NE Small fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

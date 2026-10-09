@@ -1,0 +1,18 @@
+{
+  "file": "daemon-vulnadaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/daemon-vulnadaemon/",
+  "source_name": "Monster: Daemon, Vulnadaemon",
+  "sections": [
+    {
+      "id": "daemon_vulnadaemon",
+      "title": "Vulnudaemon",
+      "anchor_heading": "# Daemon, Vulnadaemon",
+      "description": "Monster statblock for Vulnudaemon (CR 4), NE Small outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Vulnadaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

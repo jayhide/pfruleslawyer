@@ -1,0 +1,16 @@
+{
+  "file": "festering-spirit.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/festering-spirit/",
+  "source_name": "Monster: Festering Spirit",
+  "sections": [
+    {
+      "id": "festering_spirit",
+      "title": "Festering Spirit",
+      "anchor_heading": "# Festering Spirit",
+      "description": "Monster statblock for Festering Spirit (CR 8), CE Medium undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

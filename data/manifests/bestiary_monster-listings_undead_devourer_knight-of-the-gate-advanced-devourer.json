@@ -1,0 +1,19 @@
+{
+  "file": "knight-of-the-gate-advanced-devourer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/devourer/knight-of-the-gate-advanced-devourer/",
+  "source_name": "Monster: Knight of the Gate (Advanced Devourer)",
+  "sections": [
+    {
+      "id": "knight_of_the_gate_advanced_devourer",
+      "title": "Knight of the Gate",
+      "anchor_heading": "# Knight of the Gate (Advanced Devourer)",
+      "description": "Monster statblock for Knight of the Gate (Unique Advanced Devourer) (CR 12), NE Large undead (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Unique Advanced Devourer",
+        "Advanced Devourer"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "gremlin-jinkin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/gremlins/gremlin-jinkin/",
+  "source_name": "Monster: Gremlin, Jinkin",
+  "sections": [
+    {
+      "id": "gremlin_jinkin",
+      "title": "Gremlin, Jinkin",
+      "anchor_heading": "# Gremlin, Jinkin",
+      "description": "Monster statblock for Gremlin, Jinkin (CR 1), CE Tiny fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Jinkin Gremlin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

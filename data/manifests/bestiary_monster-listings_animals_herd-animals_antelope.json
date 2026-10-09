@@ -1,0 +1,18 @@
+{
+  "file": "antelope.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/antelope/",
+  "source_name": "Monster: Herd Animal, Antelope",
+  "sections": [
+    {
+      "id": "antelope",
+      "title": "Antelope",
+      "anchor_heading": "# Herd Animal, Antelope",
+      "description": "Monster statblock for Antelope (CR 1/2), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Antelope Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

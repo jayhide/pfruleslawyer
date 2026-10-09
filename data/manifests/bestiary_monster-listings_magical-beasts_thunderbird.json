@@ -1,0 +1,16 @@
+{
+  "file": "thunderbird.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/thunderbird/",
+  "source_name": "Monster: Thunderbird",
+  "sections": [
+    {
+      "id": "thunderbird",
+      "title": "Thunderbird",
+      "anchor_heading": "# Thunderbird",
+      "description": "Monster statblock for Thunderbird (CR 11), N Gargantuan magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

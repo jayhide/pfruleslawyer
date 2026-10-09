@@ -1,0 +1,16 @@
+{
+  "file": "snark.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/snark/",
+  "source_name": "Monster: Snark",
+  "sections": [
+    {
+      "id": "snark",
+      "title": "Snark",
+      "anchor_heading": "# Snark",
+      "description": "Monster statblock for Snark (CR 1/4), N Diminutive animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

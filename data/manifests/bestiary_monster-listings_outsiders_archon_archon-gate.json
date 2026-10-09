@@ -1,0 +1,16 @@
+{
+  "file": "archon-gate.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/archon/archon-gate/",
+  "source_name": "Monster: Archon, Gate",
+  "sections": [
+    {
+      "id": "archon_gate",
+      "title": "Gate Archon",
+      "anchor_heading": "# Archon, Gate",
+      "description": "Monster statblock for Gate Archon (CR 17), LG Medium outsider (archon, extraplanar, good, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

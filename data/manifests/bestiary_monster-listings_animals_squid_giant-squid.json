@@ -1,0 +1,18 @@
+{
+  "file": "giant-squid.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/squid/giant-squid/",
+  "source_name": "Monster: Squid, Giant",
+  "sections": [
+    {
+      "id": "giant_squid",
+      "title": "Squid, Giant",
+      "anchor_heading": "# Squid, Giant",
+      "description": "Monster statblock for Squid, Giant (CR 9), N Huge animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giant Squid"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

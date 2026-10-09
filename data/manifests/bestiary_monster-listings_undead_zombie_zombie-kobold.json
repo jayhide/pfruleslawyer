@@ -1,0 +1,16 @@
+{
+  "file": "zombie-kobold.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/zombie/zombie-kobold/",
+  "source_name": "Monster: Zombie, Kobold",
+  "sections": [
+    {
+      "id": "zombie_kobold",
+      "title": "Kobold Zombie",
+      "anchor_heading": "# Zombie, Kobold",
+      "description": "Monster statblock for Kobold Zombie (CR 1/4), NE Small undead (augmented humanoid): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

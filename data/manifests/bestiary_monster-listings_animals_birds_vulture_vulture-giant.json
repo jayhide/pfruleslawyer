@@ -1,0 +1,16 @@
+{
+  "file": "vulture-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/vulture/vulture-giant/",
+  "source_name": "Monster: Vulture, Giant",
+  "sections": [
+    {
+      "id": "vulture_giant",
+      "title": "Giant Vulture",
+      "anchor_heading": "# Vulture, Giant",
+      "description": "Monster statblock for Giant Vulture (CR 4), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

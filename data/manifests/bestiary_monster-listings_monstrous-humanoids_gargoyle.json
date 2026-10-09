@@ -1,0 +1,16 @@
+{
+  "file": "gargoyle.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/gargoyle/",
+  "source_name": "Monster: Gargoyle",
+  "sections": [
+    {
+      "id": "gargoyle",
+      "title": "Gargoyle",
+      "anchor_heading": "# Gargoyle",
+      "description": "Monster statblock for Gargoyle (CR 4), CE Medium monstrous humanoid (earth): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

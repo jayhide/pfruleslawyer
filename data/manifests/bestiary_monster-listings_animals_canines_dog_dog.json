@@ -1,0 +1,18 @@
+{
+  "file": "dog.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/canines/dog/dog/",
+  "source_name": "Monster: Dog, Common",
+  "sections": [
+    {
+      "id": "dog",
+      "title": "Dog",
+      "anchor_heading": "# Dog, Common",
+      "description": "Monster statblock for Dog (CR 1/3), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Common Dog"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

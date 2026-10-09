@@ -1,0 +1,16 @@
+{
+  "file": "ogre-stalker.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/ogre/ogre-stalker/",
+  "source_name": "Monster: Ogre Stalker",
+  "sections": [
+    {
+      "id": "ogre_stalker",
+      "title": "Ogre Stalker",
+      "anchor_heading": "# Ogre Stalker",
+      "description": "Monster statblock for Ogre Stalker (CR 4), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

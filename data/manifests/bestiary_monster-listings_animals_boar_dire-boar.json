@@ -1,0 +1,19 @@
+{
+  "file": "dire-boar.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/boar/dire-boar/",
+  "source_name": "Monster: Boar, Dire",
+  "sections": [
+    {
+      "id": "dire_boar",
+      "title": "Boar, Dire",
+      "anchor_heading": "# Boar, Dire",
+      "description": "Monster statblock for Boar, Dire (Daeodon) (CR 4), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Daeodon",
+        "Dire Boar"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

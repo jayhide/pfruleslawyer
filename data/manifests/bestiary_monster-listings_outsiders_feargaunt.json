@@ -1,0 +1,16 @@
+{
+  "file": "feargaunt.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/feargaunt/",
+  "source_name": "Monster: Feargaunt",
+  "sections": [
+    {
+      "id": "feargaunt",
+      "title": "Feargaunt",
+      "anchor_heading": "# Feargaunt",
+      "description": "Monster statblock for Feargaunt (CR 9), CE Large outsider (extraplanar, incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "cat-sith.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/cat-sith/",
+  "source_name": "Monster: Cat Sith",
+  "sections": [
+    {
+      "id": "cat_sith",
+      "title": "Cat Sith",
+      "anchor_heading": "# Cat Sith",
+      "description": "Monster statblock for Cat Sith (CR 2), CN Tiny magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

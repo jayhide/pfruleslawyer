@@ -1,0 +1,16 @@
+{
+  "file": "archon-bastion.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/archon/archon-bastion/",
+  "source_name": "Monster: Archon, Bastion",
+  "sections": [
+    {
+      "id": "archon_bastion",
+      "title": "Bastion Archon",
+      "anchor_heading": "# Archon, Bastion",
+      "description": "Monster statblock for Bastion Archon (CR 20), LG Huge outsider (archon, extraplanar, good, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

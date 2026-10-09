@@ -1,0 +1,18 @@
+{
+  "file": "rakshasa-common.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/rakshasa/rakshasa-common/",
+  "source_name": "Monster: Rakshasa, Common",
+  "sections": [
+    {
+      "id": "rakshasa_common",
+      "title": "Rakshasa",
+      "anchor_heading": "# Rakshasa, Common",
+      "description": "Monster statblock for Rakshasa (CR 10), LE Medium outsider (native, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Common Rakshasa"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

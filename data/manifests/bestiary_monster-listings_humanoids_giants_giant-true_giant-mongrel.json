@@ -1,0 +1,18 @@
+{
+  "file": "giant-mongrel.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-mongrel/",
+  "source_name": "Monster: Giant, Mongrel",
+  "sections": [
+    {
+      "id": "giant_mongrel",
+      "title": "Mongrel Cave Giant",
+      "anchor_heading": "# Giant, Mongrel",
+      "description": "Monster statblock for Mongrel Cave Giant (CR 7), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Mongrel Giant"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

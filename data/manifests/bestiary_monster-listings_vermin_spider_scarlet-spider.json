@@ -1,0 +1,18 @@
+{
+  "file": "scarlet-spider.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/spider/scarlet-spider/",
+  "source_name": "Monster: Spider, Scarlet (Tiny)",
+  "sections": [
+    {
+      "id": "scarlet_spider",
+      "title": "Scarlet Spider",
+      "anchor_heading": "# Spider, Scarlet (Tiny)",
+      "description": "Monster statblock for Scarlet Spider (CR 1/4), N Tiny vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Spider, Scarlet"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

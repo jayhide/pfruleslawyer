@@ -1,0 +1,18 @@
+{
+  "file": "horseman-szuriel.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/horseman-of-the-apocalypse/horseman-szuriel/",
+  "source_name": "Monster: Horseman, Szuriel",
+  "sections": [
+    {
+      "id": "horseman_szuriel",
+      "title": "Szuriel",
+      "anchor_heading": "# Horseman, Szuriel",
+      "description": "Monster statblock for Szuriel (CR 28), NE Medium outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Szuriel Horseman"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

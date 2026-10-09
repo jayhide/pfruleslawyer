@@ -1,0 +1,16 @@
+{
+  "file": "syrinx.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/syrinx/",
+  "source_name": "Monster: Syrinx",
+  "sections": [
+    {
+      "id": "syrinx",
+      "title": "Syrinx",
+      "anchor_heading": "# Syrinx",
+      "description": "Monster statblock for Syrinx (CR 1/3), LE Medium humanoid (syrinx): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

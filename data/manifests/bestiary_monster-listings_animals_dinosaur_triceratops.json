@@ -1,0 +1,18 @@
+{
+  "file": "triceratops.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/triceratops/",
+  "source_name": "Monster: Dinosaur, Triceratops",
+  "sections": [
+    {
+      "id": "triceratops",
+      "title": "Triceratops",
+      "anchor_heading": "# Dinosaur, Triceratops",
+      "description": "Monster statblock for Triceratops (CR 8), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Triceratops Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

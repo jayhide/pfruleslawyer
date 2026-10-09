@@ -1,0 +1,18 @@
+{
+  "file": "dinosaur-dimetrodon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/dinosaur-dimetrodon/",
+  "source_name": "Monster: Dinosaur, Dimetrodon",
+  "sections": [
+    {
+      "id": "dinosaur_dimetrodon",
+      "title": "Dimetrodon",
+      "anchor_heading": "# Dinosaur, Dimetrodon",
+      "description": "Monster statblock for Dimetrodon (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Dimetrodon Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

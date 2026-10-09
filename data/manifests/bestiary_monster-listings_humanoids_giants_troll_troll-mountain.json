@@ -1,0 +1,18 @@
+{
+  "file": "troll-mountain.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/troll/troll-mountain/",
+  "source_name": "Monster: Troll, Mountain",
+  "sections": [
+    {
+      "id": "troll_mountain",
+      "title": "Troll, Mountain",
+      "anchor_heading": "# Troll, Mountain",
+      "description": "Monster statblock for Troll, Mountain (CR 14), CN Huge humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Mountain Troll"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

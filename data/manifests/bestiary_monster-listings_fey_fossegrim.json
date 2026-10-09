@@ -1,0 +1,16 @@
+{
+  "file": "fossegrim.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/fossegrim/",
+  "source_name": "Monster: Fossegrim",
+  "sections": [
+    {
+      "id": "fossegrim",
+      "title": "Fossegrim",
+      "anchor_heading": "# Fossegrim",
+      "description": "Monster statblock for Fossegrim (CR 4), NE Medium fey (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

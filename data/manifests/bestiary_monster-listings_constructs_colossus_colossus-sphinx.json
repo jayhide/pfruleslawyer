@@ -1,0 +1,16 @@
+{
+  "file": "colossus-sphinx.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/colossus/colossus-sphinx/",
+  "source_name": "Monster: Colossus, Sphinx",
+  "sections": [
+    {
+      "id": "colossus_sphinx",
+      "title": "Sphinx Colossus",
+      "anchor_heading": "# Colossus, Sphinx",
+      "description": "Monster statblock for Sphinx Colossus (CR 14/MR 4), N Gargantuan construct (colossus, mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

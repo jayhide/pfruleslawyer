@@ -1,0 +1,16 @@
+{
+  "file": "forge-spurned.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/forge-spurned/",
+  "source_name": "Monster: Forge Spurned",
+  "sections": [
+    {
+      "id": "forge_spurned",
+      "title": "Forge Spurned",
+      "anchor_heading": "# Forge Spurned",
+      "description": "Monster statblock for Forge Spurned (CR 5), NE Medium undead (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

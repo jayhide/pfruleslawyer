@@ -1,0 +1,16 @@
+{
+  "file": "chaos-beast.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/chaos-beast/",
+  "source_name": "Monster: Chaos Beast",
+  "sections": [
+    {
+      "id": "chaos_beast",
+      "title": "Chaos Beast",
+      "anchor_heading": "# Chaos Beast",
+      "description": "Monster statblock for Chaos Beast (CR 7), CN Medium outsider (chaotic, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

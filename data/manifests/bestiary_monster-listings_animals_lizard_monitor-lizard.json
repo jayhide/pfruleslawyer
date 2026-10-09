@@ -1,0 +1,16 @@
+{
+  "file": "monitor-lizard.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/lizard/monitor-lizard/",
+  "source_name": "Monster: Lizard, Monitor",
+  "sections": [
+    {
+      "id": "monitor_lizard",
+      "title": "Monitor Lizard",
+      "anchor_heading": "# Lizard, Monitor",
+      "description": "Monster statblock for Monitor Lizard (CR 2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

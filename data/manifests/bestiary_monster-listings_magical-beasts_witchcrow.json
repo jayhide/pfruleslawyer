@@ -1,0 +1,16 @@
+{
+  "file": "witchcrow.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/witchcrow/",
+  "source_name": "Monster: Witchcrow",
+  "sections": [
+    {
+      "id": "witchcrow",
+      "title": "Witchcrow",
+      "anchor_heading": "# Witchcrow",
+      "description": "Monster statblock for Witchcrow (CR 3), CE Small magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

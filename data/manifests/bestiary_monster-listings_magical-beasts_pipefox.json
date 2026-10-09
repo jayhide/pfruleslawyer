@@ -1,0 +1,16 @@
+{
+  "file": "pipefox.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/pipefox/",
+  "source_name": "Monster: Pipefox",
+  "sections": [
+    {
+      "id": "pipefox",
+      "title": "Pipefox",
+      "anchor_heading": "# Pipefox",
+      "description": "Monster statblock for Pipefox (CR 2), N Diminutive magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

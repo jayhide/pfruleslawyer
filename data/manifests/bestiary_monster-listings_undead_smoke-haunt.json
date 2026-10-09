@@ -1,0 +1,16 @@
+{
+  "file": "smoke-haunt.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/smoke-haunt/",
+  "source_name": "Monster: Smoke Haunt",
+  "sections": [
+    {
+      "id": "smoke_haunt",
+      "title": "Smoke Haunt",
+      "anchor_heading": "# Smoke Haunt",
+      "description": "Monster statblock for Smoke Haunt (CR 5), CE Small Undead (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "ogre-boss.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/ogre/ogre-boss/",
+  "source_name": "Monster: Ogre Boss",
+  "sections": [
+    {
+      "id": "ogre_boss",
+      "title": "Ogre Boss",
+      "anchor_heading": "# Ogre Boss",
+      "description": "Monster statblock for Ogre Boss (CR 7), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

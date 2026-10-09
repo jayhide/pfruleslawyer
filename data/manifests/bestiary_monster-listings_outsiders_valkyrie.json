@@ -1,0 +1,16 @@
+{
+  "file": "valkyrie.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/valkyrie/",
+  "source_name": "Monster: Valkyrie",
+  "sections": [
+    {
+      "id": "valkyrie",
+      "title": "Valkyrie",
+      "anchor_heading": "# Valkyrie",
+      "description": "Monster statblock for Valkyrie (CR 12), CN Medium outsider (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "golem-blood.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-blood/",
+  "source_name": "Monster: Golem, Blood",
+  "sections": [
+    {
+      "id": "golem_blood",
+      "title": "Blood Golem",
+      "anchor_heading": "# Golem, Blood",
+      "description": "Monster statblock for Blood Golem (CR 6), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "fish-giant-blowfish.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/fish/fish-giant-blowfish/",
+  "source_name": "Monster: Fish, Giant Blowfish",
+  "sections": [
+    {
+      "id": "fish_giant_blowfish",
+      "title": "Giant Blowfish",
+      "anchor_heading": "# Fish, Giant Blowfish",
+      "description": "Monster statblock for Giant Blowfish (CR 5), N Large animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giant Blowfish Fish"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

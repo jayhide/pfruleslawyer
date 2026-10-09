@@ -1,0 +1,16 @@
+{
+  "file": "golem-clockwork.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-clockwork/",
+  "source_name": "Monster: Golem, Clockwork",
+  "sections": [
+    {
+      "id": "golem_clockwork",
+      "title": "Clockwork Golem",
+      "anchor_heading": "# Golem, Clockwork",
+      "description": "Monster statblock for Clockwork Golem (CR 12), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

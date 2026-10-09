@@ -1,0 +1,16 @@
+{
+  "file": "scythe-tree.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/scythe-tree/",
+  "source_name": "Monster: Scythe Tree",
+  "sections": [
+    {
+      "id": "scythe_tree",
+      "title": "Scythe Tree",
+      "anchor_heading": "# Scythe Tree",
+      "description": "Monster statblock for Scythe Tree (CR 6), CE Huge plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

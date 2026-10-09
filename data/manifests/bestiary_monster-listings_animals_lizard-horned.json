@@ -1,0 +1,16 @@
+{
+  "file": "lizard-horned.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/lizard-horned/",
+  "source_name": "Monster: Lizard, Horned",
+  "sections": [
+    {
+      "id": "lizard_horned",
+      "title": "Horned Lizard",
+      "anchor_heading": "# Lizard, Horned",
+      "description": "Monster statblock for Horned Lizard (CR 1/6), N Diminutive animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

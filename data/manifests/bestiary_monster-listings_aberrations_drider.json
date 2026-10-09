@@ -1,0 +1,16 @@
+{
+  "file": "drider.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/drider/",
+  "source_name": "Monster: Drider",
+  "sections": [
+    {
+      "id": "drider",
+      "title": "Drider",
+      "anchor_heading": "# Drider",
+      "description": "Monster statblock for Drider (CR 7), CE Large aberration: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

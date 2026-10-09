@@ -1,0 +1,16 @@
+{
+  "file": "kobold.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/kobold/",
+  "source_name": "Monster: Kobold",
+  "sections": [
+    {
+      "id": "kobold",
+      "title": "Kobold",
+      "anchor_heading": "# Kobold",
+      "description": "Monster statblock for Kobold (CR 1/4), LE Small humanoid (reptilian): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

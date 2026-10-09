@@ -1,0 +1,16 @@
+{
+  "file": "giant-ocean.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-ocean/",
+  "source_name": "Monster: Giant, Ocean",
+  "sections": [
+    {
+      "id": "giant_ocean",
+      "title": "Ocean Giant",
+      "anchor_heading": "# Giant, Ocean",
+      "description": "Monster statblock for Ocean Giant (CR 14), CE Huge humanoid (aquatic, giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "gelatinous-cube-electric.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/gelatinous-cube/gelatinous-cube-electric/",
+  "source_name": "Monster: Gelatinous Cube (Electric)",
+  "sections": [
+    {
+      "id": "gelatinous_cube_electric",
+      "title": "Electric Cube",
+      "anchor_heading": "# Gelatinous Cube (Electric)",
+      "description": "Monster statblock for Electric Cube (CR 6), N Large ooze: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Gelatinous Cube"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

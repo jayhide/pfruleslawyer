@@ -1,0 +1,16 @@
+{
+  "file": "vampire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/vampire/",
+  "source_name": "Monster: Vampire",
+  "sections": [
+    {
+      "id": "vampire",
+      "title": "Vampire",
+      "anchor_heading": "# Vampire",
+      "description": "Monster statblock for Vampire (CR 9), CE Medium undead (augmented humanoid): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

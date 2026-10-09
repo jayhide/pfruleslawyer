@@ -1,0 +1,16 @@
+{
+  "file": "golem-glass.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-glass/",
+  "source_name": "Monster: Golem, Glass",
+  "sections": [
+    {
+      "id": "golem_glass",
+      "title": "Glass Golem",
+      "anchor_heading": "# Golem, Glass",
+      "description": "Monster statblock for Glass Golem (CR 8), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

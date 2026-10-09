@@ -1,0 +1,16 @@
+{
+  "file": "wickerman.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/wickerman/",
+  "source_name": "Monster: Wickerman",
+  "sections": [
+    {
+      "id": "wickerman",
+      "title": "Wickerman",
+      "anchor_heading": "# Wickerman",
+      "description": "Monster statblock for Wickerman (CR 13), N Colossal construct (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "snowking.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/snowking/",
+  "source_name": "Monster: Snowking",
+  "sections": [
+    {
+      "id": "snowking",
+      "title": "Snowking",
+      "anchor_heading": "# Snowking",
+      "description": "Monster statblock for Snowking (CR 10), NE Huge magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "whale-great-white.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/cetacean/whale/whale-great-white/",
+  "source_name": "Monster: Whale, Great White",
+  "sections": [
+    {
+      "id": "whale_great_white",
+      "title": "Great White Whale",
+      "anchor_heading": "# Whale, Great White",
+      "description": "Monster statblock for Great White Whale (CR 14), N Colossal animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

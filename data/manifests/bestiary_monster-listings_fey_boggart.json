@@ -1,0 +1,16 @@
+{
+  "file": "boggart.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/boggart/",
+  "source_name": "Monster: Boggart (PCS:OB)",
+  "sections": [
+    {
+      "id": "boggart",
+      "title": "Boggart",
+      "anchor_heading": "# Boggart (PCS:OB)",
+      "description": "Monster statblock for Boggart (CR 4), CE Small fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

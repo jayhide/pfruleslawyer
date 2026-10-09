@@ -1,0 +1,16 @@
+{
+  "file": "dhampir.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/dhampir/",
+  "source_name": "Monster: Dhampir",
+  "sections": [
+    {
+      "id": "dhampir",
+      "title": "Dhampir",
+      "anchor_heading": "# Dhampir",
+      "description": "Monster statblock for Dhampir (CR 1/2), CE Medium humanoid (dhampir): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

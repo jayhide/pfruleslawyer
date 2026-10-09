@@ -1,0 +1,16 @@
+{
+  "file": "sun-sentinel.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/sun-sentinel/",
+  "source_name": "Monster: Sun Sentinel",
+  "sections": [
+    {
+      "id": "sun_sentinel",
+      "title": "Sun Sentinel",
+      "anchor_heading": "# Sun Sentinel",
+      "description": "Monster statblock for Sun Sentinel (CR 10), N Large plant (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

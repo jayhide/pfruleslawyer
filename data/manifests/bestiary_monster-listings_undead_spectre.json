@@ -1,0 +1,16 @@
+{
+  "file": "spectre.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/spectre/",
+  "source_name": "Monster: Spectre",
+  "sections": [
+    {
+      "id": "spectre",
+      "title": "Spectre",
+      "anchor_heading": "# Spectre",
+      "description": "Monster statblock for Spectre (CR 7), LE Medium undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

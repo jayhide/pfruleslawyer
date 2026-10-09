@@ -1,0 +1,16 @@
+{
+  "file": "tick-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/tick-swarm/",
+  "source_name": "Monster: Tick Swarm",
+  "sections": [
+    {
+      "id": "tick_swarm",
+      "title": "Tick Swarm",
+      "anchor_heading": "# Tick Swarm",
+      "description": "Monster statblock for Tick Swarm (CR 9), N Fine vermin (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

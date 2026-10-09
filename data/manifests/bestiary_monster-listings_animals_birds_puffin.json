@@ -1,0 +1,16 @@
+{
+  "file": "puffin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/puffin/",
+  "source_name": "Monster: Puffin",
+  "sections": [
+    {
+      "id": "puffin",
+      "title": "Puffin",
+      "anchor_heading": "# Puffin",
+      "description": "Monster statblock for Puffin (CR 1/8), N Diminutive animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

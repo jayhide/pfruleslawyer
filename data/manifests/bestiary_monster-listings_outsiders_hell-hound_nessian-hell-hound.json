@@ -1,0 +1,18 @@
+{
+  "file": "nessian-hell-hound.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/hell-hound/nessian-hell-hound/",
+  "source_name": "Monster: Hell Hound, Nessian",
+  "sections": [
+    {
+      "id": "nessian_hell_hound",
+      "title": "Nessian Warhound",
+      "anchor_heading": "# Hell Hound, Nessian",
+      "description": "Monster statblock for Nessian Warhound (CR 9), LE Large outsider ( evil, extraplanar, fire, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Nessian Hell Hound"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

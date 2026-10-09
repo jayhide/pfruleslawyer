@@ -1,0 +1,16 @@
+{
+  "file": "troll-rock.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/troll/troll-rock/",
+  "source_name": "Monster: Troll, Rock",
+  "sections": [
+    {
+      "id": "troll_rock",
+      "title": "Rock Troll",
+      "anchor_heading": "# Troll, Rock",
+      "description": "Monster statblock for Rock Troll (CR 6), CE Large humanoid (earth, giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

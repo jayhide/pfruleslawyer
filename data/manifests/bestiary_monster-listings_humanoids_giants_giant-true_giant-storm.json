@@ -1,0 +1,16 @@
+{
+  "file": "giant-storm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-storm/",
+  "source_name": "Monster: Giant, Storm",
+  "sections": [
+    {
+      "id": "giant_storm",
+      "title": "Storm Giant",
+      "anchor_heading": "# Giant, Storm",
+      "description": "Monster statblock for Storm Giant (CR 13), CG Huge humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

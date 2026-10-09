@@ -1,0 +1,20 @@
+{
+  "file": "petitioner-hunted-abaddon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/petitioners/petitioner-hunted-abaddon/",
+  "source_name": "Monster: Petitioner, Hunted (Abaddon)",
+  "sections": [
+    {
+      "id": "petitioner_hunted_abaddon",
+      "title": "Hunted",
+      "anchor_heading": "# Petitioner, Hunted (Abaddon)",
+      "description": "Monster statblock for Hunted (CR 1), NE Medium outsider (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Abaddon",
+        "Petitioner, Hunted",
+        "Hunted Petitioner"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

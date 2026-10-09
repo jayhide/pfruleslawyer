@@ -1,0 +1,16 @@
+{
+  "file": "ghoul-leng.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ghoul/ghoul-leng/",
+  "source_name": "Monster: Ghoul, Leng",
+  "sections": [
+    {
+      "id": "ghoul_leng",
+      "title": "Leng Ghoul",
+      "anchor_heading": "# Ghoul, Leng",
+      "description": "Monster statblock for Leng Ghoul (CR 10), CE Medium undead (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

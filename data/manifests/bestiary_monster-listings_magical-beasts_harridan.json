@@ -1,0 +1,16 @@
+{
+  "file": "harridan.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/harridan/",
+  "source_name": "Monster: Harridan",
+  "sections": [
+    {
+      "id": "harridan",
+      "title": "Harridan",
+      "anchor_heading": "# Harridan",
+      "description": "Monster statblock for Harridan (CR 12), CE Huge Magical Beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

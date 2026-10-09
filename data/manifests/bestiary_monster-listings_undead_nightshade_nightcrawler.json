@@ -1,0 +1,18 @@
+{
+  "file": "nightcrawler.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/nightshade/nightcrawler/",
+  "source_name": "Monster: Nightshade, Nightcrawler",
+  "sections": [
+    {
+      "id": "nightcrawler",
+      "title": "Nightcrawler",
+      "anchor_heading": "# Nightshade, Nightcrawler",
+      "description": "Monster statblock for Nightcrawler (CR 18), CE Gargantuan undead (extraplanar, nightshade): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Nightcrawler Nightshade"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

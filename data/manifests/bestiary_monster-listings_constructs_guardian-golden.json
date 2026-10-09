@@ -1,0 +1,16 @@
+{
+  "file": "guardian-golden.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/guardian-golden/",
+  "source_name": "Monster: Guardian, Golden",
+  "sections": [
+    {
+      "id": "guardian_golden",
+      "title": "Golden Guardian",
+      "anchor_heading": "# Guardian, Golden",
+      "description": "Monster statblock for Golden Guardian (CR 6), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

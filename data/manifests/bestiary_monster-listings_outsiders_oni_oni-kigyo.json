@@ -1,0 +1,18 @@
+{
+  "file": "oni-kigyo.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/oni/oni-kigyo/",
+  "source_name": "Monster: Oni, Kigyo",
+  "sections": [
+    {
+      "id": "oni_kigyo",
+      "title": "Kigyo",
+      "anchor_heading": "# Oni, Kigyo",
+      "description": "Monster statblock for Kigyo (CR 6), LE Medium outsider (aquatic, native, oni, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Kigyo Oni"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

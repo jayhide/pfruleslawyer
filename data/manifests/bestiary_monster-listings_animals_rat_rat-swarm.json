@@ -1,0 +1,16 @@
+{
+  "file": "rat-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/rat/rat-swarm/",
+  "source_name": "Monster: Rat Swarm",
+  "sections": [
+    {
+      "id": "rat_swarm",
+      "title": "Rat Swarm",
+      "anchor_heading": "# Rat Swarm",
+      "description": "Monster statblock for Rat Swarm (CR 2), N Tiny animal (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "necrophidius.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/necrophidius/",
+  "source_name": "Monster: Necrophidius",
+  "sections": [
+    {
+      "id": "necrophidius",
+      "title": "Necrophidius",
+      "anchor_heading": "# Necrophidius",
+      "description": "Monster statblock for Necrophidius (CR 3), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

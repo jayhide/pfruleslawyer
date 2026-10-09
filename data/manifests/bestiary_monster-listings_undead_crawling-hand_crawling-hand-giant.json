@@ -1,0 +1,18 @@
+{
+  "file": "crawling-hand-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/crawling-hand/crawling-hand-giant/",
+  "source_name": "Monster: Crawling Hand, Giant",
+  "sections": [
+    {
+      "id": "crawling_hand_giant",
+      "title": "Crawling Hand, Giant",
+      "anchor_heading": "# Crawling Hand, Giant",
+      "description": "Monster statblock for Crawling Hand, Giant (CR 5), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giant Crawling Hand"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

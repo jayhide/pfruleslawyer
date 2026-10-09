@@ -1,0 +1,18 @@
+{
+  "file": "giant-spider.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/spider/giant-spider/",
+  "source_name": "Monster: Spider, Giant (Medium)",
+  "sections": [
+    {
+      "id": "giant_spider",
+      "title": "Giant Spider",
+      "anchor_heading": "# Spider, Giant (Medium)",
+      "description": "Monster statblock for Giant Spider (CR 1), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Spider, Giant"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

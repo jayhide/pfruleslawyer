@@ -1,0 +1,18 @@
+{
+  "file": "zombie-spore.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/zombie/zombie-spore/",
+  "source_name": "Monster: Zombie, Spore",
+  "sections": [
+    {
+      "id": "zombie_spore",
+      "title": "Giant Ant Spore Zombie",
+      "anchor_heading": "# Zombie, Spore",
+      "description": "Monster statblock for Giant Ant Spore Zombie (CR 3), CE Medium undead (augmented vermin): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Spore Zombie"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

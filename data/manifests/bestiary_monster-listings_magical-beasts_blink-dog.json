@@ -1,0 +1,16 @@
+{
+  "file": "blink-dog.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/blink-dog/",
+  "source_name": "Monster: Blink Dog",
+  "sections": [
+    {
+      "id": "blink_dog",
+      "title": "Blink Dog",
+      "anchor_heading": "# Blink Dog",
+      "description": "Monster statblock for Blink Dog (CR 2), LG Medium magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

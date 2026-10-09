@@ -1,0 +1,16 @@
+{
+  "file": "leechroot.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/leechroot/",
+  "source_name": "Monster: Leechroot",
+  "sections": [
+    {
+      "id": "leechroot",
+      "title": "Leechroot",
+      "anchor_heading": "# Leechroot",
+      "description": "Monster statblock for Leechroot (CR 4), NE Large undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

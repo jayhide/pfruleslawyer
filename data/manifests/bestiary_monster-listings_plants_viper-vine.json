@@ -1,0 +1,16 @@
+{
+  "file": "viper-vine.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/viper-vine/",
+  "source_name": "Monster: Viper Vine",
+  "sections": [
+    {
+      "id": "viper_vine",
+      "title": "Viper Vine",
+      "anchor_heading": "# Viper Vine",
+      "description": "Monster statblock for Viper Vine (CR 13), N Large plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

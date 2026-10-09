@@ -1,0 +1,20 @@
+{
+  "file": "demon-kalavakus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-kalavakus/",
+  "source_name": "Monster: Demon, Kalavakus (Horned Demon)",
+  "sections": [
+    {
+      "id": "demon_kalavakus",
+      "title": "Horned Demon",
+      "anchor_heading": "# Demon, Kalavakus (Horned Demon)",
+      "description": "Monster statblock for Horned Demon (Kalavakus) (CR 10), CE Medium outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Kalavakus",
+        "Demon, Kalavakus",
+        "Kalavakus Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

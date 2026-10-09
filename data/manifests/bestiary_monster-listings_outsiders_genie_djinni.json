@@ -1,0 +1,18 @@
+{
+  "file": "djinni.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/genie/djinni/",
+  "source_name": "Monster: Genie, Djinni",
+  "sections": [
+    {
+      "id": "djinni",
+      "title": "Djinni",
+      "anchor_heading": "# Genie, Djinni",
+      "description": "Monster statblock for Djinni (CR 5), CG Large outsider (air, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Djinni Genie"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

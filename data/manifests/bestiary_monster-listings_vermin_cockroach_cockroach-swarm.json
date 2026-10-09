@@ -1,0 +1,16 @@
+{
+  "file": "cockroach-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/cockroach/cockroach-swarm/",
+  "source_name": "Monster: Cockroach Swarm",
+  "sections": [
+    {
+      "id": "cockroach_swarm",
+      "title": "Cockroach Swarm",
+      "anchor_heading": "# Cockroach Swarm",
+      "description": "Monster statblock for Cockroach Swarm (CR 2), N Diminutive vermin (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

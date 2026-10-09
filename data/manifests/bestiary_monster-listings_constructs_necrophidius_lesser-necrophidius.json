@@ -1,0 +1,16 @@
+{
+  "file": "lesser-necrophidius.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/necrophidius/lesser-necrophidius/",
+  "source_name": "Monster: Necrophidius, Lesser",
+  "sections": [
+    {
+      "id": "lesser_necrophidius",
+      "title": "Lesser Necrophidius",
+      "anchor_heading": "# Necrophidius, Lesser",
+      "description": "Monster statblock for Lesser Necrophidius (CR 2), N Small construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

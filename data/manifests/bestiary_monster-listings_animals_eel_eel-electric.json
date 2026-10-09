@@ -1,0 +1,16 @@
+{
+  "file": "eel-electric.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/eel/eel-electric/",
+  "source_name": "Monster: Eel, Electric",
+  "sections": [
+    {
+      "id": "eel_electric",
+      "title": "Electric Eel",
+      "anchor_heading": "# Eel, Electric",
+      "description": "Monster statblock for Electric Eel (CR 2), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

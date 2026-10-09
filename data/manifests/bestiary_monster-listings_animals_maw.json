@@ -1,0 +1,16 @@
+{
+  "file": "maw.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/maw/",
+  "source_name": "Monster: Maw",
+  "sections": [
+    {
+      "id": "maw",
+      "title": "Maw",
+      "anchor_heading": "# Maw",
+      "description": "Monster statblock for Maw (CR 2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "death-dog.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/death-dog/",
+  "source_name": "Monster: Death Dog",
+  "sections": [
+    {
+      "id": "death_dog",
+      "title": "Death Dog",
+      "anchor_heading": "# Death Dog",
+      "description": "Monster statblock for Death Dog (CR 2), NE Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

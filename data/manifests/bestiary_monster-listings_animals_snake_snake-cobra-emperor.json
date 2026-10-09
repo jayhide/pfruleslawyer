@@ -1,0 +1,19 @@
+{
+  "file": "snake-cobra-emperor.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/snake/snake-cobra-emperor/",
+  "source_name": "Monster: Snake, Cobra (Emperor)",
+  "sections": [
+    {
+      "id": "snake_cobra_emperor",
+      "title": "Emperor Cobra",
+      "anchor_heading": "# Snake, Cobra (Emperor)",
+      "description": "Monster statblock for Emperor Cobra (CR 5), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Snake, Cobra",
+        "Cobra Snake"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

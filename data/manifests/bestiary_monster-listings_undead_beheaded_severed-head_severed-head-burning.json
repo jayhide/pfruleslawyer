@@ -1,0 +1,18 @@
+{
+  "file": "severed-head-burning.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/beheaded/severed-head/severed-head-burning/",
+  "source_name": "Monster: Beheaded, Burning",
+  "sections": [
+    {
+      "id": "severed_head_burning",
+      "title": "Burning Severed Head",
+      "anchor_heading": "# Beheaded, Burning",
+      "description": "Monster statblock for Burning Severed Head (CR 1/2), NE Tiny undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Burning Beheaded"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

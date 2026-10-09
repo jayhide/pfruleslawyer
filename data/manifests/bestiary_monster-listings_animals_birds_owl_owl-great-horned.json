@@ -1,0 +1,16 @@
+{
+  "file": "owl-great-horned.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/owl/owl-great-horned/",
+  "source_name": "Monster: Owl, Great Horned",
+  "sections": [
+    {
+      "id": "owl_great_horned",
+      "title": "Great Horned Owl",
+      "anchor_heading": "# Owl, Great Horned",
+      "description": "Monster statblock for Great Horned Owl (CR 1/2), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

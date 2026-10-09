@@ -1,0 +1,18 @@
+{
+  "file": "cetacean-crimson-whale.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/cetacean/cetacean-crimson-whale/",
+  "source_name": "Monster: Cetacean, Crimson Whale",
+  "sections": [
+    {
+      "id": "cetacean_crimson_whale",
+      "title": "Crimson Whale",
+      "anchor_heading": "# Cetacean, Crimson Whale",
+      "description": "Monster statblock for Crimson Whale (CR 8), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Crimson Whale Cetacean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

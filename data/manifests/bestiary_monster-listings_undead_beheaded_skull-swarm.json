@@ -1,0 +1,18 @@
+{
+  "file": "skull-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/beheaded/skull-swarm/",
+  "source_name": "Monster: Beheaded, Swarm",
+  "sections": [
+    {
+      "id": "skull_swarm",
+      "title": "Skull Swarm",
+      "anchor_heading": "# Beheaded, Swarm",
+      "description": "Monster statblock for Skull Swarm (CR 1), NE Tiny undead (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Swarm Beheaded"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

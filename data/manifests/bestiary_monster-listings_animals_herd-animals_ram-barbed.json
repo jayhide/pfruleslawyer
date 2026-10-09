@@ -1,0 +1,16 @@
+{
+  "file": "ram-barbed.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/ram-barbed/",
+  "source_name": "Monster: Herd Animal, Ram, Barbed",
+  "sections": [
+    {
+      "id": "ram_barbed",
+      "title": "Barbed Ram",
+      "anchor_heading": "# Herd Animal, Ram, Barbed",
+      "description": "Monster statblock for Barbed Ram (CR 2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

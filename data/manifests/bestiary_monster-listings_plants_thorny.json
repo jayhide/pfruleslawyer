@@ -1,0 +1,16 @@
+{
+  "file": "thorny.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/thorny/",
+  "source_name": "Monster: Thorny",
+  "sections": [
+    {
+      "id": "thorny",
+      "title": "Thorny",
+      "anchor_heading": "# Thorny",
+      "description": "Monster statblock for Thorny (CR 3), N Medium plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

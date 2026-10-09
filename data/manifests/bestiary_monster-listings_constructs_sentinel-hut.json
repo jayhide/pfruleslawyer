@@ -1,0 +1,16 @@
+{
+  "file": "sentinel-hut.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/sentinel-hut/",
+  "source_name": "Monster: Sentinel Hut",
+  "sections": [
+    {
+      "id": "sentinel_hut",
+      "title": "Sentinel Hut",
+      "anchor_heading": "# Sentinel Hut",
+      "description": "Monster statblock for Sentinel Hut (CR 8), N Huge construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

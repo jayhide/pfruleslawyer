@@ -1,0 +1,16 @@
+{
+  "file": "hive-warrior.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/hive/hive-warrior/",
+  "source_name": "Monster: Hive Warrior",
+  "sections": [
+    {
+      "id": "hive_warrior",
+      "title": "Hive Warrior",
+      "anchor_heading": "# Hive Warrior",
+      "description": "Monster statblock for Hive Warrior (CR 5), NE Medium aberration (hive): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

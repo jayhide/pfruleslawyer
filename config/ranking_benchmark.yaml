@@ -68,3 +68,21 @@ cases:
       - {title: "Grappled", source: "Conditions", top: 3}
       - {title: "Standard Actions: Cast a Spell", source: "Combat Rules", top: 3}
       - {title: "Grapple", source: "Combat Rules", top: 5}
+
+  - name: barbazu-alias
+    query: "How does a barbazu's infernal wound interact with magical healing?"
+    note: >
+      Monster statblocks are title-only. The page is "Devil, Barbazu (Bearded
+      Devil)" and the statblock is "Bearded Devil (Barbazu)"; the question uses
+      the alternate name alone, which only the section's alias index key matches.
+    expect:
+      - {title: "Bearded Devil", source: "Monster", top: 3}
+
+  - name: nalfeshnee-demon
+    query: "Can a nalfeshnee demon use its unholy nimbus while flying?"
+    note: >
+      The statblock name "Nalfeshnee" is followed by "demon" in the question;
+      the comma-flipped page title "Nalfeshnee Demon" is an alias, and the
+      longest-name rule must not leave the monster without credit.
+    expect:
+      - {title: "Nalfeshnee", source: "Monster", top: 3}

@@ -1,0 +1,16 @@
+{
+  "file": "mandragora.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/mandragora/",
+  "source_name": "Monster: Mandragora",
+  "sections": [
+    {
+      "id": "mandragora",
+      "title": "Mandragora",
+      "anchor_heading": "# Mandragora",
+      "description": "Monster statblock for Mandragora (CR 4), CE Small plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

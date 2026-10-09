@@ -1,0 +1,16 @@
+{
+  "file": "horse-advanced.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/horse/horse-advanced/",
+  "source_name": "Monster: Horse, Advanced",
+  "sections": [
+    {
+      "id": "horse_advanced",
+      "title": "Advanced Horse",
+      "anchor_heading": "# Horse, Advanced",
+      "description": "Monster statblock for Advanced Horse (CR 2), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

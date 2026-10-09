@@ -1,0 +1,16 @@
+{
+  "file": "xiao.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/xiao/",
+  "source_name": "Monster: Xiao",
+  "sections": [
+    {
+      "id": "xiao",
+      "title": "Xiao",
+      "anchor_heading": "# Xiao",
+      "description": "Monster statblock for Xiao (CR 2), CN Tiny magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

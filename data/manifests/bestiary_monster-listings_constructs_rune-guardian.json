@@ -1,0 +1,16 @@
+{
+  "file": "rune-guardian.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/rune-guardian/",
+  "source_name": "Monster: Rune Guardian",
+  "sections": [
+    {
+      "id": "rune_guardian",
+      "title": "Rune Guardian",
+      "anchor_heading": "# Rune Guardian",
+      "description": "Monster statblock for Rune Guardian (CR 1), N Tiny construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

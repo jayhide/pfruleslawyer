@@ -1,0 +1,16 @@
+{
+  "file": "golem-wax.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-wax/",
+  "source_name": "Monster: Golem, Wax",
+  "sections": [
+    {
+      "id": "golem_wax",
+      "title": "Wax Golem",
+      "anchor_heading": "# Golem, Wax",
+      "description": "Monster statblock for Wax Golem (CR 3), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

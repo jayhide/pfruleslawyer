@@ -1,0 +1,16 @@
+{
+  "file": "clawbat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/clawbat/",
+  "source_name": "Monster: Clawbat",
+  "sections": [
+    {
+      "id": "clawbat",
+      "title": "Clawbat",
+      "anchor_heading": "# Clawbat",
+      "description": "Monster statblock for Clawbat (CR 1), N Small magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

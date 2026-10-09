@@ -1,0 +1,18 @@
+{
+  "file": "elasmosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/elasmosaurus/",
+  "source_name": "Monster: Dinosaur, Elasmosaurus",
+  "sections": [
+    {
+      "id": "elasmosaurus",
+      "title": "Elasmosarus",
+      "anchor_heading": "# Dinosaur, Elasmosaurus",
+      "description": "Monster statblock for Elasmosarus (CR 7), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Elasmosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

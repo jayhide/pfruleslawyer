@@ -1,0 +1,18 @@
+{
+  "file": "piscodaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/piscodaemon/",
+  "source_name": "Monster: Daemon, Piscodaemon",
+  "sections": [
+    {
+      "id": "piscodaemon",
+      "title": "Piscodaemon",
+      "anchor_heading": "# Daemon, Piscodaemon",
+      "description": "Monster statblock for Piscodaemon (CR 10), NE Medium outsider (aquatic, daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Piscodaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

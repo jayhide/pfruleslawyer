@@ -1,0 +1,16 @@
+{
+  "file": "golem-cannon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-cannon/",
+  "source_name": "Monster: Golem, Cannon",
+  "sections": [
+    {
+      "id": "golem_cannon",
+      "title": "Cannon Golem",
+      "anchor_heading": "# Golem, Cannon",
+      "description": "Monster statblock for Cannon Golem (CR 15), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "sangudaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/sangudaemon/",
+  "source_name": "Monster: Daemon, Sangudaemon",
+  "sections": [
+    {
+      "id": "sangudaemon",
+      "title": "Sangudaemon",
+      "anchor_heading": "# Daemon, Sangudaemon",
+      "description": "Monster statblock for Sangudaemon (CR 9), NE Medium outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Sangudaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

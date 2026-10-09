@@ -1,0 +1,16 @@
+{
+  "file": "spider-eater.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/spider-eater/",
+  "source_name": "Monster: Spider Eater",
+  "sections": [
+    {
+      "id": "spider_eater",
+      "title": "Spider Eater",
+      "anchor_heading": "# Spider Eater",
+      "description": "Monster statblock for Spider Eater (CR 5), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

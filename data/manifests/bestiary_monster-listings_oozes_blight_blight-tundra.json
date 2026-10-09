@@ -1,0 +1,16 @@
+{
+  "file": "blight-tundra.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/blight/blight-tundra/",
+  "source_name": "Monster: Blight, Tundra",
+  "sections": [
+    {
+      "id": "blight_tundra",
+      "title": "Tundra Blight",
+      "anchor_heading": "# Blight, Tundra",
+      "description": "Monster statblock for Tundra Blight (CR 16), NE Medium ooze (blight, cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

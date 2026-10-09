@@ -1,0 +1,18 @@
+{
+  "file": "protean-ibshaunet.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/protean/protean-ibshaunet/",
+  "source_name": "Monster: Protean, Ibshaunet",
+  "sections": [
+    {
+      "id": "protean_ibshaunet",
+      "title": "Ibshaunet",
+      "anchor_heading": "# Protean, Ibshaunet",
+      "description": "Monster statblock for Ibshaunet (CR 11), CN Huge outsider (chaotic, extraplanar, protean, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ibshaunet Protean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

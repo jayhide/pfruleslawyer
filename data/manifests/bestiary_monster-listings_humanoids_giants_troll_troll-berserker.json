@@ -1,0 +1,16 @@
+{
+  "file": "troll-berserker.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/troll/troll-berserker/",
+  "source_name": "Monster: Troll Berserker",
+  "sections": [
+    {
+      "id": "troll_berserker",
+      "title": "Troll Berserker",
+      "anchor_heading": "# Troll Berserker",
+      "description": "Monster statblock for Troll Berserker (CR 9), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

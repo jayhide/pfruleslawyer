@@ -1,0 +1,18 @@
+{
+  "file": "dinosaur-giganotosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/dinosaur-giganotosaurus/",
+  "source_name": "Monster: Dinosaur, Giganotosaurus",
+  "sections": [
+    {
+      "id": "dinosaur_giganotosaurus",
+      "title": "Giganotosaurus",
+      "anchor_heading": "# Dinosaur, Giganotosaurus",
+      "description": "Monster statblock for Giganotosaurus (CR 13), N Colossal animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giganotosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "worg.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/worg/",
+  "source_name": "Monster: Worg",
+  "sections": [
+    {
+      "id": "worg",
+      "title": "Worg",
+      "anchor_heading": "# Worg",
+      "description": "Monster statblock for Worg (CR 2), NE Medium magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

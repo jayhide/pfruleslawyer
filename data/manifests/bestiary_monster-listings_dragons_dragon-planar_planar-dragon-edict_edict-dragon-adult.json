@@ -1,0 +1,16 @@
+{
+  "file": "edict-dragon-adult.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon-planar/planar-dragon-edict/edict-dragon-adult/",
+  "source_name": "Monster: Edict Dragon, Adult",
+  "sections": [
+    {
+      "id": "edict_dragon_adult",
+      "title": "Adult Edict Dragon",
+      "anchor_heading": "# Edict Dragon, Adult",
+      "description": "Monster statblock for Adult Edict Dragon (CR 16), LN Huge dragon (extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

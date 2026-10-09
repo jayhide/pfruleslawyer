@@ -1,0 +1,16 @@
+{
+  "file": "stag-emperor.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/stag-emperor/",
+  "source_name": "Monster: Stag, Emperor",
+  "sections": [
+    {
+      "id": "stag_emperor",
+      "title": "Emperor Stag",
+      "anchor_heading": "# Stag, Emperor",
+      "description": "Monster statblock for Emperor Stag (CR 3), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

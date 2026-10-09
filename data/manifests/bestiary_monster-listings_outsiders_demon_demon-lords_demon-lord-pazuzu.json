@@ -1,0 +1,18 @@
+{
+  "file": "demon-lord-pazuzu.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-lords/demon-lord-pazuzu/",
+  "source_name": "Monster: Demon Lord, Pazuzu",
+  "sections": [
+    {
+      "id": "demon_lord_pazuzu",
+      "title": "Pazuzu",
+      "anchor_heading": "# Demon Lord, Pazuzu",
+      "description": "Monster statblock for Pazuzu (CR 30), CE Large outsider (air, chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Pazuzu Demon Lord"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

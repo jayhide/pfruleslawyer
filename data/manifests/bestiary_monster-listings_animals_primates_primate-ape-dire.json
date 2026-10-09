@@ -1,0 +1,20 @@
+{
+  "file": "primate-ape-dire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/primates/primate-ape-dire/",
+  "source_name": "Monster: Primate, Ape (Dire)",
+  "sections": [
+    {
+      "id": "primate_ape_dire",
+      "title": "Dire Ape",
+      "anchor_heading": "# Primate, Ape (Dire)",
+      "description": "Monster statblock for Dire Ape (Gigantopithecus) (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Gigantopithecus",
+        "Primate, Ape",
+        "Ape Primate"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

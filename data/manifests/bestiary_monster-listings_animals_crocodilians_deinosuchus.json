@@ -1,0 +1,18 @@
+{
+  "file": "deinosuchus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/crocodilians/deinosuchus/",
+  "source_name": "Monster: Crocodilian, Deinosuchus",
+  "sections": [
+    {
+      "id": "deinosuchus",
+      "title": "Deinosuchus",
+      "anchor_heading": "# Crocodilian, Deinosuchus",
+      "description": "Monster statblock for Deinosuchus (CR 8), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Deinosuchus Crocodilian"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

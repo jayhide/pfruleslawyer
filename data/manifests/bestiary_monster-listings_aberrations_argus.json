@@ -1,0 +1,16 @@
+{
+  "file": "argus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/argus/",
+  "source_name": "Monster: Argus",
+  "sections": [
+    {
+      "id": "argus",
+      "title": "Argus",
+      "anchor_heading": "# Argus",
+      "description": "Monster statblock for Argus (CR 13/MR 6), LN Gargantuan aberration (Mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

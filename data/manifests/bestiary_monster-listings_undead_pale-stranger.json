@@ -1,0 +1,16 @@
+{
+  "file": "pale-stranger.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/pale-stranger/",
+  "source_name": "Monster: Pale Stranger",
+  "sections": [
+    {
+      "id": "pale_stranger",
+      "title": "Pale Stranger",
+      "anchor_heading": "# Pale Stranger",
+      "description": "Monster statblock for Pale Stranger (CR 10), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "meerkat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/meerkat/",
+  "source_name": "Monster: Meerkat",
+  "sections": [
+    {
+      "id": "meerkat",
+      "title": "Meerkat",
+      "anchor_heading": "# Meerkat",
+      "description": "Monster statblock for Meerkat (CR 1/4), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

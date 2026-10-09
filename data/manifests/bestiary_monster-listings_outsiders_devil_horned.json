@@ -1,0 +1,20 @@
+{
+  "file": "horned.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/horned/",
+  "source_name": "Monster: Devil, Cornugon (Horned Devil)",
+  "sections": [
+    {
+      "id": "horned",
+      "title": "Horned Devil",
+      "anchor_heading": "# Devil, Cornugon (Horned Devil)",
+      "description": "Monster statblock for Horned Devil (Cornugon) (CR 16), LE Large outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Cornugon",
+        "Devil, Cornugon",
+        "Cornugon Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

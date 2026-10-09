@@ -1,0 +1,16 @@
+{
+  "file": "the-scarecrow.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/the-scarecrow/",
+  "source_name": "Monster: The Scarecrow",
+  "sections": [
+    {
+      "id": "the_scarecrow",
+      "title": "The Scarecrow",
+      "anchor_heading": "# The Scarecrow",
+      "description": "Monster statblock for The Scarecrow (CR 8), CE Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

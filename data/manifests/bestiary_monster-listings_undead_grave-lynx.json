@@ -1,0 +1,16 @@
+{
+  "file": "grave-lynx.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/grave-lynx/",
+  "source_name": "Monster: Grave Lynx",
+  "sections": [
+    {
+      "id": "grave_lynx",
+      "title": "Grave Lynx",
+      "anchor_heading": "# Grave Lynx",
+      "description": "Monster statblock for Grave Lynx (CR 6), NE Large undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

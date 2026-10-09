@@ -1,0 +1,18 @@
+{
+  "file": "fish-giant-stargazer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/fish-giant-stargazer/",
+  "source_name": "Monster: Fish, Giant Stargazer",
+  "sections": [
+    {
+      "id": "fish_giant_stargazer",
+      "title": "Giant Stargazer",
+      "anchor_heading": "# Fish, Giant Stargazer",
+      "description": "Monster statblock for Giant Stargazer (CR 4), N Medium animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giant Stargazer Fish"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

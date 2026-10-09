@@ -1,0 +1,16 @@
+{
+  "file": "dodo.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/dodo/",
+  "source_name": "Monster: Dodo",
+  "sections": [
+    {
+      "id": "dodo",
+      "title": "Dodo",
+      "anchor_heading": "# Dodo",
+      "description": "Monster statblock for Dodo (CR 1/4), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

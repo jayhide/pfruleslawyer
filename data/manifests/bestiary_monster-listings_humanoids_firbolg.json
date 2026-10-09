@@ -1,0 +1,16 @@
+{
+  "file": "firbolg.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/firbolg/",
+  "source_name": "Monster: Firbolg",
+  "sections": [
+    {
+      "id": "firbolg",
+      "title": "Firbolg",
+      "anchor_heading": "# Firbolg",
+      "description": "Monster statblock for Firbolg (CR 4), N Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

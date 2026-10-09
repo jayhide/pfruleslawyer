@@ -1,0 +1,18 @@
+{
+  "file": "psychopomp-morbai.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/psychopomp/psychopomp-morbai/",
+  "source_name": "Monster: Psychopomp, Morbai",
+  "sections": [
+    {
+      "id": "psychopomp_morbai",
+      "title": "Morbai",
+      "anchor_heading": "# Psychopomp, Morbai",
+      "description": "Monster statblock for Morbai (CR 6), N Small outsider (extraplanar, psychopomp): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Morbai Psychopomp"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

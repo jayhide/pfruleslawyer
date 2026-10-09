@@ -1,0 +1,16 @@
+{
+  "file": "rougarou.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/rougarou/",
+  "source_name": "Monster: Rougarou",
+  "sections": [
+    {
+      "id": "rougarou",
+      "title": "Rougarou",
+      "anchor_heading": "# Rougarou",
+      "description": "Monster statblock for Rougarou (CR 1/2), LN Medium humanoid (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

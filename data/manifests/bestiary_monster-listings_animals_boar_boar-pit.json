@@ -1,0 +1,16 @@
+{
+  "file": "boar-pit.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/boar/boar-pit/",
+  "source_name": "Monster: Boar, Pit",
+  "sections": [
+    {
+      "id": "boar_pit",
+      "title": "Pit Boar",
+      "anchor_heading": "# Boar, Pit",
+      "description": "Monster statblock for Pit Boar (CR 1), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

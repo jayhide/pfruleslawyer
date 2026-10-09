@@ -1,0 +1,18 @@
+{
+  "file": "protean-naunet.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/protean/protean-naunet/",
+  "source_name": "Monster: Protean, Naunet",
+  "sections": [
+    {
+      "id": "protean_naunet",
+      "title": "Protean, Naunet",
+      "anchor_heading": "# Protean, Naunet",
+      "description": "Monster statblock for Protean, Naunet (CR 7), CN Large outsider (chaotic, extraplanar, protean, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Naunet Protean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

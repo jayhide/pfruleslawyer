@@ -1,0 +1,18 @@
+{
+  "file": "aeon-synesis.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/aeon/aeon-synesis/",
+  "source_name": "Monster: Aeon, Synesis",
+  "sections": [
+    {
+      "id": "aeon_synesis",
+      "title": "Synesis",
+      "anchor_heading": "# Aeon, Synesis",
+      "description": "Monster statblock for Synesis (CR 4), N Medium outsider (aeon, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Synesis Aeon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

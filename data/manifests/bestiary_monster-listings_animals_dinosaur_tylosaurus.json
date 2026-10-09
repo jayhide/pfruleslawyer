@@ -1,0 +1,18 @@
+{
+  "file": "tylosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/tylosaurus/",
+  "source_name": "Monster: Dinosaur, Tylosaurus",
+  "sections": [
+    {
+      "id": "tylosaurus",
+      "title": "Tylosaurus",
+      "anchor_heading": "# Dinosaur, Tylosaurus",
+      "description": "Monster statblock for Tylosaurus (CR 8), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Tylosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

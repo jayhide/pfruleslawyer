@@ -1,0 +1,18 @@
+{
+  "file": "great-old-one-hastur.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/great-old-ones/great-old-one-hastur/",
+  "source_name": "Monster: Great Old One, Hastur",
+  "sections": [
+    {
+      "id": "great_old_one_hastur",
+      "title": "Hastur",
+      "anchor_heading": "# Great Old One, Hastur",
+      "description": "Monster statblock for Hastur (CR 29), CE Medium aberration (chaotic, evil, Great Old One): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hastur Great Old One"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

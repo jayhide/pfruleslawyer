@@ -1,0 +1,18 @@
+{
+  "file": "div-bushyasta.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/divs/div-bushyasta/",
+  "source_name": "Monster: Div, Bushyasta",
+  "sections": [
+    {
+      "id": "div_bushyasta",
+      "title": "Bushyasta",
+      "anchor_heading": "# Div, Bushyasta",
+      "description": "Monster statblock for Bushyasta (CR 6), NE Medium outsider (div, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Bushyasta Div"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

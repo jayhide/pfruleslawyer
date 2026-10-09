@@ -1,0 +1,16 @@
+{
+  "file": "adult-red-dragon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/chromatic-red/adult-red-dragon/",
+  "source_name": "Monster: Red Dragon, Adult",
+  "sections": [
+    {
+      "id": "adult_red_dragon",
+      "title": "Adult Red Dragon",
+      "anchor_heading": "# Red Dragon, Adult",
+      "description": "Monster statblock for Adult Red Dragon (CR 14), CE Huge dragon (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

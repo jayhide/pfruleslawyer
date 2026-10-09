@@ -1,0 +1,16 @@
+{
+  "file": "fear-eater.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/fear-eater/",
+  "source_name": "Monster: Fear Eater",
+  "sections": [
+    {
+      "id": "fear_eater",
+      "title": "Fear Eater",
+      "anchor_heading": "# Fear Eater",
+      "description": "Monster statblock for Fear Eater (CR 5), NE Medium fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

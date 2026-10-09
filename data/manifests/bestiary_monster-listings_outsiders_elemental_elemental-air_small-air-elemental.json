@@ -1,0 +1,16 @@
+{
+  "file": "small-air-elemental.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/elemental/elemental-air/small-air-elemental/",
+  "source_name": "Monster: Air Elemental, Small",
+  "sections": [
+    {
+      "id": "small_air_elemental",
+      "title": "Small Air Elemental",
+      "anchor_heading": "# Air Elemental, Small",
+      "description": "Monster statblock for Small Air Elemental (CR 1), N Small outsider (air, elemental, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

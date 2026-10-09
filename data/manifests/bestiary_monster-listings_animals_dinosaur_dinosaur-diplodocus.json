@@ -1,0 +1,18 @@
+{
+  "file": "dinosaur-diplodocus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/dinosaur-diplodocus/",
+  "source_name": "Monster: Dinosaur, Diplodocus",
+  "sections": [
+    {
+      "id": "dinosaur_diplodocus",
+      "title": "Diplodocus",
+      "anchor_heading": "# Dinosaur, Diplodocus",
+      "description": "Monster statblock for Diplodocus (CR 12), N Colossal animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Diplodocus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

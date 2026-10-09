@@ -1,0 +1,16 @@
+{
+  "file": "baku.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/baku/",
+  "source_name": "Monster: Baku",
+  "sections": [
+    {
+      "id": "baku",
+      "title": "Baku",
+      "anchor_heading": "# Baku",
+      "description": "Monster statblock for Baku (CR 8), N Medium magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

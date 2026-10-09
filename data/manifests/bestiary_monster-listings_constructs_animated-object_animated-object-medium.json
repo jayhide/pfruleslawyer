@@ -1,0 +1,18 @@
+{
+  "file": "animated-object-medium.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/animated-object/animated-object-medium/",
+  "source_name": "Monster: Animated Object (Medium)",
+  "sections": [
+    {
+      "id": "animated_object_medium",
+      "title": "Medium Animated Object",
+      "anchor_heading": "# Animated Object (Medium)",
+      "description": "Monster statblock for Medium Animated Object (CR 3), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Animated Object"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

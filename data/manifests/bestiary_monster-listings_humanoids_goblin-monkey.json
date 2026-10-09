@@ -1,0 +1,16 @@
+{
+  "file": "goblin-monkey.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/goblin-monkey/",
+  "source_name": "Monster: Monkey Goblin",
+  "sections": [
+    {
+      "id": "goblin_monkey",
+      "title": "Monkey Goblin",
+      "anchor_heading": "# Monkey Goblin",
+      "description": "Monster statblock for Monkey Goblin (CR 1/2), NE Small humanoid (goblinoid): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "velociraptor.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/velociraptor/",
+  "source_name": "Monster: Dinosaur, Velociraptor",
+  "sections": [
+    {
+      "id": "velociraptor",
+      "title": "Velociraptor",
+      "anchor_heading": "# Dinosaur, Velociraptor",
+      "description": "Monster statblock for Velociraptor (CR 2), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Velociraptor Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

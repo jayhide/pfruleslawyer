@@ -1,0 +1,16 @@
+{
+  "file": "golem-mithral.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-mithral/",
+  "source_name": "Monster: Golem, Mithral",
+  "sections": [
+    {
+      "id": "golem_mithral",
+      "title": "Mithral Golem",
+      "anchor_heading": "# Golem, Mithral",
+      "description": "Monster statblock for Mithral Golem (CR 16), N Huge construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "herd-animal-stag.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/herd-animal-stag/",
+  "source_name": "Monster: Herd Animal, Stag",
+  "sections": [
+    {
+      "id": "herd_animal_stag",
+      "title": "Stag",
+      "anchor_heading": "# Herd Animal, Stag",
+      "description": "Monster statblock for Stag (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Stag Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

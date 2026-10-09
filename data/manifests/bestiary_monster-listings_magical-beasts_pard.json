@@ -1,0 +1,16 @@
+{
+  "file": "pard.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/pard/",
+  "source_name": "Monster: Pard",
+  "sections": [
+    {
+      "id": "pard",
+      "title": "Pard",
+      "anchor_heading": "# Pard",
+      "description": "Monster statblock for Pard (CR 3), CN Medium magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

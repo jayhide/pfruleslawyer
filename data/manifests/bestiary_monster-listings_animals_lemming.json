@@ -1,0 +1,16 @@
+{
+  "file": "lemming.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/lemming/",
+  "source_name": "Monster: Lemming",
+  "sections": [
+    {
+      "id": "lemming",
+      "title": "Lemming",
+      "anchor_heading": "# Lemming",
+      "description": "Monster statblock for Lemming (CR 1/8), N Diminutive animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

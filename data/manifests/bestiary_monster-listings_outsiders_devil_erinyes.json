@@ -1,0 +1,20 @@
+{
+  "file": "erinyes.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/erinyes/",
+  "source_name": "Monster: Devil, Erinyes (The Furies)",
+  "sections": [
+    {
+      "id": "erinyes",
+      "title": "The Furies (Erinyes)",
+      "anchor_heading": "# Devil, Erinyes (The Furies)",
+      "description": "Monster statblock for The Furies (Erinyes) (CR 8), LE Medium outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "The Furies",
+        "Devil, Erinyes",
+        "Erinyes Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

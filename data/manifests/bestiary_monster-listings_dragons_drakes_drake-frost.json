@@ -1,0 +1,16 @@
+{
+  "file": "drake-frost.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/drakes/drake-frost/",
+  "source_name": "Monster: Drake, Frost",
+  "sections": [
+    {
+      "id": "drake_frost",
+      "title": "Frost Drake",
+      "anchor_heading": "# Drake, Frost",
+      "description": "Monster statblock for Frost Drake (CR 7), CE Large dragon (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

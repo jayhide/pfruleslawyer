@@ -1,0 +1,20 @@
+{
+  "file": "orca.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/cetacean/dolphin/orca/",
+  "source_name": "Monster: Cetacean, Orca (Killer Whale)",
+  "sections": [
+    {
+      "id": "orca",
+      "title": "Orca",
+      "anchor_heading": "# Cetacean, Orca (Killer Whale)",
+      "description": "Monster statblock for Orca (CR 5), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Killer Whale",
+        "Cetacean, Orca",
+        "Orca Cetacean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

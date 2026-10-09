@@ -1,0 +1,16 @@
+{
+  "file": "boggle.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/boggle/",
+  "source_name": "Monster: Boggle",
+  "sections": [
+    {
+      "id": "boggle",
+      "title": "Boggle",
+      "anchor_heading": "# Boggle",
+      "description": "Monster statblock for Boggle (CR 8), CN Small fey (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

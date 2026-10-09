@@ -1,0 +1,16 @@
+{
+  "file": "thought-eater.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/thought-eater/",
+  "source_name": "Monster: Thought Eater",
+  "sections": [
+    {
+      "id": "thought_eater",
+      "title": "Thought Eater",
+      "anchor_heading": "# Thought Eater",
+      "description": "Monster statblock for Thought Eater (CR 2), N Tiny aberration (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

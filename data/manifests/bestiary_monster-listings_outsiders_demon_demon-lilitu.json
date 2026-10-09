@@ -1,0 +1,18 @@
+{
+  "file": "demon-lilitu.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-lilitu/",
+  "source_name": "Monster: Demon, Lilitu",
+  "sections": [
+    {
+      "id": "demon_lilitu",
+      "title": "Lilitu",
+      "anchor_heading": "# Demon, Lilitu",
+      "description": "Monster statblock for Lilitu (CR 17), CE Medium outsider (chaotic, demon, evil, extraplanar, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Lilitu Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "scylla.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/scylla/",
+  "source_name": "Monster: Scylla",
+  "sections": [
+    {
+      "id": "scylla",
+      "title": "Scylla",
+      "anchor_heading": "# Scylla",
+      "description": "Monster statblock for Scylla (CR 16), CE Huge aberration (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

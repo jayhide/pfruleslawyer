@@ -1,0 +1,16 @@
+{
+  "file": "juggernaut.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/juggernaut/",
+  "source_name": "Monster: Juggernaut",
+  "sections": [
+    {
+      "id": "juggernaut",
+      "title": "Juggernaut",
+      "anchor_heading": "# Juggernaut",
+      "description": "Monster statblock for Juggernaut (CR 11), N Gargantuan construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

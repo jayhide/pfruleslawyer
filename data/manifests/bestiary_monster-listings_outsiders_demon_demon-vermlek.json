@@ -1,0 +1,18 @@
+{
+  "file": "demon-vermlek.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-vermlek/",
+  "source_name": "Monster: Demon, Vermlek",
+  "sections": [
+    {
+      "id": "demon_vermlek",
+      "title": "Vermlek",
+      "anchor_heading": "# Demon, Vermlek",
+      "description": "Monster statblock for Vermlek (CR 3), CE Medium outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Vermlek Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

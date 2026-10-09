@@ -1,0 +1,16 @@
+{
+  "file": "skunk-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/skunk/skunk-giant/",
+  "source_name": "Monster: Skunk, Giant",
+  "sections": [
+    {
+      "id": "skunk_giant",
+      "title": "Giant Skunk",
+      "anchor_heading": "# Skunk, Giant",
+      "description": "Monster statblock for Giant Skunk (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

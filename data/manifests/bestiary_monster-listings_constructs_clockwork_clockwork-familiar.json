@@ -1,0 +1,16 @@
+{
+  "file": "clockwork-familiar.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-familiar/",
+  "source_name": "Monster: Clockwork Familiar",
+  "sections": [
+    {
+      "id": "clockwork_familiar",
+      "title": "Clockwork Familiar",
+      "anchor_heading": "# Clockwork Familiar",
+      "description": "Monster statblock for Clockwork Familiar (CR 2), N Tiny construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

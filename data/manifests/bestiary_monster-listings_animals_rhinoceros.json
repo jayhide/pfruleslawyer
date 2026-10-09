@@ -1,0 +1,16 @@
+{
+  "file": "rhinoceros.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/rhinoceros/",
+  "source_name": "Monster: Rhinoceros",
+  "sections": [
+    {
+      "id": "rhinoceros",
+      "title": "Rhinoceros",
+      "anchor_heading": "# Rhinoceros",
+      "description": "Monster statblock for Rhinoceros (CR 4), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

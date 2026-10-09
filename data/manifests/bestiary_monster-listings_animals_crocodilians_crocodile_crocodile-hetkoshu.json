@@ -1,0 +1,18 @@
+{
+  "file": "crocodile-hetkoshu.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/crocodilians/crocodile/crocodile-hetkoshu/",
+  "source_name": "Monster: Crocodile, Hetkoshu",
+  "sections": [
+    {
+      "id": "crocodile_hetkoshu",
+      "title": "Hetkoshu",
+      "anchor_heading": "# Crocodile, Hetkoshu",
+      "description": "Monster statblock for Hetkoshu (CR 12), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hetkoshu Crocodile"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

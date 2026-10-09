@@ -1,0 +1,16 @@
+{
+  "file": "swan-maiden.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/swan-maiden/",
+  "source_name": "Monster: Swan Maiden",
+  "sections": [
+    {
+      "id": "swan_maiden",
+      "title": "Swan Maiden",
+      "anchor_heading": "# Swan Maiden",
+      "description": "Monster statblock for Swan Maiden (CR 6), CG Medium fey (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "lycanthrope-wereshark.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lycanthrope/lycanthrope-wereshark/",
+  "source_name": "Monster: Lycanthrope, Wereshark",
+  "sections": [
+    {
+      "id": "lycanthrope_wereshark",
+      "title": "Wereshark (Human Form)",
+      "anchor_heading": "# Lycanthrope, Wereshark",
+      "description": "Monster statblock for Wereshark (Human Form) (CR 3), CE Medium humanoid (human, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Wereshark",
+        "Wereshark Lycanthrope"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

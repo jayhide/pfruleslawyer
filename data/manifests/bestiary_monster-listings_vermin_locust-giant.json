@@ -1,0 +1,16 @@
+{
+  "file": "locust-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/locust-giant/",
+  "source_name": "Monster: Locust, Giant",
+  "sections": [
+    {
+      "id": "locust_giant",
+      "title": "Giant Locust",
+      "anchor_heading": "# Locust, Giant",
+      "description": "Monster statblock for Giant Locust (CR 3), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

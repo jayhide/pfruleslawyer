@@ -1,0 +1,18 @@
+{
+  "file": "screaming-severed-head.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/beheaded/severed-head/screaming-severed-head/",
+  "source_name": "Monster: Beheaded, Screaming",
+  "sections": [
+    {
+      "id": "screaming_severed_head",
+      "title": "Screaming Severed Head",
+      "anchor_heading": "# Beheaded, Screaming",
+      "description": "Monster statblock for Screaming Severed Head (CR 1/3), NE Tiny undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Screaming Beheaded"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

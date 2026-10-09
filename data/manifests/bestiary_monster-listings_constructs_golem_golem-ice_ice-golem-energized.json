@@ -1,0 +1,16 @@
+{
+  "file": "ice-golem-energized.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-ice/ice-golem-energized/",
+  "source_name": "Monster: Ice Golem, Energized",
+  "sections": [
+    {
+      "id": "ice_golem_energized",
+      "title": "Energized Ice Golem",
+      "anchor_heading": "# Ice Golem, Energized",
+      "description": "Monster statblock for Energized Ice Golem (CR 7), N Medium construct (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

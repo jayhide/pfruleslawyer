@@ -1,0 +1,16 @@
+{
+  "file": "devastator.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/devastator/",
+  "source_name": "Monster: Devastator",
+  "sections": [
+    {
+      "id": "devastator",
+      "title": "Devastator",
+      "anchor_heading": "# Devastator",
+      "description": "Monster statblock for Devastator (CR 22/MR 8), CE Gargantuan construct (extraplanar, mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

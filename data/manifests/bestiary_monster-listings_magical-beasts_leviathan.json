@@ -1,0 +1,16 @@
+{
+  "file": "leviathan.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/leviathan/",
+  "source_name": "Monster: Leviathan",
+  "sections": [
+    {
+      "id": "leviathan",
+      "title": "Leviathan",
+      "anchor_heading": "# Leviathan",
+      "description": "Monster statblock for Leviathan (CR 30), N Colossal magical beast (water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

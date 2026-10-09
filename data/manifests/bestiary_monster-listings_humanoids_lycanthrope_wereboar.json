@@ -1,0 +1,19 @@
+{
+  "file": "wereboar.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lycanthrope/wereboar/",
+  "source_name": "Monster: Lycanthrope, Wereboar",
+  "sections": [
+    {
+      "id": "wereboar",
+      "title": "Wereboar (Human Form)",
+      "anchor_heading": "# Lycanthrope, Wereboar",
+      "description": "Monster statblock for Wereboar (Human Form) (CR 2), CN Medium humanoid (human, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Wereboar",
+        "Wereboar Lycanthrope"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

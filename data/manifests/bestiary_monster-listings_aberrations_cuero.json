@@ -1,0 +1,16 @@
+{
+  "file": "cuero.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/cuero/",
+  "source_name": "Monster: Cuero",
+  "sections": [
+    {
+      "id": "cuero",
+      "title": "Cuero",
+      "anchor_heading": "# Cuero",
+      "description": "Monster statblock for Cuero (CR 5), N Large aberration (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

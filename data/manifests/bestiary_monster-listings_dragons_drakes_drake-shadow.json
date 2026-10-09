@@ -1,0 +1,16 @@
+{
+  "file": "drake-shadow.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/drakes/drake-shadow/",
+  "source_name": "Monster: Drake, Shadow",
+  "sections": [
+    {
+      "id": "drake_shadow",
+      "title": "Shadow Drake",
+      "anchor_heading": "# Drake, Shadow",
+      "description": "Monster statblock for Shadow Drake (CR 2), CE Tiny dragon (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

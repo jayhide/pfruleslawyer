@@ -1,0 +1,18 @@
+{
+  "file": "ghaele.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/azata/ghaele/",
+  "source_name": "Monster: Azata, Ghaele",
+  "sections": [
+    {
+      "id": "ghaele",
+      "title": "Ghaele",
+      "anchor_heading": "# Azata, Ghaele",
+      "description": "Monster statblock for Ghaele (CR 13), CG Medium outsider (azata, chaotic, extraplanar, good, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ghaele Azata"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

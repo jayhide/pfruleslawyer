@@ -1,0 +1,18 @@
+{
+  "file": "phasmadaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/phasmadaemon/",
+  "source_name": "Monster: Daemon, Phasmadaemon",
+  "sections": [
+    {
+      "id": "phasmadaemon",
+      "title": "Phasmadaemon",
+      "anchor_heading": "# Daemon, Phasmadaemon",
+      "description": "Monster statblock for Phasmadaemon (CR 17), NE Large outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Phasmadaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "kyton-ostiarius.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/kyton/kyton-ostiarius/",
+  "source_name": "Monster: Kyton, Ostiarius",
+  "sections": [
+    {
+      "id": "kyton_ostiarius",
+      "title": "Ostiarius",
+      "anchor_heading": "# Kyton, Ostiarius",
+      "description": "Monster statblock for Ostiarius (CR 5), LE Medium outsider (evil, extraplanar, kyton, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ostiarius Kyton"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

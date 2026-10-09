@@ -1,0 +1,18 @@
+{
+  "file": "jellyfish-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/jellyfish/jellyfish-giant/",
+  "source_name": "Monster: Jellyfish, Giant",
+  "sections": [
+    {
+      "id": "jellyfish_giant",
+      "title": "Jellyfish, Giant",
+      "anchor_heading": "# Jellyfish, Giant",
+      "description": "Monster statblock for Jellyfish, Giant (CR 7), N Large vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giant Jellyfish"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

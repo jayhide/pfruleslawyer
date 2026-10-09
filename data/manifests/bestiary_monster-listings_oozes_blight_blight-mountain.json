@@ -1,0 +1,16 @@
+{
+  "file": "blight-mountain.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/blight/blight-mountain/",
+  "source_name": "Monster: Blight, Mountain",
+  "sections": [
+    {
+      "id": "blight_mountain",
+      "title": "Mountain Blight",
+      "anchor_heading": "# Blight, Mountain",
+      "description": "Monster statblock for Mountain Blight (CR 14), NE Medium ooze (blight): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

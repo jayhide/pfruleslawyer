@@ -1,0 +1,16 @@
+{
+  "file": "taxidermic-grizzly-bear.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/taxidermic-grizzly-bear/",
+  "source_name": "Monster: Taxidermic Grizzly Bear",
+  "sections": [
+    {
+      "id": "taxidermic_grizzly_bear",
+      "title": "Taxidermic Grizzly Bear",
+      "anchor_heading": "# Taxidermic Grizzly Bear",
+      "description": "Monster statblock for Taxidermic Grizzly Bear (CR 3), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

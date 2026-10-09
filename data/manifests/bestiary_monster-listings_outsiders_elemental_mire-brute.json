@@ -1,0 +1,16 @@
+{
+  "file": "mire-brute.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/elemental/mire-brute/",
+  "source_name": "Monster: Mire Brute",
+  "sections": [
+    {
+      "id": "mire_brute",
+      "title": "Mire Brute",
+      "anchor_heading": "# Mire Brute",
+      "description": "Monster statblock for Mire Brute (CR 13), NE Huge outsider (earth, elemental, extraplanar, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

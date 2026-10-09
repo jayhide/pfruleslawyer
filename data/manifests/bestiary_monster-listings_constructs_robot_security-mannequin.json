@@ -1,0 +1,18 @@
+{
+  "file": "security-mannequin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/security-mannequin/",
+  "source_name": "Monster: Robot, Security Mannequin",
+  "sections": [
+    {
+      "id": "security_mannequin",
+      "title": "Security Mannequin",
+      "anchor_heading": "# Robot, Security Mannequin",
+      "description": "Monster statblock for Security Mannequin (CR 3), LN Medium construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Security Mannequin Robot"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

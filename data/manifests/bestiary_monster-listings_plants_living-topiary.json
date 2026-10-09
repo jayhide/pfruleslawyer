@@ -1,0 +1,16 @@
+{
+  "file": "living-topiary.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/living-topiary/",
+  "source_name": "Monster: Living Topiary",
+  "sections": [
+    {
+      "id": "living_topiary",
+      "title": "Living Topiary",
+      "anchor_heading": "# Living Topiary",
+      "description": "Monster statblock for Living Topiary (CR 4), N Medium plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

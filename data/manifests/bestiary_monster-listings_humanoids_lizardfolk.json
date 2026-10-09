@@ -1,0 +1,16 @@
+{
+  "file": "lizardfolk.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lizardfolk/",
+  "source_name": "Monster: Lizardfolk",
+  "sections": [
+    {
+      "id": "lizardfolk",
+      "title": "Lizardfolk",
+      "anchor_heading": "# Lizardfolk",
+      "description": "Monster statblock for Lizardfolk (CR 1), N Medium humanoid (reptilian): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

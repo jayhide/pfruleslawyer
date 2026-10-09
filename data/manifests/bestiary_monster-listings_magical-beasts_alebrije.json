@@ -1,0 +1,16 @@
+{
+  "file": "alebrije.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/alebrije/",
+  "source_name": "Monster: Alebrije",
+  "sections": [
+    {
+      "id": "alebrije",
+      "title": "Lion Alebrije",
+      "anchor_heading": "# Alebrije",
+      "description": "Monster statblock for Lion Alebrije (CR 5), N Large magical beast (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

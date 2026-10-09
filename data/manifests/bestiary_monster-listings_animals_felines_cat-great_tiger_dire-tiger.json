@@ -1,0 +1,19 @@
+{
+  "file": "dire-tiger.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/felines/cat-great/tiger/dire-tiger/",
+  "source_name": "Monster: Dire Tiger (Cat, Great)",
+  "sections": [
+    {
+      "id": "dire_tiger",
+      "title": "Tiger, Dire",
+      "anchor_heading": "# Dire Tiger (Cat, Great)",
+      "description": "Monster statblock for Tiger, Dire (Smilodon) (CR 8), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Smilodon",
+        "Dire Tiger"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

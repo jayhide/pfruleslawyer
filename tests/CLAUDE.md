@@ -7,6 +7,7 @@ Pytest test suite for the pfruleslawyer package.
 ### unit/
 Fast unit tests that don't require external resources:
 - `test_preprocess_sections.py` - Tests for source name generation and suffix stripping
+- `test_monsters.py` - Monster statblock parsing, aliases, and bestiary content filters (see `unit/CLAUDE.md` for the full list)
 
 ### integration/
 Tests that require the full index/database:

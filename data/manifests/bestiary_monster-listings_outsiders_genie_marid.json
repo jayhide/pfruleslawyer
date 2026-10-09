@@ -1,0 +1,18 @@
+{
+  "file": "marid.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/genie/marid/",
+  "source_name": "Monster: Genie, Marid",
+  "sections": [
+    {
+      "id": "marid",
+      "title": "Marid",
+      "anchor_heading": "# Genie, Marid",
+      "description": "Monster statblock for Marid (CR 9), CN Large outsider (extraplanar, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Marid Genie"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

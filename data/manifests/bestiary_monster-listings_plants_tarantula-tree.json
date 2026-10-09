@@ -1,0 +1,16 @@
+{
+  "file": "tarantula-tree.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/tarantula-tree/",
+  "source_name": "Monster: Tarantula Tree",
+  "sections": [
+    {
+      "id": "tarantula_tree",
+      "title": "Tarantula Tree",
+      "anchor_heading": "# Tarantula Tree",
+      "description": "Monster statblock for Tarantula Tree (CR 19), CN Colossal plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "wendigo.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/wendigo/",
+  "source_name": "Monster: Wendigo",
+  "sections": [
+    {
+      "id": "wendigo",
+      "title": "Wendigo",
+      "anchor_heading": "# Wendigo",
+      "description": "Monster statblock for Wendigo (CR 17), CE Large outsider (cold, native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

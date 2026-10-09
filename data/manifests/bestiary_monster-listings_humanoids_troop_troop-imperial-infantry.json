@@ -1,0 +1,18 @@
+{
+  "file": "troop-imperial-infantry.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/troop/troop-imperial-infantry/",
+  "source_name": "Monster: Troop, Imperial Infantry",
+  "sections": [
+    {
+      "id": "troop_imperial_infantry",
+      "title": "Imperial Infantry",
+      "anchor_heading": "# Troop, Imperial Infantry",
+      "description": "Monster statblock for Imperial Infantry (CR 9), LN Medium humanoid (human, troop): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Imperial Infantry Troop"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

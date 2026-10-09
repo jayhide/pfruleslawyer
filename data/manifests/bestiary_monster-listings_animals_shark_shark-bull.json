@@ -1,0 +1,16 @@
+{
+  "file": "shark-bull.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/shark/shark-bull/",
+  "source_name": "Monster: Shark, Bull",
+  "sections": [
+    {
+      "id": "shark_bull",
+      "title": "Bull Shark",
+      "anchor_heading": "# Shark, Bull",
+      "description": "Monster statblock for Bull Shark (CR 2), N Medium animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

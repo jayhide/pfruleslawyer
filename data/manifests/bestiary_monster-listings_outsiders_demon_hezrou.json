@@ -1,0 +1,18 @@
+{
+  "file": "hezrou.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/hezrou/",
+  "source_name": "Monster: Demon, Hezrou",
+  "sections": [
+    {
+      "id": "hezrou",
+      "title": "Hezrou",
+      "anchor_heading": "# Demon, Hezrou",
+      "description": "Monster statblock for Hezrou (CR 11), CE Large outsider (aquatic, chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hezrou Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

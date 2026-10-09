@@ -1,0 +1,18 @@
+{
+  "file": "spider-goliath.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/spider/spider-goliath/",
+  "source_name": "Monster: Spider, Goliath (Colossal)",
+  "sections": [
+    {
+      "id": "spider_goliath",
+      "title": "Goliath Spider",
+      "anchor_heading": "# Spider, Goliath (Colossal)",
+      "description": "Monster statblock for Goliath Spider (CR 11), N Colossal vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Spider, Goliath"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

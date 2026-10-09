@@ -1,0 +1,16 @@
+{
+  "file": "golem-bone.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-bone/",
+  "source_name": "Monster: Golem, Bone",
+  "sections": [
+    {
+      "id": "golem_bone",
+      "title": "Bone Golem",
+      "anchor_heading": "# Golem, Bone",
+      "description": "Monster statblock for Bone Golem (CR 8), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

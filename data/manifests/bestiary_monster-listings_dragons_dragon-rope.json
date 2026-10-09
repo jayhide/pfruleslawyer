@@ -1,0 +1,16 @@
+{
+  "file": "dragon-rope.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon-rope/",
+  "source_name": "Monster: Dragon, Rope",
+  "sections": [
+    {
+      "id": "dragon_rope",
+      "title": "Rope Dragon",
+      "anchor_heading": "# Dragon, Rope",
+      "description": "Monster statblock for Rope Dragon (CR 5), CN Small dragon (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

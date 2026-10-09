@@ -1,0 +1,18 @@
+{
+  "file": "kronosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/kronosaurus/",
+  "source_name": "Monster: Dinosaur, Kronosaurus",
+  "sections": [
+    {
+      "id": "kronosaurus",
+      "title": "Kronosaurus",
+      "anchor_heading": "# Dinosaur, Kronosaurus",
+      "description": "Monster statblock for Kronosaurus (CR 10), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Kronosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

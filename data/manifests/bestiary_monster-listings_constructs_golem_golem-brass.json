@@ -1,0 +1,16 @@
+{
+  "file": "golem-brass.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-brass/",
+  "source_name": "Monster: Golem, Brass",
+  "sections": [
+    {
+      "id": "golem_brass",
+      "title": "Brass Golem",
+      "anchor_heading": "# Golem, Brass",
+      "description": "Monster statblock for Brass Golem (CR 14), N Huge construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

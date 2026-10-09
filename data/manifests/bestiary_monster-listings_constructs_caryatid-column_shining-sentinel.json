@@ -1,0 +1,18 @@
+{
+  "file": "shining-sentinel.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/caryatid-column/shining-sentinel/",
+  "source_name": "Monster: Caryatid Column, Shining Sentinel",
+  "sections": [
+    {
+      "id": "shining_sentinel",
+      "title": "Shining Sentinel",
+      "anchor_heading": "# Caryatid Column, Shining Sentinel",
+      "description": "Monster statblock for Shining Sentinel (CR 4), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Shining Sentinel Caryatid Column"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "spine-dragon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/spine-dragon/",
+  "source_name": "Monster: Spine Dragon",
+  "sections": [
+    {
+      "id": "spine_dragon",
+      "title": "Spine Dragon",
+      "anchor_heading": "# Spine Dragon",
+      "description": "Monster statblock for Spine Dragon (CR 16), CN Gargantuan dragon (earth): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

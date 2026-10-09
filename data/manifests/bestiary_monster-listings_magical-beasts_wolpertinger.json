@@ -1,0 +1,16 @@
+{
+  "file": "wolpertinger.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/wolpertinger/",
+  "source_name": "Monster: Wolpertinger",
+  "sections": [
+    {
+      "id": "wolpertinger",
+      "title": "Wolpertinger",
+      "anchor_heading": "# Wolpertinger",
+      "description": "Monster statblock for Wolpertinger (CR 1), N Tiny magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

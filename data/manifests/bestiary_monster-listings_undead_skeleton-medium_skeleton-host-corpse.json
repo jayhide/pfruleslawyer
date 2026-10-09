@@ -1,0 +1,19 @@
+{
+  "file": "skeleton-host-corpse.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-host-corpse/",
+  "source_name": "Monster: Skeleton, Host Corpse",
+  "sections": [
+    {
+      "id": "skeleton_host_corpse",
+      "title": "Skeleton",
+      "anchor_heading": "# Skeleton, Host Corpse",
+      "description": "Monster statblock for Skeleton (Host Corpse) (CR 1/3), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Host Corpse",
+        "Host Corpse Skeleton"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

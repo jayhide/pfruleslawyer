@@ -1,0 +1,18 @@
+{
+  "file": "hydrodaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/hydrodaemon/",
+  "source_name": "Monster: Daemon, Hydrodaemon",
+  "sections": [
+    {
+      "id": "hydrodaemon",
+      "title": "Hydrodaemon",
+      "anchor_heading": "# Daemon, Hydrodaemon",
+      "description": "Monster statblock for Hydrodaemon (CR 8), NE Large outsider (aquatic, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hydrodaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

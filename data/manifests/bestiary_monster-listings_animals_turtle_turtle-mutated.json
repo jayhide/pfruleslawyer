@@ -1,0 +1,16 @@
+{
+  "file": "turtle-mutated.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/turtle/turtle-mutated/",
+  "source_name": "Monster: Turtle, Mutated",
+  "sections": [
+    {
+      "id": "turtle_mutated",
+      "title": "Mutated Turtle",
+      "anchor_heading": "# Turtle, Mutated",
+      "description": "Monster statblock for Mutated Turtle (CR 10), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

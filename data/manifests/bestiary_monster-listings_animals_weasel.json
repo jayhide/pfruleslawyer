@@ -1,0 +1,16 @@
+{
+  "file": "weasel.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/weasel/",
+  "source_name": "Monster: Weasel",
+  "sections": [
+    {
+      "id": "weasel",
+      "title": "Weasel",
+      "anchor_heading": "# Weasel",
+      "description": "Monster statblock for Weasel (CR 1/2), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

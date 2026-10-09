@@ -1,0 +1,16 @@
+{
+  "file": "bogwiggle.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/bogwiggle/",
+  "source_name": "Monster: Bogwiggle",
+  "sections": [
+    {
+      "id": "bogwiggle",
+      "title": "Bogwiggle",
+      "anchor_heading": "# Bogwiggle",
+      "description": "Monster statblock for Bogwiggle (CR 1), CE Small aberration (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

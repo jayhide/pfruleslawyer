@@ -1,0 +1,16 @@
+{
+  "file": "ogre-hunter.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/ogre/ogre-hunter/",
+  "source_name": "Monster: Ogre Hunter",
+  "sections": [
+    {
+      "id": "ogre_hunter",
+      "title": "Ogre Hunter",
+      "anchor_heading": "# Ogre Hunter",
+      "description": "Monster statblock for Ogre Hunter (CR 9), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

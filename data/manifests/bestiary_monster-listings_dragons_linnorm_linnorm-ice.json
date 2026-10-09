@@ -1,0 +1,16 @@
+{
+  "file": "linnorm-ice.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/linnorm/linnorm-ice/",
+  "source_name": "Monster: Linnorm, Ice",
+  "sections": [
+    {
+      "id": "linnorm_ice",
+      "title": "Ice Linnorm",
+      "anchor_heading": "# Linnorm, Ice",
+      "description": "Monster statblock for Ice Linnorm (CR 17), CE Colossal dragon: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

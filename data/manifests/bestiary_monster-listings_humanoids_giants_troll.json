@@ -1,0 +1,16 @@
+{
+  "file": "troll.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/troll/",
+  "source_name": "Monster: Troll",
+  "sections": [
+    {
+      "id": "troll",
+      "title": "Troll",
+      "anchor_heading": "# Troll",
+      "description": "Monster statblock for Troll (CR 5), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

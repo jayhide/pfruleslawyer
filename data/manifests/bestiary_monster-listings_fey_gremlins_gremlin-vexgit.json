@@ -1,0 +1,18 @@
+{
+  "file": "gremlin-vexgit.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/gremlins/gremlin-vexgit/",
+  "source_name": "Monster: Gremlin, Vexgit",
+  "sections": [
+    {
+      "id": "gremlin_vexgit",
+      "title": "Gremlin, Vexgit",
+      "anchor_heading": "# Gremlin, Vexgit",
+      "description": "Monster statblock for Gremlin, Vexgit (CR 1), LE Tiny fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Vexgit Gremlin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "tarsier.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/primates/tarsier/",
+  "source_name": "Monster: Tarsier",
+  "sections": [
+    {
+      "id": "tarsier",
+      "title": "Tarsier",
+      "anchor_heading": "# Tarsier",
+      "description": "Monster statblock for Tarsier (CR 1/6), N Diminutive animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

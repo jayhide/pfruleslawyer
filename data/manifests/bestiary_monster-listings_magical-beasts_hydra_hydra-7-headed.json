@@ -1,0 +1,18 @@
+{
+  "file": "hydra-7-headed.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/hydra/hydra-7-headed/",
+  "source_name": "Monster: Hydra (7-headed)",
+  "sections": [
+    {
+      "id": "hydra_7_headed",
+      "title": "7-Headed Hydra",
+      "anchor_heading": "# Hydra (7-headed)",
+      "description": "Monster statblock for 7-Headed Hydra (CR 6), N Huge magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hydra"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

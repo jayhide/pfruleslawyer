@@ -1,0 +1,16 @@
+{
+  "file": "wysp-fire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/wysp/wysp-fire/",
+  "source_name": "Monster: Wysp, Fire",
+  "sections": [
+    {
+      "id": "wysp_fire",
+      "title": "Fire Wysp",
+      "anchor_heading": "# Wysp, Fire",
+      "description": "Monster statblock for Fire Wysp (CR 2), N Tiny outsider (elemental, fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "werewolf.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lycanthrope/werewolf/",
+  "source_name": "Monster: Lycanthrope, Werewolf",
+  "sections": [
+    {
+      "id": "werewolf",
+      "title": "Werewolf (Human Form)",
+      "anchor_heading": "# Lycanthrope, Werewolf",
+      "description": "Monster statblock for Werewolf (Human Form) (CR 2), CE Medium humanoid (human, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Werewolf",
+        "Werewolf Lycanthrope"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

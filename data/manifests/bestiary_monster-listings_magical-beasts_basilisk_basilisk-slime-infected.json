@@ -1,0 +1,18 @@
+{
+  "file": "basilisk-slime-infected.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/basilisk/basilisk-slime-infected/",
+  "source_name": "Monster: Basilisk, Slime-Infected (Variant Advanced Basilisk)",
+  "sections": [
+    {
+      "id": "basilisk_slime_infected",
+      "title": "Slime-Infected Basilisk",
+      "anchor_heading": "# Basilisk, Slime-Infected (Variant Advanced Basilisk)",
+      "description": "Monster statblock for Slime-Infected Basilisk (CR 6), N Medium magical beast (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Basilisk, Slime-Infected"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

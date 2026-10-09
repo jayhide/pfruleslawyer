@@ -1,0 +1,16 @@
+{
+  "file": "skeletal-champion.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeletal-champion/",
+  "source_name": "Monster: Skeletal Champion",
+  "sections": [
+    {
+      "id": "skeletal_champion",
+      "title": "Skeletal Champion",
+      "anchor_heading": "# Skeletal Champion",
+      "description": "Monster statblock for Skeletal Champion (CR 2), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

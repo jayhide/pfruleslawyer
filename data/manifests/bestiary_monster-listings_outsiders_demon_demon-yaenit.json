@@ -1,0 +1,18 @@
+{
+  "file": "demon-yaenit.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-yaenit/",
+  "source_name": "Monster: Demon, Yaenit",
+  "sections": [
+    {
+      "id": "demon_yaenit",
+      "title": "Yaenit",
+      "anchor_heading": "# Demon, Yaenit",
+      "description": "Monster statblock for Yaenit (CR 6), CE Medium outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Yaenit Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

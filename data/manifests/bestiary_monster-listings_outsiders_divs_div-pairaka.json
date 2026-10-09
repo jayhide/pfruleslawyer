@@ -1,0 +1,18 @@
+{
+  "file": "div-pairaka.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/divs/div-pairaka/",
+  "source_name": "Monster: Div, Pairaka",
+  "sections": [
+    {
+      "id": "div_pairaka",
+      "title": "Pairaka",
+      "anchor_heading": "# Div, Pairaka",
+      "description": "Monster statblock for Pairaka (CR 7), NE Medium outsider (div, evil, extraplanar, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Pairaka Div"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

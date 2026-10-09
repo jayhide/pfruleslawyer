@@ -1,0 +1,19 @@
+{
+  "file": "entothrope-werewasp.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/entothrope-weremantis/entothrope-werewasp/",
+  "source_name": "Monster: Entothrope, Werewasp",
+  "sections": [
+    {
+      "id": "entothrope_werewasp",
+      "title": "Werewasp (Elf Form)",
+      "anchor_heading": "# Entothrope, Werewasp",
+      "description": "Monster statblock for Werewasp (Elf Form) (CR 5), CN Medium humanoid (elf, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Werewasp",
+        "Werewasp Entothrope"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

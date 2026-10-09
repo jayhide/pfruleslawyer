@@ -1,0 +1,16 @@
+{
+  "file": "clockwork-angel.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-angel/",
+  "source_name": "Monster: Clockwork Angel",
+  "sections": [
+    {
+      "id": "clockwork_angel",
+      "title": "Clockwork Angel",
+      "anchor_heading": "# Clockwork Angel",
+      "description": "Monster statblock for Clockwork Angel (CR 15), N Medium construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

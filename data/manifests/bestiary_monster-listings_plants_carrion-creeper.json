@@ -1,0 +1,16 @@
+{
+  "file": "carrion-creeper.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/carrion-creeper/",
+  "source_name": "Monster: Carrion Creeper",
+  "sections": [
+    {
+      "id": "carrion_creeper",
+      "title": "Carrion Creeper",
+      "anchor_heading": "# Carrion Creeper",
+      "description": "Monster statblock for Carrion Creeper (CR 10), N Large plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

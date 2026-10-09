@@ -1,0 +1,18 @@
+{
+  "file": "ogrekin-half-ogre.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/ogrekin-half-ogre/",
+  "source_name": "Monster: Ogrekin (Half-Ogre)",
+  "sections": [
+    {
+      "id": "ogrekin_half_ogre",
+      "title": "Ogrekin (Half-Ogre)",
+      "anchor_heading": "# Ogrekin (Half-Ogre)",
+      "description": "Monster statblock for Ogrekin (Half-Ogre) (CR 2), CE Medium humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ogrekin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

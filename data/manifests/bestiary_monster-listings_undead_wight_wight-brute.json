@@ -1,0 +1,16 @@
+{
+  "file": "wight-brute.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/wight/wight-brute/",
+  "source_name": "Monster: Wight, Brute",
+  "sections": [
+    {
+      "id": "wight_brute",
+      "title": "Brute Wight",
+      "anchor_heading": "# Wight, Brute",
+      "description": "Monster statblock for Brute Wight (CR 5), LE Large undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

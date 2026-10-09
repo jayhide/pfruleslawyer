@@ -1,0 +1,20 @@
+{
+  "file": "giant-marsh-brineborn.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-marsh/giant-marsh-brineborn/",
+  "source_name": "Monster: Giant, Marsh (Brineborn)",
+  "sections": [
+    {
+      "id": "giant_marsh_brineborn",
+      "title": "Brineborn Marsh Giant",
+      "anchor_heading": "# Giant, Marsh (Brineborn)",
+      "description": "Monster statblock for Brineborn Marsh Giant (CR 9), CE Large humanoid (aquatic, giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Brineborn",
+        "Giant, Marsh",
+        "Marsh Giant"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

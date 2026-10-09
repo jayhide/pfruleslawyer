@@ -1,0 +1,16 @@
+{
+  "file": "hag-sea.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/hag/hag-sea/",
+  "source_name": "Monster: Hag, Sea",
+  "sections": [
+    {
+      "id": "hag_sea",
+      "title": "Sea Hag",
+      "anchor_heading": "# Hag, Sea",
+      "description": "Monster statblock for Sea Hag (CR 4), CE Medium monstrous humanoid (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

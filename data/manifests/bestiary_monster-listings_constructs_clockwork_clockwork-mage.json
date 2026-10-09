@@ -1,0 +1,18 @@
+{
+  "file": "clockwork-mage.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-mage/",
+  "source_name": "Monster: Clockwork, Mage",
+  "sections": [
+    {
+      "id": "clockwork_mage",
+      "title": "Clockwork Mage",
+      "anchor_heading": "# Clockwork, Mage",
+      "description": "Monster statblock for Clockwork Mage (CR 9), N Medium construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Mage Clockwork"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

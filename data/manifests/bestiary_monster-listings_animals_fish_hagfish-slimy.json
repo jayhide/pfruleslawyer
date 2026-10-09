@@ -1,0 +1,19 @@
+{
+  "file": "hagfish-slimy.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/fish/hagfish-slimy/",
+  "source_name": "Monster: Fish, Hagfish (Slimy)",
+  "sections": [
+    {
+      "id": "hagfish_slimy",
+      "title": "Slimy Hagfish",
+      "anchor_heading": "# Fish, Hagfish (Slimy)",
+      "description": "Monster statblock for Slimy Hagfish (CR 1), N Tiny animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Fish, Hagfish",
+        "Hagfish Fish"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

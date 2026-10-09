@@ -1,0 +1,16 @@
+{
+  "file": "clockwork-goblin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-goblin/",
+  "source_name": "Monster: Clockwork Goblin",
+  "sections": [
+    {
+      "id": "clockwork_goblin",
+      "title": "Clockwork Goblin",
+      "anchor_heading": "# Clockwork Goblin",
+      "description": "Monster statblock for Clockwork Goblin (CR 3), N Small construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "grassling.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/grassling/",
+  "source_name": "Monster: Grassling",
+  "sections": [
+    {
+      "id": "grassling",
+      "title": "Grassling",
+      "anchor_heading": "# Grassling",
+      "description": "Monster statblock for Grassling (CR 6), CN Small fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "golem-clay-armored.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-clay/golem-clay-armored/",
+  "source_name": "Monster: Golem, Clay (Armored)",
+  "sections": [
+    {
+      "id": "golem_clay_armored",
+      "title": "Armored Clay Golem",
+      "anchor_heading": "# Golem, Clay (Armored)",
+      "description": "Monster statblock for Armored Clay Golem (CR 11), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Golem, Clay",
+        "Clay Golem"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

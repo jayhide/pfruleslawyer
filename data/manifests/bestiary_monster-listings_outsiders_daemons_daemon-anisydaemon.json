@@ -1,0 +1,18 @@
+{
+  "file": "daemon-anisydaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/daemon-anisydaemon/",
+  "source_name": "Monster: Daemon, Anisydaemon",
+  "sections": [
+    {
+      "id": "daemon_anisydaemon",
+      "title": "Anisydaemon",
+      "anchor_heading": "# Daemon, Anisydaemon",
+      "description": "Monster statblock for Anisydaemon (CR 13), NE Large outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Anisydaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

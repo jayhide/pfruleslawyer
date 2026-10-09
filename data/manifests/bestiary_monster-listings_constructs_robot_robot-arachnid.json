@@ -1,0 +1,16 @@
+{
+  "file": "robot-arachnid.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/robot-arachnid/",
+  "source_name": "Monster: Robot, Arachnid",
+  "sections": [
+    {
+      "id": "robot_arachnid",
+      "title": "Arachnid Robot",
+      "anchor_heading": "# Robot, Arachnid",
+      "description": "Monster statblock for Arachnid Robot (CR 1/2), N Small construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

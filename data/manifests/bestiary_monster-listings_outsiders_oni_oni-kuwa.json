@@ -1,0 +1,18 @@
+{
+  "file": "oni-kuwa.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/oni/oni-kuwa/",
+  "source_name": "Monster: Oni, Kuwa",
+  "sections": [
+    {
+      "id": "oni_kuwa",
+      "title": "Kuwa",
+      "anchor_heading": "# Oni, Kuwa",
+      "description": "Monster statblock for Kuwa (CR 4), LE Medium outsider (human, native, oni, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Kuwa Oni"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

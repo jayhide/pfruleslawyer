@@ -1,0 +1,18 @@
+{
+  "file": "horse-war-fiendish.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/horse/heavy-horse/horse-war-fiendish/",
+  "source_name": "Monster: Horse, Heavy, Combat Trained (Fiendish)",
+  "sections": [
+    {
+      "id": "horse_war_fiendish",
+      "title": "Fiendish Heavy War Horse",
+      "anchor_heading": "# Horse, Heavy, Combat Trained (Fiendish)",
+      "description": "Monster statblock for Fiendish Heavy War Horse (CR 2), NE Large animal (evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Horse, Heavy, Combat Trained"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

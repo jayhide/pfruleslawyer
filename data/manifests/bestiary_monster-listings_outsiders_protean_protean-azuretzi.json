@@ -1,0 +1,18 @@
+{
+  "file": "protean-azuretzi.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/protean/protean-azuretzi/",
+  "source_name": "Monster: Protean, Azuretzi",
+  "sections": [
+    {
+      "id": "protean_azuretzi",
+      "title": "Azuretzi",
+      "anchor_heading": "# Protean, Azuretzi",
+      "description": "Monster statblock for Azuretzi (CR 5), CN Small outsider (chaotic, extraplanar, protean, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Azuretzi Protean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

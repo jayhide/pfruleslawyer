@@ -1,0 +1,16 @@
+{
+  "file": "mezlan.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/mezlan/",
+  "source_name": "Monster: Mezlan",
+  "sections": [
+    {
+      "id": "mezlan",
+      "title": "Mezlan",
+      "anchor_heading": "# Mezlan",
+      "description": "Monster statblock for Mezlan (CR 14), N Medium ooze (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

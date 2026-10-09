@@ -1,0 +1,19 @@
+{
+  "file": "herd-animal-elk-megaloceros.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/elk/herd-animal-elk-megaloceros/",
+  "source_name": "Monster: Herd Animal, Elk (Megaloceros)",
+  "sections": [
+    {
+      "id": "herd_animal_elk_megaloceros",
+      "title": "Megaloceros",
+      "anchor_heading": "# Herd Animal, Elk (Megaloceros)",
+      "description": "Monster statblock for Megaloceros (CR 4), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Herd Animal, Elk",
+        "Elk Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

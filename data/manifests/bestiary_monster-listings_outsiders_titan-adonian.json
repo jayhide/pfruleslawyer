@@ -1,0 +1,18 @@
+{
+  "file": "titan-adonian.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/titan-adonian/",
+  "source_name": "Monster: Titan, Adonian",
+  "sections": [
+    {
+      "id": "titan_adonian",
+      "title": "Titan, Adonian",
+      "anchor_heading": "# Titan, Adonian",
+      "description": "Monster statblock for Titan, Adonian (CR 23), LG Medium outsider (extraplanar, good, lawful, psionic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Adonian Titan"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

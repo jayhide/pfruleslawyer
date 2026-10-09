@@ -1,0 +1,18 @@
+{
+  "file": "fish-swordfish.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/fish/fish-swordfish/",
+  "source_name": "Monster: Fish, Swordfish",
+  "sections": [
+    {
+      "id": "fish_swordfish",
+      "title": "Swordfish",
+      "anchor_heading": "# Fish, Swordfish",
+      "description": "Monster statblock for Swordfish (CR 2), N Large animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Swordfish Fish"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

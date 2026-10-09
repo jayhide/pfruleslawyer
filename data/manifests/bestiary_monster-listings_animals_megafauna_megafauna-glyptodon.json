@@ -1,0 +1,18 @@
+{
+  "file": "megafauna-glyptodon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/megafauna/megafauna-glyptodon/",
+  "source_name": "Monster: Megafauna, Glyptodon",
+  "sections": [
+    {
+      "id": "megafauna_glyptodon",
+      "title": "Gylptodon",
+      "anchor_heading": "# Megafauna, Glyptodon",
+      "description": "Monster statblock for Gylptodon (CR 6), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Glyptodon Megafauna"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

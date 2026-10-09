@@ -1,0 +1,16 @@
+{
+  "file": "aasimar.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/aasimar/",
+  "source_name": "Monster: Aasimar",
+  "sections": [
+    {
+      "id": "aasimar",
+      "title": "Aasimar",
+      "anchor_heading": "# Aasimar",
+      "description": "Monster statblock for Aasimar (CR 1/2), NG Medium outsider (native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "moxix.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/unique/moxix/",
+  "source_name": "Monster: Demon, Stone",
+  "sections": [
+    {
+      "id": "moxix",
+      "title": "Demon, Stone",
+      "anchor_heading": "# Demon, Stone",
+      "description": "Monster statblock for Demon, Stone (CR 20), CE Gargantuan outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Stone Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

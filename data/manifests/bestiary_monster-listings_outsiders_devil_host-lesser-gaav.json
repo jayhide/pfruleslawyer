@@ -1,0 +1,20 @@
+{
+  "file": "host-lesser-gaav.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/host-lesser-gaav/",
+  "source_name": "Monster: Devil, Gaav (Lesser Host Devil)",
+  "sections": [
+    {
+      "id": "host_lesser_gaav",
+      "title": "Lesser Host Devil",
+      "anchor_heading": "# Devil, Gaav (Lesser Host Devil)",
+      "description": "Monster statblock for Lesser Host Devil (Gaav) (CR 3), LE Small outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Gaav",
+        "Devil, Gaav",
+        "Gaav Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

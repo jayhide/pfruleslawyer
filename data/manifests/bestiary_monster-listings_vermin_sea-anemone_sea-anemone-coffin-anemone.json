@@ -1,0 +1,18 @@
+{
+  "file": "sea-anemone-coffin-anemone.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/sea-anemone/sea-anemone-coffin-anemone/",
+  "source_name": "Monster: Sea Anemone, Coffin Anemone",
+  "sections": [
+    {
+      "id": "sea_anemone_coffin_anemone",
+      "title": "Coffin Anemone",
+      "anchor_heading": "# Sea Anemone, Coffin Anemone",
+      "description": "Monster statblock for Coffin Anemone (CR 1), N Medium vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Coffin Anemone Sea Anemone"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

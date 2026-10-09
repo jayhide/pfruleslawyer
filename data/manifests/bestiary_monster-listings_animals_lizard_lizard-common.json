@@ -1,0 +1,18 @@
+{
+  "file": "lizard-common.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/lizard/lizard-common/",
+  "source_name": "Monster: Lizard, Common",
+  "sections": [
+    {
+      "id": "lizard_common",
+      "title": "Lizard",
+      "anchor_heading": "# Lizard, Common",
+      "description": "Monster statblock for Lizard (CR 1/6), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Common Lizard"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

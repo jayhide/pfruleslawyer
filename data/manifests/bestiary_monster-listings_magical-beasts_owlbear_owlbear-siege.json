@@ -1,0 +1,18 @@
+{
+  "file": "owlbear-siege.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/owlbear/owlbear-siege/",
+  "source_name": "Monster: Owlbear, Siege (3.5E)",
+  "sections": [
+    {
+      "id": "owlbear_siege",
+      "title": "Siege Owlbear",
+      "anchor_heading": "# Owlbear, Siege (3.5E)",
+      "description": "Monster statblock for Siege Owlbear (CR 6), N Huge magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Owlbear, Siege"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

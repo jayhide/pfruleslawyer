@@ -1,0 +1,18 @@
+{
+  "file": "coconut-crab.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/crab/coconut-crab/",
+  "source_name": "Monster: Crab, Coconut",
+  "sections": [
+    {
+      "id": "coconut_crab",
+      "title": "Crab, Coconut",
+      "anchor_heading": "# Crab, Coconut",
+      "description": "Monster statblock for Crab, Coconut (CR 1/2), N Small vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Coconut Crab"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

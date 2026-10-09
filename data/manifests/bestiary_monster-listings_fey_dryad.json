@@ -1,0 +1,16 @@
+{
+  "file": "dryad.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/dryad/",
+  "source_name": "Monster: Dryad",
+  "sections": [
+    {
+      "id": "dryad",
+      "title": "Dryad",
+      "anchor_heading": "# Dryad",
+      "description": "Monster statblock for Dryad (CR 3), CG Medium fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

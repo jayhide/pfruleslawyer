@@ -1,0 +1,16 @@
+{
+  "file": "golem-marrowstone.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-marrowstone/",
+  "source_name": "Monster: Golem, Marrowstone",
+  "sections": [
+    {
+      "id": "golem_marrowstone",
+      "title": "Marrowstone Golem",
+      "anchor_heading": "# Golem, Marrowstone",
+      "description": "Monster statblock for Marrowstone Golem (CR 8), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

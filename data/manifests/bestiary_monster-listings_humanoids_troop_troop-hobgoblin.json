@@ -1,0 +1,16 @@
+{
+  "file": "troop-hobgoblin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/troop/troop-hobgoblin/",
+  "source_name": "Monster: Troop, Hobgoblin",
+  "sections": [
+    {
+      "id": "troop_hobgoblin",
+      "title": "Hobgoblin Troop",
+      "anchor_heading": "# Troop, Hobgoblin",
+      "description": "Monster statblock for Hobgoblin Troop (CR 6), LE Medium humanoid (goblinoid, troop): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "lusca.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/lusca/",
+  "source_name": "Monster: Lusca",
+  "sections": [
+    {
+      "id": "lusca",
+      "title": "Lusca",
+      "anchor_heading": "# Lusca",
+      "description": "Monster statblock for Lusca (CR 17), CE Gargantuan magical beast (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

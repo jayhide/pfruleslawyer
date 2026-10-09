@@ -1,0 +1,18 @@
+{
+  "file": "primate-chimpanzee.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/primates/primate-chimpanzee/",
+  "source_name": "Monster: Primate, Chimpanzee",
+  "sections": [
+    {
+      "id": "primate_chimpanzee",
+      "title": "Chimpanzee",
+      "anchor_heading": "# Primate, Chimpanzee",
+      "description": "Monster statblock for Chimpanzee (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Chimpanzee Primate"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

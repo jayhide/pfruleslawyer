@@ -1,0 +1,18 @@
+{
+  "file": "fish-gar.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/fish/fish-gar/",
+  "source_name": "Monster: Fish, Gar",
+  "sections": [
+    {
+      "id": "fish_gar",
+      "title": "Gar",
+      "anchor_heading": "# Fish, Gar",
+      "description": "Monster statblock for Gar (CR 1), N Medium animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Gar Fish"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

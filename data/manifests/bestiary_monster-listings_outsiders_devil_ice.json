@@ -1,0 +1,20 @@
+{
+  "file": "ice.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/ice/",
+  "source_name": "Monster: Devil, Gelugon (Ice Devil)",
+  "sections": [
+    {
+      "id": "ice",
+      "title": "Ice Devil",
+      "anchor_heading": "# Devil, Gelugon (Ice Devil)",
+      "description": "Monster statblock for Ice Devil (Gelugon) (CR 13), LE Large outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Gelugon",
+        "Devil, Gelugon",
+        "Gelugon Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

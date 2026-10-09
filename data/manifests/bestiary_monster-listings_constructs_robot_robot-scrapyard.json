@@ -1,0 +1,16 @@
+{
+  "file": "robot-scrapyard.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/robot-scrapyard/",
+  "source_name": "Monster: Robot, Scrapyard",
+  "sections": [
+    {
+      "id": "robot_scrapyard",
+      "title": "Scrapyard Robot",
+      "anchor_heading": "# Robot, Scrapyard",
+      "description": "Monster statblock for Scrapyard Robot (CR 3), N Medium construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

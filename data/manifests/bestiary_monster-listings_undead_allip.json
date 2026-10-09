@@ -1,0 +1,16 @@
+{
+  "file": "allip.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/allip/",
+  "source_name": "Monster: Allip",
+  "sections": [
+    {
+      "id": "allip",
+      "title": "Allip",
+      "anchor_heading": "# Allip",
+      "description": "Monster statblock for Allip (CR 3), CE Medium undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

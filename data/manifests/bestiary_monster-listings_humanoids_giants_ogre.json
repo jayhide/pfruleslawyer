@@ -1,0 +1,16 @@
+{
+  "file": "ogre.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/ogre/",
+  "source_name": "Monster: Ogre",
+  "sections": [
+    {
+      "id": "ogre",
+      "title": "Ogre",
+      "anchor_heading": "# Ogre",
+      "description": "Monster statblock for Ogre (CR 3), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

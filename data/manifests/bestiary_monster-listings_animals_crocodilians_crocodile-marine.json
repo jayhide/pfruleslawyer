@@ -1,0 +1,18 @@
+{
+  "file": "crocodile-marine.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/crocodilians/crocodile-marine/",
+  "source_name": "Monster: Crocodilian, Marine Crocodile",
+  "sections": [
+    {
+      "id": "crocodile_marine",
+      "title": "Marine Crocodile",
+      "anchor_heading": "# Crocodilian, Marine Crocodile",
+      "description": "Monster statblock for Marine Crocodile (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Marine Crocodile Crocodilian"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

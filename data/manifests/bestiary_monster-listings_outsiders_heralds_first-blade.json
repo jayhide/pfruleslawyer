@@ -1,0 +1,16 @@
+{
+  "file": "first-blade.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/heralds/first-blade/",
+  "source_name": "Monster: First Blade",
+  "sections": [
+    {
+      "id": "first_blade",
+      "title": "The First Blade",
+      "anchor_heading": "# First Blade",
+      "description": "Monster statblock for The First Blade (CR 15), CN Large outsider (chaotic, extraplanar, herald): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

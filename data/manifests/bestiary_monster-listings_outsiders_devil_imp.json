@@ -1,0 +1,18 @@
+{
+  "file": "imp.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/imp/",
+  "source_name": "Monster: Devil, Imp",
+  "sections": [
+    {
+      "id": "imp",
+      "title": "Imp",
+      "anchor_heading": "# Devil, Imp",
+      "description": "Monster statblock for Imp (CR 2), LE Tiny outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Imp Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

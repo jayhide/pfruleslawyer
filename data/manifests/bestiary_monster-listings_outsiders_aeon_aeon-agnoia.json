@@ -1,0 +1,18 @@
+{
+  "file": "aeon-agnoia.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/aeon/aeon-agnoia/",
+  "source_name": "Monster: Aeon, Agnoia",
+  "sections": [
+    {
+      "id": "aeon_agnoia",
+      "title": "Agnoia",
+      "anchor_heading": "# Aeon, Agnoia",
+      "description": "Monster statblock for Agnoia (CR 14), N Large outsider (aeon, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Agnoia Aeon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

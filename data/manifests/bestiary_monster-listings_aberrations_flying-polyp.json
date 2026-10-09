@@ -1,0 +1,16 @@
+{
+  "file": "flying-polyp.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/flying-polyp/",
+  "source_name": "Monster: Flying Polyp",
+  "sections": [
+    {
+      "id": "flying_polyp",
+      "title": "Flying Polyp",
+      "anchor_heading": "# Flying Polyp",
+      "description": "Monster statblock for Flying Polyp (CR 14), CE Huge aberration (air): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

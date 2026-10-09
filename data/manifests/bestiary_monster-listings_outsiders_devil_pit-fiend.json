@@ -1,0 +1,18 @@
+{
+  "file": "pit-fiend.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/pit-fiend/",
+  "source_name": "Monster: Devil, Pit Fiend",
+  "sections": [
+    {
+      "id": "pit_fiend",
+      "title": "Pit Fiend",
+      "anchor_heading": "# Devil, Pit Fiend",
+      "description": "Monster statblock for Pit Fiend (CR 20), LE Large outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Pit Fiend Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

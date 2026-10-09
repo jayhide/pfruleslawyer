@@ -1,0 +1,16 @@
+{
+  "file": "rust-monster-rust-lord.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/rust-monster/rust-monster-rust-lord/",
+  "source_name": "Monster: Rust Lord",
+  "sections": [
+    {
+      "id": "rust_monster_rust_lord",
+      "title": "Rust Lord",
+      "anchor_heading": "# Rust Lord",
+      "description": "Monster statblock for Rust Lord (CR 6), N Large aberration: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

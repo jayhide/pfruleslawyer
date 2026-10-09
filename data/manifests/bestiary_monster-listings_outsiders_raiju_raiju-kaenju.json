@@ -1,0 +1,18 @@
+{
+  "file": "raiju-kaenju.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/raiju/raiju-kaenju/",
+  "source_name": "Monster: Raiju, Kaenju",
+  "sections": [
+    {
+      "id": "raiju_kaenju",
+      "title": "Kaenju",
+      "anchor_heading": "# Raiju, Kaenju",
+      "description": "Monster statblock for Kaenju (CR 5), CN Small outsider (extraplanar, fire, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Kaenju Raiju"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

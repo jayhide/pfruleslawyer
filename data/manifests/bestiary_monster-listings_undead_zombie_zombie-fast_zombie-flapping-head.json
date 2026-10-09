@@ -1,0 +1,19 @@
+{
+  "file": "zombie-flapping-head.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/zombie/zombie-fast/zombie-flapping-head/",
+  "source_name": "Monster: Zombie, Fast (Flapping Head)",
+  "sections": [
+    {
+      "id": "zombie_flapping_head",
+      "title": "Flapping Head",
+      "anchor_heading": "# Zombie, Fast (Flapping Head)",
+      "description": "Monster statblock for Flapping Head (CR 1), NE Small undead (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Zombie, Fast",
+        "Fast Zombie"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

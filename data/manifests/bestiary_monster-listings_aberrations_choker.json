@@ -1,0 +1,16 @@
+{
+  "file": "choker.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/choker/",
+  "source_name": "Monster: Choker",
+  "sections": [
+    {
+      "id": "choker",
+      "title": "Choker",
+      "anchor_heading": "# Choker",
+      "description": "Monster statblock for Choker (CR 2), CE Small aberration: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

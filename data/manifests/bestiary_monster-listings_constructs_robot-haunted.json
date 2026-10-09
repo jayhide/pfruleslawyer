@@ -1,0 +1,16 @@
+{
+  "file": "robot-haunted.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot-haunted/",
+  "source_name": "Monster: Robot, Haunted",
+  "sections": [
+    {
+      "id": "robot_haunted",
+      "title": "Haunted Robot",
+      "anchor_heading": "# Robot, Haunted",
+      "description": "Monster statblock for Haunted Robot (CR 15), NE Huge construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

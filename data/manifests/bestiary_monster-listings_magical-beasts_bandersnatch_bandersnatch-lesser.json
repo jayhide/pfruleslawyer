@@ -1,0 +1,16 @@
+{
+  "file": "bandersnatch-lesser.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/bandersnatch/bandersnatch-lesser/",
+  "source_name": "Monster: Bandersnatch, Lesser",
+  "sections": [
+    {
+      "id": "bandersnatch_lesser",
+      "title": "Lesser Bandersnatch",
+      "anchor_heading": "# Bandersnatch, Lesser",
+      "description": "Monster statblock for Lesser Bandersnatch (CR 13), N Huge magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

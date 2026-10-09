@@ -1,0 +1,18 @@
+{
+  "file": "stegosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/stegosaurus/",
+  "source_name": "Monster: Dinosaur, Stegosaurus",
+  "sections": [
+    {
+      "id": "stegosaurus",
+      "title": "Stegosaurus",
+      "anchor_heading": "# Dinosaur, Stegosaurus",
+      "description": "Monster statblock for Stegosaurus (CR 7), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Stegosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

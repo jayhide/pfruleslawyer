@@ -1,0 +1,16 @@
+{
+  "file": "winter-wolf.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/winter-wolf/",
+  "source_name": "Monster: Winter Wolf",
+  "sections": [
+    {
+      "id": "winter_wolf",
+      "title": "Winter Wolf",
+      "anchor_heading": "# Winter Wolf",
+      "description": "Monster statblock for Winter Wolf (CR 5), NE Large magical beast (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

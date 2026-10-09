@@ -1,0 +1,16 @@
+{
+  "file": "giant-taiga.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-taiga/",
+  "source_name": "Monster: Giant, Taiga",
+  "sections": [
+    {
+      "id": "giant_taiga",
+      "title": "Taiga Giant",
+      "anchor_heading": "# Giant, Taiga",
+      "description": "Monster statblock for Taiga Giant (CR 12), CN Huge humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

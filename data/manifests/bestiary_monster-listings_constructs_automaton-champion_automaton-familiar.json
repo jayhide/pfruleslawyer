@@ -1,0 +1,16 @@
+{
+  "file": "automaton-familiar.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/automaton-champion/automaton-familiar/",
+  "source_name": "Monster: Automaton, Familiar",
+  "sections": [
+    {
+      "id": "automaton_familiar",
+      "title": "Familiar Automaton",
+      "anchor_heading": "# Automaton, Familiar",
+      "description": "Monster statblock for Familiar Automaton (CR 2), LN Tiny construct (automaton, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

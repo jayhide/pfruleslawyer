@@ -1,0 +1,18 @@
+{
+  "file": "dinosaur-troodon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/dinosaur-troodon/",
+  "source_name": "Monster: Dinosaur, Troodon",
+  "sections": [
+    {
+      "id": "dinosaur_troodon",
+      "title": "Troodon",
+      "anchor_heading": "# Dinosaur, Troodon",
+      "description": "Monster statblock for Troodon (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Troodon Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

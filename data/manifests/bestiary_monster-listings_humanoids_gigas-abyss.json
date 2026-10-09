@@ -1,0 +1,16 @@
+{
+  "file": "gigas-abyss.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/gigas-abyss/",
+  "source_name": "Monster: Gigas, Abyss",
+  "sections": [
+    {
+      "id": "gigas_abyss",
+      "title": "Abyss Gigas",
+      "anchor_heading": "# Gigas, Abyss",
+      "description": "Monster statblock for Abyss Gigas (CR 16), CE Gargantuan humanoid (chaotic, evil, extraplanar, giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

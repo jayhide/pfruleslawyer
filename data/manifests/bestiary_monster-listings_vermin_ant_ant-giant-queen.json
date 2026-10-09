@@ -1,0 +1,19 @@
+{
+  "file": "ant-giant-queen.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/ant/ant-giant-queen/",
+  "source_name": "Monster: Ant, Giant (Queen)",
+  "sections": [
+    {
+      "id": "ant_giant_queen",
+      "title": "Giant Ant Queen",
+      "anchor_heading": "# Ant, Giant (Queen)",
+      "description": "Monster statblock for Giant Ant Queen (CR 5): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ant, Giant",
+        "Giant Ant"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

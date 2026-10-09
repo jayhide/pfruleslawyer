@@ -1,0 +1,20 @@
+{
+  "file": "demon-gallu.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-gallu/",
+  "source_name": "Monster: Demon, Gallu (Warmonger Demon)",
+  "sections": [
+    {
+      "id": "demon_gallu",
+      "title": "Gallu",
+      "anchor_heading": "# Demon, Gallu (Warmonger Demon)",
+      "description": "Monster statblock for Gallu (Warmonger Demon) (CR 19), CE Medium outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Warmonger Demon",
+        "Demon, Gallu",
+        "Gallu Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "cloud-dragon-wyrm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/primal-cloud/cloud-dragon-wyrm/",
+  "source_name": "Monster: Cloud Dragon, Wyrm",
+  "sections": [
+    {
+      "id": "cloud_dragon_wyrm",
+      "title": "Cloud Dragon, Wyrm",
+      "anchor_heading": "# Cloud Dragon, Wyrm",
+      "description": "Monster statblock for Cloud Dragon, Wyrm (CR 19), CN Gargantuan dragon (air): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Wyrm Cloud Dragon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

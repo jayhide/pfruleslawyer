@@ -1,0 +1,18 @@
+{
+  "file": "div-shira.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/divs/div-shira/",
+  "source_name": "Monster: Div, Shira",
+  "sections": [
+    {
+      "id": "div_shira",
+      "title": "Shira",
+      "anchor_heading": "# Div, Shira",
+      "description": "Monster statblock for Shira (CR 12), NE Large outsider (div, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Shira Div"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

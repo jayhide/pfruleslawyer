@@ -1,0 +1,16 @@
+{
+  "file": "sha.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/sha/",
+  "source_name": "Monster: Sha",
+  "sections": [
+    {
+      "id": "sha",
+      "title": "Sha",
+      "anchor_heading": "# Sha",
+      "description": "Monster statblock for Sha (CR 4), LE Medium magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

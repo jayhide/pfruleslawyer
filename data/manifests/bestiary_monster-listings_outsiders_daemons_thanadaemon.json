@@ -1,0 +1,18 @@
+{
+  "file": "thanadaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/thanadaemon/",
+  "source_name": "Monster: Daemon, Thanadaemon",
+  "sections": [
+    {
+      "id": "thanadaemon",
+      "title": "Thanadaemon",
+      "anchor_heading": "# Daemon, Thanadaemon",
+      "description": "Monster statblock for Thanadaemon (CR 13), NE Medium outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Thanadaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

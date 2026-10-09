@@ -1,0 +1,18 @@
+{
+  "file": "sea-urchin-black-spot.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/urchin/sea-urchin-black-spot/",
+  "source_name": "Monster: Sea Urchin, Black Spot",
+  "sections": [
+    {
+      "id": "sea_urchin_black_spot",
+      "title": "Black Spot Urchin",
+      "anchor_heading": "# Sea Urchin, Black Spot",
+      "description": "Monster statblock for Black Spot Urchin (CR 1/2), NE Tiny magical beast (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Black Spot Sea Urchin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

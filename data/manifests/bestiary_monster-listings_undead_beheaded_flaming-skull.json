@@ -1,0 +1,18 @@
+{
+  "file": "flaming-skull.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/beheaded/flaming-skull/",
+  "source_name": "Monster: Beheaded, Flaming",
+  "sections": [
+    {
+      "id": "flaming_skull",
+      "title": "Flaming Skull",
+      "anchor_heading": "# Beheaded, Flaming",
+      "description": "Monster statblock for Flaming Skull (CR 1/2), NE Tiny undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Flaming Beheaded"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

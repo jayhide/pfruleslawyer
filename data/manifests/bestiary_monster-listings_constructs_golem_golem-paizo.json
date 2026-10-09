@@ -1,0 +1,18 @@
+{
+  "file": "golem-paizo.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-paizo/",
+  "source_name": "Monster: Golem, Paizo",
+  "sections": [
+    {
+      "id": "golem_paizo",
+      "title": "The Golem",
+      "anchor_heading": "# Golem, Paizo",
+      "description": "Monster statblock for The Golem (CR 20), N Huge construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Paizo Golem"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

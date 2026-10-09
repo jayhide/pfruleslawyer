@@ -1,0 +1,16 @@
+{
+  "file": "mire-nettle.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/mire-nettle/",
+  "source_name": "Monster: Mire Nettle",
+  "sections": [
+    {
+      "id": "mire_nettle",
+      "title": "Mire Nettle",
+      "anchor_heading": "# Mire Nettle",
+      "description": "Monster statblock for Mire Nettle (CR 2), N Small plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "weasel-dire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/weasel/weasel-dire/",
+  "source_name": "Monster: Weasel, Dire",
+  "sections": [
+    {
+      "id": "weasel_dire",
+      "title": "Dire Weasel",
+      "anchor_heading": "# Weasel, Dire",
+      "description": "Monster statblock for Dire Weasel (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

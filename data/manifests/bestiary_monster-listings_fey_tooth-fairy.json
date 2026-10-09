@@ -1,0 +1,16 @@
+{
+  "file": "tooth-fairy.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/tooth-fairy/",
+  "source_name": "Monster: Tooth Fairy",
+  "sections": [
+    {
+      "id": "tooth_fairy",
+      "title": "Tooth Fairy",
+      "anchor_heading": "# Tooth Fairy",
+      "description": "Monster statblock for Tooth Fairy (CR 1/4), CE Diminutive fey (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

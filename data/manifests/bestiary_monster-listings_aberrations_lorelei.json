@@ -1,0 +1,16 @@
+{
+  "file": "lorelei.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/lorelei/",
+  "source_name": "Monster: Lorelei",
+  "sections": [
+    {
+      "id": "lorelei",
+      "title": "Lorelei",
+      "anchor_heading": "# Lorelei",
+      "description": "Monster statblock for Lorelei (CR 12), NE Large aberration (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

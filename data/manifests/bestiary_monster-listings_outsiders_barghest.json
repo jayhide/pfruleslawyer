@@ -1,0 +1,16 @@
+{
+  "file": "barghest.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/barghest/",
+  "source_name": "Monster: Barghest",
+  "sections": [
+    {
+      "id": "barghest",
+      "title": "Barghest",
+      "anchor_heading": "# Barghest",
+      "description": "Monster statblock for Barghest (CR 4), LE Medium outsider (evil, extraplanar, lawful, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "drow-common.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/drow-common/",
+  "source_name": "Monster: Drow",
+  "sections": [
+    {
+      "id": "drow_common",
+      "title": "Common Drow",
+      "anchor_heading": "# Drow",
+      "description": "Monster statblock for Common Drow (CR 1/3), CE Medium humanoid (elf): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

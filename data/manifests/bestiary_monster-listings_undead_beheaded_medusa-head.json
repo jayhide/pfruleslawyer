@@ -1,0 +1,18 @@
+{
+  "file": "medusa-head.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/beheaded/medusa-head/",
+  "source_name": "Monster: Beheaded, Medusa",
+  "sections": [
+    {
+      "id": "medusa_head",
+      "title": "Medusa Head",
+      "anchor_heading": "# Beheaded, Medusa",
+      "description": "Monster statblock for Medusa Head (CR 3), NE Small undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Medusa Beheaded"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

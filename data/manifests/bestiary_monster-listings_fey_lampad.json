@@ -1,0 +1,16 @@
+{
+  "file": "lampad.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/lampad/",
+  "source_name": "Monster: Lampad",
+  "sections": [
+    {
+      "id": "lampad",
+      "title": "Lampad",
+      "anchor_heading": "# Lampad",
+      "description": "Monster statblock for Lampad (CR 5), CN Medium fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

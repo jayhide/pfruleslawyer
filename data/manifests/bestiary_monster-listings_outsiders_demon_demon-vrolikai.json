@@ -1,0 +1,18 @@
+{
+  "file": "demon-vrolikai.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-vrolikai/",
+  "source_name": "Monster: Demon, Vrolikai",
+  "sections": [
+    {
+      "id": "demon_vrolikai",
+      "title": "Vrolikai",
+      "anchor_heading": "# Demon, Vrolikai",
+      "description": "Monster statblock for Vrolikai (CR 19), CE Large outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Vrolikai Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

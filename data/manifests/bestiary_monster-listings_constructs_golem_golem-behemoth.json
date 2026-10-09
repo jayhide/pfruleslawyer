@@ -1,0 +1,16 @@
+{
+  "file": "golem-behemoth.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-behemoth/",
+  "source_name": "Monster: Golem, Behemoth",
+  "sections": [
+    {
+      "id": "golem_behemoth",
+      "title": "Behemoth Golem",
+      "anchor_heading": "# Golem, Behemoth",
+      "description": "Monster statblock for Behemoth Golem (CR 17), N Colossal construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

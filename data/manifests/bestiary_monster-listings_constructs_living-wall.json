@@ -1,0 +1,16 @@
+{
+  "file": "living-wall.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/living-wall/",
+  "source_name": "Monster: Living Wall",
+  "sections": [
+    {
+      "id": "living_wall",
+      "title": "Living Wall",
+      "anchor_heading": "# Living Wall",
+      "description": "Monster statblock for Living Wall (CR 4), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

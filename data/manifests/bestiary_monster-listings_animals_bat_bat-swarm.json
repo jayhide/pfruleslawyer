@@ -1,0 +1,16 @@
+{
+  "file": "bat-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/bat/bat-swarm/",
+  "source_name": "Monster: Bat Swarm",
+  "sections": [
+    {
+      "id": "bat_swarm",
+      "title": "Bat Swarm",
+      "anchor_heading": "# Bat Swarm",
+      "description": "Monster statblock for Bat Swarm (CR 2), N Diminutive animal (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

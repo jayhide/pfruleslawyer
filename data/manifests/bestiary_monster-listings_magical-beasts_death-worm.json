@@ -1,0 +1,16 @@
+{
+  "file": "death-worm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/death-worm/",
+  "source_name": "Monster: Death Worm",
+  "sections": [
+    {
+      "id": "death_worm",
+      "title": "Death Worm",
+      "anchor_heading": "# Death Worm",
+      "description": "Monster statblock for Death Worm (CR 6), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

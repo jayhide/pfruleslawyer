@@ -1,0 +1,18 @@
+{
+  "file": "gremlin-hobkins.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/gremlins/gremlin-hobkins/",
+  "source_name": "Monster: Gremlin, Hobkins",
+  "sections": [
+    {
+      "id": "gremlin_hobkins",
+      "title": "Hobkins",
+      "anchor_heading": "# Gremlin, Hobkins",
+      "description": "Monster statblock for Hobkins (CR 1/2), NE Small fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hobkins Gremlin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

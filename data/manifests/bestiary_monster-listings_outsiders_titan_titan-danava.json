@@ -1,0 +1,18 @@
+{
+  "file": "titan-danava.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/titan/titan-danava/",
+  "source_name": "Monster: Titan, Danava",
+  "sections": [
+    {
+      "id": "titan_danava",
+      "title": "Danava",
+      "anchor_heading": "# Titan, Danava",
+      "description": "Monster statblock for Danava (CR 24/MR 9), LN Colossal outsider (extraplanar, lawful, mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Danava Titan"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

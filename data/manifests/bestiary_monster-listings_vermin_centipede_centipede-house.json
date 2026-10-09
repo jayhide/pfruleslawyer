@@ -1,0 +1,16 @@
+{
+  "file": "centipede-house.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/centipede/centipede-house/",
+  "source_name": "Monster: Centipede, House",
+  "sections": [
+    {
+      "id": "centipede_house",
+      "title": "House Centipede",
+      "anchor_heading": "# Centipede, House",
+      "description": "Monster statblock for House Centipede (CR 1/8), N Tiny vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "megafauna-elasmotherium.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/megafauna/megafauna-elasmotherium/",
+  "source_name": "Monster: Megafauna, Elasmotherium",
+  "sections": [
+    {
+      "id": "megafauna_elasmotherium",
+      "title": "Elasmotherium",
+      "anchor_heading": "# Megafauna, Elasmotherium",
+      "description": "Monster statblock for Elasmotherium (CR 9), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Elasmotherium Megafauna"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

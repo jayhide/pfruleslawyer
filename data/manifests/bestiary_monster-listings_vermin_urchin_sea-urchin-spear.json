@@ -1,0 +1,18 @@
+{
+  "file": "sea-urchin-spear.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/urchin/sea-urchin-spear/",
+  "source_name": "Monster: Sea Urchin, Spear",
+  "sections": [
+    {
+      "id": "sea_urchin_spear",
+      "title": "Spear Urchin",
+      "anchor_heading": "# Sea Urchin, Spear",
+      "description": "Monster statblock for Spear Urchin (CR 4), N Large vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Spear Sea Urchin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

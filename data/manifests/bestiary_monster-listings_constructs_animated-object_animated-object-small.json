@@ -1,0 +1,18 @@
+{
+  "file": "animated-object-small.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/animated-object/animated-object-small/",
+  "source_name": "Monster: Animated Object (Small)",
+  "sections": [
+    {
+      "id": "animated_object_small",
+      "title": "Small Animated Object",
+      "anchor_heading": "# Animated Object (Small)",
+      "description": "Monster statblock for Small Animated Object (CR 2), N Small construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Animated Object"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

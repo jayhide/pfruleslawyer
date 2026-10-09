@@ -1,0 +1,16 @@
+{
+  "file": "golem-wood.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-wood/",
+  "source_name": "Monster: Golem, Wood",
+  "sections": [
+    {
+      "id": "golem_wood",
+      "title": "Wood Golem",
+      "anchor_heading": "# Golem, Wood",
+      "description": "Monster statblock for Wood Golem (CR 6), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

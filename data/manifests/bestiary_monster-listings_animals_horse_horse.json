@@ -1,0 +1,18 @@
+{
+  "file": "horse.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/horse/horse/",
+  "source_name": "Monster: Horse, Light",
+  "sections": [
+    {
+      "id": "horse",
+      "title": "Light Riding Horse",
+      "anchor_heading": "# Horse, Light",
+      "description": "Monster statblock for Light Riding Horse (CR 1), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Light Horse"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

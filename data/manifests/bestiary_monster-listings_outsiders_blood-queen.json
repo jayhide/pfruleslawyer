@@ -1,0 +1,16 @@
+{
+  "file": "blood-queen.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/blood-queen/",
+  "source_name": "Monster: Blood Queen",
+  "sections": [
+    {
+      "id": "blood_queen",
+      "title": "Blood Queen",
+      "anchor_heading": "# Blood Queen",
+      "description": "Monster statblock for Blood Queen (CR 23), CE Gargantuan outsider (native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

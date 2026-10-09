@@ -1,0 +1,18 @@
+{
+  "file": "crocodile-saltwater.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/crocodilians/crocodile-saltwater/",
+  "source_name": "Monster: Crocodilian, Saltwater Crocodile",
+  "sections": [
+    {
+      "id": "crocodile_saltwater",
+      "title": "Saltwater Crocodile",
+      "anchor_heading": "# Crocodilian, Saltwater Crocodile",
+      "description": "Monster statblock for Saltwater Crocodile (CR 5), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Saltwater Crocodile Crocodilian"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

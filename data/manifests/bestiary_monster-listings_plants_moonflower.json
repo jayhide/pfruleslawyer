@@ -1,0 +1,16 @@
+{
+  "file": "moonflower.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/moonflower/",
+  "source_name": "Monster: Moonflower",
+  "sections": [
+    {
+      "id": "moonflower",
+      "title": "Moonflower",
+      "anchor_heading": "# Moonflower",
+      "description": "Monster statblock for Moonflower (CR 8), N Huge plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

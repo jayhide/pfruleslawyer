@@ -1,0 +1,16 @@
+{
+  "file": "wysp-air.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/wysp/wysp-air/",
+  "source_name": "Monster: Wysp, Air",
+  "sections": [
+    {
+      "id": "wysp_air",
+      "title": "Air Wysp",
+      "anchor_heading": "# Wysp, Air",
+      "description": "Monster statblock for Air Wysp (CR 2), N Tiny outsider (air, elemental): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

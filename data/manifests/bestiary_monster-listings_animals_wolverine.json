@@ -1,0 +1,16 @@
+{
+  "file": "wolverine.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/wolverine/",
+  "source_name": "Monster: Wolverine",
+  "sections": [
+    {
+      "id": "wolverine",
+      "title": "Wolverine",
+      "anchor_heading": "# Wolverine",
+      "description": "Monster statblock for Wolverine (CR 2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

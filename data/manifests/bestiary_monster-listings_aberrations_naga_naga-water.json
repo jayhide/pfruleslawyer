@@ -1,0 +1,16 @@
+{
+  "file": "naga-water.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/naga/naga-water/",
+  "source_name": "Monster: Naga, Water",
+  "sections": [
+    {
+      "id": "naga_water",
+      "title": "Water Naga",
+      "anchor_heading": "# Naga, Water",
+      "description": "Monster statblock for Water Naga (CR 7), N Large aberration (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

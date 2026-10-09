@@ -1,0 +1,16 @@
+{
+  "file": "giant-sun.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-sun/",
+  "source_name": "Monster: Giant, Sun",
+  "sections": [
+    {
+      "id": "giant_sun",
+      "title": "Sun Giant",
+      "anchor_heading": "# Giant, Sun",
+      "description": "Monster statblock for Sun Giant (CR 16), CE Huge humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

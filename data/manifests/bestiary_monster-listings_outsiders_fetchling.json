@@ -1,0 +1,18 @@
+{
+  "file": "fetchling.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/fetchling/",
+  "source_name": "Monster: Fetchling",
+  "sections": [
+    {
+      "id": "fetchling",
+      "title": "Fetchling",
+      "anchor_heading": "# Fetchling",
+      "description": "Monster statblock for Fetchling (Kayal) (CR 1/2), N Medium outsider (native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Kayal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

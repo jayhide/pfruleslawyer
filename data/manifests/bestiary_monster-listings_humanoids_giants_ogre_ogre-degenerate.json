@@ -1,0 +1,16 @@
+{
+  "file": "ogre-degenerate.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/ogre/ogre-degenerate/",
+  "source_name": "Monster: Ogre, Degenerate",
+  "sections": [
+    {
+      "id": "ogre_degenerate",
+      "title": "Degenerate Ogre",
+      "anchor_heading": "# Ogre, Degenerate",
+      "description": "Monster statblock for Degenerate Ogre (CR 3), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

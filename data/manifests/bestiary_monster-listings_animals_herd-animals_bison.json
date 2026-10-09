@@ -1,0 +1,18 @@
+{
+  "file": "bison.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/bison/",
+  "source_name": "Monster: Herd Animal, Bison",
+  "sections": [
+    {
+      "id": "bison",
+      "title": "Bison",
+      "anchor_heading": "# Herd Animal, Bison",
+      "description": "Monster statblock for Bison (CR 4), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Bison Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

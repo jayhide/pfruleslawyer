@@ -1,0 +1,16 @@
+{
+  "file": "fungus-queen.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/fungus-queen/",
+  "source_name": "Monster: Fungus Queen",
+  "sections": [
+    {
+      "id": "fungus_queen",
+      "title": "Fungus Queen",
+      "anchor_heading": "# Fungus Queen",
+      "description": "Monster statblock for Fungus Queen (CR 9), CE Medium plant (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

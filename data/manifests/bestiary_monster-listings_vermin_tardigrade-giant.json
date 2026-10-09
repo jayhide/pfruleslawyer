@@ -1,0 +1,16 @@
+{
+  "file": "tardigrade-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/tardigrade-giant/",
+  "source_name": "Monster: Tardigrade, Giant",
+  "sections": [
+    {
+      "id": "tardigrade_giant",
+      "title": "Giant Tardigrade",
+      "anchor_heading": "# Tardigrade, Giant",
+      "description": "Monster statblock for Giant Tardigrade (CR 1/8), N Diminutive vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

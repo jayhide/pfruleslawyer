@@ -1,0 +1,16 @@
+{
+  "file": "drake-flame.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/drakes/drake-flame/",
+  "source_name": "Monster: Drake, Flame",
+  "sections": [
+    {
+      "id": "drake_flame",
+      "title": "Flame Drake",
+      "anchor_heading": "# Drake, Flame",
+      "description": "Monster statblock for Flame Drake (CR 5), CE Large dragon (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

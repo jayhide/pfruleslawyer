@@ -1,0 +1,16 @@
+{
+  "file": "lizard-king.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lizardfolk/lizard-king/",
+  "source_name": "Monster: Lizard King",
+  "sections": [
+    {
+      "id": "lizard_king",
+      "title": "Lizard King",
+      "anchor_heading": "# Lizard King",
+      "description": "Monster statblock for Lizard King (CR 3), N Large humanoid (reptilian): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

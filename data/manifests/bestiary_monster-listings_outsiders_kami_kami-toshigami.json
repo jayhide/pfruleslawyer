@@ -1,0 +1,18 @@
+{
+  "file": "kami-toshigami.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/kami/kami-toshigami/",
+  "source_name": "Monster: Kami, Toshigami",
+  "sections": [
+    {
+      "id": "kami_toshigami",
+      "title": "Toshigami",
+      "anchor_heading": "# Kami, Toshigami",
+      "description": "Monster statblock for Toshigami (CR 15), NG Medium outsider (kami, native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Toshigami Kami"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

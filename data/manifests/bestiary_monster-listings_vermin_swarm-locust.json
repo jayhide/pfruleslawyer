@@ -1,0 +1,16 @@
+{
+  "file": "swarm-locust.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/swarm-locust/",
+  "source_name": "Monster: Locust Swarm",
+  "sections": [
+    {
+      "id": "swarm_locust",
+      "title": "Locust Swarm",
+      "anchor_heading": "# Locust Swarm",
+      "description": "Monster statblock for Locust Swarm (CR 2), N Fine vermin (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

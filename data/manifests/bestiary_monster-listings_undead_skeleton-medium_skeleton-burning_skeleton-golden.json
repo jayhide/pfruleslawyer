@@ -1,0 +1,16 @@
+{
+  "file": "skeleton-golden.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-burning/skeleton-golden/",
+  "source_name": "Monster: Skeleton, Burning, Gold-Clad",
+  "sections": [
+    {
+      "id": "skeleton_golden",
+      "title": "Golden Skeleton",
+      "anchor_heading": "# Skeleton, Burning, Gold-Clad",
+      "description": "Monster statblock for Golden Skeleton (CR 1), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

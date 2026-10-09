@@ -10,6 +10,8 @@ import yaml
 
 from pfruleslawyer.core import HtmlCacheDB
 from pfruleslawyer.modification import MarkdownModifier
+from .filters import is_third_party_html
+from .monsters import has_statblock, process_markdown_monster
 from .processor import (
     process_markdown_full,
     process_markdown_simple,
@@ -185,6 +187,36 @@ def resolve_urls_for_entry(entry: dict, all_urls: list[str]) -> list[tuple[str, 
     return matched
 
 
+# Entry options that look inside the cached page rather than at its URL
+CONTENT_FILTER_KEYS = ("first_party_only", "require_statblock")
+
+
+def passes_content_filters(entry: dict, html: str | None, markdown: str | None) -> bool:
+    """Apply an entry's content filters to one cached page.
+
+    - ``first_party_only``: drop pages whose Section 15 copyright names no
+      Paizo product, or whose title or breadcrumbs say "3pp".
+    - ``require_statblock``: drop pages without a DEFENSE/OFFENSE/STATISTICS
+      block (category and index pages in the bestiary).
+    """
+    if entry.get("first_party_only") and is_third_party_html(html or ""):
+        return False
+    if entry.get("require_statblock") and not has_statblock(markdown or ""):
+        return False
+    return True
+
+
+def filter_matched_by_content(entry: dict, matched: list, db: HtmlCacheDB) -> list:
+    """Keep only the matched (url, name, name_prefix) tuples that pass the entry's content filters."""
+    if not any(entry.get(key) for key in CONTENT_FILTER_KEYS):
+        return matched
+    pages = db.get_pages([url for url, _, _ in matched])
+    return [
+        item for item in matched
+        if passes_content_filters(entry, *pages.get(item[0], (None, None)))
+    ]
+
+
 def extract_title_from_markdown(content: str) -> str:
     """Extract the H1 title from markdown content."""
     match = re.search(r'^# (.+)$', content, re.MULTILINE)
@@ -218,7 +250,7 @@ def process_url(
         client: Anthropic client instance (can be None for template/faq modes)
         db: Database instance for fetching markdown
         url: URL to process
-        mode: Processing mode ("full", "simple", "template", "faq", "class")
+        mode: Processing mode ("full", "simple", "template", "faq", "class", "race", "monster")
         output_dir: Directory to save manifest
         source_name: Human-readable name for this source (from config)
         name_prefix: Prefix to prepend to page title (e.g., "Skill" -> "Skill: Acrobatics")
@@ -268,6 +300,9 @@ def process_url(
         elif mode == "race":
             # Race documents: standard traits, alternate traits, favored class options
             manifest = process_markdown_race(markdown, url, source_name)
+        elif mode == "monster":
+            # No LLM call - title-only section named after the statblock
+            manifest = process_markdown_monster(markdown, url, category)
         else:
             manifest = process_markdown_simple(client, markdown, url, model, timeout)
 
@@ -338,7 +373,7 @@ def get_urls_to_process(
         entries = [e for e in entries if e.get("category") == category_filter]
 
     # Filter to non-LLM modes if requested
-    NO_LLM_MODES = {"template", "faq", "race"}
+    NO_LLM_MODES = {"template", "faq", "race", "monster"}
     if no_llm:
         entries = [e for e in entries if e.get("mode") in NO_LLM_MODES]
 
@@ -352,6 +387,7 @@ def get_urls_to_process(
         mode = entry.get("mode", "simple")
         category = entry.get("category", "Uncategorized")
         matched = resolve_urls_for_entry(entry, all_urls)
+        matched = filter_matched_by_content(entry, matched, db)
 
         for url, source_name, name_prefix in matched:
             # Later entries can override earlier ones

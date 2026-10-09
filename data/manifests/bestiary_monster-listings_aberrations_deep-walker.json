@@ -1,0 +1,16 @@
+{
+  "file": "deep-walker.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/deep-walker/",
+  "source_name": "Monster: Deep Walker",
+  "sections": [
+    {
+      "id": "deep_walker",
+      "title": "Deep Walker",
+      "anchor_heading": "# Deep Walker",
+      "description": "Monster statblock for Deep Walker (CR 14), LE Gargantuan aberration (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

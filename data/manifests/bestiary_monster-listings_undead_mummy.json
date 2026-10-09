@@ -1,0 +1,16 @@
+{
+  "file": "mummy.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/mummy/",
+  "source_name": "Monster: Mummy",
+  "sections": [
+    {
+      "id": "mummy",
+      "title": "Mummy",
+      "anchor_heading": "# Mummy",
+      "description": "Monster statblock for Mummy (CR 5), LE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

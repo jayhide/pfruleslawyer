@@ -1,0 +1,18 @@
+{
+  "file": "dinosaur-pachycephalosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/dinosaur-pachycephalosaurus/",
+  "source_name": "Monster: Dinosaur, Pachycephalosaurus",
+  "sections": [
+    {
+      "id": "dinosaur_pachycephalosaurus",
+      "title": "Pachycephalosaurus",
+      "anchor_heading": "# Dinosaur, Pachycephalosaurus",
+      "description": "Monster statblock for Pachycephalosaurus (CR 4), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Pachycephalosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

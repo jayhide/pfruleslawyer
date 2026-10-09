@@ -1,0 +1,18 @@
+{
+  "file": "vrock.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/vrock/",
+  "source_name": "Monster: Demon, Vrock",
+  "sections": [
+    {
+      "id": "vrock",
+      "title": "Vrock",
+      "anchor_heading": "# Demon, Vrock",
+      "description": "Monster statblock for Vrock (CR 9), CE Large outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Vrock Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

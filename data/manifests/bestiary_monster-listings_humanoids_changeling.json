@@ -1,0 +1,16 @@
+{
+  "file": "changeling.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/changeling/",
+  "source_name": "Monster: Changeling",
+  "sections": [
+    {
+      "id": "changeling",
+      "title": "Changeling",
+      "anchor_heading": "# Changeling",
+      "description": "Monster statblock for Changeling (CR 1/2), LN Medium humanoid (changeling): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "suspiridaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/suspiridaemon/",
+  "source_name": "Monster: Daemon, Suspiridaemon",
+  "sections": [
+    {
+      "id": "suspiridaemon",
+      "title": "Suspiridaemon",
+      "anchor_heading": "# Daemon, Suspiridaemon",
+      "description": "Monster statblock for Suspiridaemon (CR 7), NE Medium outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Suspiridaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "dark-empath.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/dark-empath/",
+  "source_name": "Monster: Dark Empath",
+  "sections": [
+    {
+      "id": "dark_empath",
+      "title": "Dark Empath",
+      "anchor_heading": "# Dark Empath",
+      "description": "Monster statblock for Dark Empath (CR 2), CN Small humanoid (dark folk): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

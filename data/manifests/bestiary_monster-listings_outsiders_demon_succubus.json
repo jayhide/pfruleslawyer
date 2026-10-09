@@ -1,0 +1,18 @@
+{
+  "file": "succubus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/succubus/",
+  "source_name": "Monster: Demon, Succubus",
+  "sections": [
+    {
+      "id": "succubus",
+      "title": "Succubus",
+      "anchor_heading": "# Demon, Succubus",
+      "description": "Monster statblock for Succubus (CR 7), CE Medium outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Succubus Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

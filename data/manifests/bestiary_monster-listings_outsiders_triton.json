@@ -1,0 +1,16 @@
+{
+  "file": "triton.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/triton/",
+  "source_name": "Monster: Triton",
+  "sections": [
+    {
+      "id": "triton",
+      "title": "Triton",
+      "anchor_heading": "# Triton",
+      "description": "Monster statblock for Triton (CR 2), NG Medium outsider (native, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "kyton-sacristan.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/kyton/kyton-sacristan/",
+  "source_name": "Monster: Kyton, Sacristan",
+  "sections": [
+    {
+      "id": "kyton_sacristan",
+      "title": "Sacristan",
+      "anchor_heading": "# Kyton, Sacristan",
+      "description": "Monster statblock for Sacristan (CR 10), LE Medium outsider (evil, extraplanar, kyton, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Sacristan Kyton"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "serpent-deep-sea.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/serpent-deep-sea/",
+  "source_name": "Monster: Sea Serpent, Deep",
+  "sections": [
+    {
+      "id": "serpent_deep_sea",
+      "title": "Deep Sea Serpent",
+      "anchor_heading": "# Sea Serpent, Deep",
+      "description": "Monster statblock for Deep Sea Serpent (CR 19), N Gargantuan magical beast (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

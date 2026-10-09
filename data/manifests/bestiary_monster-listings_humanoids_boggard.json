@@ -1,0 +1,16 @@
+{
+  "file": "boggard.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/boggard/",
+  "source_name": "Monster: Boggard",
+  "sections": [
+    {
+      "id": "boggard",
+      "title": "Boggard",
+      "anchor_heading": "# Boggard",
+      "description": "Monster statblock for Boggard (CR 2), CE Medium humanoid (boggard): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

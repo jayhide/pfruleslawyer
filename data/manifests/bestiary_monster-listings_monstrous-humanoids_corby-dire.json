@@ -1,0 +1,16 @@
+{
+  "file": "corby-dire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/corby-dire/",
+  "source_name": "Monster: Corby, Dire",
+  "sections": [
+    {
+      "id": "corby_dire",
+      "title": "Dire Corby",
+      "anchor_heading": "# Corby, Dire",
+      "description": "Monster statblock for Dire Corby (CR 1), NE Medium monstrous humanoid: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

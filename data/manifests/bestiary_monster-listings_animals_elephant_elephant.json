@@ -1,0 +1,18 @@
+{
+  "file": "elephant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/elephant/elephant/",
+  "source_name": "Monster: Elephant, Common",
+  "sections": [
+    {
+      "id": "elephant",
+      "title": "Elephant",
+      "anchor_heading": "# Elephant, Common",
+      "description": "Monster statblock for Elephant (CR 7), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Common Elephant"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

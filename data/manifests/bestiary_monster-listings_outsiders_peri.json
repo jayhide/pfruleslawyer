@@ -1,0 +1,16 @@
+{
+  "file": "peri.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/peri/",
+  "source_name": "Monster: Peri",
+  "sections": [
+    {
+      "id": "peri",
+      "title": "Peri",
+      "anchor_heading": "# Peri",
+      "description": "Monster statblock for Peri (CR 14), NG Medium outsider (good, native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

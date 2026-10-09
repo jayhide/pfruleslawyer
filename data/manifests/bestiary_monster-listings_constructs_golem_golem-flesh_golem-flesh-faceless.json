@@ -1,0 +1,19 @@
+{
+  "file": "golem-flesh-faceless.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-flesh/golem-flesh-faceless/",
+  "source_name": "Monster: Golem, Flesh (Faceless)",
+  "sections": [
+    {
+      "id": "golem_flesh_faceless",
+      "title": "Faceless Flesh Golem",
+      "anchor_heading": "# Golem, Flesh (Faceless)",
+      "description": "Monster statblock for Faceless Flesh Golem (CR 7), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Golem, Flesh",
+        "Flesh Golem"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

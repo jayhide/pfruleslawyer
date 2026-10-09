@@ -1,0 +1,16 @@
+{
+  "file": "trench-mist.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/trench-mist/",
+  "source_name": "Monster: Trench Mist",
+  "sections": [
+    {
+      "id": "trench_mist",
+      "title": "Trench Mist",
+      "anchor_heading": "# Trench Mist",
+      "description": "Monster statblock for Trench Mist (CR 10), NE Gargantuan aberration (air): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

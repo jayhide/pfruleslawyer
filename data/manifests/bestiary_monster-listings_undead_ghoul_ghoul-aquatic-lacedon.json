@@ -1,0 +1,19 @@
+{
+  "file": "ghoul-aquatic-lacedon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ghoul/ghoul-aquatic-lacedon/",
+  "source_name": "Monster: Ghoul, Aquatic (Lacedon)",
+  "sections": [
+    {
+      "id": "ghoul_aquatic_lacedon",
+      "title": "Lacedon",
+      "anchor_heading": "# Ghoul, Aquatic (Lacedon)",
+      "description": "Monster statblock for Lacedon (Aquatic Ghoul) (CR 1), CE Medium undead (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Aquatic Ghoul",
+        "Ghoul, Aquatic"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

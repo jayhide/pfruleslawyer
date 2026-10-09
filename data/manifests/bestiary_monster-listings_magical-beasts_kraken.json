@@ -1,0 +1,16 @@
+{
+  "file": "kraken.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/kraken/",
+  "source_name": "Monster: Kraken",
+  "sections": [
+    {
+      "id": "kraken",
+      "title": "Kraken",
+      "anchor_heading": "# Kraken",
+      "description": "Monster statblock for Kraken (CR 18), NE Gargantuan magical beast (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

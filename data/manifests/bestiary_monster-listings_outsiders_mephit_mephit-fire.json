@@ -1,0 +1,16 @@
+{
+  "file": "mephit-fire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/mephit/mephit-fire/",
+  "source_name": "Monster: Mephit, Fire",
+  "sections": [
+    {
+      "id": "mephit_fire",
+      "title": "Fire Mephit",
+      "anchor_heading": "# Mephit, Fire",
+      "description": "Monster statblock for Fire Mephit (CR 3), N Small outsider (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

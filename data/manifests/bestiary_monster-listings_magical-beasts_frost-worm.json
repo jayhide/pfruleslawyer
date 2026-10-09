@@ -1,0 +1,16 @@
+{
+  "file": "frost-worm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/frost-worm/",
+  "source_name": "Monster: Frost Worm",
+  "sections": [
+    {
+      "id": "frost_worm",
+      "title": "Frost Worm",
+      "anchor_heading": "# Frost Worm",
+      "description": "Monster statblock for Frost Worm (CR 12), N Huge magical beast (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

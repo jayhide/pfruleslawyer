@@ -1,0 +1,16 @@
+{
+  "file": "jerboa.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/jerboa/",
+  "source_name": "Monster: Jerboa",
+  "sections": [
+    {
+      "id": "jerboa",
+      "title": "Jerboa",
+      "anchor_heading": "# Jerboa",
+      "description": "Monster statblock for Jerboa (CR 1/6), N Diminutive animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

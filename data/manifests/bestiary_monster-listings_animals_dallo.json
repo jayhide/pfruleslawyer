@@ -1,0 +1,16 @@
+{
+  "file": "dallo.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dallo/",
+  "source_name": "Monster: Dallo",
+  "sections": [
+    {
+      "id": "dallo",
+      "title": "Dallo",
+      "anchor_heading": "# Dallo",
+      "description": "Monster statblock for Dallo (CR 1), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

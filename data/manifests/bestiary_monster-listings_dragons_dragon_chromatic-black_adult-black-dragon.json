@@ -1,0 +1,16 @@
+{
+  "file": "adult-black-dragon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/chromatic-black/adult-black-dragon/",
+  "source_name": "Monster: Black Dragon, Adult",
+  "sections": [
+    {
+      "id": "adult_black_dragon",
+      "title": "Adult Black Dragon",
+      "anchor_heading": "# Black Dragon, Adult",
+      "description": "Monster statblock for Adult Black Dragon (CR 11), CE Large dragon (water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

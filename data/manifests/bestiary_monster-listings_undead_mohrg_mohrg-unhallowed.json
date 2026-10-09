@@ -1,0 +1,16 @@
+{
+  "file": "mohrg-unhallowed.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/mohrg/mohrg-unhallowed/",
+  "source_name": "Monster: Mohrg, Unhallowed",
+  "sections": [
+    {
+      "id": "mohrg_unhallowed",
+      "title": "Unhallowed Mohrg",
+      "anchor_heading": "# Mohrg, Unhallowed",
+      "description": "Monster statblock for Unhallowed Mohrg (CR 8), CE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

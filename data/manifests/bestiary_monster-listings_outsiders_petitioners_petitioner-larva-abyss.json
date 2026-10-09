@@ -1,0 +1,19 @@
+{
+  "file": "petitioner-larva-abyss.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/petitioners/petitioner-larva-abyss/",
+  "source_name": "Monster: Petitioner, Larva (Abyss)",
+  "sections": [
+    {
+      "id": "petitioner_larva_abyss",
+      "title": "Larva",
+      "anchor_heading": "# Petitioner, Larva (Abyss)",
+      "description": "Monster statblock for Larva (CR 1), CE Medium outsider (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Petitioner, Larva",
+        "Larva Petitioner"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

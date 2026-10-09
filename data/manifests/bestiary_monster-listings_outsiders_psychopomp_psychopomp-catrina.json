@@ -1,0 +1,18 @@
+{
+  "file": "psychopomp-catrina.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/psychopomp/psychopomp-catrina/",
+  "source_name": "Monster: Psychopomp, Catrina",
+  "sections": [
+    {
+      "id": "psychopomp_catrina",
+      "title": "Catrina",
+      "anchor_heading": "# Psychopomp, Catrina",
+      "description": "Monster statblock for Catrina (CR 5), N Medium outsider (extraplanar, psychopomp): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Catrina Psychopomp"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

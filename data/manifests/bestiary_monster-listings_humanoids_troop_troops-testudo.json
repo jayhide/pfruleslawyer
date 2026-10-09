@@ -1,0 +1,18 @@
+{
+  "file": "troops-testudo.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/troop/troops-testudo/",
+  "source_name": "Monster: Troop, Testudo",
+  "sections": [
+    {
+      "id": "troops_testudo",
+      "title": "Testudo Troops",
+      "anchor_heading": "# Troop, Testudo",
+      "description": "Monster statblock for Testudo Troops (CR 7), LE Medium humanoid (human, troop): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Testudo Troop"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

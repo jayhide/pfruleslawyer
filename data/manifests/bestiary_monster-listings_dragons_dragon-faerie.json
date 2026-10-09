@@ -1,0 +1,16 @@
+{
+  "file": "dragon-faerie.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon-faerie/",
+  "source_name": "Monster: Dragon, Faerie",
+  "sections": [
+    {
+      "id": "dragon_faerie",
+      "title": "Faerie dragon",
+      "anchor_heading": "# Dragon, Faerie",
+      "description": "Monster statblock for Faerie dragon (CR 2), CG Tiny dragon: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

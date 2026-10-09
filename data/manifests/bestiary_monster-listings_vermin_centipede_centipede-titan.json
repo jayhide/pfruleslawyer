@@ -1,0 +1,18 @@
+{
+  "file": "centipede-titan.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/centipede/centipede-titan/",
+  "source_name": "Monster: Centipede, Titan",
+  "sections": [
+    {
+      "id": "centipede_titan",
+      "title": "Centipede, Titan",
+      "anchor_heading": "# Centipede, Titan",
+      "description": "Monster statblock for Centipede, Titan (CR 9), N Colossal vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Titan Centipede"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

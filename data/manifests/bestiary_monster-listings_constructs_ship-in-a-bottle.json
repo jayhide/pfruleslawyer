@@ -1,0 +1,16 @@
+{
+  "file": "ship-in-a-bottle.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/ship-in-a-bottle/",
+  "source_name": "Monster: Ship in a Bottle",
+  "sections": [
+    {
+      "id": "ship_in_a_bottle",
+      "title": "Ship in a Bottle",
+      "anchor_heading": "# Ship in a Bottle",
+      "description": "Monster statblock for Ship in a Bottle (CR 2), N Tiny construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

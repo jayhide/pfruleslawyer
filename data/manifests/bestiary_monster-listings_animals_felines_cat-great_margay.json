@@ -1,0 +1,18 @@
+{
+  "file": "margay.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/felines/cat-great/margay/",
+  "source_name": "Monster: Cat, Margay",
+  "sections": [
+    {
+      "id": "margay",
+      "title": "Margay",
+      "anchor_heading": "# Cat, Margay",
+      "description": "Monster statblock for Margay (CR 1/4), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Margay Cat"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

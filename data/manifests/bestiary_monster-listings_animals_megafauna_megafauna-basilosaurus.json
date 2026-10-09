@@ -1,0 +1,18 @@
+{
+  "file": "megafauna-basilosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/megafauna/megafauna-basilosaurus/",
+  "source_name": "Monster: Megafauna, Basilosaurus",
+  "sections": [
+    {
+      "id": "megafauna_basilosaurus",
+      "title": "Basilosaurus",
+      "anchor_heading": "# Megafauna, Basilosaurus",
+      "description": "Monster statblock for Basilosaurus (CR 12), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Basilosaurus Megafauna"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

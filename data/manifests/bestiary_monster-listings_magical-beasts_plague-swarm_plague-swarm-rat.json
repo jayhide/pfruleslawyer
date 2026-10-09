@@ -1,0 +1,16 @@
+{
+  "file": "plague-swarm-rat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/plague-swarm/plague-swarm-rat/",
+  "source_name": "Monster: Plague Swarm, Rat",
+  "sections": [
+    {
+      "id": "plague_swarm_rat",
+      "title": "Rat Plague Swarm",
+      "anchor_heading": "# Plague Swarm, Rat",
+      "description": "Monster statblock for Rat Plague Swarm (CR 11/MR 8), LE Tiny magical beast (mythic, swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

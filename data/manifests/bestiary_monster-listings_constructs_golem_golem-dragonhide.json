@@ -1,0 +1,16 @@
+{
+  "file": "golem-dragonhide.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-dragonhide/",
+  "source_name": "Monster: Golem, Dragonhide",
+  "sections": [
+    {
+      "id": "golem_dragonhide",
+      "title": "Dragonhide Golem",
+      "anchor_heading": "# Golem, Dragonhide",
+      "description": "Monster statblock for Dragonhide Golem (CR 16), N Huge construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

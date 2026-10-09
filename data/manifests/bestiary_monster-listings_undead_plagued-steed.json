@@ -1,0 +1,16 @@
+{
+  "file": "plagued-steed.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/plagued-steed/",
+  "source_name": "Monster: Plagued Steed",
+  "sections": [
+    {
+      "id": "plagued_steed",
+      "title": "Plagued Horse",
+      "anchor_heading": "# Plagued Steed",
+      "description": "Monster statblock for Plagued Horse (CR 2), NE Large undead (augmented animal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

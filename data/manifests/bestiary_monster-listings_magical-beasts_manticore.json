@@ -1,0 +1,16 @@
+{
+  "file": "manticore.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/manticore/",
+  "source_name": "Monster: Manticore",
+  "sections": [
+    {
+      "id": "manticore",
+      "title": "Manticore",
+      "anchor_heading": "# Manticore",
+      "description": "Monster statblock for Manticore (CR 5), LE Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

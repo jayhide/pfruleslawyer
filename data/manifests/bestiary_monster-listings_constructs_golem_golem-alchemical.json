@@ -1,0 +1,16 @@
+{
+  "file": "golem-alchemical.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-alchemical/",
+  "source_name": "Monster: Golem, Alchemical",
+  "sections": [
+    {
+      "id": "golem_alchemical",
+      "title": "Alchemical Golem",
+      "anchor_heading": "# Golem, Alchemical",
+      "description": "Monster statblock for Alchemical Golem (CR 9), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

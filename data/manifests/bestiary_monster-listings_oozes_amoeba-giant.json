@@ -1,0 +1,16 @@
+{
+  "file": "amoeba-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/amoeba-giant/",
+  "source_name": "Monster: Amoeba, Giant",
+  "sections": [
+    {
+      "id": "amoeba_giant",
+      "title": "Giant Amoeba",
+      "anchor_heading": "# Amoeba, Giant",
+      "description": "Monster statblock for Giant Amoeba (CR 1), N Small ooze (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

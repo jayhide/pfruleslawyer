@@ -1,0 +1,18 @@
+{
+  "file": "rakshasa-maharaja.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/rakshasa/rakshasa-maharaja/",
+  "source_name": "Monster: Rakshasa, Maharaja",
+  "sections": [
+    {
+      "id": "rakshasa_maharaja",
+      "title": "Maharaja",
+      "anchor_heading": "# Rakshasa, Maharaja",
+      "description": "Monster statblock for Maharaja (CR 20), LE Medium outsider (native, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Maharaja Rakshasa"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

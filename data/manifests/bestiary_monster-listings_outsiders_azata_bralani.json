@@ -1,0 +1,18 @@
+{
+  "file": "bralani.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/azata/bralani/",
+  "source_name": "Monster: Azata, Bralani",
+  "sections": [
+    {
+      "id": "bralani",
+      "title": "Bralani",
+      "anchor_heading": "# Azata, Bralani",
+      "description": "Monster statblock for Bralani (CR 6), CG Medium outsider (azata, chaotic, extraplanar, good, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Bralani Azata"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

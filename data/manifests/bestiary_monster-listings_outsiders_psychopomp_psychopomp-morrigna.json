@@ -1,0 +1,18 @@
+{
+  "file": "psychopomp-morrigna.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/psychopomp/psychopomp-morrigna/",
+  "source_name": "Monster: Psychopomp, Morrigna",
+  "sections": [
+    {
+      "id": "psychopomp_morrigna",
+      "title": "Morrigna",
+      "anchor_heading": "# Psychopomp, Morrigna",
+      "description": "Monster statblock for Morrigna (CR 13), N Medium outsider (extraplanar, psychopomp): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Morrigna Psychopomp"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

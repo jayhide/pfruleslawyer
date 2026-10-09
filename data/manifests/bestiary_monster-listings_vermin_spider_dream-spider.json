@@ -1,0 +1,18 @@
+{
+  "file": "dream-spider.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/spider/dream-spider/",
+  "source_name": "Monster: Spider, Dream (Small)",
+  "sections": [
+    {
+      "id": "dream_spider",
+      "title": "Dream Spider",
+      "anchor_heading": "# Spider, Dream (Small)",
+      "description": "Monster statblock for Dream Spider (CR 1/2), N Small vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Spider, Dream"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

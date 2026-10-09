@@ -1,0 +1,16 @@
+{
+  "file": "shadow-fern.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/shadow-fern/",
+  "source_name": "Monster: Shadow Fern",
+  "sections": [
+    {
+      "id": "shadow_fern",
+      "title": "Shadow Fern",
+      "anchor_heading": "# Shadow Fern",
+      "description": "Monster statblock for Shadow Fern (CR 4), N Medium plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "marsupial-kangaroo.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/marsupial/marsupial-kangaroo/",
+  "source_name": "Monster: Marsupial, Kangaroo",
+  "sections": [
+    {
+      "id": "marsupial_kangaroo",
+      "title": "Kangaroo",
+      "anchor_heading": "# Marsupial, Kangaroo",
+      "description": "Monster statblock for Kangaroo (CR 1/2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Kangaroo Marsupial"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "aeon-theletos.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/aeon/aeon-theletos/",
+  "source_name": "Monster: Aeon, Theletos",
+  "sections": [
+    {
+      "id": "aeon_theletos",
+      "title": "Theletos",
+      "anchor_heading": "# Aeon, Theletos",
+      "description": "Monster statblock for Theletos (CR 7), N Medium outsider (aeon, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Theletos Aeon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

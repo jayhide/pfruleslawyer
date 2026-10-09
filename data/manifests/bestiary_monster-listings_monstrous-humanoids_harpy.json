@@ -1,0 +1,16 @@
+{
+  "file": "harpy.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/harpy/",
+  "source_name": "Monster: Harpy",
+  "sections": [
+    {
+      "id": "harpy",
+      "title": "Harpy",
+      "anchor_heading": "# Harpy",
+      "description": "Monster statblock for Harpy (CR 4), CE Medium monstrous humanoid: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

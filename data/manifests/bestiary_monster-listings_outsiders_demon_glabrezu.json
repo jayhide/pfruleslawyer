@@ -1,0 +1,18 @@
+{
+  "file": "glabrezu.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/glabrezu/",
+  "source_name": "Monster: Demon, Glabrezu",
+  "sections": [
+    {
+      "id": "glabrezu",
+      "title": "Glabrezu",
+      "anchor_heading": "# Demon, Glabrezu",
+      "description": "Monster statblock for Glabrezu (CR 13), CE Huge outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Glabrezu Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

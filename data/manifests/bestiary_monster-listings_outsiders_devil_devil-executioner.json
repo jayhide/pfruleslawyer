@@ -1,0 +1,18 @@
+{
+  "file": "devil-executioner.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/devil-executioner/",
+  "source_name": "Monster: Devil, Executioner",
+  "sections": [
+    {
+      "id": "devil_executioner",
+      "title": "Executioner Devil",
+      "anchor_heading": "# Devil, Executioner",
+      "description": "Monster statblock for Executioner Devil (Munagola) (CR 11), LE Medium outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Munagola"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

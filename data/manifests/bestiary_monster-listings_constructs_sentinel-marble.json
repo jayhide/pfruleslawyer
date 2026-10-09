@@ -1,0 +1,16 @@
+{
+  "file": "sentinel-marble.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/sentinel-marble/",
+  "source_name": "Monster: Sentinel, Marble",
+  "sections": [
+    {
+      "id": "sentinel_marble",
+      "title": "Marble Sentinel",
+      "anchor_heading": "# Sentinel, Marble",
+      "description": "Monster statblock for Marble Sentinel (CR 4), N Small construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

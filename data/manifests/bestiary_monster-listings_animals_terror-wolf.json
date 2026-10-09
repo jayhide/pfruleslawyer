@@ -1,0 +1,16 @@
+{
+  "file": "terror-wolf.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/terror-wolf/",
+  "source_name": "Monster: Terror Wolf",
+  "sections": [
+    {
+      "id": "terror_wolf",
+      "title": "Terror Wolf",
+      "anchor_heading": "# Terror Wolf",
+      "description": "Monster statblock for Terror Wolf (CR 1), NE Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

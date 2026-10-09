@@ -1,0 +1,16 @@
+{
+  "file": "nixie.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/nixie/",
+  "source_name": "Monster: Nixie",
+  "sections": [
+    {
+      "id": "nixie",
+      "title": "Nixie",
+      "anchor_heading": "# Nixie",
+      "description": "Monster statblock for Nixie (CR 1), N Small fey (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

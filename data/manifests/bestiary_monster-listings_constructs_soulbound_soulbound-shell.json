@@ -1,0 +1,16 @@
+{
+  "file": "soulbound-shell.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/soulbound/soulbound-shell/",
+  "source_name": "Monster: Soulbound Shell",
+  "sections": [
+    {
+      "id": "soulbound_shell",
+      "title": "Soulbound Shell",
+      "anchor_heading": "# Soulbound Shell",
+      "description": "Monster statblock for Soulbound Shell (CR 12), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

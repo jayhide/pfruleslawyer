@@ -1,0 +1,16 @@
+{
+  "file": "robot-director.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot-director/",
+  "source_name": "Monster: Robot, Director",
+  "sections": [
+    {
+      "id": "robot_director",
+      "title": "Director Robot",
+      "anchor_heading": "# Robot, Director",
+      "description": "Monster statblock for Director Robot (CR 10), N Large construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "linnorm-fjord.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/linnorm/linnorm-fjord/",
+  "source_name": "Monster: Linnorm, Fjord",
+  "sections": [
+    {
+      "id": "linnorm_fjord",
+      "title": "Fjord Linnorm",
+      "anchor_heading": "# Linnorm, Fjord",
+      "description": "Monster statblock for Fjord Linnorm (CR 16), CE Gargantuan dragon (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

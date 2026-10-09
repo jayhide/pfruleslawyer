@@ -1,0 +1,16 @@
+{
+  "file": "snake-venomous.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/snake/snake-venomous/",
+  "source_name": "Monster: Snake, Venomous",
+  "sections": [
+    {
+      "id": "snake_venomous",
+      "title": "Venomous Snake",
+      "anchor_heading": "# Snake, Venomous",
+      "description": "Monster statblock for Venomous Snake (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

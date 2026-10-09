@@ -1,0 +1,18 @@
+{
+  "file": "dinosaur-amargasaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/dinosaur-amargasaurus/",
+  "source_name": "Monster: Dinosaur, Amargasaurus",
+  "sections": [
+    {
+      "id": "dinosaur_amargasaurus",
+      "title": "Amargasaurus",
+      "anchor_heading": "# Dinosaur, Amargasaurus",
+      "description": "Monster statblock for Amargasaurus (CR 6), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Amargasaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

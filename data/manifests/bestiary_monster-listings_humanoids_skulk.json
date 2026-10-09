@@ -1,0 +1,16 @@
+{
+  "file": "skulk.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/skulk/",
+  "source_name": "Monster: Skulk",
+  "sections": [
+    {
+      "id": "skulk",
+      "title": "Skulk",
+      "anchor_heading": "# Skulk",
+      "description": "Monster statblock for Skulk (CR 1), CE Medium humanoid (skulk): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

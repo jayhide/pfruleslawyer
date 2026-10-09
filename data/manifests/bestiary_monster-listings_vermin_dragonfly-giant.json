@@ -1,0 +1,16 @@
+{
+  "file": "dragonfly-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/dragonfly-giant/",
+  "source_name": "Monster: Dragonfly, Giant",
+  "sections": [
+    {
+      "id": "dragonfly_giant",
+      "title": "Giant Dragonfly",
+      "anchor_heading": "# Dragonfly, Giant",
+      "description": "Monster statblock for Giant Dragonfly (CR 4), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

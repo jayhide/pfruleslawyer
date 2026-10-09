@@ -1,0 +1,18 @@
+{
+  "file": "horseman-apollyon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/horseman-of-the-apocalypse/horseman-apollyon/",
+  "source_name": "Monster: Horseman, Apollyon",
+  "sections": [
+    {
+      "id": "horseman_apollyon",
+      "title": "Apollyon",
+      "anchor_heading": "# Horseman, Apollyon",
+      "description": "Monster statblock for Apollyon (CR 29), NE Medium outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Apollyon Horseman"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "wasp-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/bees-and-wasps/wasp/wasp-swarm/",
+  "source_name": "Monster: Wasp Swarm",
+  "sections": [
+    {
+      "id": "wasp_swarm",
+      "title": "Wasp Swarm",
+      "anchor_heading": "# Wasp Swarm",
+      "description": "Monster statblock for Wasp Swarm (CR 3), N Diminutive vermin (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

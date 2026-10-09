@@ -1,0 +1,16 @@
+{
+  "file": "sea-dragon-adult.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/imperial-sea/sea-dragon-adult/",
+  "source_name": "Monster: Sea Dragon, Adult",
+  "sections": [
+    {
+      "id": "sea_dragon_adult",
+      "title": "Adult Sea Dragon",
+      "anchor_heading": "# Sea Dragon, Adult",
+      "description": "Monster statblock for Adult Sea Dragon (CR 12), CG Huge dragon (water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

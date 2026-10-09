@@ -1,0 +1,18 @@
+{
+  "file": "nalfeshnee.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/nalfeshnee/",
+  "source_name": "Monster: Demon, Nalfeshnee",
+  "sections": [
+    {
+      "id": "nalfeshnee",
+      "title": "Nalfeshnee",
+      "anchor_heading": "# Demon, Nalfeshnee",
+      "description": "Monster statblock for Nalfeshnee (CR 14), CE Huge outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Nalfeshnee Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -92,6 +92,28 @@ class HtmlCacheDB:
         finally:
             conn.close()
 
+    def get_pages(self, urls: list[str]) -> dict[str, tuple[str | None, str | None]]:
+        """Get (html, markdown) for many URLs over one connection.
+
+        Args:
+            urls: The URLs to look up
+
+        Returns:
+            Dict of url -> (html, markdown) for the URLs found
+        """
+        conn = self._connect()
+        try:
+            pages = {}
+            for url in urls:
+                row = conn.execute(
+                    "SELECT html, markdown FROM html_cache WHERE url = ?", (url,)
+                ).fetchone()
+                if row:
+                    pages[url] = (row[0], row[1])
+            return pages
+        finally:
+            conn.close()
+
     def has_url(self, url: str) -> bool:
         """Check if a URL exists in the cache.
 

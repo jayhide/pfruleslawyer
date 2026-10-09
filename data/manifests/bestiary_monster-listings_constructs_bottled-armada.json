@@ -1,0 +1,18 @@
+{
+  "file": "bottled-armada.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/bottled-armada/",
+  "source_name": "Monster: Ship in a Bottle, Bottled Armada",
+  "sections": [
+    {
+      "id": "bottled_armada",
+      "title": "Bottled Armada",
+      "anchor_heading": "# Ship in a Bottle, Bottled Armada",
+      "description": "Monster statblock for Bottled Armada (CR 6), N Tiny construct (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Bottled Armada Ship in a Bottle"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

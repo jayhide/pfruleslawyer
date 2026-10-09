@@ -1,0 +1,18 @@
+{
+  "file": "troop-axers.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/troop/troop-axers/",
+  "source_name": "Monster: Troop, Axers",
+  "sections": [
+    {
+      "id": "troop_axers",
+      "title": "Axe Troop",
+      "anchor_heading": "# Troop, Axers",
+      "description": "Monster statblock for Axe Troop (CR 12), CG Medium humanoid (human, troop): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Axers Troop"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

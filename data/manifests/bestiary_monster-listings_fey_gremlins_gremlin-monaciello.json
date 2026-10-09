@@ -1,0 +1,18 @@
+{
+  "file": "gremlin-monaciello.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/gremlins/gremlin-monaciello/",
+  "source_name": "Monster: Gremlin, Monaciello",
+  "sections": [
+    {
+      "id": "gremlin_monaciello",
+      "title": "Monaciello",
+      "anchor_heading": "# Gremlin, Monaciello",
+      "description": "Monster statblock for Monaciello (CR 1), CE Small fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Monaciello Gremlin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

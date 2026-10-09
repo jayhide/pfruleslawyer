@@ -1,0 +1,18 @@
+{
+  "file": "beetle-flash.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/beetle/beetle-flash/",
+  "source_name": "Monster: Beetle, Giant Flash",
+  "sections": [
+    {
+      "id": "beetle_flash",
+      "title": "Flash Beetle",
+      "anchor_heading": "# Beetle, Giant Flash",
+      "description": "Monster statblock for Flash Beetle (CR 1/2), N Small vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giant Flash Beetle"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

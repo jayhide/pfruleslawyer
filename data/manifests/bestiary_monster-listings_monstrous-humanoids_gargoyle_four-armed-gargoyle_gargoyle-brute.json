@@ -1,0 +1,18 @@
+{
+  "file": "gargoyle-brute.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/gargoyle/four-armed-gargoyle/gargoyle-brute/",
+  "source_name": "Monster: Four-Armed Gargoyle, Advanced",
+  "sections": [
+    {
+      "id": "gargoyle_brute",
+      "title": "Gargoyle Brute",
+      "anchor_heading": "# Four-Armed Gargoyle, Advanced",
+      "description": "Monster statblock for Gargoyle Brute (CR 10), CE Large monstrous humanoid (earth): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Advanced Four-Armed Gargoyle"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

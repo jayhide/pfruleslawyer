@@ -1,0 +1,18 @@
+{
+  "file": "aurochs.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/aurochs/",
+  "source_name": "Monster: Herd Animal, Aurochs",
+  "sections": [
+    {
+      "id": "aurochs",
+      "title": "Aurochs",
+      "anchor_heading": "# Herd Animal, Aurochs",
+      "description": "Monster statblock for Aurochs (CR 2), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Aurochs Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

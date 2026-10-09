@@ -1,0 +1,18 @@
+{
+  "file": "div-sepid.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/divs/div-sepid/",
+  "source_name": "Monster: Div, Sepid",
+  "sections": [
+    {
+      "id": "div_sepid",
+      "title": "Sepid",
+      "anchor_heading": "# Div, Sepid",
+      "description": "Monster statblock for Sepid (CR 14), NE Large outsider (div, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Sepid Div"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

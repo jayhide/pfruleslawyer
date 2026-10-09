@@ -1,0 +1,16 @@
+{
+  "file": "giant-rune.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-rune/",
+  "source_name": "Monster: Giant, Rune",
+  "sections": [
+    {
+      "id": "giant_rune",
+      "title": "Rune Giant",
+      "anchor_heading": "# Giant, Rune",
+      "description": "Monster statblock for Rune Giant (CR 17), LE Gargantuan humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

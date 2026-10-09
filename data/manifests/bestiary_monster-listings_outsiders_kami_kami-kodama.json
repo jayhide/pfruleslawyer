@@ -1,0 +1,18 @@
+{
+  "file": "kami-kodama.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/kami/kami-kodama/",
+  "source_name": "Monster: Kami, Kodama",
+  "sections": [
+    {
+      "id": "kami_kodama",
+      "title": "Kodama",
+      "anchor_heading": "# Kami, Kodama",
+      "description": "Monster statblock for Kodama (CR 5), N Small outsider (kami, native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Kodama Kami"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

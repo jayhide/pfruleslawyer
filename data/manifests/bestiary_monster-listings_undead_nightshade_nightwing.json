@@ -1,0 +1,18 @@
+{
+  "file": "nightwing.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/nightshade/nightwing/",
+  "source_name": "Monster: Nightshade, Nightwing",
+  "sections": [
+    {
+      "id": "nightwing",
+      "title": "Nightwing",
+      "anchor_heading": "# Nightshade, Nightwing",
+      "description": "Monster statblock for Nightwing (CR 14), CE Huge undead (extraplanar, nightshade): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Nightwing Nightshade"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

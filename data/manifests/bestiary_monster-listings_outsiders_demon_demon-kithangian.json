@@ -1,0 +1,19 @@
+{
+  "file": "demon-kithangian.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-kithangian/",
+  "source_name": "Monster: Demon, Kithangian",
+  "sections": [
+    {
+      "id": "demon_kithangian",
+      "title": "Kithangian",
+      "anchor_heading": "# Demon, Kithangian",
+      "description": "Monster statblock for Kithangian (Beast Demon) (CR 9), CE Large outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Beast Demon",
+        "Kithangian Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

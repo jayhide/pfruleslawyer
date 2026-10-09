@@ -1,0 +1,19 @@
+{
+  "file": "bear-giant-advanced-dire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/bear/dire-bear/bear-giant-advanced-dire/",
+  "source_name": "Monster: Bear, Giant Advanced (Dire)",
+  "sections": [
+    {
+      "id": "bear_giant_advanced_dire",
+      "title": "Giant Advanced Dire Bear",
+      "anchor_heading": "# Bear, Giant Advanced (Dire)",
+      "description": "Monster statblock for Giant Advanced Dire Bear (CR 10), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Bear, Giant Advanced",
+        "Giant Advanced Bear"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

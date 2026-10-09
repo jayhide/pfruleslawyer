@@ -1,0 +1,16 @@
+{
+  "file": "minor-reaper.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/minor-reaper/",
+  "source_name": "Monster: Minor Reaper",
+  "sections": [
+    {
+      "id": "minor_reaper",
+      "title": "Minor Reaper",
+      "anchor_heading": "# Minor Reaper",
+      "description": "Monster statblock for Minor Reaper (CR 10), NE Medium undead (evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

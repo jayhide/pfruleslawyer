@@ -1,0 +1,16 @@
+{
+  "file": "tophet.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/tophet/",
+  "source_name": "Monster: Tophet",
+  "sections": [
+    {
+      "id": "tophet",
+      "title": "Tophet",
+      "anchor_heading": "# Tophet",
+      "description": "Monster statblock for Tophet (CR 10), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

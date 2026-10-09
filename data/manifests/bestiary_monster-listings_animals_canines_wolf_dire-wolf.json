@@ -1,0 +1,16 @@
+{
+  "file": "dire-wolf.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/canines/wolf/dire-wolf/",
+  "source_name": "Monster: Wolf, Dire",
+  "sections": [
+    {
+      "id": "dire_wolf",
+      "title": "Dire Wolf",
+      "anchor_heading": "# Wolf, Dire",
+      "description": "Monster statblock for Dire Wolf (CR 3), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

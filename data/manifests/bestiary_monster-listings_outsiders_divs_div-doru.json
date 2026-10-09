@@ -1,0 +1,18 @@
+{
+  "file": "div-doru.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/divs/div-doru/",
+  "source_name": "Monster: Div, Doru",
+  "sections": [
+    {
+      "id": "div_doru",
+      "title": "Doru",
+      "anchor_heading": "# Div, Doru",
+      "description": "Monster statblock for Doru (CR 2), NE Tiny outsider (div, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Doru Div"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

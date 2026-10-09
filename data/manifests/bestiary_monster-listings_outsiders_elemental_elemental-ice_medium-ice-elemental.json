@@ -1,0 +1,16 @@
+{
+  "file": "medium-ice-elemental.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/elemental/elemental-ice/medium-ice-elemental/",
+  "source_name": "Monster: Ice Elemental, Medium",
+  "sections": [
+    {
+      "id": "medium_ice_elemental",
+      "title": "Medium Ice Elemental",
+      "anchor_heading": "# Ice Elemental, Medium",
+      "description": "Monster statblock for Medium Ice Elemental (CR 3), N Medium outsider (air, cold, elemental, extraplanar, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

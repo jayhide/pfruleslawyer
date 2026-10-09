@@ -1,0 +1,16 @@
+{
+  "file": "axiomite-graveknights.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/axiomite-graveknights/",
+  "source_name": "Monster: Axiomite Graveknight",
+  "sections": [
+    {
+      "id": "axiomite_graveknights",
+      "title": "Axiomite Graveknight",
+      "anchor_heading": "# Axiomite Graveknight",
+      "description": "Monster statblock for Axiomite Graveknight (CR 10), LE Medium undead (augmented outsider, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

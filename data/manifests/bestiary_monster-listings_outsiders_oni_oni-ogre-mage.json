@@ -1,0 +1,18 @@
+{
+  "file": "oni-ogre-mage.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/oni/oni-ogre-mage/",
+  "source_name": "Monster: Oni, Ogre Mage",
+  "sections": [
+    {
+      "id": "oni_ogre_mage",
+      "title": "Ogre Mage",
+      "anchor_heading": "# Oni, Ogre Mage",
+      "description": "Monster statblock for Ogre Mage (CR 8), LE Large outsider (giant, native, oni, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ogre Mage Oni"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

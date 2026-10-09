@@ -1,0 +1,20 @@
+{
+  "file": "kyton.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/kyton/kyton/",
+  "source_name": "Monster: Kyton, Evangelist (Chain Devil)",
+  "sections": [
+    {
+      "id": "kyton",
+      "title": "Kyton",
+      "anchor_heading": "# Kyton, Evangelist (Chain Devil)",
+      "description": "Monster statblock for Kyton (CR 6), LE Medium outsider (evil, extraplanar, kyton, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Chain Devil",
+        "Kyton, Evangelist",
+        "Evangelist Kyton"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

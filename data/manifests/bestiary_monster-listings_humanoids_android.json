@@ -1,0 +1,16 @@
+{
+  "file": "android.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/android/",
+  "source_name": "Monster: Android",
+  "sections": [
+    {
+      "id": "android",
+      "title": "Android",
+      "anchor_heading": "# Android",
+      "description": "Monster statblock for Android (CR 1/2), N Medium humanoid (android): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

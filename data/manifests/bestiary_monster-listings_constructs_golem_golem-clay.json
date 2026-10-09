@@ -1,0 +1,16 @@
+{
+  "file": "golem-clay.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-clay/",
+  "source_name": "Monster: Golem, Clay",
+  "sections": [
+    {
+      "id": "golem_clay",
+      "title": "Clay Golem",
+      "anchor_heading": "# Golem, Clay",
+      "description": "Monster statblock for Clay Golem (CR 10), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

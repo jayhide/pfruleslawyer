@@ -1,0 +1,19 @@
+{
+  "file": "heavy-horse.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/horse/heavy-horse/",
+  "source_name": "Monster: Horse, Heavy",
+  "sections": [
+    {
+      "id": "heavy_horse",
+      "title": "Draft (Heavy) Horse",
+      "anchor_heading": "# Horse, Heavy",
+      "description": "Monster statblock for Draft (Heavy) Horse (CR 2), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Draft Horse",
+        "Heavy Horse"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

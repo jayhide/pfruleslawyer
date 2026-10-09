@@ -1,0 +1,19 @@
+{
+  "file": "golem-carrion-mount.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-carrion/golem-carrion-mount/",
+  "source_name": "Monster: Golem, Carrion (mount)",
+  "sections": [
+    {
+      "id": "golem_carrion_mount",
+      "title": "Carrion Golem Mount",
+      "anchor_heading": "# Golem, Carrion (mount)",
+      "description": "Monster statblock for Carrion Golem Mount (CR 5), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Golem, Carrion",
+        "Carrion Golem"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

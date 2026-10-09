@@ -1,0 +1,16 @@
+{
+  "file": "automaton-sharpshooter.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/automaton-champion/automaton-sharpshooter/",
+  "source_name": "Monster: Automaton, Sharpshooter",
+  "sections": [
+    {
+      "id": "automaton_sharpshooter",
+      "title": "Sharpshooter Automaton",
+      "anchor_heading": "# Automaton, Sharpshooter",
+      "description": "Monster statblock for Sharpshooter Automaton (CR 15), LN Medium construct (automaton, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

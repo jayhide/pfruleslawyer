@@ -1,0 +1,16 @@
+{
+  "file": "warpglass-ooze.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/warpglass-ooze/",
+  "source_name": "Monster: Warpglass Ooze",
+  "sections": [
+    {
+      "id": "warpglass_ooze",
+      "title": "Warpglass Ooze",
+      "anchor_heading": "# Warpglass Ooze",
+      "description": "Monster statblock for Warpglass Ooze (CR 2), N Medium ooze: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "totenmaske.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/totenmaske/",
+  "source_name": "Monster: Totenmaske",
+  "sections": [
+    {
+      "id": "totenmaske",
+      "title": "Totenmaske",
+      "anchor_heading": "# Totenmaske",
+      "description": "Monster statblock for Totenmaske (CR 7), NE Medium undead (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

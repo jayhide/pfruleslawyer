@@ -1,0 +1,18 @@
+{
+  "file": "machine-soldier-animated-object-fighter-1.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/machine-soldier-animated-object-fighter-1/",
+  "source_name": "Monster: Robot, Machine Soldier",
+  "sections": [
+    {
+      "id": "machine_soldier_animated_object_fighter_1",
+      "title": "Machine Soldier",
+      "anchor_heading": "# Robot, Machine Soldier",
+      "description": "Monster statblock for Machine Soldier (CR 4), N Medium construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Machine Soldier Robot"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

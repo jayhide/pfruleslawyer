@@ -1,0 +1,16 @@
+{
+  "file": "hag-night.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/hag/hag-night/",
+  "source_name": "Monster: Hag, Night",
+  "sections": [
+    {
+      "id": "hag_night",
+      "title": "Night Hag",
+      "anchor_heading": "# Hag, Night",
+      "description": "Monster statblock for Night Hag (CR 9), NE Medium outsider ( evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

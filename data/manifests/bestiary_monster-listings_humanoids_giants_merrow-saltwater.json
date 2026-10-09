@@ -1,0 +1,16 @@
+{
+  "file": "merrow-saltwater.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/merrow-saltwater/",
+  "source_name": "Monster: Merrow, Saltwater",
+  "sections": [
+    {
+      "id": "merrow_saltwater",
+      "title": "Saltwater Merrow",
+      "anchor_heading": "# Merrow, Saltwater",
+      "description": "Monster statblock for Saltwater Merrow (CR 6), NE Huge humanoid (aquatic, giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "bee-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/bees-and-wasps/bee-giant/",
+  "source_name": "Monster: Bee, Giant",
+  "sections": [
+    {
+      "id": "bee_giant",
+      "title": "Giant Bee",
+      "anchor_heading": "# Bee, Giant",
+      "description": "Monster statblock for Giant Bee (CR 1), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

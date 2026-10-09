@@ -1,0 +1,18 @@
+{
+  "file": "brachiosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/brachiosaurus/",
+  "source_name": "Monster: Dinosaur, Brachiosaurus",
+  "sections": [
+    {
+      "id": "brachiosaurus",
+      "title": "Brachiosaurus",
+      "anchor_heading": "# Dinosaur, Brachiosaurus",
+      "description": "Monster statblock for Brachiosaurus (CR 10), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Brachiosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

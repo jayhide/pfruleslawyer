@@ -1,0 +1,16 @@
+{
+  "file": "centipede-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/centipede/centipede-giant/",
+  "source_name": "Monster: Centipede, Giant",
+  "sections": [
+    {
+      "id": "centipede_giant",
+      "title": "Giant Centipede",
+      "anchor_heading": "# Centipede, Giant",
+      "description": "Monster statblock for Giant Centipede (CR 1/2), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "blast-shadow.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/blast-shadow/",
+  "source_name": "Monster: Blast Shadow",
+  "sections": [
+    {
+      "id": "blast_shadow",
+      "title": "Blast Shadow",
+      "anchor_heading": "# Blast Shadow",
+      "description": "Monster statblock for Blast Shadow (CR 5), CE Medium undead (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

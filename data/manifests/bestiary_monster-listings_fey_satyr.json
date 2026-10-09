@@ -1,0 +1,16 @@
+{
+  "file": "satyr.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/satyr/",
+  "source_name": "Monster: Satyr",
+  "sections": [
+    {
+      "id": "satyr",
+      "title": "Satyr",
+      "anchor_heading": "# Satyr",
+      "description": "Monster statblock for Satyr (CR 4), CN Medium fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

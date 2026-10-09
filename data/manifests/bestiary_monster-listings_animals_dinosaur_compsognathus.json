@@ -1,0 +1,18 @@
+{
+  "file": "compsognathus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/compsognathus/",
+  "source_name": "Monster: Dinosaur, Compsognathus",
+  "sections": [
+    {
+      "id": "compsognathus",
+      "title": "Compsognathus",
+      "anchor_heading": "# Dinosaur, Compsognathus",
+      "description": "Monster statblock for Compsognathus (CR 1/2), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Compsognathus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "demon-gnoll-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/gnoll/demon-gnoll-giant/",
+  "source_name": "Monster: Gnoll, Giant Demon",
+  "sections": [
+    {
+      "id": "demon_gnoll_giant",
+      "title": "Giant Demon Gnoll",
+      "anchor_heading": "# Gnoll, Giant Demon",
+      "description": "Monster statblock for Giant Demon Gnoll (CR 3), CE Large humanoid ( augmented, gnoll): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

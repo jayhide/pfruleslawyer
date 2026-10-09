@@ -1,0 +1,16 @@
+{
+  "file": "clockwork-soldier.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-soldier/",
+  "source_name": "Monster: Clockwork Soldier",
+  "sections": [
+    {
+      "id": "clockwork_soldier",
+      "title": "Clockwork Soldier",
+      "anchor_heading": "# Clockwork Soldier",
+      "description": "Monster statblock for Clockwork Soldier (CR 6), N Medium construct (clockwork): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

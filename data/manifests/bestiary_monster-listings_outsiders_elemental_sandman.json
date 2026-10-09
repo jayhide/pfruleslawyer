@@ -1,0 +1,16 @@
+{
+  "file": "sandman.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/elemental/sandman/",
+  "source_name": "Monster: Sandman",
+  "sections": [
+    {
+      "id": "sandman",
+      "title": "Sandman",
+      "anchor_heading": "# Sandman",
+      "description": "Monster statblock for Sandman (CR 3), NE Medium outsider (earth, elemental, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

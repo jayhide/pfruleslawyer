@@ -1,0 +1,18 @@
+{
+  "file": "pyrohydra.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/hydra/pyrohydra/",
+  "source_name": "Monster: Pyrohydra (5-Headed)",
+  "sections": [
+    {
+      "id": "pyrohydra",
+      "title": "5-headed Pyrohydra",
+      "anchor_heading": "# Pyrohydra (5-Headed)",
+      "description": "Monster statblock for 5-headed Pyrohydra (CR 6), N Huge magical beast (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Pyrohydra"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

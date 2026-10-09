@@ -1,0 +1,20 @@
+{
+  "file": "barbed.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/barbed/",
+  "source_name": "Monster: Devil, Hamatula (Barbed Devil)",
+  "sections": [
+    {
+      "id": "barbed",
+      "title": "Barbed Devil",
+      "anchor_heading": "# Devil, Hamatula (Barbed Devil)",
+      "description": "Monster statblock for Barbed Devil (Hamatula) (CR 11), LE Medium outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hamatula",
+        "Devil, Hamatula",
+        "Hamatula Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

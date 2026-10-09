@@ -1,0 +1,16 @@
+{
+  "file": "drake-mist.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/drakes/drake-mist/",
+  "source_name": "Monster: Drake, Mist",
+  "sections": [
+    {
+      "id": "drake_mist",
+      "title": "Mist Drake",
+      "anchor_heading": "# Drake, Mist",
+      "description": "Monster statblock for Mist Drake (CR 5), NE Large dragon (air): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

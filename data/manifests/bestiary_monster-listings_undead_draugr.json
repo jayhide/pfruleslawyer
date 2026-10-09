@@ -1,0 +1,16 @@
+{
+  "file": "draugr.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/draugr/",
+  "source_name": "Monster: Draugr",
+  "sections": [
+    {
+      "id": "draugr",
+      "title": "Draugr",
+      "anchor_heading": "# Draugr",
+      "description": "Monster statblock for Draugr (CR 2), CE Medium undead (water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

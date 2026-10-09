@@ -1,0 +1,18 @@
+{
+  "file": "spider-drain.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/spider/spider-drain/",
+  "source_name": "Monster: Spider, Drain (Diminutive)",
+  "sections": [
+    {
+      "id": "spider_drain",
+      "title": "Drain spider",
+      "anchor_heading": "# Spider, Drain (Diminutive)",
+      "description": "Monster statblock for Drain spider (CR 1/6): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Spider, Drain"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

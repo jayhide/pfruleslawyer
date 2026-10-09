@@ -1,0 +1,16 @@
+{
+  "file": "ghul.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ghul/",
+  "source_name": "Monster: Ghul",
+  "sections": [
+    {
+      "id": "ghul",
+      "title": "Ghul",
+      "anchor_heading": "# Ghul",
+      "description": "Monster statblock for Ghul (CR 5), CE Medium undead (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

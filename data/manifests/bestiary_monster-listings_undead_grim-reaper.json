@@ -1,0 +1,16 @@
+{
+  "file": "grim-reaper.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/grim-reaper/",
+  "source_name": "Monster: Grim Reaper",
+  "sections": [
+    {
+      "id": "grim_reaper",
+      "title": "Grim Reaper",
+      "anchor_heading": "# Grim Reaper",
+      "description": "Monster statblock for Grim Reaper (CR 22), NE Medium undead (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

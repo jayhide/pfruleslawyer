@@ -1,0 +1,19 @@
+{
+  "file": "thylacine-brush.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/marsupial/marsupial-thylacine/thylacine-brush/",
+  "source_name": "Monster: Marsupial, Thylacine (Brush)",
+  "sections": [
+    {
+      "id": "thylacine_brush",
+      "title": "Brush Thylacine",
+      "anchor_heading": "# Marsupial, Thylacine (Brush)",
+      "description": "Monster statblock for Brush Thylacine (CR 2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Marsupial, Thylacine",
+        "Thylacine Marsupial"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

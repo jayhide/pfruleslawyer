@@ -1,0 +1,16 @@
+{
+  "file": "shadow-roper.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/roper/shadow-roper/",
+  "source_name": "Monster: Roper, Shadow",
+  "sections": [
+    {
+      "id": "shadow_roper",
+      "title": "Shadow Roper",
+      "anchor_heading": "# Roper, Shadow",
+      "description": "Monster statblock for Shadow Roper (CR 13), CE Large outsider (augmented aberration): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

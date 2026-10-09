@@ -1,0 +1,18 @@
+{
+  "file": "archon-shield.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/archon/archon-shield/",
+  "source_name": "Monster: Archon, Shield",
+  "sections": [
+    {
+      "id": "archon_shield",
+      "title": "Archon, Shield",
+      "anchor_heading": "# Archon, Shield",
+      "description": "Monster statblock for Archon, Shield (CR 10), LG Large outsider (archon, extraplanar, good, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Shield Archon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

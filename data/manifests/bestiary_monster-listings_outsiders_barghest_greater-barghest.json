@@ -1,0 +1,16 @@
+{
+  "file": "greater-barghest.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/barghest/greater-barghest/",
+  "source_name": "Monster: Barghest, Greater",
+  "sections": [
+    {
+      "id": "greater_barghest",
+      "title": "Greater Barghest",
+      "anchor_heading": "# Barghest, Greater",
+      "description": "Monster statblock for Greater Barghest (CR 7), LE Large outsider (evil, extraplanar, lawful, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

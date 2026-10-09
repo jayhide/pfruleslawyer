@@ -1,0 +1,16 @@
+{
+  "file": "karek.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/karek/",
+  "source_name": "Monster: Karek",
+  "sections": [
+    {
+      "id": "karek",
+      "title": "Karek",
+      "anchor_heading": "# Karek",
+      "description": "Monster statblock for Karek (CR 7), N Small fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

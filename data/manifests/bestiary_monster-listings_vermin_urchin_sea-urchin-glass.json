@@ -1,0 +1,18 @@
+{
+  "file": "sea-urchin-glass.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/urchin/sea-urchin-glass/",
+  "source_name": "Monster: Sea Urchin, Glass",
+  "sections": [
+    {
+      "id": "sea_urchin_glass",
+      "title": "Glass Urchin",
+      "anchor_heading": "# Sea Urchin, Glass",
+      "description": "Monster statblock for Glass Urchin (CR 9), N Huge vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Glass Sea Urchin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "robot-gladiator.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/robot-gladiator/",
+  "source_name": "Monster: Robot, Gladiator",
+  "sections": [
+    {
+      "id": "robot_gladiator",
+      "title": "Gladiator Robot",
+      "anchor_heading": "# Robot, Gladiator",
+      "description": "Monster statblock for Gladiator Robot (CR 17), N Medium construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

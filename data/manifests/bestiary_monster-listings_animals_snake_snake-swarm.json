@@ -1,0 +1,18 @@
+{
+  "file": "snake-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/snake/snake-swarm/",
+  "source_name": "Monster: Snake, Swarm",
+  "sections": [
+    {
+      "id": "snake_swarm",
+      "title": "Snake Swarm",
+      "anchor_heading": "# Snake, Swarm",
+      "description": "Monster statblock for Snake Swarm (CR 2), N Tiny animal (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Swarm Snake"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

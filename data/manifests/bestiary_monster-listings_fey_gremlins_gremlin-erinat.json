@@ -1,0 +1,16 @@
+{
+  "file": "gremlin-erinat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/gremlins/gremlin-erinat/",
+  "source_name": "Monster: Gremlin, Erinat",
+  "sections": [
+    {
+      "id": "gremlin_erinat",
+      "title": "Erinat Gremlin",
+      "anchor_heading": "# Gremlin, Erinat",
+      "description": "Monster statblock for Erinat Gremlin (CR 2), CE Tiny fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

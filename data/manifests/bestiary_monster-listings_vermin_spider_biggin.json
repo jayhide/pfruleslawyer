@@ -1,0 +1,18 @@
+{
+  "file": "biggin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/spider/biggin/",
+  "source_name": "Monster: Spider, Advanced Elite Monstrous Funnel Web",
+  "sections": [
+    {
+      "id": "biggin",
+      "title": "Biggin\u2019",
+      "anchor_heading": "# Spider, Advanced Elite Monstrous Funnel Web",
+      "description": "Monster statblock for Biggin\u2019 (CR 7), N Huge Vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Advanced Elite Monstrous Funnel Web Spider"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

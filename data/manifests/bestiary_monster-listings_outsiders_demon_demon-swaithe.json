@@ -1,0 +1,18 @@
+{
+  "file": "demon-swaithe.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-swaithe/",
+  "source_name": "Monster: Demon, Swaithe",
+  "sections": [
+    {
+      "id": "demon_swaithe",
+      "title": "Swaithe",
+      "anchor_heading": "# Demon, Swaithe",
+      "description": "Monster statblock for Swaithe (CR 4), CE Small outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Swaithe Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "nothosaur.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/nothosaur/",
+  "source_name": "Monster: Dinosaur, Nothosaur",
+  "sections": [
+    {
+      "id": "nothosaur",
+      "title": "Nothosaur",
+      "anchor_heading": "# Dinosaur, Nothosaur",
+      "description": "Monster statblock for Nothosaur (CR 5), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Nothosaur Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

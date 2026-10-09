@@ -1,0 +1,16 @@
+{
+  "file": "wraith-dread.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/wraith/wraith-dread/",
+  "source_name": "Monster: Wraith, Dread",
+  "sections": [
+    {
+      "id": "wraith_dread",
+      "title": "Dread Wraith",
+      "anchor_heading": "# Wraith, Dread",
+      "description": "Monster statblock for Dread Wraith (CR 13), LE Large undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

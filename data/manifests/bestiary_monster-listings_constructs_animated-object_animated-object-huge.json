@@ -1,0 +1,18 @@
+{
+  "file": "animated-object-huge.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/animated-object/animated-object-huge/",
+  "source_name": "Monster: Animated Object (Huge)",
+  "sections": [
+    {
+      "id": "animated_object_huge",
+      "title": "Huge Animated Object",
+      "anchor_heading": "# Animated Object (Huge)",
+      "description": "Monster statblock for Huge Animated Object (CR 7), N Huge construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Animated Object"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

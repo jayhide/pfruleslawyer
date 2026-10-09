@@ -1,0 +1,16 @@
+{
+  "file": "devourer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/devourer/",
+  "source_name": "Monster: Devourer",
+  "sections": [
+    {
+      "id": "devourer",
+      "title": "Devourer",
+      "anchor_heading": "# Devourer",
+      "description": "Monster statblock for Devourer (CR 11), NE Large undead (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

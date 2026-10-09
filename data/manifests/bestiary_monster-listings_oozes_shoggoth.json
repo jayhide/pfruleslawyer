@@ -1,0 +1,16 @@
+{
+  "file": "shoggoth.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/shoggoth/",
+  "source_name": "Monster: Shoggoth",
+  "sections": [
+    {
+      "id": "shoggoth",
+      "title": "Shoggoth",
+      "anchor_heading": "# Shoggoth",
+      "description": "Monster statblock for Shoggoth (CR 19), CN Huge ooze (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

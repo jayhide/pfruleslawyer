@@ -1,0 +1,16 @@
+{
+  "file": "gnoll.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/gnoll/",
+  "source_name": "Monster: Gnoll",
+  "sections": [
+    {
+      "id": "gnoll",
+      "title": "Gnoll",
+      "anchor_heading": "# Gnoll",
+      "description": "Monster statblock for Gnoll (CR 1), CE Medium humanoid (gnoll): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

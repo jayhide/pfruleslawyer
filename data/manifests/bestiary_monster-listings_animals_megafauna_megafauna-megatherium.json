@@ -1,0 +1,18 @@
+{
+  "file": "megafauna-megatherium.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/megafauna/megafauna-megatherium/",
+  "source_name": "Monster: Megafauna, Megatherium",
+  "sections": [
+    {
+      "id": "megafauna_megatherium",
+      "title": "Megatherium",
+      "anchor_heading": "# Megafauna, Megatherium",
+      "description": "Monster statblock for Megatherium (CR 5), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Megatherium Megafauna"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

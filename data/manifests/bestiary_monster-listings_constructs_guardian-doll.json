@@ -1,0 +1,16 @@
+{
+  "file": "guardian-doll.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/guardian-doll/",
+  "source_name": "Monster: Guardian Doll",
+  "sections": [
+    {
+      "id": "guardian_doll",
+      "title": "Guardian Doll",
+      "anchor_heading": "# Guardian Doll",
+      "description": "Monster statblock for Guardian Doll (CR 3), NE Tiny construct (cold): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

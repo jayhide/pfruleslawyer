@@ -44,6 +44,7 @@ Hybrid spaCy + Porter stemmer for word normalization.
 - Words spaCy does not know fall back to the Porter stem of the surface form: "polymorphed" -> "polymorph", "spellcasting"/"spellcaster" -> "spellcast".
 - Stemming everything (the old behaviour) merged unrelated words such as divine/divination and wit/witness, producing false title matches.
 - `warmup()` method eagerly loads spaCy model to avoid first-query latency
+- `is_known_word()` says whether spaCy lists a word as an English base form; monster preprocessing uses it to tell an alternate name ("Barbazu") from a qualifier ("Giant").
 - Changing normalization rules requires bumping `LEMMATIZED_INDICES_VERSION` and running `pfrules-vectordb --rebuild-indices`.
 
 ### Reranker
@@ -78,7 +79,9 @@ Retrieval scores are not bounded to 0-1: the semantic score sits around 0.4-0.55
 - `sections.json` - every section's metadata and full content, keyed by unique id, with an `embedded` flag. Content is served from here, never from ChromaDB.
 - `lemmatized_indices.json` - keyword, title, subheading, and URL indices (see below)
 
-Sections from categories with `semantic_weight: 0` (spells, feats, archetypes) are in `sections.json` only and are reached through title matching.
+Sections from categories with `semantic_weight: 0` (spells, feats, archetypes, monsters) are in `sections.json` only and are reached through title matching.
+
+A section's `title_index` keys are its title, its anchor heading when that differs, and any `aliases` listed in its manifest (monster pages: "Nalfeshnee Demon", "Barbazu"; see `src/pfruleslawyer/preprocessing/CLAUDE.md`). Aliases are index keys only; results still carry the section's title.
 
 ## Precomputed Lemmatized Indices
 

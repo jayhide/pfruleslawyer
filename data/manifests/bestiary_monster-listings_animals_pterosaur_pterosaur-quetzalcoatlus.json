@@ -1,0 +1,18 @@
+{
+  "file": "pterosaur-quetzalcoatlus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/pterosaur/pterosaur-quetzalcoatlus/",
+  "source_name": "Monster: Pterosaur, Quetzalcoatlus",
+  "sections": [
+    {
+      "id": "pterosaur_quetzalcoatlus",
+      "title": "Quetzalcoatlus",
+      "anchor_heading": "# Pterosaur, Quetzalcoatlus",
+      "description": "Monster statblock for Quetzalcoatlus (CR 7), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Quetzalcoatlus Pterosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

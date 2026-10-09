@@ -1,0 +1,18 @@
+{
+  "file": "faceless-stalker.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/faceless-stalker/",
+  "source_name": "Monster: Faceless Stalker",
+  "sections": [
+    {
+      "id": "faceless_stalker",
+      "title": "Faceless Stalker",
+      "anchor_heading": "# Faceless Stalker",
+      "description": "Monster statblock for Faceless Stalker (Ugothol) (CR 4), CE Medium aberration (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ugothol"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

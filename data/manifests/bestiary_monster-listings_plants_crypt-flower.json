@@ -1,0 +1,16 @@
+{
+  "file": "crypt-flower.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/crypt-flower/",
+  "source_name": "Monster: Crypt Flower",
+  "sections": [
+    {
+      "id": "crypt_flower",
+      "title": "Crypt Flower",
+      "anchor_heading": "# Crypt Flower",
+      "description": "Monster statblock for Crypt Flower (CR 7), N Large plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

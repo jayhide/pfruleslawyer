@@ -1,0 +1,18 @@
+{
+  "file": "dinosaur-kentrosaurus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/dinosaur-kentrosaurus/",
+  "source_name": "Monster: Dinosaur, Kentrosaurus",
+  "sections": [
+    {
+      "id": "dinosaur_kentrosaurus",
+      "title": "Kentrosaurus",
+      "anchor_heading": "# Dinosaur, Kentrosaurus",
+      "description": "Monster statblock for Kentrosaurus (CR 5), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Kentrosaurus Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "gluttonspawn.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/sinspawn/gluttonspawn/",
+  "source_name": "Monster: Gluttonspawn",
+  "sections": [
+    {
+      "id": "gluttonspawn",
+      "title": "Sinspawn (Gluttony)",
+      "anchor_heading": "# Gluttonspawn",
+      "description": "Monster statblock for Sinspawn (Gluttony) (CR 2), NE Medium aberration: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Sinspawn"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

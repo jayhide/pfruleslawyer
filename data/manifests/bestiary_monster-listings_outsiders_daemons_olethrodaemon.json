@@ -1,0 +1,18 @@
+{
+  "file": "olethrodaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/olethrodaemon/",
+  "source_name": "Monster: Daemon, Olethrodaemon",
+  "sections": [
+    {
+      "id": "olethrodaemon",
+      "title": "Olethrodaemon",
+      "anchor_heading": "# Daemon, Olethrodaemon",
+      "description": "Monster statblock for Olethrodaemon (CR 20), NE Gargantuan outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Olethrodaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "troggle.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/troggle/",
+  "source_name": "Monster: Troggle",
+  "sections": [
+    {
+      "id": "troggle",
+      "title": "Troggle",
+      "anchor_heading": "# Troggle",
+      "description": "Monster statblock for Troggle (CR 4), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

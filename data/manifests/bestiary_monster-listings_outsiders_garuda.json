@@ -1,0 +1,16 @@
+{
+  "file": "garuda.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/garuda/",
+  "source_name": "Monster: Garuda",
+  "sections": [
+    {
+      "id": "garuda",
+      "title": "Garuda",
+      "anchor_heading": "# Garuda",
+      "description": "Monster statblock for Garuda (CR 9), CG Medium outsider (native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

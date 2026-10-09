@@ -1,0 +1,16 @@
+{
+  "file": "mephit-ooze.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/mephit/mephit-ooze/",
+  "source_name": "Monster: Mephit, Ooze",
+  "sections": [
+    {
+      "id": "mephit_ooze",
+      "title": "Ooze Mephit",
+      "anchor_heading": "# Mephit, Ooze",
+      "description": "Monster statblock for Ooze Mephit (CR 3), N Small outsider (water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "robot-repair.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/robot-repair/",
+  "source_name": "Monster: Robot, Repair",
+  "sections": [
+    {
+      "id": "robot_repair",
+      "title": "Repair Robot",
+      "anchor_heading": "# Robot, Repair",
+      "description": "Monster statblock for Repair Robot (CR 2), N Medium construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "weretiger.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lycanthrope/weretiger/",
+  "source_name": "Monster: Lycanthrope, Weretiger",
+  "sections": [
+    {
+      "id": "weretiger",
+      "title": "Weretiger (Human Form)",
+      "anchor_heading": "# Lycanthrope, Weretiger",
+      "description": "Monster statblock for Weretiger (Human Form) (CR 4), NE Medium humanoid (human, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Weretiger",
+        "Weretiger Lycanthrope"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

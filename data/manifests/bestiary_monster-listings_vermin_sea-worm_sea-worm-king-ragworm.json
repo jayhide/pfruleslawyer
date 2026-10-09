@@ -1,0 +1,18 @@
+{
+  "file": "sea-worm-king-ragworm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/sea-worm/sea-worm-king-ragworm/",
+  "source_name": "Monster: Sea Worm, King Ragworm",
+  "sections": [
+    {
+      "id": "sea_worm_king_ragworm",
+      "title": "King Ragworm",
+      "anchor_heading": "# Sea Worm, King Ragworm",
+      "description": "Monster statblock for King Ragworm (CR 13), N Gargantuan vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "King Ragworm Sea Worm"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

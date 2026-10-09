@@ -1,0 +1,16 @@
+{
+  "file": "ogre-brute.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/ogre/ogre-brute/",
+  "source_name": "Monster: Ogre Brute",
+  "sections": [
+    {
+      "id": "ogre_brute",
+      "title": "Ogre Brute",
+      "anchor_heading": "# Ogre Brute",
+      "description": "Monster statblock for Ogre Brute (CR 6), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

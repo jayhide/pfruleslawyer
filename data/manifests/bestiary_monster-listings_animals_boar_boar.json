@@ -1,0 +1,18 @@
+{
+  "file": "boar.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/boar/boar/",
+  "source_name": "Monster: Boar, Common",
+  "sections": [
+    {
+      "id": "boar",
+      "title": "Boar",
+      "anchor_heading": "# Boar, Common",
+      "description": "Monster statblock for Boar (CR 2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Common Boar"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

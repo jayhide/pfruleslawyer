@@ -1,0 +1,16 @@
+{
+  "file": "sylph.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/sylph/",
+  "source_name": "Monster: Sylph",
+  "sections": [
+    {
+      "id": "sylph",
+      "title": "Sylph",
+      "anchor_heading": "# Sylph",
+      "description": "Monster statblock for Sylph (CR 1/2), N Medium outsider (native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "aquatic-insect-hellgrammite.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/aquatic-insect-hellgrammite/",
+  "source_name": "Monster: Aquatic Insect, Hellgrammite",
+  "sections": [
+    {
+      "id": "aquatic_insect_hellgrammite",
+      "title": "Giant Hellgrammite",
+      "anchor_heading": "# Aquatic Insect, Hellgrammite",
+      "description": "Monster statblock for Giant Hellgrammite (CR 5), N Large vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hellgrammite Aquatic Insect"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

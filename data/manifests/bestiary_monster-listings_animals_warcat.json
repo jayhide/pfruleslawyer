@@ -1,0 +1,16 @@
+{
+  "file": "warcat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/warcat/",
+  "source_name": "Monster: Warcat",
+  "sections": [
+    {
+      "id": "warcat",
+      "title": "Warcat",
+      "anchor_heading": "# Warcat",
+      "description": "Monster statblock for Warcat (CR 13), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "snake-swarm-venomous.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/snake/snake-swarm-venomous/",
+  "source_name": "Monster: Snake, Swarm (Venomous)",
+  "sections": [
+    {
+      "id": "snake_swarm_venomous",
+      "title": "Venomous Snake Swarm",
+      "anchor_heading": "# Snake, Swarm (Venomous)",
+      "description": "Monster statblock for Venomous Snake Swarm (CR 4), N Tiny animal (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Snake, Swarm",
+        "Swarm Snake"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "gar-giant.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/fish/fish-gar/gar-giant/",
+  "source_name": "Monster: Gar, Giant",
+  "sections": [
+    {
+      "id": "gar_giant",
+      "title": "Giant Gar",
+      "anchor_heading": "# Gar, Giant",
+      "description": "Monster statblock for Giant Gar (CR 6), N Huge animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

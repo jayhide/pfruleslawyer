@@ -1,0 +1,16 @@
+{
+  "file": "robot-mannequin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/robot-mannequin/",
+  "source_name": "Monster: Robot, Mannequin",
+  "sections": [
+    {
+      "id": "robot_mannequin",
+      "title": "Mannequin Robot",
+      "anchor_heading": "# Robot, Mannequin",
+      "description": "Monster statblock for Mannequin Robot (CR 2), N Medium construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

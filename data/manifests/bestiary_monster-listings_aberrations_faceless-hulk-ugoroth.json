@@ -1,0 +1,18 @@
+{
+  "file": "faceless-hulk-ugoroth.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/faceless-hulk-ugoroth/",
+  "source_name": "Monster: Faceless Hulk (Ugoroth)",
+  "sections": [
+    {
+      "id": "faceless_hulk_ugoroth",
+      "title": "Faceless Hulk",
+      "anchor_heading": "# Faceless Hulk (Ugoroth)",
+      "description": "Monster statblock for Faceless Hulk (Ugoroth) (CR 9), CE Large aberration (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ugoroth"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

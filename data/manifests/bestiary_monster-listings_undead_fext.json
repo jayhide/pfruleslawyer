@@ -1,0 +1,16 @@
+{
+  "file": "fext.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/fext/",
+  "source_name": "Monster: Fext",
+  "sections": [
+    {
+      "id": "fext",
+      "title": "Fext",
+      "anchor_heading": "# Fext",
+      "description": "Monster statblock for Fext (CR 10), LE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "phantom-armor-hollow-helm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/phantom-armor/phantom-armor-hollow-helm/",
+  "source_name": "Monster: Phantom Armor, Hollow Helm",
+  "sections": [
+    {
+      "id": "phantom_armor_hollow_helm",
+      "title": "Hollow Helm",
+      "anchor_heading": "# Phantom Armor, Hollow Helm",
+      "description": "Monster statblock for Hollow Helm (CR 1), NE Tiny undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Hollow Helm Phantom Armor"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

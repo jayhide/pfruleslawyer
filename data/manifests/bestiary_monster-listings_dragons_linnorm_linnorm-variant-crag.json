@@ -1,0 +1,19 @@
+{
+  "file": "linnorm-variant-crag.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/linnorm/linnorm-variant-crag/",
+  "source_name": "Monster: Linnorm, Crag (Tailless)",
+  "sections": [
+    {
+      "id": "linnorm_variant_crag",
+      "title": "Tailess Crag Linnorm",
+      "anchor_heading": "# Linnorm, Crag (Tailless)",
+      "description": "Monster statblock for Tailess Crag Linnorm (CR 13), CE Gargantuan dragon: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Linnorm, Crag",
+        "Crag Linnorm"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "sayona.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/sayona/",
+  "source_name": "Monster: Sayona",
+  "sections": [
+    {
+      "id": "sayona",
+      "title": "Sayona",
+      "anchor_heading": "# Sayona",
+      "description": "Monster statblock for Sayona (CR 12), CE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

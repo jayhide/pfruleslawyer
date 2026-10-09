@@ -1,0 +1,16 @@
+{
+  "file": "lawgiver.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/heralds/lawgiver/",
+  "source_name": "Monster: Herald of Law",
+  "sections": [
+    {
+      "id": "lawgiver",
+      "title": "Lawgiver",
+      "anchor_heading": "# Herald of Law",
+      "description": "Monster statblock for Lawgiver (CR 15), LN Gargantuan construct (extraplanar, herald, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

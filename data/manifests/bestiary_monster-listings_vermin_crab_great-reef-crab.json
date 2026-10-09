@@ -1,0 +1,18 @@
+{
+  "file": "great-reef-crab.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/crab/great-reef-crab/",
+  "source_name": "Monster: Crab, Great Reef",
+  "sections": [
+    {
+      "id": "great_reef_crab",
+      "title": "Crab, Great Reef",
+      "anchor_heading": "# Crab, Great Reef",
+      "description": "Monster statblock for Crab, Great Reef (CR 10), N Gargantuan vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Great Reef Crab"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

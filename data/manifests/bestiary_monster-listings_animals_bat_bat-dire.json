@@ -1,0 +1,16 @@
+{
+  "file": "bat-dire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/bat/bat-dire/",
+  "source_name": "Monster: Bat, Dire",
+  "sections": [
+    {
+      "id": "bat_dire",
+      "title": "Dire Bat",
+      "anchor_heading": "# Bat, Dire",
+      "description": "Monster statblock for Dire Bat (CR 2), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

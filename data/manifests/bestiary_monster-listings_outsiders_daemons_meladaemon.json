@@ -1,0 +1,18 @@
+{
+  "file": "meladaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/meladaemon/",
+  "source_name": "Monster: Daemon, Meladaemon",
+  "sections": [
+    {
+      "id": "meladaemon",
+      "title": "Meladaemon",
+      "anchor_heading": "# Daemon, Meladaemon",
+      "description": "Monster statblock for Meladaemon (CR 11), NE Large outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Meladaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

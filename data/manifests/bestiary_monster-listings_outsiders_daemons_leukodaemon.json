@@ -1,0 +1,18 @@
+{
+  "file": "leukodaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/leukodaemon/",
+  "source_name": "Monster: Daemon, Leukodaemon",
+  "sections": [
+    {
+      "id": "leukodaemon",
+      "title": "Leukodaemon",
+      "anchor_heading": "# Daemon, Leukodaemon",
+      "description": "Monster statblock for Leukodaemon (CR 9), NE Large outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Leukodaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "horseman-trelmarixian.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/horseman-of-the-apocalypse/horseman-trelmarixian/",
+  "source_name": "Monster: Horseman, Trelmarixian",
+  "sections": [
+    {
+      "id": "horseman_trelmarixian",
+      "title": "Trelmarixian",
+      "anchor_heading": "# Horseman, Trelmarixian",
+      "description": "Monster statblock for Trelmarixian (CR 27), NE Medium outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Trelmarixian Horseman"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

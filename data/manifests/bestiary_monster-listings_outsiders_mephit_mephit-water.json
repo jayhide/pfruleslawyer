@@ -1,0 +1,16 @@
+{
+  "file": "mephit-water.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/mephit/mephit-water/",
+  "source_name": "Monster: Mephit, Water",
+  "sections": [
+    {
+      "id": "mephit_water",
+      "title": "Water Mephit",
+      "anchor_heading": "# Mephit, Water",
+      "description": "Monster statblock for Water Mephit (CR 3), N Small outsider (water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

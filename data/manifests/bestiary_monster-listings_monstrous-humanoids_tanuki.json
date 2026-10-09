@@ -1,0 +1,16 @@
+{
+  "file": "tanuki.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/tanuki/",
+  "source_name": "Monster: Tanuki",
+  "sections": [
+    {
+      "id": "tanuki",
+      "title": "Tanuki",
+      "anchor_heading": "# Tanuki",
+      "description": "Monster statblock for Tanuki (CR 4), CN Medium monstrous humanoid (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

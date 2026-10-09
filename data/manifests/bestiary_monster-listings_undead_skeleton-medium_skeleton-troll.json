@@ -1,0 +1,16 @@
+{
+  "file": "skeleton-troll.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-troll/",
+  "source_name": "Monster: Skeleton, Troll",
+  "sections": [
+    {
+      "id": "skeleton_troll",
+      "title": "Troll Skeleton",
+      "anchor_heading": "# Skeleton, Troll",
+      "description": "Monster statblock for Troll Skeleton (CR 3), NE Large undead (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "dolphin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/cetacean/dolphin/dolphin/",
+  "source_name": "Monster: Cetacean, Dolphin (Common)",
+  "sections": [
+    {
+      "id": "dolphin",
+      "title": "Dolphin",
+      "anchor_heading": "# Cetacean, Dolphin (Common)",
+      "description": "Monster statblock for Dolphin (CR 1/2), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Cetacean, Dolphin",
+        "Dolphin Cetacean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "mephit-dust.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/mephit/mephit-dust/",
+  "source_name": "Monster: Mephit, Dust",
+  "sections": [
+    {
+      "id": "mephit_dust",
+      "title": "Dust Mephit",
+      "anchor_heading": "# Mephit, Dust",
+      "description": "Monster statblock for Dust Mephit (CR 3), N Small outsider (air): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

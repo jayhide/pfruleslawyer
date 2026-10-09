@@ -1,0 +1,18 @@
+{
+  "file": "kaiju-bezravnis.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/kaiju/kaiju-bezravnis/",
+  "source_name": "Monster: Kaiju, Bezravnis",
+  "sections": [
+    {
+      "id": "kaiju_bezravnis",
+      "title": "Bezravnis",
+      "anchor_heading": "# Kaiju, Bezravnis",
+      "description": "Monster statblock for Bezravnis (CR 26), CN Colossal magical beast (earth, kaiju): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Bezravnis Kaiju"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

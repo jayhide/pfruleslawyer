@@ -1,0 +1,16 @@
+{
+  "file": "golem-carrion.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-carrion/",
+  "source_name": "Monster: Golem, Carrion",
+  "sections": [
+    {
+      "id": "golem_carrion",
+      "title": "Carrion Golem",
+      "anchor_heading": "# Golem, Carrion",
+      "description": "Monster statblock for Carrion Golem (CR 4), N Medium construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

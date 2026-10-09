@@ -1,0 +1,16 @@
+{
+  "file": "gray-goo.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/gray-goo/",
+  "source_name": "Monster: Gray Goo",
+  "sections": [
+    {
+      "id": "gray_goo",
+      "title": "Gray Goo",
+      "anchor_heading": "# Gray Goo",
+      "description": "Monster statblock for Gray Goo (CR 14), N Fine construct (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "spider-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/spider/spider-swarm/",
+  "source_name": "Monster: Spider Swarm",
+  "sections": [
+    {
+      "id": "spider_swarm",
+      "title": "Spider Swarm",
+      "anchor_heading": "# Spider Swarm",
+      "description": "Monster statblock for Spider Swarm (CR 1), N Diminutive vermin (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

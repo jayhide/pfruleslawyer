@@ -1,0 +1,20 @@
+{
+  "file": "devil-mnemor.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/devil-mnemor/",
+  "source_name": "Monster: Devil, Mnemor (Memory Devil)",
+  "sections": [
+    {
+      "id": "devil_mnemor",
+      "title": "Mnemor",
+      "anchor_heading": "# Devil, Mnemor (Memory Devil)",
+      "description": "Monster statblock for Mnemor (CR 5), LE Medium outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Memory Devil",
+        "Devil, Mnemor",
+        "Mnemor Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

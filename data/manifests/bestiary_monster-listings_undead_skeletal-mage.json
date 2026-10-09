@@ -1,0 +1,16 @@
+{
+  "file": "skeletal-mage.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeletal-mage/",
+  "source_name": "Monster: Skeletal Mage",
+  "sections": [
+    {
+      "id": "skeletal_mage",
+      "title": "Skeletal Mage",
+      "anchor_heading": "# Skeletal Mage",
+      "description": "Monster statblock for Skeletal Mage (CR 5), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "salamander.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/salamander/",
+  "source_name": "Monster: Salamander",
+  "sections": [
+    {
+      "id": "salamander",
+      "title": "Salamander",
+      "anchor_heading": "# Salamander",
+      "description": "Monster statblock for Salamander (CR 6), CE Medium outsider (extraplanar, fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

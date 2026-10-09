@@ -1,0 +1,18 @@
+{
+  "file": "wrathspawn.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/sinspawn/wrathspawn/",
+  "source_name": "Monster: Wrathspawn",
+  "sections": [
+    {
+      "id": "wrathspawn",
+      "title": "Sinspawn (Wrath)",
+      "anchor_heading": "# Wrathspawn",
+      "description": "Monster statblock for Sinspawn (Wrath) (CR 2), NE Medium aberration: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Sinspawn"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

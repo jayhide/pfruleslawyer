@@ -1,0 +1,16 @@
+{
+  "file": "gorgon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/gorgon/",
+  "source_name": "Monster: Gorgon",
+  "sections": [
+    {
+      "id": "gorgon",
+      "title": "Gorgon",
+      "anchor_heading": "# Gorgon",
+      "description": "Monster statblock for Gorgon (CR 8), N Large magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

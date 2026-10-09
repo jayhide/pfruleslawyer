@@ -1,0 +1,18 @@
+{
+  "file": "sea-urchin-great-diadem.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/urchin/sea-urchin-great-diadem/",
+  "source_name": "Monster: Sea Urchin, Great Diadem",
+  "sections": [
+    {
+      "id": "sea_urchin_great_diadem",
+      "title": "Great Diadem Urchin",
+      "anchor_heading": "# Sea Urchin, Great Diadem",
+      "description": "Monster statblock for Great Diadem Urchin (CR 5), N Medium vermin (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Great Diadem Sea Urchin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

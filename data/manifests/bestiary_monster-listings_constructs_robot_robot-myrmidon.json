@@ -1,0 +1,18 @@
+{
+  "file": "robot-myrmidon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/robot/robot-myrmidon/",
+  "source_name": "Monster: Robot, Myrmidon",
+  "sections": [
+    {
+      "id": "robot_myrmidon",
+      "title": "Myrmidon",
+      "anchor_heading": "# Robot, Myrmidon",
+      "description": "Monster statblock for Myrmidon (CR 11), N Large construct (robot): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Myrmidon Robot"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

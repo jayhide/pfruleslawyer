@@ -1,0 +1,16 @@
+{
+  "file": "veela-air.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/veela/veela-air/",
+  "source_name": "Monster: Veela, Air",
+  "sections": [
+    {
+      "id": "veela_air",
+      "title": "Air Veela",
+      "anchor_heading": "# Veela, Air",
+      "description": "Monster statblock for Air Veela (CR 7), N Medium outsider (air, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

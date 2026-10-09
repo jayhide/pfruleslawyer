@@ -1,0 +1,19 @@
+{
+  "file": "wererat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lycanthrope/wererat/",
+  "source_name": "Monster: Lycanthrope, Wererat",
+  "sections": [
+    {
+      "id": "wererat",
+      "title": "Wererat (Human Form)",
+      "anchor_heading": "# Lycanthrope, Wererat",
+      "description": "Monster statblock for Wererat (Human Form) (CR 2), LE Medium humanoid (human, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Wererat",
+        "Wererat Lycanthrope"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

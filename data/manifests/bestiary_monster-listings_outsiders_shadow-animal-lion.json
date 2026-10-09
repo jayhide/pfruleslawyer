@@ -1,0 +1,16 @@
+{
+  "file": "shadow-animal-lion.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/shadow-animal-lion/",
+  "source_name": "Monster: Shadow Animal Lion",
+  "sections": [
+    {
+      "id": "shadow_animal_lion",
+      "title": "Shadow Animal Lion",
+      "anchor_heading": "# Shadow Animal Lion",
+      "description": "Monster statblock for Shadow Animal Lion (CR 4), N Large outsider (native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

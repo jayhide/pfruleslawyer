@@ -1,0 +1,18 @@
+{
+  "file": "demon-ghalzarokh.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-ghalzarokh/",
+  "source_name": "Monster: Demon, Ghalzarokh",
+  "sections": [
+    {
+      "id": "demon_ghalzarokh",
+      "title": "Ghalzarokh",
+      "anchor_heading": "# Demon, Ghalzarokh",
+      "description": "Monster statblock for Ghalzarokh (CR 15), CE Large outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ghalzarokh Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

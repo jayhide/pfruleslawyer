@@ -1,0 +1,16 @@
+{
+  "file": "conqueror-worm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/conqueror-worm/",
+  "source_name": "Monster: Conqueror Worm",
+  "sections": [
+    {
+      "id": "conqueror_worm",
+      "title": "Conqueror Worm",
+      "anchor_heading": "# Conqueror Worm",
+      "description": "Monster statblock for Conqueror Worm (CR 21), NE Colossal aberration: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

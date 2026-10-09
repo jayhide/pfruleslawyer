@@ -1,0 +1,16 @@
+{
+  "file": "whisperer.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/whisperer/",
+  "source_name": "Monster: Whisperer",
+  "sections": [
+    {
+      "id": "whisperer",
+      "title": "Whisperer",
+      "anchor_heading": "# Whisperer",
+      "description": "Monster statblock for Whisperer (CR 20), NE Large fey (extraplanar, incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

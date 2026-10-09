@@ -1,0 +1,16 @@
+{
+  "file": "cyclops.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/cyclops/",
+  "source_name": "Monster: Cyclops",
+  "sections": [
+    {
+      "id": "cyclops",
+      "title": "Cyclops",
+      "anchor_heading": "# Cyclops",
+      "description": "Monster statblock for Cyclops (CR 5), NE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

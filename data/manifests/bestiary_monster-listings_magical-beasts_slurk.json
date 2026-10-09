@@ -1,0 +1,16 @@
+{
+  "file": "slurk.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/slurk/",
+  "source_name": "Monster: Slurk",
+  "sections": [
+    {
+      "id": "slurk",
+      "title": "Slurk",
+      "anchor_heading": "# Slurk",
+      "description": "Monster statblock for Slurk (CR 2), N Medium magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

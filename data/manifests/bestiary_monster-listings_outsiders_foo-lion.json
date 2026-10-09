@@ -1,0 +1,16 @@
+{
+  "file": "foo-lion.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/foo-lion/",
+  "source_name": "Monster: Foo Lion",
+  "sections": [
+    {
+      "id": "foo_lion",
+      "title": "Foo Lion",
+      "anchor_heading": "# Foo Lion",
+      "description": "Monster statblock for Foo Lion (CR 4), NG Large outsider (augmented, good, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

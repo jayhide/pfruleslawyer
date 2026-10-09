@@ -1,0 +1,16 @@
+{
+  "file": "donkey-rat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/donkey-rat/",
+  "source_name": "Monster: Donkey Rat",
+  "sections": [
+    {
+      "id": "donkey_rat",
+      "title": "Donkey Rat",
+      "anchor_heading": "# Donkey Rat",
+      "description": "Monster statblock for Donkey Rat (CR 1/4), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

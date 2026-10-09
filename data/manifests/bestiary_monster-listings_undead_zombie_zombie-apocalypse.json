@@ -1,0 +1,16 @@
+{
+  "file": "zombie-apocalypse.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/zombie/zombie-apocalypse/",
+  "source_name": "Monster: Zombie, Apocalypse",
+  "sections": [
+    {
+      "id": "zombie_apocalypse",
+      "title": "Apocalypse Zombie",
+      "anchor_heading": "# Zombie, Apocalypse",
+      "description": "Monster statblock for Apocalypse Zombie (CR 2), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

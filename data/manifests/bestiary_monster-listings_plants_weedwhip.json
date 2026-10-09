@@ -1,0 +1,16 @@
+{
+  "file": "weedwhip.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/weedwhip/",
+  "source_name": "Monster: Weedwhip",
+  "sections": [
+    {
+      "id": "weedwhip",
+      "title": "Weedwhip",
+      "anchor_heading": "# Weedwhip",
+      "description": "Monster statblock for Weedwhip (CR 2), N Medium plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

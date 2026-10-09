@@ -1,0 +1,16 @@
+{
+  "file": "chupacabra.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/chupacabra/",
+  "source_name": "Monster: Chupacabra",
+  "sections": [
+    {
+      "id": "chupacabra",
+      "title": "Chupacabra",
+      "anchor_heading": "# Chupacabra",
+      "description": "Monster statblock for Chupacabra (CR 3), N Small magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

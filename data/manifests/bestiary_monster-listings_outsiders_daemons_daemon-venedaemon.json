@@ -1,0 +1,18 @@
+{
+  "file": "daemon-venedaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/daemon-venedaemon/",
+  "source_name": "Monster: Daemon, Venedaemon",
+  "sections": [
+    {
+      "id": "daemon_venedaemon",
+      "title": "Venedaemon",
+      "anchor_heading": "# Daemon, Venedaemon",
+      "description": "Monster statblock for Venedaemon (CR 5), NE Medium outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Venedaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

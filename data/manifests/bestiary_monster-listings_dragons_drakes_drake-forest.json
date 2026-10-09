@@ -1,0 +1,16 @@
+{
+  "file": "drake-forest.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/drakes/drake-forest/",
+  "source_name": "Monster: Drake, Forest",
+  "sections": [
+    {
+      "id": "drake_forest",
+      "title": "Forest Drake",
+      "anchor_heading": "# Drake, Forest",
+      "description": "Monster statblock for Forest Drake (CR 4), LE Large dragon (earth): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

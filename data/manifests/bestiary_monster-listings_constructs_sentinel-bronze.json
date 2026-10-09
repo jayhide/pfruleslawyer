@@ -1,0 +1,16 @@
+{
+  "file": "sentinel-bronze.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/sentinel-bronze/",
+  "source_name": "Monster: Sentinel, Bronze",
+  "sections": [
+    {
+      "id": "sentinel_bronze",
+      "title": "Bronze Sentinel",
+      "anchor_heading": "# Sentinel, Bronze",
+      "description": "Monster statblock for Bronze Sentinel (CR 3), N Small construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

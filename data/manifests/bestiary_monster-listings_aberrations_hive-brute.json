@@ -1,0 +1,16 @@
+{
+  "file": "hive-brute.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/hive-brute/",
+  "source_name": "Monster: Hive Brute",
+  "sections": [
+    {
+      "id": "hive_brute",
+      "title": "Hive Brute",
+      "anchor_heading": "# Hive Brute",
+      "description": "Monster statblock for Hive Brute (CR 8), NE Large aberration (hive): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

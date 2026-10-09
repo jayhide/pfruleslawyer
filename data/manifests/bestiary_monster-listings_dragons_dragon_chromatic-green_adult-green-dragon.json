@@ -1,0 +1,16 @@
+{
+  "file": "adult-green-dragon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/chromatic-green/adult-green-dragon/",
+  "source_name": "Monster: Green Dragon, Adult",
+  "sections": [
+    {
+      "id": "adult_green_dragon",
+      "title": "Adult Green Dragon",
+      "anchor_heading": "# Green Dragon, Adult",
+      "description": "Monster statblock for Adult Green Dragon (CR 12), LE Huge dragon (air): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

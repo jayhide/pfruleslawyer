@@ -1,0 +1,18 @@
+{
+  "file": "beetle-stag.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/beetle/beetle-stag/",
+  "source_name": "Monster: Beetle, Giant Stag",
+  "sections": [
+    {
+      "id": "beetle_stag",
+      "title": "Beetle, Giant Stag",
+      "anchor_heading": "# Beetle, Giant Stag",
+      "description": "Monster statblock for Beetle, Giant Stag (CR 4), N Large vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Giant Stag Beetle"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

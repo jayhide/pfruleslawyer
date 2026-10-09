@@ -1,0 +1,19 @@
+{
+  "file": "lycanthrope-silverblood.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lycanthrope/lycanthrope-silverblood/",
+  "source_name": "Monster: Lycanthrope, Silverblood",
+  "sections": [
+    {
+      "id": "lycanthrope_silverblood",
+      "title": "Silverblood Werewolf (Human Form)",
+      "anchor_heading": "# Lycanthrope, Silverblood",
+      "description": "Monster statblock for Silverblood Werewolf (Human Form) (CR 5), CE Medium humanoid (human, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Silverblood Werewolf",
+        "Silverblood Lycanthrope"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

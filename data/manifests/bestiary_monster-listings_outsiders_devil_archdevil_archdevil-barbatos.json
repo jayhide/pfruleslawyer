@@ -1,0 +1,18 @@
+{
+  "file": "archdevil-barbatos.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/archdevil/archdevil-barbatos/",
+  "source_name": "Monster: Archdevil, Barbatos",
+  "sections": [
+    {
+      "id": "archdevil_barbatos",
+      "title": "Barbatos",
+      "anchor_heading": "# Archdevil, Barbatos",
+      "description": "Monster statblock for Barbatos (CR 26), LE Medium outsider (evil, extraplanar, lawful, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Barbatos Archdevil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

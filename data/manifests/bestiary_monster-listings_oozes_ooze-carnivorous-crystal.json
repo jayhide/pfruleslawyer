@@ -1,0 +1,18 @@
+{
+  "file": "ooze-carnivorous-crystal.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/ooze-carnivorous-crystal/",
+  "source_name": "Monster: Ooze, Carnivorous Crystal",
+  "sections": [
+    {
+      "id": "ooze_carnivorous_crystal",
+      "title": "Carnivorous Crystal",
+      "anchor_heading": "# Ooze, Carnivorous Crystal",
+      "description": "Monster statblock for Carnivorous Crystal (CR 11), N Medium ooze (earth, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Carnivorous Crystal Ooze"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

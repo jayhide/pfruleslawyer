@@ -1,0 +1,16 @@
+{
+  "file": "leshy-leaf.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/leshy-template/leshy-leaf/",
+  "source_name": "Monster: Leshy, Leaf",
+  "sections": [
+    {
+      "id": "leshy_leaf",
+      "title": "Leaf Leshy",
+      "anchor_heading": "# Leshy, Leaf",
+      "description": "Monster statblock for Leaf Leshy (CR 1/2), N Small plant (leshy, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

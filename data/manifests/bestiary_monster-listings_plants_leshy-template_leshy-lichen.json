@@ -1,0 +1,16 @@
+{
+  "file": "leshy-lichen.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/leshy-template/leshy-lichen/",
+  "source_name": "Monster: Leshy, Lichen",
+  "sections": [
+    {
+      "id": "leshy_lichen",
+      "title": "Lichen Leshy",
+      "anchor_heading": "# Leshy, Lichen",
+      "description": "Monster statblock for Lichen Leshy (CR 3), N Small plant (leshy, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

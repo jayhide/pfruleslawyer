@@ -1,0 +1,16 @@
+{
+  "file": "roc.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/roc/",
+  "source_name": "Monster: Roc",
+  "sections": [
+    {
+      "id": "roc",
+      "title": "Roc",
+      "anchor_heading": "# Roc",
+      "description": "Monster statblock for Roc (CR 9), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

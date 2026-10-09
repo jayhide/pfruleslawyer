@@ -1,0 +1,16 @@
+{
+  "file": "ostrich.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/birds/ostrich/",
+  "source_name": "Monster: Ostrich",
+  "sections": [
+    {
+      "id": "ostrich",
+      "title": "Ostrich",
+      "anchor_heading": "# Ostrich",
+      "description": "Monster statblock for Ostrich (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

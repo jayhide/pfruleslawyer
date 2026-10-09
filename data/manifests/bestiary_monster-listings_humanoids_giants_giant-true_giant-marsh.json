@@ -1,0 +1,16 @@
+{
+  "file": "giant-marsh.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/giants/giant-true/giant-marsh/",
+  "source_name": "Monster: Giant, Marsh",
+  "sections": [
+    {
+      "id": "giant_marsh",
+      "title": "Marsh Giant",
+      "anchor_heading": "# Giant, Marsh",
+      "description": "Monster statblock for Marsh Giant (CR 8), CE Large humanoid (giant): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

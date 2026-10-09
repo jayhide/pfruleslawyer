@@ -1,0 +1,18 @@
+{
+  "file": "titan-meggidon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/titan-meggidon/",
+  "source_name": "Monster: Titan, Meggidon",
+  "sections": [
+    {
+      "id": "titan_meggidon",
+      "title": "Titan, Meggidon",
+      "anchor_heading": "# Titan, Meggidon",
+      "description": "Monster statblock for Titan, Meggidon (CR 23), NE Colossal outsider (extraplanar, evil, psionic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Meggidon Titan"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

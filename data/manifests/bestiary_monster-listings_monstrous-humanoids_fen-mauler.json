@@ -1,0 +1,16 @@
+{
+  "file": "fen-mauler.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/fen-mauler/",
+  "source_name": "Monster: Fen Mauler",
+  "sections": [
+    {
+      "id": "fen_mauler",
+      "title": "Fen Mauler",
+      "anchor_heading": "# Fen Mauler",
+      "description": "Monster statblock for Fen Mauler (CR 10), NE Large monstrous humanoid: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

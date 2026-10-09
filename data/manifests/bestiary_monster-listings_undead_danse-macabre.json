@@ -1,0 +1,16 @@
+{
+  "file": "danse-macabre.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/danse-macabre/",
+  "source_name": "Monster: Danse Macabre",
+  "sections": [
+    {
+      "id": "danse_macabre",
+      "title": "Danse Macabre",
+      "anchor_heading": "# Danse Macabre",
+      "description": "Monster statblock for Danse Macabre (CR 14), NE Large undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

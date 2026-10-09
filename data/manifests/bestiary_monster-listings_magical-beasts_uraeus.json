@@ -1,0 +1,16 @@
+{
+  "file": "uraeus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/uraeus/",
+  "source_name": "Monster: Uraeus",
+  "sections": [
+    {
+      "id": "uraeus",
+      "title": "Uraeus",
+      "anchor_heading": "# Uraeus",
+      "description": "Monster statblock for Uraeus (CR 5), LG Medium magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

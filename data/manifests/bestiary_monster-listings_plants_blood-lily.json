@@ -1,0 +1,16 @@
+{
+  "file": "blood-lily.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/blood-lily/",
+  "source_name": "Monster: Blood Lily",
+  "sections": [
+    {
+      "id": "blood_lily",
+      "title": "Blood Lily",
+      "anchor_heading": "# Blood Lily",
+      "description": "Monster statblock for Blood Lily (CR 10), N Large plant (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

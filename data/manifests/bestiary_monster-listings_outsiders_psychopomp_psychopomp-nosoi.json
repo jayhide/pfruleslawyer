@@ -1,0 +1,18 @@
+{
+  "file": "psychopomp-nosoi.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/psychopomp/psychopomp-nosoi/",
+  "source_name": "Monster: Psychopomp, Nosoi",
+  "sections": [
+    {
+      "id": "psychopomp_nosoi",
+      "title": "Nosoi",
+      "anchor_heading": "# Psychopomp, Nosoi",
+      "description": "Monster statblock for Nosoi (CR 2), N Tiny outsider (extraplanar, psychopomp): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Nosoi Psychopomp"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

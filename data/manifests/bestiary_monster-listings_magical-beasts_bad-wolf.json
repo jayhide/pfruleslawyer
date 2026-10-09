@@ -1,0 +1,16 @@
+{
+  "file": "bad-wolf.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/bad-wolf/",
+  "source_name": "Monster: Bad Wolf",
+  "sections": [
+    {
+      "id": "bad_wolf",
+      "title": "Bad Wolf",
+      "anchor_heading": "# Bad Wolf",
+      "description": "Monster statblock for Bad Wolf (CR 6/MR 2), CE Medium Magical Beast (mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

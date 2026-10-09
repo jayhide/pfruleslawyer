@@ -1,0 +1,16 @@
+{
+  "file": "smoke-sentinel.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/smoke-sentinel/",
+  "source_name": "Monster: Smoke Sentinel",
+  "sections": [
+    {
+      "id": "smoke_sentinel",
+      "title": "Smoke Sentinel",
+      "anchor_heading": "# Smoke Sentinel",
+      "description": "Monster statblock for Smoke Sentinel (CR 9), LN Huge construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

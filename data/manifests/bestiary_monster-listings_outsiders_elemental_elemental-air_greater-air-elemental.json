@@ -1,0 +1,16 @@
+{
+  "file": "greater-air-elemental.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/elemental/elemental-air/greater-air-elemental/",
+  "source_name": "Monster: Air Elemental, Greater",
+  "sections": [
+    {
+      "id": "greater_air_elemental",
+      "title": "Greater Air Elemental",
+      "anchor_heading": "# Air Elemental, Greater",
+      "description": "Monster statblock for Greater Air Elemental (CR 9), N Huge outsider (air, elemental, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "trench-newt.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/trench-newt/",
+  "source_name": "Monster: Trench Newt",
+  "sections": [
+    {
+      "id": "trench_newt",
+      "title": "Trench Newt",
+      "anchor_heading": "# Trench Newt",
+      "description": "Monster statblock for Trench Newt (CR 5), CE Large aberration ( aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

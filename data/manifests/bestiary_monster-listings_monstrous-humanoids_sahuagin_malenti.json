@@ -1,0 +1,18 @@
+{
+  "file": "malenti.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/sahuagin/malenti/",
+  "source_name": "Monster: \u200eSahuagin, Malenti",
+  "sections": [
+    {
+      "id": "malenti",
+      "title": "Malenti",
+      "anchor_heading": "# \u200eSahuagin, Malenti",
+      "description": "Monster statblock for Malenti (CR 2), LE Medium monstrous humanoid (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Malenti \u200eSahuagin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

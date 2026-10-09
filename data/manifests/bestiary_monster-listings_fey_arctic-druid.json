@@ -1,0 +1,16 @@
+{
+  "file": "arctic-druid.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/arctic-druid/",
+  "source_name": "Monster: Arctic Druid",
+  "sections": [
+    {
+      "id": "arctic_druid",
+      "title": "Arctic Druid",
+      "anchor_heading": "# Arctic Druid",
+      "description": "Monster statblock for Arctic Druid (CR 6), NE Medium fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

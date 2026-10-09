@@ -1,0 +1,18 @@
+{
+  "file": "dinosaur-iguanodon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/dinosaur/dinosaur-iguanodon/",
+  "source_name": "Monster: Dinosaur, Iguanodon",
+  "sections": [
+    {
+      "id": "dinosaur_iguanodon",
+      "title": "Iguanodon",
+      "anchor_heading": "# Dinosaur, Iguanodon",
+      "description": "Monster statblock for Iguanodon (CR 6), N Huge animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Iguanodon Dinosaur"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

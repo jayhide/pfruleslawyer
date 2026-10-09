@@ -1,0 +1,16 @@
+{
+  "file": "golem-fossil.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-fossil/",
+  "source_name": "Monster: Golem, Fossil",
+  "sections": [
+    {
+      "id": "golem_fossil",
+      "title": "Fossil Golem",
+      "anchor_heading": "# Golem, Fossil",
+      "description": "Monster statblock for Fossil Golem (CR 12), N Huge construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

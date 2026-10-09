@@ -1,0 +1,16 @@
+{
+  "file": "psychic-stalker.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/psychic-stalker/",
+  "source_name": "Monster: Psychic Stalker",
+  "sections": [
+    {
+      "id": "psychic_stalker",
+      "title": "Psychic Stalker",
+      "anchor_heading": "# Psychic Stalker",
+      "description": "Monster statblock for Psychic Stalker (CR 7), NE Medium undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

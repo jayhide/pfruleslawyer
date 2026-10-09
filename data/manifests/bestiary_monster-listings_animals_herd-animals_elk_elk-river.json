@@ -1,0 +1,19 @@
+{
+  "file": "elk-river.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/elk/elk-river/",
+  "source_name": "Monster: Herd Animal, Elk (River)",
+  "sections": [
+    {
+      "id": "elk_river",
+      "title": "River Elk",
+      "anchor_heading": "# Herd Animal, Elk (River)",
+      "description": "Monster statblock for River Elk (CR 2), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Herd Animal, Elk",
+        "Elk Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

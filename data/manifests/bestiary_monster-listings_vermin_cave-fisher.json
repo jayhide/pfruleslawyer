@@ -1,0 +1,16 @@
+{
+  "file": "cave-fisher.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/cave-fisher/",
+  "source_name": "Monster: Cave Fisher",
+  "sections": [
+    {
+      "id": "cave_fisher",
+      "title": "Cave Fisher",
+      "anchor_heading": "# Cave Fisher",
+      "description": "Monster statblock for Cave Fisher (CR 2), N Medium vermin: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

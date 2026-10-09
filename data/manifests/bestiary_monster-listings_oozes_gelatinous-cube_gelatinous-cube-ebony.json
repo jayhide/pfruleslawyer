@@ -1,0 +1,18 @@
+{
+  "file": "gelatinous-cube-ebony.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/oozes/gelatinous-cube/gelatinous-cube-ebony/",
+  "source_name": "Monster: Gelatinous Cube (Ebony)",
+  "sections": [
+    {
+      "id": "gelatinous_cube_ebony",
+      "title": "Ebony Gelatinous Cube",
+      "anchor_heading": "# Gelatinous Cube (Ebony)",
+      "description": "Monster statblock for Ebony Gelatinous Cube (CR 5), N Large ooze: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Gelatinous Cube"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

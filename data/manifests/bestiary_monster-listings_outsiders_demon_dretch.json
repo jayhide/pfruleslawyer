@@ -1,0 +1,18 @@
+{
+  "file": "dretch.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/dretch/",
+  "source_name": "Monster: Demon, Dretch",
+  "sections": [
+    {
+      "id": "dretch",
+      "title": "Dretch",
+      "anchor_heading": "# Demon, Dretch",
+      "description": "Monster statblock for Dretch (CR 2), CE Small outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Dretch Demon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

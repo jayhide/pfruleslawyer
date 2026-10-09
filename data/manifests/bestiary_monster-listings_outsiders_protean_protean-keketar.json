@@ -1,0 +1,18 @@
+{
+  "file": "protean-keketar.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/protean/protean-keketar/",
+  "source_name": "Monster: Protean, Keketar",
+  "sections": [
+    {
+      "id": "protean_keketar",
+      "title": "Protean, Keketar",
+      "anchor_heading": "# Protean, Keketar",
+      "description": "Monster statblock for Protean, Keketar (CR 17), CN Large outsider (chaotic, extraplanar, protean, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Keketar Protean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

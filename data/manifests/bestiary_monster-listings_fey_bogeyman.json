@@ -1,0 +1,16 @@
+{
+  "file": "bogeyman.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/bogeyman/",
+  "source_name": "Monster: Bogeyman",
+  "sections": [
+    {
+      "id": "bogeyman",
+      "title": "Bogeyman",
+      "anchor_heading": "# Bogeyman",
+      "description": "Monster statblock for Bogeyman (CR 10), NE Medium fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

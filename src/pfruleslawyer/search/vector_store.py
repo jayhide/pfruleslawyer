@@ -582,6 +582,16 @@ class RulesVectorStore:
                         self._title_index[anchor_lemma] = []
                     self._title_index[anchor_lemma].append(unique_id)
 
+                # Alternate names (monsters: "Barbazu" for "Bearded Devil (Barbazu)")
+                # are further title keys for the same section
+                for alias in section.get("aliases", []):
+                    alias_lemma = _lemmatize_phrase(alias)
+                    if alias_lemma in (title_lemma, anchor_lemma):
+                        continue
+                    self._title_index.setdefault(alias_lemma, [])
+                    if unique_id not in self._title_index[alias_lemma]:
+                        self._title_index[alias_lemma].append(unique_id)
+
                 # Index by URL for link resolution
                 if source_path.startswith("http"):
                     base_url, _ = normalize_url(source_path)

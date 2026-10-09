@@ -1,0 +1,18 @@
+{
+  "file": "demon-lord-baphomet.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/demon/demon-lords/demon-lord-baphomet/",
+  "source_name": "Monster: Demon Lord, Baphomet",
+  "sections": [
+    {
+      "id": "demon_lord_baphomet",
+      "title": "Baphomet",
+      "anchor_heading": "# Demon Lord, Baphomet",
+      "description": "Monster statblock for Baphomet (CR 27), CE Large outsider (chaotic, demon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Baphomet Demon Lord"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

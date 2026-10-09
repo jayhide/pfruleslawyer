@@ -1,0 +1,16 @@
+{
+  "file": "panda-red.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/panda-red/",
+  "source_name": "Monster: Panda, Red",
+  "sections": [
+    {
+      "id": "panda_red",
+      "title": "Red Panda",
+      "anchor_heading": "# Panda, Red",
+      "description": "Monster statblock for Red Panda (CR 1/2), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "snake-viper.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/snake/snake-viper/",
+  "source_name": "Monster: Snake, Viper",
+  "sections": [
+    {
+      "id": "snake_viper",
+      "title": "Viper",
+      "anchor_heading": "# Snake, Viper",
+      "description": "Monster statblock for Viper (CR 1/2), N Tiny animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Viper Snake"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

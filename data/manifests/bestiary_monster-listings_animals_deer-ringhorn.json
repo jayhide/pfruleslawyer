@@ -1,0 +1,18 @@
+{
+  "file": "deer-ringhorn.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/deer-ringhorn/",
+  "source_name": "Monster: Deer, Ringhorn",
+  "sections": [
+    {
+      "id": "deer_ringhorn",
+      "title": "Ringhorn",
+      "anchor_heading": "# Deer, Ringhorn",
+      "description": "Monster statblock for Ringhorn (CR 1), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ringhorn Deer"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

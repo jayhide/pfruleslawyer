@@ -1,0 +1,16 @@
+{
+  "file": "leprechaun.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/leprechaun/",
+  "source_name": "Monster: Leprechaun",
+  "sections": [
+    {
+      "id": "leprechaun",
+      "title": "Leprechaun",
+      "anchor_heading": "# Leprechaun",
+      "description": "Monster statblock for Leprechaun (CR 2), CN Small fey: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

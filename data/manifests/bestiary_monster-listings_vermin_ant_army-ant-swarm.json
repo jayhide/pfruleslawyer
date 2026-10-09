@@ -1,0 +1,18 @@
+{
+  "file": "army-ant-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/ant/army-ant-swarm/",
+  "source_name": "Monster: Ant Swarm, Army Ants",
+  "sections": [
+    {
+      "id": "army_ant_swarm",
+      "title": "Army Ant Swarm",
+      "anchor_heading": "# Ant Swarm, Army Ants",
+      "description": "Monster statblock for Army Ant Swarm (CR 5), N Fine vermin (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Army Ants Ant Swarm"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

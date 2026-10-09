@@ -1,0 +1,16 @@
+{
+  "file": "grick.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/grick/",
+  "source_name": "Monster: Grick",
+  "sections": [
+    {
+      "id": "grick",
+      "title": "Grick",
+      "anchor_heading": "# Grick",
+      "description": "Monster statblock for Grick (CR 3), N Medium aberration: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

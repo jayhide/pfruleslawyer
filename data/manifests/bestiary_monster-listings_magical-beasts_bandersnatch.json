@@ -1,0 +1,16 @@
+{
+  "file": "bandersnatch.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/bandersnatch/",
+  "source_name": "Monster: Bandersnatch",
+  "sections": [
+    {
+      "id": "bandersnatch",
+      "title": "Bandersnatch",
+      "anchor_heading": "# Bandersnatch",
+      "description": "Monster statblock for Bandersnatch (CR 17), N Gargantuan magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

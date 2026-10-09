@@ -1,0 +1,16 @@
+{
+  "file": "krampus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/krampus/",
+  "source_name": "Monster: Krampus",
+  "sections": [
+    {
+      "id": "krampus",
+      "title": "Krampus",
+      "anchor_heading": "# Krampus",
+      "description": "Monster statblock for Krampus (CR 21), NE Large monstrous humanoid: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

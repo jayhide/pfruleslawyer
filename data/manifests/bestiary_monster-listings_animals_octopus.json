@@ -1,0 +1,16 @@
+{
+  "file": "octopus.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/octopus/",
+  "source_name": "Monster: Octopus",
+  "sections": [
+    {
+      "id": "octopus",
+      "title": "Octopus",
+      "anchor_heading": "# Octopus",
+      "description": "Monster statblock for Octopus (CR 1), N Small animal (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

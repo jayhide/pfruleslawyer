@@ -1,0 +1,16 @@
+{
+  "file": "wysp-water.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/wysp/wysp-water/",
+  "source_name": "Monster: Wysp, Water",
+  "sections": [
+    {
+      "id": "wysp_water",
+      "title": "Water Wysp",
+      "anchor_heading": "# Wysp, Water",
+      "description": "Monster statblock for Water Wysp (CR 2), N Tiny outsider (elemental, water): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

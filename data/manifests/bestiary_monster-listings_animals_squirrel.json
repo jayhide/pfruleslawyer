@@ -1,0 +1,16 @@
+{
+  "file": "squirrel.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/squirrel/",
+  "source_name": "Monster: Squirrel",
+  "sections": [
+    {
+      "id": "squirrel",
+      "title": "Squirrel",
+      "anchor_heading": "# Squirrel",
+      "description": "Monster statblock for Squirrel (CR 1/8), N Diminutive animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

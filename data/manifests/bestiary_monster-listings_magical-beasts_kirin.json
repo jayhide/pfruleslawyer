@@ -1,0 +1,16 @@
+{
+  "file": "kirin.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/kirin/",
+  "source_name": "Monster: Kirin",
+  "sections": [
+    {
+      "id": "kirin",
+      "title": "Kirin",
+      "anchor_heading": "# Kirin",
+      "description": "Monster statblock for Kirin (CR 7), LG Large magical beast (air): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

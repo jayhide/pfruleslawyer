@@ -1,0 +1,18 @@
+{
+  "file": "wasp-ground-wasp-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/bees-and-wasps/wasp/wasp-ground-wasp-swarm/",
+  "source_name": "Monster: Wasp, Ground Wasp Swarm",
+  "sections": [
+    {
+      "id": "wasp_ground_wasp_swarm",
+      "title": "Ground Wasp Swarm",
+      "anchor_heading": "# Wasp, Ground Wasp Swarm",
+      "description": "Monster statblock for Ground Wasp Swarm (CR 2), N Fine vermin (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ground Wasp Swarm Wasp"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

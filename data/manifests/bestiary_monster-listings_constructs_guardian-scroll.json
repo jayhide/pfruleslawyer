@@ -1,0 +1,16 @@
+{
+  "file": "guardian-scroll.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/guardian-scroll/",
+  "source_name": "Monster: Guardian Scroll",
+  "sections": [
+    {
+      "id": "guardian_scroll",
+      "title": "Guardian Scroll",
+      "anchor_heading": "# Guardian Scroll",
+      "description": "Monster statblock for Guardian Scroll (CR 3), N Tiny construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

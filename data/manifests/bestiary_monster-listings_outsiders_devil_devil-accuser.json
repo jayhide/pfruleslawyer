@@ -1,0 +1,20 @@
+{
+  "file": "devil-accuser.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/devil-accuser/",
+  "source_name": "Monster: Devil, Zebub (Accuser Devil)",
+  "sections": [
+    {
+      "id": "devil_accuser",
+      "title": "Accuser Devil",
+      "anchor_heading": "# Devil, Zebub (Accuser Devil)",
+      "description": "Monster statblock for Accuser Devil (Zebub) (CR 3), LE Small outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Zebub",
+        "Devil, Zebub",
+        "Zebub Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

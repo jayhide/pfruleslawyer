@@ -1,0 +1,16 @@
+{
+  "file": "turtle-gliding.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/turtle/turtle-gliding/",
+  "source_name": "Monster: Turtle, Gliding",
+  "sections": [
+    {
+      "id": "turtle_gliding",
+      "title": "Gliding Turtle",
+      "anchor_heading": "# Turtle, Gliding",
+      "description": "Monster statblock for Gliding Turtle (CR 2), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

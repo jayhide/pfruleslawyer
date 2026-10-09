@@ -1,0 +1,16 @@
+{
+  "file": "pig.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/pig/",
+  "source_name": "Monster: Pig",
+  "sections": [
+    {
+      "id": "pig",
+      "title": "Pig",
+      "anchor_heading": "# Pig",
+      "description": "Monster statblock for Pig (CR 1/3), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

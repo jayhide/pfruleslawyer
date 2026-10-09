@@ -1,0 +1,16 @@
+{
+  "file": "shambling-mound.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/shambling-mound/",
+  "source_name": "Monster: Shambling Mound",
+  "sections": [
+    {
+      "id": "shambling_mound",
+      "title": "Shambling Mound",
+      "anchor_heading": "# Shambling Mound",
+      "description": "Monster statblock for Shambling Mound (CR 6), N Large plant: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

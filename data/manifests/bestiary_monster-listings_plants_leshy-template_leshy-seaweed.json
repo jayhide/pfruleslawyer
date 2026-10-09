@@ -1,0 +1,16 @@
+{
+  "file": "leshy-seaweed.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/plants/leshy-template/leshy-seaweed/",
+  "source_name": "Monster: Leshy, Seaweed",
+  "sections": [
+    {
+      "id": "leshy_seaweed",
+      "title": "Seaweed Leshy",
+      "anchor_heading": "# Leshy, Seaweed",
+      "description": "Monster statblock for Seaweed Leshy (CR 3), N Small plant (aquatic, leshy, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

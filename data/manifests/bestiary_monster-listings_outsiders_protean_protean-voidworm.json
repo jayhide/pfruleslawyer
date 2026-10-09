@@ -1,0 +1,18 @@
+{
+  "file": "protean-voidworm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/protean/protean-voidworm/",
+  "source_name": "Monster: Protean, Voidworm",
+  "sections": [
+    {
+      "id": "protean_voidworm",
+      "title": "Protean, Voidworm",
+      "anchor_heading": "# Protean, Voidworm",
+      "description": "Monster statblock for Protean, Voidworm (CR 2), CN Tiny outsider (chaotic, extraplanar, protean, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Voidworm Protean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

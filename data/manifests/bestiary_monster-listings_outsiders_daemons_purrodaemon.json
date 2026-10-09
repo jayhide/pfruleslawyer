@@ -1,0 +1,18 @@
+{
+  "file": "purrodaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/purrodaemon/",
+  "source_name": "Monster: Daemon, Purrodaemon",
+  "sections": [
+    {
+      "id": "purrodaemon",
+      "title": "Purrodaemon",
+      "anchor_heading": "# Daemon, Purrodaemon",
+      "description": "Monster statblock for Purrodaemon (CR 18), NE Large outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Purrodaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

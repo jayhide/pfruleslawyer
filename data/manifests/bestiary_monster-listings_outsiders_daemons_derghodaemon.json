@@ -1,0 +1,18 @@
+{
+  "file": "derghodaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/derghodaemon/",
+  "source_name": "Monster: Daemon, Derghodaemon",
+  "sections": [
+    {
+      "id": "derghodaemon",
+      "title": "Derghodaemon",
+      "anchor_heading": "# Daemon, Derghodaemon",
+      "description": "Monster statblock for Derghodaemon (CR 12), NE Large outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Derghodaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

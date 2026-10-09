@@ -1,0 +1,16 @@
+{
+  "file": "naga-royal.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/aberrations/naga/naga-royal/",
+  "source_name": "Monster: Naga, Royal",
+  "sections": [
+    {
+      "id": "naga_royal",
+      "title": "Royal Naga",
+      "anchor_heading": "# Naga, Royal",
+      "description": "Monster statblock for Royal Naga (CR 11), LN Huge aberration (shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

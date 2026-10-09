@@ -1,0 +1,16 @@
+{
+  "file": "poppet-small.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/poppet/poppet-small/",
+  "source_name": "Monster: Poppet, Small",
+  "sections": [
+    {
+      "id": "poppet_small",
+      "title": "Small Poppet",
+      "anchor_heading": "# Poppet, Small",
+      "description": "Monster statblock for Small Poppet (CR 1/2), N Small construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

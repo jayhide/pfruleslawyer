@@ -1,0 +1,16 @@
+{
+  "file": "bristle-boar.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/boar/bristle-boar/",
+  "source_name": "Monster: Boar, Bristle",
+  "sections": [
+    {
+      "id": "bristle_boar",
+      "title": "Bristle Boar",
+      "anchor_heading": "# Boar, Bristle",
+      "description": "Monster statblock for Bristle Boar (CR 3), N Medium animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

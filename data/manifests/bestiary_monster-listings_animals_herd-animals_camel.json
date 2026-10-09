@@ -1,0 +1,18 @@
+{
+  "file": "camel.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/herd-animals/camel/",
+  "source_name": "Monster: Herd Animal, Camel",
+  "sections": [
+    {
+      "id": "camel",
+      "title": "Camel",
+      "anchor_heading": "# Herd Animal, Camel",
+      "description": "Monster statblock for Camel (CR 1), N Large animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Camel Herd Animal"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

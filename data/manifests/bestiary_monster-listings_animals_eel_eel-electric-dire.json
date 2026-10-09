@@ -1,0 +1,19 @@
+{
+  "file": "eel-electric-dire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/eel/eel-electric-dire/",
+  "source_name": "Monster: Eel, Electric (Dire)",
+  "sections": [
+    {
+      "id": "eel_electric_dire",
+      "title": "Dire Electric Eel",
+      "anchor_heading": "# Eel, Electric (Dire)",
+      "description": "Monster statblock for Dire Electric Eel (CR 4), N Large animal ( aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Eel, Electric",
+        "Electric Eel"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,20 @@
+{
+  "file": "petitioner-prey-material-plane.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/petitioners/petitioner-prey-material-plane/",
+  "source_name": "Monster: Petitioner, Prey (Material Plane)",
+  "sections": [
+    {
+      "id": "petitioner_prey_material_plane",
+      "title": "Prey",
+      "anchor_heading": "# Petitioner, Prey (Material Plane)",
+      "description": "Monster statblock for Prey (CR 1), Medium outsider (native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Material Plane",
+        "Petitioner, Prey",
+        "Prey Petitioner"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "human-petitioner.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/petitioners/human-petitioner/",
+  "source_name": "Monster: Petitioner, Human",
+  "sections": [
+    {
+      "id": "human_petitioner",
+      "title": "Petitioner, Human",
+      "anchor_heading": "# Petitioner, Human",
+      "description": "Monster statblock for Petitioner, Human (CR 1), Any alignment Medium outsider (extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Human Petitioner"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

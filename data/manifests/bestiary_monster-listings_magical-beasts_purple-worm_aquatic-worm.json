@@ -1,0 +1,16 @@
+{
+  "file": "aquatic-worm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/purple-worm/aquatic-worm/",
+  "source_name": "Monster: Aquatic Worm",
+  "sections": [
+    {
+      "id": "aquatic_worm",
+      "title": "Aquatic Worm",
+      "anchor_heading": "# Aquatic Worm",
+      "description": "Monster statblock for Aquatic Worm (CR 12), N Gargantuan magical beast: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

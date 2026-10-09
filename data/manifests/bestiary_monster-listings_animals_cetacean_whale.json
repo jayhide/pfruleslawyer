@@ -1,0 +1,19 @@
+{
+  "file": "whale.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/cetacean/whale/",
+  "source_name": "Monster: Cetacean, Whale (Common)",
+  "sections": [
+    {
+      "id": "whale",
+      "title": "Whale",
+      "anchor_heading": "# Cetacean, Whale (Common)",
+      "description": "Monster statblock for Whale (CR 10), N Gargantuan animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Cetacean, Whale",
+        "Whale Cetacean"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

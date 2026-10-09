@@ -1,0 +1,18 @@
+{
+  "file": "gold-dragon-young-adult.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/metallic-gold/gold-dragon-young-adult/",
+  "source_name": "Monster: Gold Dragon, Young Adult",
+  "sections": [
+    {
+      "id": "gold_dragon_young_adult",
+      "title": "Gold Dragon, Young Adult",
+      "anchor_heading": "# Gold Dragon, Young Adult",
+      "description": "Monster statblock for Gold Dragon, Young Adult (CR 14), LG Huge dragon (fire): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Young Adult Gold Dragon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

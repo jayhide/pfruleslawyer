@@ -1,0 +1,16 @@
+{
+  "file": "kappa.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/kappa/",
+  "source_name": "Monster: Kappa",
+  "sections": [
+    {
+      "id": "kappa",
+      "title": "Kappa",
+      "anchor_heading": "# Kappa",
+      "description": "Monster statblock for Kappa (CR 2), CN Small monstrous humanoid (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

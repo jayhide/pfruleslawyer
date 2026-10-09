@@ -1,0 +1,18 @@
+{
+  "file": "kyton-lampadarius.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/kyton/kyton-lampadarius/",
+  "source_name": "Monster: Kyton, Lampadarius",
+  "sections": [
+    {
+      "id": "kyton_lampadarius",
+      "title": "Lampadarius",
+      "anchor_heading": "# Kyton, Lampadarius",
+      "description": "Monster statblock for Lampadarius (CR 4), LE Medium outsider (evil, extraplanar, kyton, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Lampadarius Kyton"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

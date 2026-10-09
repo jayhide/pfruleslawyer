@@ -1,0 +1,16 @@
+{
+  "file": "centipede-swarm.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/vermin/centipede/centipede-swarm/",
+  "source_name": "Monster: Centipede Swarm",
+  "sections": [
+    {
+      "id": "centipede_swarm",
+      "title": "Centipede Swarm",
+      "anchor_heading": "# Centipede Swarm",
+      "description": "Monster statblock for Centipede Swarm (CR 4), N Diminutive vermin (swarm): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,20 @@
+{
+  "file": "bone.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/bone/",
+  "source_name": "Monster: Devil, Osyluth (Bone Devil)",
+  "sections": [
+    {
+      "id": "bone",
+      "title": "Bone Devil",
+      "anchor_heading": "# Devil, Osyluth (Bone Devil)",
+      "description": "Monster statblock for Bone Devil (Osyluth) (CR 9), LE Large outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Osyluth",
+        "Devil, Osyluth",
+        "Osyluth Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

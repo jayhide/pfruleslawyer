@@ -1,0 +1,18 @@
+{
+  "file": "archon-exscinder.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/archon/archon-exscinder/",
+  "source_name": "Monster: Archon, Exscinder",
+  "sections": [
+    {
+      "id": "archon_exscinder",
+      "title": "Exscinder",
+      "anchor_heading": "# Archon, Exscinder",
+      "description": "Monster statblock for Exscinder (CR 12), LG Huge outsider (archon, extraplanar, good, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Exscinder Archon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

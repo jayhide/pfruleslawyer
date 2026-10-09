@@ -1,0 +1,16 @@
+{
+  "file": "skittergoat.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/skittergoat/",
+  "source_name": "Monster: Skittergoat",
+  "sections": [
+    {
+      "id": "skittergoat",
+      "title": "Skittergoat",
+      "anchor_heading": "# Skittergoat",
+      "description": "Monster statblock for Skittergoat (CR 1/2), N Small animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "astral-deva.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/angel/astral-deva/",
+  "source_name": "Monster: Angel, Astral Deva",
+  "sections": [
+    {
+      "id": "astral_deva",
+      "title": "Astral Deva",
+      "anchor_heading": "# Angel, Astral Deva",
+      "description": "Monster statblock for Astral Deva (CR 14), NG Medium outsider (angel, extraplanar, good): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Astral Deva Angel"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

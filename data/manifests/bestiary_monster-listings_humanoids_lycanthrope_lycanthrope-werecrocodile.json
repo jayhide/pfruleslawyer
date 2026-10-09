@@ -1,0 +1,19 @@
+{
+  "file": "lycanthrope-werecrocodile.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/humanoids/lycanthrope/lycanthrope-werecrocodile/",
+  "source_name": "Monster: Lycanthrope, Werecrocodile",
+  "sections": [
+    {
+      "id": "lycanthrope_werecrocodile",
+      "title": "Werecrocodile (Human Form)",
+      "anchor_heading": "# Lycanthrope, Werecrocodile",
+      "description": "Monster statblock for Werecrocodile (Human Form) (CR 3), NE Medium humanoid (human, shapechanger): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Werecrocodile",
+        "Werecrocodile Lycanthrope"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

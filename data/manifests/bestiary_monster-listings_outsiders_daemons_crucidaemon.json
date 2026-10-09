@@ -1,0 +1,18 @@
+{
+  "file": "crucidaemon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/daemons/crucidaemon/",
+  "source_name": "Monster: Daemon, Crucidaemon",
+  "sections": [
+    {
+      "id": "crucidaemon",
+      "title": "Crucidaemon",
+      "anchor_heading": "# Daemon, Crucidaemon",
+      "description": "Monster statblock for Crucidaemon (CR 15), NE Medium outsider (daemon, evil, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Crucidaemon Daemon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

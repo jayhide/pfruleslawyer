@@ -1,0 +1,18 @@
+{
+  "file": "gremlin-fuath.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/gremlins/gremlin-fuath/",
+  "source_name": "Monster: Gremlin, Fuath",
+  "sections": [
+    {
+      "id": "gremlin_fuath",
+      "title": "Fuath",
+      "anchor_heading": "# Gremlin, Fuath",
+      "description": "Monster statblock for Fuath (CR 1), CE Tiny fey (aquatic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Fuath Gremlin"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "skaveling.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/ghoul/skaveling/",
+  "source_name": "Monster: Ghoul Bat (Skaveling)",
+  "sections": [
+    {
+      "id": "skaveling",
+      "title": "Skaveling",
+      "anchor_heading": "# Ghoul Bat (Skaveling)",
+      "description": "Monster statblock for Skaveling (CR 5), CE Large undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Ghoul Bat"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

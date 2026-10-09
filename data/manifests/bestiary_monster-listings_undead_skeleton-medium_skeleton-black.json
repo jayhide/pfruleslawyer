@@ -1,0 +1,16 @@
+{
+  "file": "skeleton-black.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-black/",
+  "source_name": "Monster: Skeleton, Black",
+  "sections": [
+    {
+      "id": "skeleton_black",
+      "title": "Black Skeleton",
+      "anchor_heading": "# Skeleton, Black",
+      "description": "Monster statblock for Black Skeleton (CR 5), CE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

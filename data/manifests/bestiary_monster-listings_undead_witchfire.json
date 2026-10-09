@@ -1,0 +1,16 @@
+{
+  "file": "witchfire.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/witchfire/",
+  "source_name": "Monster: Witchfire",
+  "sections": [
+    {
+      "id": "witchfire",
+      "title": "Witchfire",
+      "anchor_heading": "# Witchfire",
+      "description": "Monster statblock for Witchfire (CR 9), CE Medium undead (incorporeal): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

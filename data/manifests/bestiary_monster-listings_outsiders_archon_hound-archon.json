@@ -1,0 +1,16 @@
+{
+  "file": "hound-archon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/archon/hound-archon/",
+  "source_name": "Monster: Archon, Hound",
+  "sections": [
+    {
+      "id": "hound_archon",
+      "title": "Hound Archon",
+      "anchor_heading": "# Archon, Hound",
+      "description": "Monster statblock for Hound Archon (CR 4), LG Medium outsider (archon, extraplanar, good, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

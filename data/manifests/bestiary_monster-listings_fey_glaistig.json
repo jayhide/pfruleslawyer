@@ -1,0 +1,16 @@
+{
+  "file": "glaistig.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/fey/glaistig/",
+  "source_name": "Monster: Glaistig",
+  "sections": [
+    {
+      "id": "glaistig",
+      "title": "Glaistig",
+      "anchor_heading": "# Glaistig",
+      "description": "Monster statblock for Glaistig (CR 21/MR 10), CN Medium fey (earth, mythic): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

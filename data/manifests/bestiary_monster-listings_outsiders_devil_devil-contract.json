@@ -1,0 +1,20 @@
+{
+  "file": "devil-contract.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/devil/devil-contract/",
+  "source_name": "Monster: Devil, Phistophilus (Contract Devil)",
+  "sections": [
+    {
+      "id": "devil_contract",
+      "title": "Contract Devil",
+      "anchor_heading": "# Devil, Phistophilus (Contract Devil)",
+      "description": "Monster statblock for Contract Devil (Phistophilus) (CR 10), LE Medium outsider (devil, evil, extraplanar, lawful): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Phistophilus",
+        "Devil, Phistophilus",
+        "Phistophilus Devil"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

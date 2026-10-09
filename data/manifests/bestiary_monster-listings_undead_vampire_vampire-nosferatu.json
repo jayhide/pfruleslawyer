@@ -1,0 +1,19 @@
+{
+  "file": "vampire-nosferatu.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/vampire/vampire-nosferatu/",
+  "source_name": "Monster: Vampire, Nosferatu (Rogue 9)",
+  "sections": [
+    {
+      "id": "vampire_nosferatu",
+      "title": "Nosferatu",
+      "anchor_heading": "# Vampire, Nosferatu (Rogue 9)",
+      "description": "Monster statblock for Nosferatu (CR 10), NE Medium undead (augmented humanoid, human): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Vampire, Nosferatu",
+        "Nosferatu Vampire"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

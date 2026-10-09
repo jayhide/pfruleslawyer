@@ -1,0 +1,18 @@
+{
+  "file": "janni.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/genie/janni/",
+  "source_name": "Monster: Genie, Janni",
+  "sections": [
+    {
+      "id": "janni",
+      "title": "Janni",
+      "anchor_heading": "# Genie, Janni",
+      "description": "Monster statblock for Janni (CR 4), N Medium outsider (native): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Janni Genie"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "aeon-lipika.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/outsiders/aeon/aeon-lipika/",
+  "source_name": "Monster: Aeon, Lipika",
+  "sections": [
+    {
+      "id": "aeon_lipika",
+      "title": "Lipika",
+      "anchor_heading": "# Aeon, Lipika",
+      "description": "Monster statblock for Lipika (CR 18), N Large outsider (aeon, extraplanar): armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Lipika Aeon"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

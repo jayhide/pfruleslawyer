@@ -1,0 +1,19 @@
+{
+  "file": "zombie-fast-wolf.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/undead/zombie/zombie-fast/zombie-fast-wolf/",
+  "source_name": "Monster: Zombie, Fast (Wolf)",
+  "sections": [
+    {
+      "id": "zombie_fast_wolf",
+      "title": "Zombie Wolf",
+      "anchor_heading": "# Zombie, Fast (Wolf)",
+      "description": "Monster statblock for Zombie Wolf (CR 1), NE Medium undead: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": [
+        "Zombie, Fast",
+        "Fast Zombie"
+      ]
+    }
+  ],
+  "category": "Monsters"
+}

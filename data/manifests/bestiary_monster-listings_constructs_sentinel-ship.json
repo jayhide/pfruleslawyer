@@ -1,0 +1,16 @@
+{
+  "file": "sentinel-ship.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/constructs/sentinel-ship/",
+  "source_name": "Monster: Ship Sentinel",
+  "sections": [
+    {
+      "id": "sentinel_ship",
+      "title": "Ship Sentinel",
+      "anchor_heading": "# Ship Sentinel",
+      "description": "Monster statblock for Ship Sentinel (CR 7), N Large construct: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}

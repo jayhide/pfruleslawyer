@@ -1,0 +1,16 @@
+{
+  "file": "lion.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/animals/felines/cat-great/lion/",
+  "source_name": "Monster: Lion (Cat, Great)",
+  "sections": [
+    {
+      "id": "lion",
+      "title": "Lion",
+      "anchor_heading": "# Lion (Cat, Great)",
+      "description": "Monster statblock for Lion (CR 3), N Large Animal: armor class, hit points, saves, speed, attacks, special abilities, ability scores, feats, skills and ecology.",
+      "keywords": [],
+      "aliases": []
+    }
+  ],
+  "category": "Monsters"
+}
