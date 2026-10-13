@@ -1,7 +1,13 @@
 export type RerankerModel = 'ms-marco' | 'bge-large' | 'llm-haiku' | 'jev';
 
+// 'ruling' asks the lawyer for an answer; 'lookup' returns the matching
+// rules sections with snippets and no LLM.
+export type QueryMode = 'ruling' | 'lookup';
+
 // Settings types - mirrors backend AskRequest model
 export interface Settings {
+  mode: QueryMode; // default 'ruling'
+  lookup_extractive: boolean; // default false - lookup mode quotes chosen by Claude Haiku
   model: 'sonnet' | 'opus';
   n_results: number; // 1-20, default 7
   rerank: boolean; // default true
@@ -13,6 +19,8 @@ export interface Settings {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
+  mode: 'ruling',
+  lookup_extractive: false,
   model: 'sonnet',
   n_results: 7,
   rerank: true,
@@ -46,6 +54,35 @@ export interface AskResponse {
 export interface Conversation {
   messages: TranscriptMessage[];
   sources: SourceInfo[];
+}
+
+// Lookup mode: the part of a section shown for a result. `highlights` are
+// [start, end] character spans of query terms in `text`.
+export interface SnippetInfo {
+  text: string;
+  heading: string | null;
+  whole_section: boolean;
+  truncated_start: boolean;
+  truncated_end: boolean;
+  highlights: [number, number][];
+  highlight_kind: 'terms' | 'answer'; // query terms, or the key phrases Haiku marked as answering
+  extracted: boolean; // text is verbatim quotes chosen by Claude Haiku
+}
+
+export interface LookupResultInfo extends SourceInfo {
+  category: string | null;
+  description: string;
+  score: number;
+  primary: boolean; // close enough to the top score to show expanded
+  snippet: SnippetInfo;
+  jev_answers?: number | null;
+  jev_defines?: number | null;
+}
+
+export interface LookupResponse {
+  question: string;
+  results: LookupResultInfo[];
+  search_ms: number;
 }
 
 export interface HealthResponse {
@@ -158,11 +195,14 @@ export interface Message {
   citations?: SourceInfo[]; // The subset the ruling cites, in citation order
   isStreaming?: boolean;
   transcript?: Transcript; // Full API transcript for debugging
+  lookup?: LookupResultInfo[]; // Lookup-mode results (content is empty)
+  lookupMs?: number;
 }
 
 export interface ChatState {
   messages: Message[];
   isStreaming: boolean;
+  currentMode: QueryMode; // what the in-flight request is
   currentTurnText: string; // Text from current agentic turn
   accumulatedReasoning: string; // Reasoning from previous turns
   currentToolCalls: ToolCallData[];
@@ -176,6 +216,7 @@ export interface ChatState {
 export const initialChatState: ChatState = {
   messages: [],
   isStreaming: false,
+  currentMode: 'ruling',
   currentTurnText: '',
   accumulatedReasoning: '',
   currentToolCalls: [],

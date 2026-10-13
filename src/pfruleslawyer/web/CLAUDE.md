@@ -10,7 +10,7 @@ FastAPI REST API for the Pathfinder Rules Lawyer with integrated frontend servin
 
 ## Shared vector store
 
-`streaming.get_store()` builds one `RulesVectorStore`, calls `warmup()` on it (indices, lemmatizer, embedding model), and returns the same instance for every request. `app.py`'s lifespan calls it at startup so the first request is warm, and `/api/stats` and `/api/ask/sync` use the same instance. Building a store per request used to reload about 55MB of JSON and the ONNX model on every question (about 500ms).
+`streaming.get_store()` builds one `RulesVectorStore`, calls `warmup()` on it (indices, lemmatizer, embedding model), and returns the same instance for every request. `app.py`'s lifespan calls it at startup so the first request is warm, and `/api/stats`, `/api/ask/sync` and `/api/lookup` use the same instance. The lifespan also calls `snippets.warmup()` to load the ms-marco cross-encoder that lookup mode scores passages with (about 2s); if that fails the server still starts and snippets fall back to the retrieval's passages. Building a store per request used to reload about 55MB of JSON and the ONNX model on every question (about 500ms).
 
 ## Frontend
 
@@ -28,6 +28,7 @@ Then access the web UI at `http://localhost:8000/`.
 |--------|------|-------------|
 | POST | `/api/ask` | Ask question (SSE streaming) |
 | POST | `/api/ask/sync` | Ask question (JSON response) |
+| POST | `/api/lookup` | Look up the rules: ranked sections with snippets, no ruling (JSON) |
 | GET | `/api/health` | Health check |
 | GET | `/api/stats` | Vector store statistics |
 
@@ -137,6 +138,33 @@ curl -X POST http://localhost:8000/api/ask/sync \
 - `reranker_model` (default: null, meaning "jev") - Reranker: "ms-marco", "bge-large", "llm-haiku", or "jev"
 - `verbose` (default: false) - Print debug output to server terminal
 - `timing` (default: false) - Include timing events in SSE stream
+
+## Lookup
+
+`POST /api/lookup` takes `question`, `n_results` (default 7), `rerank`, `reranker_model`, `extractive` (default false: have Claude Haiku pick verbatim quotes for the primary results, about 1s more) and `verbose`, runs the same search as `/api/ask` and returns the sections directly (see `rag/CLAUDE.md`, "Lookup mode"). Plain JSON; there is nothing to stream and no conversation is created.
+
+```json
+{"question": "Can I take a 5-foot step while grappled?", "search_ms": 430,
+ "results": [
+  {"n": 1, "id": "...::grapple", "title": "Grapple", "name": "Combat Rules",
+   "url": "https://www.d20pfsrd.com/gamemastering/combat/#grapple",
+   "page": "https://www.d20pfsrd.com/gamemastering/combat/", "heading": "If You Are Grappled",
+   "category": "Core Rules", "description": "...", "score": 1.136, "primary": true,
+   "snippet": {"text": "If you are grappled, you can attempt to break the grapple ...",
+               "heading": "If You Are Grappled", "whole_section": false,
+               "truncated_start": false, "truncated_end": true,
+               "highlights": [[30, 37], [120, 129]], "highlight_kind": "terms", "extracted": false},
+   "jev_answers": 0.93, "jev_defines": 0.41}
+ ]}
+```
+
+`snippet.text` is plain text (links and markdown stripped); `highlights` are `[start, end]` character spans in it and `highlight_kind` says what they mark: `"terms"` (the question's words) or `"answer"` (the key phrases Claude Haiku marked as answering the question, only with `extractive`); `extracted` is true when the text is Haiku's verified quotes rather than the heuristic excerpt. `primary` results are the ones close enough to the top score to show expanded.
+
+```bash
+curl -X POST http://localhost:8000/api/lookup \
+  -H "Content-Type: application/json" \
+  -d '{"question": "Can I take a 5-foot step while grappled?", "n_results": 5}'
+```
 
 ## Verbose Logging
 

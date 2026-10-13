@@ -23,11 +23,12 @@ frontend/
 │   │   ├── AssistantMessage.tsx # AI response with markdown
 │   │   ├── RulesMarkdown.tsx # Markdown renderer that links [Sn] citation markers
 │   │   ├── SourcesList.tsx   # Cited sources, then the rest of the retrieved sections
+│   │   ├── LookupResults.tsx # Lookup-mode result cards with highlighted snippets
 │   │   ├── TranscriptModal.tsx # Debug modal for API transcript
 │   │   └── index.ts          # Component exports
 │   ├── hooks/
 │   │   ├── useSettings.ts    # Settings with localStorage persistence
-│   │   └── useStreamingQuestion.ts # SSE consumer and chat state
+│   │   └── useStreamingQuestion.ts # SSE consumer, lookup requests, and chat state
 │   ├── services/
 │   │   └── api.ts            # API calls and SSE streaming
 │   ├── types/
@@ -97,6 +98,7 @@ The frontend connects to the FastAPI backend:
 
 - **POST /api/ask** - Streaming SSE endpoint for questions
 - **POST /api/ask/sync** - Synchronous JSON endpoint
+- **POST /api/lookup** - Lookup mode: ranked sections with snippets, JSON, no ruling
 - **GET /api/health** - Health check
 - **GET /api/stats** - Vector store statistics
 
@@ -119,6 +121,14 @@ The streaming endpoint sends these event types:
 
 The server is stateless; `useStreamingQuestion` keeps the `conversation` from the last `done` event in chat state and `askQuestion(question, settings, followUp)` sends it back in the request when `followUp` is true, which makes the question a follow-up to the ruling (same sources and numbering, no fresh initial search; the lawyer searches for more itself). Once a conversation exists, `QueryInput` shows a "Follow up" switch above the textarea (on by default, held in `App`) and the placeholder changes. Turning it off asks a new question: the old conversation is dropped and `UserMessage` renders a "New question" divider before it. "Clear chat" drops the conversation too. An aborted answer never arrives at `done`, so it is not part of the conversation the next follow-up continues.
 
+### Lookup mode
+
+`Settings.mode` is `'ruling'` (ask the lawyer) or `'lookup'` (just the rules). `QueryInput` shows a Ruling/Lookup switch above the textarea, persisted with the other settings. In lookup mode `askQuestion` calls `lookupQuestion()` (`services/api.ts`, plain JSON) instead of the SSE stream, shows a "Searching the rules…" line while it runs, and appends an assistant message whose `lookup` field holds the `LookupResultInfo[]`; `ChatContainer` renders that message with `LookupResults`. A lookup never sends or creates a `conversation`, so the follow-up switch is hidden and a later ruling starts fresh.
+
+`LookupResults` renders one card per section: number, title › sub-heading as a deep link, source name, category pill, and a Jev label ("answers the question" / "defines a term") when the server supplied the probabilities. Results the server flagged `primary` start expanded; the others expand on click. `SnippetText` prints `snippet.text` as plain pre-wrapped text with the `highlights` spans wrapped in `<mark>` and ellipses where `truncated_start`/`truncated_end` are set. The mark style follows `highlight_kind`: a light wash for the question's terms, a stronger amber mark with a tooltip for the key phrases Haiku marked as answering the question. A pill marks snippets with `extracted` set: "quoted by Haiku", or "quoted by Haiku, answer marked" when the highlights are answer phrases.
+
+`Settings.lookup_extractive` ("Quote with Haiku" under the Lookup mode heading of the settings panel, off by default) is sent as `extractive` on `/api/lookup`: the server has Claude Haiku pick verbatim quotes for the primary results instead of the heuristic excerpt (about 1s more). It has no effect in ruling mode.
+
 ### Citations
 
 Every `SourceInfo` carries `n`, the section's `SOURCE n` number on the server. The answer text cites sections inline as `[S2]` or `[S2, S5]`. `RulesMarkdown` rewrites those markers to `#cite-n` links before rendering and swaps in a superscript badge that links to `SourceInfo.url`, a deep link to the section heading on d20pfsrd.com (with the matched sub-heading in `heading` when there is one). The lookup uses the sources already received, so markers become links while the answer streams. `SourcesList` lists the `citations` subset first under "Cited in this ruling" and keeps the remaining retrieved sections behind a collapsed toggle. The raw text kept in state still contains the markers; only rendering changes.
@@ -127,6 +137,8 @@ Every `SourceInfo` carries `n`, the section's `SOURCE n` number on the server. T
 
 Settings are persisted to localStorage under the key `pf-rules-settings`:
 
+- **mode**: "ruling" | "lookup" (default: "ruling") - ask the lawyer, or return the matching sections with snippets
+- **lookup_extractive**: boolean (default: false) - in lookup mode, Claude Haiku picks verbatim quotes for the top results
 - **model**: "sonnet" | "opus" (default: "sonnet")
 - **n_results**: 1-20 (default: 7)
 - **rerank**: boolean (default: true)
@@ -148,7 +160,8 @@ Multi-line textarea with:
 - Auto-resize up to 200px
 - Enter to submit, Shift+Enter for newline
 - Stop button during streaming
-- "Follow up" switch once a ruling exists (continue the conversation vs ask a new question)
+- Ruling/Lookup mode switch with a one-line description of the mode
+- "Follow up" switch once a ruling exists (continue the conversation vs ask a new question); hidden in lookup mode
 
 ### SettingsPanel
 
@@ -158,6 +171,7 @@ Slide-out drawer with:
 - Reranking toggle
 - Follow-up searches toggle
 - Reranker model dropdown
+- Quote with Haiku toggle (Lookup mode section)
 - Show reasoning toggle (Debug section)
 - Verbose logging toggle (Debug section)
 - Show transcript toggle (Debug section)
@@ -173,6 +187,10 @@ Renders AI responses with:
 - "View transcript" button (when show_transcript enabled and transcript available)
 - Pending styling during multi-turn streaming
 - Streaming cursor animation
+
+### LookupResults
+
+Lookup-mode result list (see "Lookup mode" above): one card per section with the deep link, category, optional Jev label, and the highlighted snippet, expanded for `primary` results.
 
 ### TranscriptModal
 

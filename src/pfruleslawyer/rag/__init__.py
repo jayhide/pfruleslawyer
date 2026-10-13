@@ -29,6 +29,7 @@ from .rules_lawyer import (
     answer_rules_question,
     interactive_mode,
 )
+from .lookup import lookup_rules, format_lookup
 
 __all__ = [
     "Colors",
@@ -58,4 +59,6 @@ __all__ = [
     "ask_rules_question",
     "answer_rules_question",
     "interactive_mode",
+    "lookup_rules",
+    "format_lookup",
 ]

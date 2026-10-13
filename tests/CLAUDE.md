@@ -7,11 +7,13 @@ Pytest test suite for the pfruleslawyer package.
 ### unit/
 Fast unit tests that don't require external resources:
 - `test_preprocess_sections.py` - Tests for source name generation and suffix stripping
+- `test_config_entries.py` - Config entry `depth` and template-mode title options
 - `test_monsters.py` - Monster statblock parsing, aliases, and bestiary content filters (see `unit/CLAUDE.md` for the full list)
 
 ### integration/
 Tests that require the full index/database:
 - `test_vector_store.py` - Search retrieval accuracy tests
+- `test_lookup_api.py` - Lookup mode (snippets and `/api/lookup`) against the real index
 
 ## Running Tests
 

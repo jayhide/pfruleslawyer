@@ -7,3 +7,4 @@ export { AssistantMessage } from './AssistantMessage';
 export { SourcesList } from './SourcesList';
 export { RulesMarkdown } from './RulesMarkdown';
 export { TranscriptModal } from './TranscriptModal';
+export { LookupResults } from './LookupResults';

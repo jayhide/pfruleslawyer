@@ -5,6 +5,7 @@ Tests that require the full vector index and/or database.
 ## Files
 
 - `test_vector_store.py` - Search retrieval accuracy tests
+- `test_lookup_api.py` - Lookup mode against the real index: snippet shape for a long section, a title-only spell and a short section, and `POST /api/lookup` through FastAPI's `TestClient` (runs the lifespan, so it also loads the cross-encoder); the extractive case makes one real Haiku call and is skipped without `ANTHROPIC_API_KEY`
 
 ## Test Coverage
 

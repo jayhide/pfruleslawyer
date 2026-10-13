@@ -1,19 +1,51 @@
 import { useState, useRef, useEffect } from 'react';
 import type { KeyboardEvent } from 'react';
+import type { QueryMode } from '../types';
 
 interface QueryInputProps {
   onSubmit: (question: string) => void;
   isLoading: boolean;
   onAbort?: () => void;
+  mode?: QueryMode; // ruling (ask the lawyer) or lookup (rules sections only)
+  onModeChange?: (mode: QueryMode) => void;
   canFollowUp?: boolean; // a ruling exists to follow up on
   followUp?: boolean; // next question continues the conversation
   onFollowUpChange?: (followUp: boolean) => void;
+}
+
+const MODES: { value: QueryMode; label: string; title: string }[] = [
+  { value: 'ruling', label: 'Ruling', title: 'The lawyer reads the rules and answers' },
+  { value: 'lookup', label: 'Lookup', title: 'Just the matching rules sections, no LLM' },
+];
+
+function ModeSwitch({ mode, onChange }: { mode: QueryMode; onChange: (mode: QueryMode) => void }) {
+  return (
+    <div role="radiogroup" aria-label="Answer mode" className="inline-flex rounded-lg border border-gray-200 bg-gray-50 p-0.5 text-xs">
+      {MODES.map((m) => (
+        <button
+          key={m.value}
+          type="button"
+          role="radio"
+          aria-checked={mode === m.value}
+          title={m.title}
+          onClick={() => onChange(m.value)}
+          className={`px-3 py-1 rounded-md transition-colors ${
+            mode === m.value ? 'bg-white text-gray-900 shadow-sm' : 'text-gray-500 hover:text-gray-700'
+          }`}
+        >
+          {m.label}
+        </button>
+      ))}
+    </div>
+  );
 }
 
 export function QueryInput({
   onSubmit,
   isLoading,
   onAbort,
+  mode = 'ruling',
+  onModeChange,
   canFollowUp = false,
   followUp = false,
   onFollowUpChange,
@@ -45,18 +77,26 @@ export function QueryInput({
     }
   };
 
-  const asksFollowUp = canFollowUp && followUp;
+  const isLookup = mode === 'lookup';
+  const asksFollowUp = canFollowUp && followUp && !isLookup;
 
   return (
     <div className="border-t border-gray-200 bg-white p-4">
-      {canFollowUp && (
-        <div className="flex items-center justify-between max-w-4xl mx-auto mb-2 text-sm">
-          <span className="text-gray-600">
-            {asksFollowUp
-              ? 'Following up on the ruling above. The lawyer keeps its sources and can search for more.'
-              : 'Asking a new question. The lawyer starts from a fresh search.'}
+      <div className="flex items-center justify-between max-w-4xl mx-auto mb-2 text-sm gap-3">
+        <div className="flex items-center gap-3 min-w-0">
+          <ModeSwitch mode={mode} onChange={(m) => onModeChange?.(m)} />
+          <span className="text-gray-600 truncate">
+            {isLookup
+              ? 'Matching rules sections with the relevant passage. You make the call.'
+              : canFollowUp
+                ? asksFollowUp
+                  ? 'Following up on the ruling above. The lawyer keeps its sources and can search for more.'
+                  : 'Asking a new question. The lawyer starts from a fresh search.'
+                : 'The lawyer reads the rules and gives a ruling with citations.'}
           </span>
-          <label className="flex items-center gap-2 text-gray-700 cursor-pointer select-none">
+        </div>
+        {canFollowUp && !isLookup && (
+          <label className="flex items-center gap-2 text-gray-700 cursor-pointer select-none flex-shrink-0">
             <span>Follow up</span>
             <button
               type="button"
@@ -75,8 +115,8 @@ export function QueryInput({
               />
             </button>
           </label>
-        </div>
-      )}
+        )}
+      </div>
       <div className="flex gap-3 items-end max-w-4xl mx-auto">
         <div className="flex-1 relative">
           <textarea
@@ -84,7 +124,13 @@ export function QueryInput({
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={handleKeyDown}
-            placeholder={asksFollowUp ? 'Ask a follow-up question...' : 'Ask a rules question...'}
+            placeholder={
+              isLookup
+                ? 'Look up a rule...'
+                : asksFollowUp
+                  ? 'Ask a follow-up question...'
+                  : 'Ask a rules question...'
+            }
             disabled={isLoading}
             rows={1}
             className="w-full resize-none rounded-xl border border-gray-300 px-4 py-3 pr-12 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent disabled:bg-gray-50 disabled:text-gray-500"

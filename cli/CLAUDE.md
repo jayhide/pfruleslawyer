@@ -23,9 +23,14 @@ poetry run pfrules --no-rerank           # disable reranking
 poetry run pfrules --reranker jev        # reranker: ms-marco (default), bge-large, llm-haiku, jev
 poetry run pfrules --no-tools            # no follow-up searches
 poetry run pfrules                       # interactive mode
+poetry run pfrules --lookup "Can I 5-foot step while grappled?"  # matching sections with snippets, no LLM
+poetry run pfrules --lookup              # interactive lookup
+poetry run pfrules --lookup --extract "..."  # Claude Haiku picks verbatim quotes for the top results
 ```
 
 Interactive mode keeps a conversation: after a ruling, the prompt becomes `Follow-up:` and the next question is answered in context (the lawyer keeps its sources and searches for more as needed). Type `new` to start a fresh conversation.
+
+`--lookup` skips the judge: it prints the ranked sections with their d20pfsrd links and, for the results near the top score, the passage most relevant to the question (see `src/pfruleslawyer/rag/CLAUDE.md`, "Lookup mode"). `-n`, `--no-rerank` and `--reranker` apply; `--model` and `--no-tools` do not. `-v` or `--timing` prints the search and snippet times. `--extract` adds one Claude Haiku call that replaces the primary results' snippets with verbatim quotes (verified against the rules text; about 1s, needs `ANTHROPIC_API_KEY`); quoted snippets print under a `quoted:` line.
 
 The answer cites rules inline as `[S2]` markers and is followed by a `Sources cited:` list with a d20pfsrd.com link per cited section (see `src/pfruleslawyer/rag/CLAUDE.md`).
 

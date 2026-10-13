@@ -4,6 +4,7 @@ import type {
   HealthResponse,
   StatsResponse,
   Conversation,
+  LookupResponse,
 } from '../types';
 
 /**
@@ -84,6 +85,34 @@ export async function* streamQuestion(
       }
     }
   }
+}
+
+/**
+ * Look up the rules behind a question: ranked sections with snippets, no
+ * ruling. Plain JSON; there is nothing to stream.
+ */
+export async function lookupQuestion(
+  question: string,
+  settings: Settings,
+  signal?: AbortSignal
+): Promise<LookupResponse> {
+  const response = await fetch('/api/lookup', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      question,
+      n_results: settings.n_results,
+      rerank: settings.rerank,
+      reranker_model: settings.reranker_model,
+      extractive: settings.lookup_extractive,
+      verbose: settings.verbose,
+    }),
+    signal,
+  });
+  if (!response.ok) {
+    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+  }
+  return response.json();
 }
 
 /**

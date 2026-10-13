@@ -30,9 +30,12 @@ pfruleslawyer/
 │   ├── search/                  # Vector search & retrieval
 │   │   ├── vector_store.py      # RulesVectorStore
 │   │   ├── lemmatizer.py        # Lemmatizer singleton
-│   │   └── reranker.py          # Reranker singleton
+│   │   ├── reranker.py          # Reranker singleton
+│   │   ├── snippets.py          # Snippet selection for lookup mode
+│   │   └── extractive.py        # Optional Haiku quote tier for lookup mode
 │   ├── rag/                     # RAG application logic
-│   │   └── rules_lawyer.py      # Q&A logic
+│   │   ├── rules_lawyer.py      # Q&A logic
+│   │   └── lookup.py            # Lookup mode: search results with snippets, no judge
 │   └── web/                     # FastAPI web server
 │       ├── app.py               # FastAPI app with frontend serving
 │       ├── models.py            # Request/response models
@@ -101,6 +104,7 @@ poetry run python -m spacy download en_core_web_sm
 
 ```bash
 poetry run pfrules "How does grappling work?"  # Ask a rules question
+poetry run pfrules --lookup "How does grappling work?"  # Matching sections with snippets, no LLM
 poetry run pfrules-vectordb --build            # Build search index
 poetry run pfrules-preprocess -v               # Process markdown to manifests
 poetry run pfrules-db stats                    # Database statistics
@@ -134,6 +138,8 @@ Root `package.json` provides convenience scripts (`build`, `dev`, `type-check`, 
 **Vector Search** - Semantic search over rules using ChromaDB embeddings. See `src/pfruleslawyer/search/CLAUDE.md`.
 
 **RAG Q&A** - Retrieval-augmented generation for answering rules questions. After a ruling, the user can ask follow-up questions in the same conversation; the server is stateless and the client passes the conversation back. See `src/pfruleslawyer/rag/CLAUDE.md`.
+
+**Lookup mode** - The same search without the judge: the ranked sections come back directly, each with the passage most relevant to the question, for users who want a fast link to the rules and will make the ruling themselves. `pfrules --lookup`, `POST /api/lookup`, and the Ruling/Lookup switch in the web UI. An optional extractive tier has Claude Haiku pick verbatim quotes, verified against the text (`--extract`, `extractive`, "Quote with Haiku"). See `src/pfruleslawyer/search/CLAUDE.md` (snippet selection) and `src/pfruleslawyer/rag/CLAUDE.md`.
 
 ## Module Documentation
 

@@ -5,6 +5,7 @@ Retrieval-Augmented Generation for answering rules questions.
 ## Files
 
 - `rules_lawyer.py` - Core Q&A logic with tool use
+- `lookup.py` - Lookup mode: the search results with snippets, no judge
 
 ## Key Functions
 
@@ -62,6 +63,16 @@ registry's source records (`sources`). Passing it back as `conversation=` to
   conversation (a second question with three searches ran ~42k input tokens
   against ~18k for the first). Prompt caching would cut this but needs a newer
   SDK than the pinned `anthropic<1.0` for the top-level `cache_control`.
+
+## Lookup mode
+
+`lookup_rules(question, n_results=7, rerank=True, reranker_model=None, store=None)` runs the same `store.query()` as a ruling's initial search and returns the ranked sections directly, with no model call. Each record is a source record (`source_from_result`, so the `url` deep-links to the heading the snippet sits under) plus `category`, `description`, `score` (the combined rerank score the result was ranked by), `primary`, `snippet` (see `search/CLAUDE.md`, "Snippets") and `jev_answers`/`jev_defines` when the Jev reranker ran. The UI uses the Jev pair to label a result "answers the question" or "defines a term".
+
+`primary` marks the results shown expanded: the top result always, then any within `PRIMARY_RATIO` (0.6) of the top score, up to `PRIMARY_MAX` (4). A confident title hit stands alone; a vague question expands several. The rest show their snippet on request.
+
+Latency is the search (about 0.3-0.6s) plus snippet selection (about 0.1s). `format_lookup()` renders records for the CLI (`pfrules --lookup`); `lookup_interactive()` is the REPL. There is no conversation: a follow-up in lookup mode is just another query.
+
+**Extractive quotes (`extractive=True`).** `extract_for_primary()` sends the primary results to Claude Haiku through `search.extractive` (see `search/CLAUDE.md`, "Extractive tier") and replaces their snippets with the verified verbatim quotes it returns; a result the model found nothing in keeps its heuristic snippet, and a failed call leaves every snippet as it was. A section that fits in `EXTRACT_PASSAGE_CHARS` (2,000 chars cleaned) is sent whole, so the quote can come from any part of it (the Freedom of Movement spell quotes its main effect rather than the underwater paragraph the cross-encoder picked); the snippet's `heading` is then cleared because the quote may sit under any sub-heading. Longer sections send the passage their snippet was cut from. Snippets carry `extracted: True` when quoted, the CLI prints `quoted:` above them, and verbose mode reports the call's time, how many results were quoted, and its cost. `client=` overrides the Anthropic client for tests. Adds about 1s; off by default (`pfrules --lookup --extract`, `extractive` in `/api/lookup`, "Quote with Haiku" in the web settings).
 
 ## Tools
 

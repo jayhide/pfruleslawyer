@@ -1,10 +1,21 @@
 import { useReducer, useCallback, useRef } from 'react';
-import type { ChatState, Settings, Message, ToolCallData, SourceInfo, Transcript, Conversation } from '../types';
+import type {
+  ChatState,
+  Settings,
+  Message,
+  ToolCallData,
+  SourceInfo,
+  Transcript,
+  Conversation,
+  LookupResultInfo,
+  QueryMode,
+} from '../types';
 import { initialChatState } from '../types';
-import { streamQuestion } from '../services/api';
+import { streamQuestion, lookupQuestion } from '../services/api';
 
 type ChatAction =
-  | { type: 'START_STREAMING'; question: string; isFollowUp: boolean }
+  | { type: 'START_STREAMING'; question: string; isFollowUp: boolean; mode: QueryMode }
+  | { type: 'COMPLETE_LOOKUP'; results: LookupResultInfo[]; searchMs: number }
   | { type: 'APPEND_TEXT'; text: string }
   | { type: 'ADD_TOOL_CALL'; toolCall: ToolCallData }
   | { type: 'ADD_SOURCES'; sources: SourceInfo[] }
@@ -38,6 +49,7 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
         // until the server returns the extended one.
         conversation: action.isFollowUp ? state.conversation : null,
         isStreaming: true,
+        currentMode: action.mode,
         currentTurnText: '',
         accumulatedReasoning: '',
         currentToolCalls: [],
@@ -45,6 +57,22 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
         currentCitations: [],
         currentTranscript: null,
         error: null,
+      };
+    }
+
+    case 'COMPLETE_LOOKUP': {
+      const lookupMessage: Message = {
+        id: generateId(),
+        role: 'assistant',
+        content: '',
+        timestamp: new Date(),
+        lookup: action.results,
+        lookupMs: action.searchMs,
+      };
+      return {
+        ...state,
+        messages: [...state.messages, lookupMessage],
+        isStreaming: false,
       };
     }
 
@@ -210,11 +238,31 @@ export function useStreamingQuestion() {
         abortControllerRef.current.abort();
       }
 
-      const conversation = followUp ? conversationRef.current : null;
+      // A lookup never continues a conversation: there is no judge to follow up with.
+      const conversation = followUp && settings.mode !== 'lookup' ? conversationRef.current : null;
       const isFollowUp = conversation !== null;
 
       abortControllerRef.current = new AbortController();
-      dispatch({ type: 'START_STREAMING', question, isFollowUp });
+      dispatch({ type: 'START_STREAMING', question, isFollowUp, mode: settings.mode });
+
+      if (settings.mode === 'lookup') {
+        try {
+          const response = await lookupQuestion(question, settings, abortControllerRef.current.signal);
+          dispatch({ type: 'COMPLETE_LOOKUP', results: response.results, searchMs: response.search_ms });
+        } catch (error) {
+          if (error instanceof Error && error.name === 'AbortError') {
+            dispatch({ type: 'ABORT' });
+          } else {
+            dispatch({
+              type: 'SET_ERROR',
+              error: error instanceof Error ? error.message : String(error),
+            });
+          }
+        } finally {
+          abortControllerRef.current = null;
+        }
+        return;
+      }
 
       try {
         for await (const event of streamQuestion(question, settings, conversation)) {

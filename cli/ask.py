@@ -5,6 +5,7 @@ import argparse
 import sys
 
 from pfruleslawyer.rag import answer_rules_question, format_citations, interactive_mode, Colors
+from pfruleslawyer.rag.lookup import format_lookup, lookup_interactive, lookup_rules
 from pfruleslawyer.search import DEFAULT_RERANKER
 
 
@@ -55,11 +56,40 @@ def main():
         action="store_true",
         help="Show timing breakdown for each operation"
     )
+    parser.add_argument(
+        "--lookup",
+        action="store_true",
+        help="Return the matching rules sections with snippets instead of a ruling (no LLM)"
+    )
+    parser.add_argument(
+        "--extract",
+        action="store_true",
+        help="With --lookup: have Claude Haiku pick verbatim quotes for the top results (one small model call)"
+    )
 
     args = parser.parse_args()
 
     try:
-        if args.question:
+        if args.lookup:
+            if args.question:
+                records = lookup_rules(
+                    args.question,
+                    n_results=args.results,
+                    rerank=not args.no_rerank,
+                    reranker_model=args.reranker,
+                    extractive=args.extract,
+                    verbose=args.verbose or args.timing,
+                )
+                print(format_lookup(records, color=sys.stdout.isatty()), end="")
+            else:
+                lookup_interactive(
+                    n_results=args.results,
+                    rerank=not args.no_rerank,
+                    reranker_model=args.reranker,
+                    extractive=args.extract,
+                    verbose=args.verbose or args.timing,
+                )
+        elif args.question:
             # Single question mode
             answer = answer_rules_question(
                 args.question,

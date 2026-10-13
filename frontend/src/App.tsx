@@ -24,6 +24,8 @@ function App() {
         onSubmit={handleSubmit}
         isLoading={state.isStreaming}
         onAbort={abort}
+        mode={settings.mode}
+        onModeChange={(mode) => updateSetting('mode', mode)}
         canFollowUp={state.conversation !== null}
         followUp={followUp}
         onFollowUpChange={setFollowUp}

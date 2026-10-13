@@ -16,8 +16,41 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_conversation.py` - Tests for follow-up questions: registry restore, follow-up history, and `answer_rules_question()` with a fake Anthropic client
 - `test_benchmark.py` - Tests for `cli.benchmark` case matching and pass/fail evaluation
 - `test_monsters.py` - Tests for bestiary statblock parsing, monster titles/aliases, third-party detection and the entry content filters
+- `test_snippets.py` - Tests for lookup-mode snippet selection (`search.snippets`)
+- `test_lookup.py` - Tests for `rag.lookup` with a fake store and a stub passage scorer
+- `test_extractive.py` - Tests for the Haiku quote tier (`search.extractive`, `snippets.apply_quotes`, `lookup_rules(extractive=True)`) with a fake Anthropic client
 
 ## Test Coverage
+
+### test_snippets.py
+
+Tests for `pfruleslawyer.search.snippets` (loads the spaCy model; the cross-encoder is replaced by a stub `scorer`):
+
+- `TestCleanText` / `TestDropLeadingHeading` - Plain-text cleaning and dropping the heading line that names the section or sub-heading (prefix match either way)
+- `TestLinkSoup` - Table-of-contents and link-list passages are not snippet candidates
+- `TestQueryTermsAndHighlights` - Content-word lemmas of the query, short rules terms kept, highlight spans match inflections by lemma
+- `TestSentenceWindow` - Sentence splitting; the window covers the most query terms, ties go to the earliest run, no match shows the head, an overlong sentence cuts at a word
+- `TestWidenToParagraph` - A mid-paragraph passage extends back to its paragraph start; passages at a paragraph start or under a heading do not
+- `TestChoosePassages` - Short sections are not scored; the best-scoring passage wins; the scorer sees title and heading; results past the rescore limit and scorer failures keep the retrieval passage
+- `TestBuildSnippet` / `TestSelectSnippets` - Whole short sections, truncated long passages, no breadcrumb for the section's own heading, description fallback without content
+
+### test_extractive.py
+
+Tests for `pfruleslawyer.search.extractive` and the extractive path in `rag.lookup`, with a `FakeClient` standing in for `anthropic.Anthropic`:
+
+- `TestLocateQuote` - Exact quotes, whitespace and curly-quote differences tolerated, paraphrases and overlong quotes rejected
+- `TestParseQuotes` - `{"quote", "key"}` objects and plain strings, JSON with prose around it, missing passages, blank keys, the two-quote cap, no JSON raises
+- `TestExtractQuotes` - Verified spans per passage, the key phrase located inside its quote, a key outside the quote dropped while the quote is kept, request shape (model, numbered passages, low effort), API errors and refusals fail closed, overlapping quotes deduplicated
+- `TestApplyQuotes` - Quotes replace the snippet text with truncation flags; two quotes join with an ellipsis; key phrases become `answer` highlights mapped across the joined text (including a stripped leading space); a quote without a key falls back to term highlights
+- `TestLookupExtractive` - Only primary results are sent and quoted, the key phrase reaches the record as an `answer` highlight, a failed call keeps heuristic snippets, a section that fits is sent whole and loses its sub-heading
+
+### test_lookup.py
+
+Tests for `pfruleslawyer.rag.lookup`:
+
+- `TestMarkPrimary` - Top result always primary, score-gap ratio, cap
+- `TestLookupRules` - Records carry source fields, snippet, Jev probabilities and `primary`; the deep link follows the snippet's heading
+- `TestFormatLookup` - CLI rendering prints snippets for primary results only
 
 ### test_conversation.py
 

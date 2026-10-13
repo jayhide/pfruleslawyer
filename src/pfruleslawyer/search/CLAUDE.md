@@ -7,6 +7,8 @@ Vector-based semantic search over rules sections.
 - `vector_store.py` - `RulesVectorStore` class using ChromaDB
 - `lemmatizer.py` - `Lemmatizer` singleton for word normalization
 - `reranker.py` - `Reranker` singleton for cross-encoder, LLM, and Jev reranking
+- `snippets.py` - Snippet selection for lookup mode (which part of a section to show)
+- `extractive.py` - Optional lookup tier: Claude Haiku picks verbatim quotes, verified against the text
 
 ## Key Classes
 
@@ -44,6 +46,7 @@ Hybrid spaCy + Porter stemmer for word normalization.
 - Words spaCy does not know fall back to the Porter stem of the surface form: "polymorphed" -> "polymorph", "spellcasting"/"spellcaster" -> "spellcast".
 - Stemming everything (the old behaviour) merged unrelated words such as divine/divination and wit/witness, producing false title matches.
 - `warmup()` method eagerly loads spaCy model to avoid first-query latency
+- `lemmatize_with_spans()` returns `(lemma, start, end, is_stop)` per word with character offsets into the input; lookup-mode highlighting uses it. It does not strip markdown escapes (that would shift offsets), so callers pass cleaned text.
 - `is_known_word()` says whether spaCy lists a word as an English base form; monster preprocessing uses it to tell an alternate name ("Barbazu") from a qualifier ("Giant").
 - Changing normalization rules requires bumping `LEMMATIZED_INDICES_VERSION` and running `pfrules-vectordb --rebuild-indices`.
 
@@ -71,6 +74,31 @@ When the search query differs from the original user question (the LLM agent iss
 The reranker receives the top `RERANK_CANDIDATES` (30) retrieval candidates, or `2 * n_results` if larger. It then combines its normalized score with the retrieval score using per-category weights from `config/preprocess_config.yaml` (default: 50% rerank, 50% retrieval).
 
 Retrieval scores are not bounded to 0-1: the semantic score sits around 0.4-0.55 and each keyword/subheading/title boost adds 0.2-1.0 on top. With a 0.5 rerank weight, a confident reranker can lift a semantic-only hit over one or two stacked boosts, but a strong title match with a mediocre rerank score still wins.
+
+### Snippets (lookup mode)
+
+`snippets.select_snippets(query, results)` attaches a display excerpt to each search result for lookup mode, which returns results without the judge. It changes what is shown, never the ranking. Per result:
+
+1. **Short sections are shown whole.** At or under `SHORT_SECTION_CHARS` (900) after cleaning, the whole section is the snippet, minus its own heading line.
+2. **Longer sections are rescored per passage.** For the top `RESCORE_SECTIONS` (5) results the section is re-split with `split_into_passages()` and every passage is scored against the query by the local ms-marco cross-encoder (`default_scorer`; about 20-40 pairs, 75-150ms). The best passage is the snippet source. The retrieval only ever looked at the passage closest by embedding, which for Grapple (11k chars) was the "Move" passage when the question was about being grappled; the cross-encoder picks "If You Are Grappled". Title-only sections (spells, feats, items, monsters) have no passage at all and get one the same way. Results past the limit keep the retrieval's `best_passage`, else their first passage. Table-of-contents passages and passages that are mostly link URLs (`is_link_soup`) are never candidates. If the cross-encoder fails to load, the retrieval passage is used.
+3. **A passage over `SNIPPET_MAX_CHARS` (600) is windowed** to the run of consecutive sentences, within the cap, that covers the most distinct query lemmas; ties go to the earliest run (the lead-in of a passage reads better than its tail). `truncated_start`/`truncated_end` say where it was cut. A passage that begins mid-paragraph (a hard split) is first widened back to its paragraph start (`widen_to_paragraph`, up to 400 chars).
+
+Text is cleaned for plain display (`clean_text`): heading markers and `{#anchor}` ids removed, links unwrapped to their text, bold markers and markdown escapes dropped. The leading heading line is dropped when it names the section or sub-heading the snippet is labelled with (prefix match in either direction, so "Freedom of Movement (Su)" matches the title "Freedom of Movement (Su) (Liberator)").
+
+Query terms are the query's content-word lemmas (`query_lemmas`: stop words and a few question words removed, lemmas under 3 chars dropped except rules abbreviations like "dc"); every word of the snippet with a matching lemma is returned as a `[start, end]` span in `highlights`, so "feet" is marked for "5-foot" and "grappled" for "grapple".
+
+A snippet record is `{text, heading, whole_section, truncated_start, truncated_end, highlights, highlight_kind, extracted}` plus a `source_text` key (the full cleaned text the snippet was cut from) that `rag.lookup` strips before returning records. `heading` is the sub-heading the snippet sits under, or None for the section itself; the lookup deep link follows it. `warmup()` loads the cross-encoder (about 2s); the web server calls it at startup.
+
+### Extractive tier (lookup mode, optional)
+
+`extractive.extract_quotes(question, [(label, text), ...])` asks Claude Haiku (`EXTRACT_MODEL`, `claude-haiku-5-5`, effort low) for the sentences in each passage that bear on the question, copied verbatim: at most two quotes per passage, each a complete sentence or run of sentences, plus each quote's **key**, the shortest phrase inside it that states the part of the rule the question turns on, as a JSON object keyed by passage number (`{"1": [{"quote": "...", "key": "..."}]}`; plain strings are accepted as quotes without a key). It is one call for all passages (about 1s; roughly $0.0002 per lookup) and is off unless the lookup asks for it. The user still reads only rules text:
+
+- Every quote is located in its passage with `locate_quote()`: exact substring first, then with whitespace runs and curly quotes/dashes allowed to differ (the model normalizes them). A paraphrase, a dropped clause or a quote over `EXTRACT_MAX_QUOTE_CHARS` (600) is rejected and logged, and the passage keeps its heuristic snippet.
+- A key is located the same way, but inside its own quote; a key that is not verbatim is dropped while the quote is kept.
+- Returns an `Extraction` with one list of `(start, end)` quote spans per passage, the parallel `keys` (a span inside the quote, or None), the token usage and `cost_usd`. Any API error, parse failure or `refusal` stop sets `failed` and returns empty spans, so the heuristic snippets stand.
+- `snippets.apply_quotes(snippet, spans, lemmas, keys=...)` rewrites a snippet's `text` to the quotes joined by " … ", sets `truncated_start`/`truncated_end` from where the quotes sit in `source_text`, and marks `extracted: True`. When any key phrase survived, the `highlights` are the key phrases mapped into the joined text and `highlight_kind` is `"answer"`; otherwise the query-term highlights are recomputed as usual (`"terms"`). For "Can I cast from a wand while grappled without provoking AOO?" the Wands section is quoted with "doesn't provoke attacks of opportunity" and "A wand may be used while grappling" marked.
+
+Turning thinking off was measured and made no latency difference on Haiku 5.5, so the call leaves thinking at its default with `output_config.effort: low` (sent through `extra_body`, since the pinned SDK 0.75 has no `output_config` kwarg).
 
 ## Index Files
 

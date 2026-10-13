@@ -79,6 +79,60 @@ class AskResponse(BaseModel):
     )
 
 
+class LookupRequest(BaseModel):
+    """Request body for a rules lookup: search results with snippets, no judge."""
+
+    question: str = Field(..., min_length=1, description="The rules question to look up")
+    n_results: int = Field(default=7, ge=1, le=20, description="Number of sections to return")
+    rerank: bool = Field(default=True, description="Whether to rerank the retrieval candidates")
+    reranker_model: Literal["ms-marco", "bge-large", "llm-haiku", "jev"] | None = Field(
+        default=None, description="Reranker model (default: jev)"
+    )
+    extractive: bool = Field(
+        default=False,
+        description="Have Claude Haiku pick verbatim quotes for the primary results (adds a model call)",
+    )
+    verbose: bool = Field(default=False, description="Print timing to server logs")
+
+
+class Snippet(BaseModel):
+    """The part of a section shown for a lookup result (plain text)."""
+
+    text: str
+    heading: str | None = Field(default=None, description="Sub-heading the snippet sits under, if any")
+    whole_section: bool = Field(default=False, description="The text is the entire section")
+    truncated_start: bool = False
+    truncated_end: bool = False
+    highlights: list[list[int]] = Field(
+        default_factory=list, description="[start, end] character spans of query terms in text"
+    )
+    highlight_kind: Literal["terms", "answer"] = Field(
+        default="terms",
+        description="What the highlights mark: the question's terms, or the key phrases Claude Haiku marked as answering it",
+    )
+    extracted: bool = Field(default=False, description="The text is verbatim quotes chosen by Claude Haiku")
+
+
+class LookupResult(SourceRef):
+    """One ranked section from a lookup, with its snippet."""
+
+    category: str | None = None
+    description: str = ""
+    score: float = 0.0
+    primary: bool = Field(default=False, description="Close enough to the top score to show expanded")
+    snippet: Snippet
+    jev_answers: float | None = Field(default=None, description="Jev: P(contains the answering rules text)")
+    jev_defines: float | None = Field(default=None, description="Jev: P(defines a key term of the question)")
+
+
+class LookupResponse(BaseModel):
+    """Lookup results, best first."""
+
+    question: str
+    results: list[LookupResult]
+    search_ms: int = Field(default=0, description="Server time spent searching and building snippets")
+
+
 class HealthResponse(BaseModel):
     """Response for health check endpoint."""
 

@@ -137,6 +137,22 @@ class Lemmatizer:
         doc = nlp(self._clean_text(word))
         return any(token.lemma_.lower() in known for token in doc if token.is_alpha)
 
+    def lemmatize_with_spans(self, text: str) -> list[tuple[str, int, int, bool]]:
+        """Lemmatize text, keeping each word's character span.
+
+        Returns ``(lemma, start, end, is_stop)`` for every alphabetic token,
+        with ``start``/``end`` indexing into ``text``. Unlike ``lemmatize()``
+        the markdown escapes are not stripped first (that would shift the
+        offsets), so callers pass text with the escapes already removed.
+        """
+        nlp = self._ensure_model()
+        doc = nlp(text.lower())
+        return [
+            (self._normalize_word(token), token.idx, token.idx + len(token.text), token.is_stop)
+            for token in doc
+            if token.is_alpha
+        ]
+
     def lemmatize_word(self, word: str) -> str:
         """Lemmatize a single word.
 

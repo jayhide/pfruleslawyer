@@ -1,6 +1,9 @@
 """FastAPI application for the Pathfinder Rules Lawyer API."""
 
+import asyncio
 import json
+import logging
+import time
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -10,14 +13,20 @@ from fastapi.staticfiles import StaticFiles
 from sse_starlette.sse import EventSourceResponse
 
 from pfruleslawyer.rag import Conversation, answer_rules_question
+from pfruleslawyer.rag.lookup import lookup_rules
 from pfruleslawyer.search import RulesVectorStore
+from pfruleslawyer.search import snippets
 from pfruleslawyer.web.models import (
     AskRequest,
     AskResponse,
     ConversationState,
     HealthResponse,
+    LookupRequest,
+    LookupResponse,
     StatsResponse,
 )
+
+logger = logging.getLogger(__name__)
 from pfruleslawyer.web.streaming import get_store, stream_rules_question
 
 # Static files directory (built frontend)
@@ -35,6 +44,13 @@ async def lifespan(app: FastAPI):
     # model) so no request pays first-query latency. Streaming requests use
     # the same instance via get_store().
     _store = get_store()
+    # Lookup mode scores passages with the local cross-encoder; loading it
+    # takes about 2s, so do it now rather than on the first lookup. The
+    # model is optional: without it snippets fall back to retrieval passages.
+    try:
+        snippets.warmup()
+    except Exception as e:  # pragma: no cover - depends on the local install
+        logger.warning("Snippet cross-encoder unavailable: %s", e)
     yield
     # Cleanup on shutdown
     _store = None
@@ -101,6 +117,34 @@ async def ask_streaming(request: AskRequest):
     return EventSourceResponse(event_generator())
 
 
+@app.post("/api/lookup", response_model=LookupResponse)
+async def lookup(request: LookupRequest) -> LookupResponse:
+    """Look up the rules behind a question: ranked sections with snippets, no ruling.
+
+    Runs the same search and reranking as `/api/ask` and returns the
+    sections directly, each with the passage most relevant to the question.
+    """
+    loop = asyncio.get_event_loop()
+    start = time.perf_counter()
+    results = await loop.run_in_executor(
+        None,
+        lambda: lookup_rules(
+            request.question,
+            n_results=request.n_results,
+            rerank=request.rerank,
+            reranker_model=request.reranker_model,
+            store=get_store(),
+            extractive=request.extractive,
+            verbose=request.verbose,
+        ),
+    )
+    return LookupResponse(
+        question=request.question,
+        results=results,
+        search_ms=round((time.perf_counter() - start) * 1000),
+    )
+
+
 @app.post("/api/ask/sync", response_model=AskResponse)
 async def ask_sync(request: AskRequest) -> AskResponse:
     """Ask a rules question with non-streaming JSON response.
@@ -108,8 +152,6 @@ async def ask_sync(request: AskRequest) -> AskResponse:
     This endpoint uses the existing synchronous ask_rules_question function,
     which is simpler but doesn't provide streaming updates.
     """
-    import asyncio
-
     loop = asyncio.get_event_loop()
     answer = await loop.run_in_executor(
         None,

@@ -2,6 +2,7 @@ import { useRef, useEffect } from 'react';
 import type { ChatState } from '../types';
 import { UserMessage } from './UserMessage';
 import { AssistantMessage } from './AssistantMessage';
+import { LookupResults } from './LookupResults';
 
 interface ChatContainerProps {
   state: ChatState;
@@ -60,6 +61,8 @@ export function ChatContainer({ state, showReasoning, showTranscript }: ChatCont
                 content={message.content}
                 startsConversation={i > 0 && !message.isFollowUp}
               />
+            ) : message.lookup ? (
+              <LookupResults key={message.id} results={message.lookup} searchMs={message.lookupMs} />
             ) : (
               <AssistantMessage
                 key={message.id}
@@ -75,8 +78,15 @@ export function ChatContainer({ state, showReasoning, showTranscript }: ChatCont
             )
           )}
 
+          {/* Lookup in flight: a one-line status, no judge */}
+          {state.isStreaming && state.currentMode === 'lookup' && (
+            <div className="flex justify-start mb-4">
+              <div className="text-sm text-gray-500 animate-pulse">Searching the rules…</div>
+            </div>
+          )}
+
           {/* Streaming response */}
-          {state.isStreaming && (
+          {state.isStreaming && state.currentMode === 'ruling' && (
             <>
               {/* Show accumulated reasoning as a completed message if enabled */}
               {showReasoning && state.accumulatedReasoning && (
