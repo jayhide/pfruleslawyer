@@ -13,10 +13,19 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_reranker.py` - Tests for reranker module (LLM, Jev, and cross-encoder)
 - `test_rules_lawyer_dedup.py` - Tests for search result deduplication
 - `test_citations.py` - Tests for source numbering (`SourceRegistry`), `[Sn]` marker parsing, citation resolution and d20pfsrd deep-link anchors
+- `test_conversation.py` - Tests for follow-up questions: registry restore, follow-up history, and `answer_rules_question()` with a fake Anthropic client
 - `test_benchmark.py` - Tests for `cli.benchmark` case matching and pass/fail evaluation
 - `test_monsters.py` - Tests for bestiary statblock parsing, monster titles/aliases, third-party detection and the entry content filters
 
 ## Test Coverage
+
+### test_conversation.py
+
+Tests for follow-up questions in `pfruleslawyer.rag.rules_lawyer`:
+
+- `TestSourceRegistryRestore` - `SourceRegistry.from_sources()` continues numbering, keeps numbers of known sections, exposes `ids`, rejects out-of-order records
+- `TestStartFollowup` - Follow-up prompt appended after the prior history without mutating it; `tool_limit_results()` closes every tool_use
+- `TestAnswerConversation` - With a fake client and store: the first answer returns a serializable conversation; a follow-up skips the initial search, sends the full history, numbers new sections after old ones, resolves citations across both questions; a turn cut off at the tool-call limit leaves valid history
 
 ### test_disambiguation.py
 

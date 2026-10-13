@@ -87,7 +87,8 @@ Guidelines:
 - If the context doesn't contain enough information to fully answer, say so
 - Every rules section you receive is headed `# SOURCE n: Title`. In your final answer, cite the sections your ruling relies on by putting their marker right after the claim they support: `[S2]`, or `[S2, S5]` when several apply. Use the number from the heading. Cite only sections that actually support the statement; a section you read but did not rely on is not a citation. Do not append a list of sources at the end; the markers are enough.
 - Be concise but thorough
-- If rules interact in complex ways, explain the interaction clearly"""
+- If rules interact in complex ways, explain the interaction clearly
+- The user may ask follow-up questions after your ruling. Answer them in the context of the conversation so far: the sections already delivered keep their SOURCE numbers and can be cited again, and you may search for more rules when the follow-up needs them. If a follow-up shows an earlier ruling was wrong, say so plainly and correct it"""
 
 USER_PROMPT_TEMPLATE = """## Initial Rules Search Results
 
@@ -98,6 +99,12 @@ USER_PROMPT_TEMPLATE = """## Initial Rules Search Results
 {question}
 
 Please answer the question based on these rules or search for more rules if needed. Reason step-by-step to yourself before you give your final answer."""
+
+FOLLOWUP_PROMPT_TEMPLATE = """## Follow-up Question
+
+{question}
+
+Answer in the context of the conversation so far. The rules sections already delivered keep their SOURCE numbers; cite them the same way. If answering needs rules that have not been retrieved yet, use search_rules or follow_link first. Reason step-by-step to yourself before you give your final answer."""
 
 
 # ANSI color codes for output
@@ -166,6 +173,24 @@ class SourceRegistry:
         self._numbers: dict[str, int] = {}
         self._sources: list[dict] = []
 
+    @classmethod
+    def from_sources(cls, sources: list[dict]) -> "SourceRegistry":
+        """Rebuild a registry from the source records an earlier answer returned.
+
+        Lets a follow-up question keep the numbering of everything the judge
+        has already received. Records must be numbered 1..N in order, as
+        `sources` returns them.
+        """
+        registry = cls()
+        for expected, src in enumerate(sources, 1):
+            if src.get("n") != expected:
+                raise ValueError(f"source records must be numbered 1..N in order; got {src.get('n')} at position {expected}")
+            record = dict(src)
+            key = record.get("id") or f"{record.get('page')}::{record.get('title')}"
+            registry._numbers[key] = expected
+            registry._sources.append(record)
+        return registry
+
     def register(self, result: dict) -> int:
         """Return the number for a section, assigning the next one if new."""
         key = result.get("id") or f"{result.get('source_file')}::{result.get('title')}"
@@ -185,6 +210,11 @@ class SourceRegistry:
     def sources(self) -> list[dict]:
         """Every delivered section, in number order."""
         return list(self._sources)
+
+    @property
+    def ids(self) -> set[str]:
+        """Section ids of everything delivered, for deduplicating later searches."""
+        return {s["id"] for s in self._sources if s.get("id")}
 
 
 _HEADING_ANCHOR_RE = re.compile(r"^#{1,6}\s+(.*?)\s*\{#([^}]+)\}\s*#*\s*$", re.M)
@@ -266,11 +296,62 @@ def extract_citations(text: str, registry: SourceRegistry) -> list[dict]:
 
 
 @dataclass
+class Conversation:
+    """Everything needed to ask a follow-up question after a ruling.
+
+    `messages` is the API message history so far (JSON-serializable dicts,
+    ending with the judge's last answer) and `sources` the registry records
+    behind it, in number order. The server keeps no state: callers hold the
+    conversation and pass it back with the next question.
+    """
+    messages: list[dict] = field(default_factory=list)
+    sources: list[dict] = field(default_factory=list)
+
+
+@dataclass
 class RulesAnswer:
     """A ruling plus the sources behind it."""
     text: str
     citations: list[dict] = field(default_factory=list)  # cited, in order of first citation
     sources: list[dict] = field(default_factory=list)    # everything the judge received
+    conversation: Conversation | None = None             # pass back to ask a follow-up
+
+
+def content_to_dicts(content) -> list[dict]:
+    """Dump a response's content blocks to plain dicts.
+
+    Current models emit signed thinking blocks alongside text and tool_use;
+    they must go back to the API unchanged on the next turn, so history is
+    kept as the SDK's own blocks (as JSON-serializable dicts) rather than
+    rebuilt by hand.
+    """
+    return [block.model_dump(mode="json", exclude_none=True) for block in content]
+
+
+def start_followup(conversation: Conversation, question: str) -> tuple[SourceRegistry, list[dict]]:
+    """Restore a conversation and append the follow-up question.
+
+    No initial search is run for a follow-up: the judge already holds the
+    sections behind its ruling and uses search_rules for anything new.
+    """
+    registry = SourceRegistry.from_sources(conversation.sources)
+    messages = list(conversation.messages)
+    messages.append({"role": "user", "content": FOLLOWUP_PROMPT_TEMPLATE.format(question=question)})
+    return registry, messages
+
+
+def tool_limit_results(tool_uses) -> list[dict]:
+    """tool_result blocks that close out tool calls the loop refused to run.
+
+    Every tool_use in history needs a matching tool_result or the next
+    request is rejected, so a turn cut off at the tool-call limit is closed
+    with these before the conversation is handed back.
+    """
+    return [
+        {"type": "tool_result", "tool_use_id": tu["id"] if isinstance(tu, dict) else tu.id,
+         "content": "Tool call limit reached for this question. Answer with the rules already retrieved."}
+        for tu in tool_uses
+    ]
 
 
 def format_section_for_judge(title: str, source: str, content: str, heading_prefix: str = "###",
@@ -445,6 +526,7 @@ def ask_rules_question(
     reranker_model: str | None = None,
     timing: bool = False,
     store: RulesVectorStore | None = None,
+    conversation: Conversation | None = None,
 ) -> str:
     """Ask a question about Pathfinder rules and return the answer text.
 
@@ -453,6 +535,7 @@ def ask_rules_question(
     return answer_rules_question(
         question, n_results=n_results, model=model, verbose=verbose, rerank=rerank,
         use_tools=use_tools, reranker_model=reranker_model, timing=timing, store=store,
+        conversation=conversation,
     ).text
 
 
@@ -466,6 +549,7 @@ def answer_rules_question(
     reranker_model: str | None = None,
     timing: bool = False,
     store: RulesVectorStore | None = None,
+    conversation: Conversation | None = None,
 ) -> RulesAnswer:
     """Ask a question about Pathfinder rules using RAG.
 
@@ -480,10 +564,15 @@ def answer_rules_question(
         timing: Whether to show timing breakdown for operations
         store: Vector store to search. Pass one when asking several
             questions in a process; building one reloads the indices.
+        conversation: The conversation a previous answer returned, to ask
+            `question` as a follow-up to it. The judge keeps the sections
+            and numbering it already has and runs no initial search; it
+            searches for more rules itself when the follow-up needs them.
 
     Returns:
         The answer text (with inline `[Sn]` markers), the sources it cites,
-        and every source the judge received.
+        every source the judge received, and the conversation to pass back
+        for a follow-up.
     """
     # Initialize timing context if requested
     ctx = TimingContext() if timing else None
@@ -494,40 +583,46 @@ def answer_rules_question(
             store = RulesVectorStore()
     client = anthropic.Anthropic()
 
-    # Initial search for relevant sections
-    print(f"{Colors.CYAN}[Initial search]{Colors.RESET} \"{question}\"", file=sys.stderr)
-    with optional_timing(ctx, "Initial search"):
-        results = store.query(question, n_results=n_results, rerank=rerank, reranker_model=reranker_model)
+    if conversation is not None:
+        print(f"{Colors.CYAN}[Follow-up]{Colors.RESET} \"{question}\" "
+              f"{Colors.DIM}({len(conversation.sources)} sections already delivered){Colors.RESET}", file=sys.stderr)
+        registry, messages = start_followup(conversation, question)
+    else:
+        # Initial search for relevant sections
+        print(f"{Colors.CYAN}[Initial search]{Colors.RESET} \"{question}\"", file=sys.stderr)
+        with optional_timing(ctx, "Initial search"):
+            results = store.query(question, n_results=n_results, rerank=rerank, reranker_model=reranker_model)
+
+        registry = SourceRegistry()
+
+        # Print retrieved sections info
+        print(f"{Colors.CYAN}Found {len(results)} relevant sections:{Colors.RESET}", file=sys.stderr)
+        for r in results:
+            source = r.get('source_name', r['source_file'])
+            print(f"  {Colors.YELLOW}- {r['title']}{Colors.RESET} {Colors.DIM}({source}){Colors.RESET}", file=sys.stderr)
+
+            # Show score breakdown
+            for line in format_score_breakdown(r):
+                print(line, file=sys.stderr)
+        print(file=sys.stderr)
+
+        # Format context and prompt
+        context = format_context(results, max_sections=n_results, registry=registry)
+        user_prompt = USER_PROMPT_TEMPLATE.format(context=context, question=question)
+
+        # Show context once (as sent to model) in verbose mode
+        if verbose:
+            print(f"{Colors.DIM}{'='*60}{Colors.RESET}", file=sys.stderr)
+            print(f"{Colors.CYAN}[Context sent to model]{Colors.RESET}", file=sys.stderr)
+            print(f"{Colors.DIM}{'='*60}{Colors.RESET}", file=sys.stderr)
+            print(f"{Colors.DIM}{context}{Colors.RESET}", file=sys.stderr)
+            print(f"{Colors.DIM}{'='*60}{Colors.RESET}\n", file=sys.stderr)
+
+        # Build messages for the conversation
+        messages = [{"role": "user", "content": user_prompt}]
 
     # Track seen chunk IDs for deduplication across tool calls
-    seen_ids = {r["id"] for r in results}
-    registry = SourceRegistry()
-
-    # Print retrieved sections info
-    print(f"{Colors.CYAN}Found {len(results)} relevant sections:{Colors.RESET}", file=sys.stderr)
-    for r in results:
-        source = r.get('source_name', r['source_file'])
-        print(f"  {Colors.YELLOW}- {r['title']}{Colors.RESET} {Colors.DIM}({source}){Colors.RESET}", file=sys.stderr)
-
-        # Show score breakdown
-        for line in format_score_breakdown(r):
-            print(line, file=sys.stderr)
-    print(file=sys.stderr)
-
-    # Format context and prompt
-    context = format_context(results, max_sections=n_results, registry=registry)
-    user_prompt = USER_PROMPT_TEMPLATE.format(context=context, question=question)
-
-    # Show context once (as sent to model) in verbose mode
-    if verbose:
-        print(f"{Colors.DIM}{'='*60}{Colors.RESET}", file=sys.stderr)
-        print(f"{Colors.CYAN}[Context sent to model]{Colors.RESET}", file=sys.stderr)
-        print(f"{Colors.DIM}{'='*60}{Colors.RESET}", file=sys.stderr)
-        print(f"{Colors.DIM}{context}{Colors.RESET}", file=sys.stderr)
-        print(f"{Colors.DIM}{'='*60}{Colors.RESET}\n", file=sys.stderr)
-
-    # Build messages for the conversation
-    messages = [{"role": "user", "content": user_prompt}]
+    seen_ids = registry.ids
     model_id = MODEL_IDS[model]
 
     # Agentic loop - allow model to issue additional searches
@@ -545,6 +640,7 @@ def answer_rules_question(
             text=text,
             citations=extract_citations(text, registry),
             sources=registry.sources,
+            conversation=Conversation(messages=messages, sources=registry.sources),
         )
 
     while True:
@@ -578,11 +674,15 @@ def answer_rules_question(
 
         # If no tool use, we're done
         if response.stop_reason != "tool_use" or not tool_uses:
+            messages.append({"role": "assistant", "content": content_to_dicts(response.content)})
             return finish(text_response)
 
         # Check tool call limit
         if tool_calls >= max_tool_calls:
             print(f"{Colors.RED}[Warning] Reached max tool calls ({max_tool_calls}), returning current response{Colors.RESET}", file=sys.stderr)
+            # Close out the unanswered tool calls so the history stays valid for a follow-up
+            messages.append({"role": "assistant", "content": content_to_dicts(response.content)})
+            messages.append({"role": "user", "content": tool_limit_results(tool_uses)})
             return finish(text_response if text_response else "I was unable to complete the search. Please try rephrasing your question.")
 
         # Process tool calls
@@ -642,8 +742,9 @@ def answer_rules_question(
                     "content": content
                 })
 
-        # Add assistant response and tool results to messages
-        messages.append({"role": "assistant", "content": response.content})
+        # Add assistant response and tool results to messages (as plain dicts,
+        # so the conversation handed back is JSON-serializable)
+        messages.append({"role": "assistant", "content": content_to_dicts(response.content)})
         messages.append({"role": "user", "content": tool_results})
 
 
@@ -681,15 +782,18 @@ def interactive_mode(
     print("Pathfinder 1e Rules Lawyer")
     if use_tools:
         print("(Model can issue additional searches as needed)")
-    print("Ask any rules question. Type 'quit' or 'exit' to stop.\n")
+    print("Ask any rules question. After a ruling, further questions are follow-ups in the same")
+    print("conversation; type 'new' to start a fresh one. Type 'quit' or 'exit' to stop.\n")
 
     # One store for the whole session; its index loads are per instance.
     store = RulesVectorStore()
     store.warmup()
 
+    conversation: Conversation | None = None
+
     while True:
         try:
-            question = input("Question: ").strip()
+            question = input("Follow-up: " if conversation else "Question: ").strip()
         except (EOFError, KeyboardInterrupt):
             print("\nGoodbye!")
             break
@@ -701,12 +805,19 @@ def interactive_mode(
             print("Goodbye!")
             break
 
+        if question.lower() in ("new", "reset", "/new"):
+            conversation = None
+            print("Starting a new conversation.\n")
+            continue
+
         try:
             answer = answer_rules_question(
                 question, n_results=n_results, model=model,
                 rerank=rerank, use_tools=use_tools, verbose=verbose,
                 reranker_model=reranker_model, timing=timing, store=store,
+                conversation=conversation,
             )
+            conversation = answer.conversation
             print(f"\n{answer.text}\n")
             print(format_citations(answer.citations))
         except Exception as e:

@@ -133,7 +133,7 @@ Root `package.json` provides convenience scripts (`build`, `dev`, `type-check`, 
 
 **Vector Search** - Semantic search over rules using ChromaDB embeddings. See `src/pfruleslawyer/search/CLAUDE.md`.
 
-**RAG Q&A** - Retrieval-augmented generation for answering rules questions. See `src/pfruleslawyer/rag/CLAUDE.md`.
+**RAG Q&A** - Retrieval-augmented generation for answering rules questions. After a ruling, the user can ask follow-up questions in the same conversation; the server is stateless and the client passes the conversation back. See `src/pfruleslawyer/rag/CLAUDE.md`.
 
 ## Module Documentation
 

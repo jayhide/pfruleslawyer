@@ -35,7 +35,7 @@ Then access the web UI at `http://localhost:8000/`.
 
 The `/api/ask` endpoint uses Server-Sent Events (SSE) to stream responses as they're generated. Events:
 
-- `sources` - The initial search's sections, as source records (see below)
+- `sources` - The sections the judge holds at the start of the question, as source records (see below): the initial search's for a new question, everything delivered so far for a follow-up
 - `text` - Text chunk from Claude
 - `tool_call` - Claude is calling a tool (search_rules or follow_link)
 - `tool_result` - Tool execution completed; carries `sources` (search_rules) or `source` (follow_link) records for newly delivered sections
@@ -44,7 +44,13 @@ The `/api/ask` endpoint uses Server-Sent Events (SSE) to stream responses as the
 - `timing_summary` - Final timing summary with all operations
 - `turn_complete` - Agentic turn finished, with `is_final` flag indicating if this was the final answer or intermediate reasoning
 - `error` - An error occurred
-- `done` - Response complete (includes full API transcript for debugging)
+- `done` - Response complete (includes full API transcript for debugging and the `conversation` to pass back for a follow-up)
+
+### Follow-up questions
+
+The server keeps no conversation state. The `done` event carries a `conversation` object, `{"messages": [...], "sources": [...]}`: the API message history (ending with the judge's answer, assistant turns as content-block dicts including any thinking blocks) and every source record delivered so far. Sending it back unchanged in the `conversation` field of the next `/api/ask` (or `/api/ask/sync`) request asks that question as a follow-up: the judge keeps the history and source numbering, runs no initial search, and uses `search_rules`/`follow_link` itself when the follow-up needs more rules. The `sources` event then carries all earlier sections, so the client can resolve `[Sn]` markers that cite them; new sections are numbered after the old ones. `/api/ask/sync` returns the same object in its `conversation` field. See `rag/CLAUDE.md` for the prompt and history rules.
+
+`transcript.messages` and `conversation.messages` are the same list; the transcript keeps the system prompt for the debug modal, the conversation is what the client sends back.
 
 ### Source records and citations
 
@@ -123,6 +129,7 @@ curl -X POST http://localhost:8000/api/ask/sync \
 ## Request Parameters
 
 - `question` (required) - The rules question to ask
+- `conversation` (default: null) - The `conversation` from a previous answer, to ask `question` as a follow-up to it
 - `n_results` (default: 7) - Number of sections to retrieve
 - `model` (default: "sonnet") - Claude model: "sonnet" or "opus"
 - `rerank` (default: true) - Use cross-encoder reranking

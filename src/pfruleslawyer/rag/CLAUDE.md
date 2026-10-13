@@ -28,8 +28,40 @@ answer = answer_rules_question(
 )
 ```
 
+Pass `conversation=answer.conversation` to ask a follow-up (see below).
+
 ### interactive_mode()
-REPL for continuous Q&A sessions.
+REPL for continuous Q&A sessions. After a ruling, further questions are
+follow-ups in the same conversation (the prompt changes to `Follow-up:`);
+`new` starts a fresh one.
+
+## Follow-up questions
+
+A `RulesAnswer` carries a `Conversation`: the API message history so far
+(`messages`, JSON-serializable dicts ending with the judge's answer) and the
+registry's source records (`sources`). Passing it back as `conversation=` to
+`answer_rules_question()` asks the next question as a follow-up:
+
+- `start_followup()` rebuilds the `SourceRegistry` from the records
+  (`SourceRegistry.from_sources()`), so earlier sections keep their numbers
+  and `registry.ids` seeds the search deduplication, then appends the
+  question with `FOLLOWUP_PROMPT_TEMPLATE`.
+- **No initial search is run.** A follow-up like "what if the target is
+  flying?" is a poor standalone query; the judge already holds the sections
+  behind its ruling and calls `search_rules`/`follow_link` itself when the
+  follow-up needs more (the system prompt says so). New sections are numbered
+  after the old ones and the answer can cite either.
+- The tool-call budget (5) is per question, not per conversation.
+- Nothing is kept server-side; the caller holds the conversation. The history
+  is append-only and assistant turns are stored as the SDK's own content
+  blocks via `content_to_dicts()`, because signed thinking blocks must go back
+  to the API unchanged. A turn cut off at the tool-call limit is closed with
+  `tool_limit_results()` so every `tool_use` has a `tool_result` and the
+  history stays valid for the next question.
+- Each follow-up re-sends the whole history, so input tokens grow with the
+  conversation (a second question with three searches ran ~42k input tokens
+  against ~18k for the first). Prompt caching would cut this but needs a newer
+  SDK than the pinned `anthropic<1.0` for the top-level `cache_control`.
 
 ## Tools
 
@@ -55,7 +87,7 @@ The CLI prints `format_citations()` (a `Sources cited:` list with links) after t
 
 ## Flow
 
-1. Initial vector search for relevant sections
+1. Initial vector search for relevant sections (skipped for a follow-up, which restores the earlier conversation instead)
 2. Format context and send to Claude
 3. Model can issue tool calls for more information
 4. Loop until model responds without tool use (max 5 calls)

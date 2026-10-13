@@ -5,11 +5,13 @@ import { useStreamingQuestion } from './hooks/useStreamingQuestion';
 
 function App() {
   const [settingsOpen, setSettingsOpen] = useState(false);
+  // Once a ruling exists, questions follow up on it unless the user turns this off
+  const [followUp, setFollowUp] = useState(true);
   const { settings, updateSetting, resetSettings } = useSettings();
   const { state, askQuestion, abort, clearChat } = useStreamingQuestion();
 
   const handleSubmit = (question: string) => {
-    askQuestion(question, settings);
+    askQuestion(question, settings, followUp);
   };
 
   return (
@@ -22,6 +24,9 @@ function App() {
         onSubmit={handleSubmit}
         isLoading={state.isStreaming}
         onAbort={abort}
+        canFollowUp={state.conversation !== null}
+        followUp={followUp}
+        onFollowUpChange={setFollowUp}
       />
 
       <SettingsPanel

@@ -15,6 +15,9 @@ from pfruleslawyer.rag import (
     FOLLOW_LINK_TOOL,
     SYSTEM_PROMPT,
     USER_PROMPT_TEMPLATE,
+    Conversation,
+    content_to_dicts,
+    start_followup,
     format_context,
     format_followed_section,
     execute_search,
@@ -100,18 +103,20 @@ async def stream_rules_question(
     reranker_model: str | None = None,
     verbose: bool = False,
     timing: bool = False,
+    conversation: Conversation | None = None,
 ) -> AsyncGenerator[dict, None]:
     """Stream a rules question answer, yielding events as they occur.
 
     Yields dicts with 'event' and 'data' keys for SSE formatting.
 
     Events:
+        - sources: Sections the judge holds at the start of this question
         - text: Text chunk from Claude's response
         - tool_call: Claude is calling a tool
         - tool_result: Tool execution completed
         - timing: Timing data for an operation (when timing=True)
         - error: An error occurred
-        - done: Response complete
+        - done: Response complete, with the conversation to pass back for a follow-up
 
     Args:
         question: The rules question to ask
@@ -122,6 +127,10 @@ async def stream_rules_question(
         reranker_model: Reranker model to use
         verbose: Whether to print verbose debug output to stderr
         timing: Whether to emit timing events in the SSE stream
+        conversation: The conversation a previous `done` event carried, to
+            ask `question` as a follow-up. No initial search is run; the
+            judge keeps its sections and numbering and searches for more
+            when the follow-up needs them.
     """
     # Initialize timing context if requested
     ctx = TimingContext() if timing else None
@@ -138,37 +147,46 @@ async def stream_rules_question(
 
     client = anthropic.AsyncAnthropic()
 
-    # Initial search (synchronous - done before streaming starts)
-    start = time.perf_counter()
-    results = await loop.run_in_executor(
-        None,
-        lambda: store.query(
-            question, n_results=n_results, rerank=rerank, reranker_model=reranker_model,
-            original_query=question
-        ),
-    )
-    if ctx:
-        duration_ms = (time.perf_counter() - start) * 1000
-        ctx.record("Initial search", duration_ms)
-        yield {"event": "timing", "data": {"operation": "initial_search", "duration_ms": round(duration_ms)}}
+    if conversation is not None:
+        # Follow-up: restore the numbering and history, no initial search.
+        print(f"{Colors.CYAN}[Follow-up]{Colors.RESET} \"{question}\" "
+              f"{Colors.DIM}({len(conversation.sources)} sections already delivered){Colors.RESET}", file=sys.stderr)
+        registry, messages = start_followup(conversation, question)
+        # Everything the judge already holds; the answer may cite any of it.
+        yield {"event": "sources", "data": {"sources": registry.sources}}
+    else:
+        # Initial search (synchronous - done before streaming starts)
+        start = time.perf_counter()
+        results = await loop.run_in_executor(
+            None,
+            lambda: store.query(
+                question, n_results=n_results, rerank=rerank, reranker_model=reranker_model,
+                original_query=question
+            ),
+        )
+        if ctx:
+            duration_ms = (time.perf_counter() - start) * 1000
+            ctx.record("Initial search", duration_ms)
+            yield {"event": "timing", "data": {"operation": "initial_search", "duration_ms": round(duration_ms)}}
 
-    seen_ids = {r["id"] for r in results}
-    # Numbers every delivered section so the answer's [Sn] markers resolve.
-    registry = SourceRegistry()
+        # Numbers every delivered section so the answer's [Sn] markers resolve.
+        registry = SourceRegistry()
 
-    # Log initial search results
-    log_initial_search(question, results, verbose=verbose)
+        # Log initial search results
+        log_initial_search(question, results, verbose=verbose)
 
-    # Format initial context (registers the sections, assigning their numbers)
-    context = format_context(results, max_sections=n_results, registry=registry)
+        # Format initial context (registers the sections, assigning their numbers)
+        context = format_context(results, max_sections=n_results, registry=registry)
 
-    # Emit sources event for initial search results
-    yield {"event": "sources", "data": {"sources": registry.sources}}
-    user_prompt = USER_PROMPT_TEMPLATE.format(context=context, question=question)
-    messages = [{"role": "user", "content": user_prompt}]
+        # Emit sources event for initial search results
+        yield {"event": "sources", "data": {"sources": registry.sources}}
+        user_prompt = USER_PROMPT_TEMPLATE.format(context=context, question=question)
+        messages = [{"role": "user", "content": user_prompt}]
 
-    # Log context info
-    log_context(context)
+        # Log context info
+        log_context(context)
+
+    seen_ids = registry.ids
 
     # Agentic loop
     max_tool_calls = 5
@@ -244,6 +262,7 @@ async def stream_rules_question(
 
         # If no tool use, we're done - this turn was the final answer
         if final_message.stop_reason != "tool_use" or not tool_uses:
+            messages.append({"role": "assistant", "content": content_to_dicts(final_message.content)})
             # Emit final timing summary
             if ctx:
                 yield {"event": "timing_summary", "data": ctx.as_dict()}
@@ -259,6 +278,11 @@ async def stream_rules_question(
                     "transcript": {
                         "system_prompt": SYSTEM_PROMPT,
                         "messages": messages,
+                    },
+                    # Pass back with the next question to ask a follow-up
+                    "conversation": {
+                        "messages": messages,
+                        "sources": registry.sources,
                     },
                 },
             }
@@ -397,12 +421,7 @@ async def stream_rules_question(
         # them: current models emit signed thinking blocks that must be passed
         # back unchanged alongside the tool_use blocks. Dump to plain dicts so
         # the transcript stays JSON-serializable.
-        assistant_content = [
-            block.model_dump(mode="json", exclude_none=True)
-            for block in final_message.content
-        ]
-
-        messages.append({"role": "assistant", "content": assistant_content})
+        messages.append({"role": "assistant", "content": content_to_dicts(final_message.content)})
         messages.append({"role": "user", "content": tool_results})
 
         # Signal that this turn's text was reasoning (not the final answer)

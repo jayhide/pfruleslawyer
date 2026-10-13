@@ -1,10 +1,10 @@
 import { useReducer, useCallback, useRef } from 'react';
-import type { ChatState, Settings, Message, ToolCallData, SourceInfo, Transcript } from '../types';
+import type { ChatState, Settings, Message, ToolCallData, SourceInfo, Transcript, Conversation } from '../types';
 import { initialChatState } from '../types';
 import { streamQuestion } from '../services/api';
 
 type ChatAction =
-  | { type: 'START_STREAMING'; question: string }
+  | { type: 'START_STREAMING'; question: string; isFollowUp: boolean }
   | { type: 'APPEND_TEXT'; text: string }
   | { type: 'ADD_TOOL_CALL'; toolCall: ToolCallData }
   | { type: 'ADD_SOURCES'; sources: SourceInfo[] }
@@ -12,6 +12,7 @@ type ChatAction =
   | { type: 'TURN_COMPLETE'; isFinal: boolean }
   | { type: 'SET_ERROR'; error: string }
   | { type: 'SET_TRANSCRIPT'; transcript: Transcript }
+  | { type: 'SET_CONVERSATION'; conversation: Conversation }
   | { type: 'COMPLETE_STREAMING' }
   | { type: 'CLEAR' }
   | { type: 'ABORT' };
@@ -28,10 +29,14 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
         role: 'user',
         content: action.question,
         timestamp: new Date(),
+        isFollowUp: action.isFollowUp,
       };
       return {
         ...state,
         messages: [...state.messages, userMessage],
+        // A new question drops the old conversation; a follow-up keeps it
+        // until the server returns the extended one.
+        conversation: action.isFollowUp ? state.conversation : null,
         isStreaming: true,
         currentTurnText: '',
         accumulatedReasoning: '',
@@ -101,6 +106,12 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
       return {
         ...state,
         currentTranscript: action.transcript,
+      };
+
+    case 'SET_CONVERSATION':
+      return {
+        ...state,
+        conversation: action.conversation,
       };
 
     case 'COMPLETE_STREAMING': {
@@ -187,18 +198,26 @@ export function useStreamingQuestion() {
   const [state, dispatch] = useReducer(chatReducer, initialChatState);
   const abortControllerRef = useRef<AbortController | null>(null);
 
+  // The conversation lives in reducer state; the ref lets askQuestion read
+  // the latest one without being recreated on every answer.
+  const conversationRef = useRef<Conversation | null>(null);
+  conversationRef.current = state.conversation;
+
   const askQuestion = useCallback(
-    async (question: string, settings: Settings) => {
+    async (question: string, settings: Settings, followUp = false) => {
       // Abort any existing request
       if (abortControllerRef.current) {
         abortControllerRef.current.abort();
       }
 
+      const conversation = followUp ? conversationRef.current : null;
+      const isFollowUp = conversation !== null;
+
       abortControllerRef.current = new AbortController();
-      dispatch({ type: 'START_STREAMING', question });
+      dispatch({ type: 'START_STREAMING', question, isFollowUp });
 
       try {
-        for await (const event of streamQuestion(question, settings)) {
+        for await (const event of streamQuestion(question, settings, conversation)) {
           // Check if aborted
           if (abortControllerRef.current?.signal.aborted) {
             dispatch({ type: 'ABORT' });
@@ -235,6 +254,9 @@ export function useStreamingQuestion() {
             case 'done':
               if (event.data.transcript) {
                 dispatch({ type: 'SET_TRANSCRIPT', transcript: event.data.transcript });
+              }
+              if (event.data.conversation) {
+                dispatch({ type: 'SET_CONVERSATION', conversation: event.data.conversation });
               }
               dispatch({ type: 'COMPLETE_STREAMING' });
               return;

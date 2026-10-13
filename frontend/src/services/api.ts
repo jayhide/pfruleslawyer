@@ -3,14 +3,19 @@ import type {
   SSEEvent,
   HealthResponse,
   StatsResponse,
+  Conversation,
 } from '../types';
 
 /**
  * Stream a rules question to the API and yield SSE events.
+ *
+ * With a conversation (from a previous `done` event), the question is asked
+ * as a follow-up to it.
  */
 export async function* streamQuestion(
   question: string,
-  settings: Settings
+  settings: Settings,
+  conversation: Conversation | null = null
 ): AsyncGenerator<SSEEvent> {
   const response = await fetch('/api/ask', {
     method: 'POST',
@@ -23,6 +28,7 @@ export async function* streamQuestion(
       use_tools: settings.use_tools,
       reranker_model: settings.reranker_model,
       verbose: settings.verbose,
+      conversation,
     }),
   });
 

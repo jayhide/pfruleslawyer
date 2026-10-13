@@ -9,11 +9,12 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from sse_starlette.sse import EventSourceResponse
 
-from pfruleslawyer.rag import answer_rules_question
+from pfruleslawyer.rag import Conversation, answer_rules_question
 from pfruleslawyer.search import RulesVectorStore
 from pfruleslawyer.web.models import (
     AskRequest,
     AskResponse,
+    ConversationState,
     HealthResponse,
     StatsResponse,
 )
@@ -63,9 +64,22 @@ async def stats() -> StatsResponse:
     return StatsResponse(total_sections=count, index_loaded=True)
 
 
+def to_conversation(state: ConversationState | None) -> Conversation | None:
+    """The RAG module's conversation record for a request's conversation state."""
+    if state is None:
+        return None
+    return Conversation(
+        messages=state.messages,
+        sources=[s.model_dump() for s in state.sources],
+    )
+
+
 @app.post("/api/ask")
 async def ask_streaming(request: AskRequest):
-    """Ask a rules question with streaming response (SSE)."""
+    """Ask a rules question with streaming response (SSE).
+
+    With `conversation` set, the question is a follow-up to that conversation.
+    """
 
     async def event_generator():
         try:
@@ -78,6 +92,7 @@ async def ask_streaming(request: AskRequest):
                 reranker_model=request.reranker_model,
                 verbose=request.verbose,
                 timing=request.timing,
+                conversation=to_conversation(request.conversation),
             ):
                 yield {"event": event["event"], "data": json.dumps(event["data"])}
         except Exception as e:
@@ -107,6 +122,7 @@ async def ask_sync(request: AskRequest) -> AskResponse:
             use_tools=request.use_tools,
             reranker_model=request.reranker_model,
             store=_store,
+            conversation=to_conversation(request.conversation),
         ),
     )
 
@@ -115,6 +131,10 @@ async def ask_sync(request: AskRequest) -> AskResponse:
         question=request.question,
         citations=answer.citations,
         sources=answer.sources,
+        conversation=ConversationState(
+            messages=answer.conversation.messages,
+            sources=answer.conversation.sources,
+        ),
     )
 
 

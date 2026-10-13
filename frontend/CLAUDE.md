@@ -106,14 +106,18 @@ The streaming endpoint sends these event types:
 
 | Event | Data | Description |
 |-------|------|-------------|
-| `sources` | `{ sources: SourceInfo[] }` | Sections from the initial search |
+| `sources` | `{ sources: SourceInfo[] }` | Sections the judge holds at the start (initial search, or everything so far for a follow-up) |
 | `text` | `{ content: string }` | Text chunk from Claude |
 | `tool_call` | `{ tool: string, query?: string, url?: string }` | Tool invocation |
 | `tool_result` | `{ tool: string, sources?: SourceInfo[], source?: SourceInfo, ... }` | Tool result with any newly delivered sections |
 | `citations` | `{ citations: SourceInfo[] }` | The sections the final answer cites, in citation order |
 | `turn_complete` | `{ is_final: boolean }` | Agentic turn finished (reasoning vs final answer) |
 | `error` | `{ message: string }` | Error occurred |
-| `done` | `{ complete: boolean, transcript?: Transcript }` | Response complete with API transcript |
+| `done` | `{ complete: boolean, transcript?: Transcript, conversation?: Conversation }` | Response complete with API transcript and the conversation to send back for a follow-up |
+
+### Follow-up questions
+
+The server is stateless; `useStreamingQuestion` keeps the `conversation` from the last `done` event in chat state and `askQuestion(question, settings, followUp)` sends it back in the request when `followUp` is true, which makes the question a follow-up to the ruling (same sources and numbering, no fresh initial search; the lawyer searches for more itself). Once a conversation exists, `QueryInput` shows a "Follow up" switch above the textarea (on by default, held in `App`) and the placeholder changes. Turning it off asks a new question: the old conversation is dropped and `UserMessage` renders a "New question" divider before it. "Clear chat" drops the conversation too. An aborted answer never arrives at `done`, so it is not part of the conversation the next follow-up continues.
 
 ### Citations
 
@@ -144,6 +148,7 @@ Multi-line textarea with:
 - Auto-resize up to 200px
 - Enter to submit, Shift+Enter for newline
 - Stop button during streaming
+- "Follow up" switch once a ruling exists (continue the conversation vs ask a new question)
 
 ### SettingsPanel
 

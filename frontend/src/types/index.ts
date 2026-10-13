@@ -31,11 +31,21 @@ export interface AskRequest {
   rerank?: boolean;
   use_tools?: boolean;
   reranker_model?: RerankerModel | null;
+  conversation?: Conversation | null; // makes the question a follow-up
 }
 
 export interface AskResponse {
   answer: string;
   question: string;
+  conversation?: Conversation;
+}
+
+// The conversation with the judge, as the server last returned it. The
+// server keeps no state: sending this back with a question makes it a
+// follow-up that keeps the judge's history and source numbering.
+export interface Conversation {
+  messages: TranscriptMessage[];
+  sources: SourceInfo[];
 }
 
 export interface HealthResponse {
@@ -116,6 +126,7 @@ export interface Transcript {
 export interface DoneData {
   complete: boolean;
   transcript?: Transcript;
+  conversation?: Conversation; // pass back with the next question for a follow-up
 }
 
 export interface TurnCompleteData {
@@ -140,6 +151,7 @@ export interface Message {
   role: 'user' | 'assistant';
   content: string;
   timestamp: Date;
+  isFollowUp?: boolean; // user message asked in the running conversation
   toolCalls?: ToolCallData[];
   reasoning?: string; // AI's reasoning text before tool calls
   sources?: SourceInfo[]; // Every section the judge received
@@ -157,6 +169,7 @@ export interface ChatState {
   currentSources: SourceInfo[]; // Sources accumulated during streaming
   currentCitations: SourceInfo[]; // Cited sources from the citations event
   currentTranscript: Transcript | null; // Transcript from done event
+  conversation: Conversation | null; // From the last done event; sent back with a follow-up
   error: string | null;
 }
 
@@ -169,5 +182,6 @@ export const initialChatState: ChatState = {
   currentSources: [],
   currentCitations: [],
   currentTranscript: null,
+  conversation: null,
   error: null,
 };

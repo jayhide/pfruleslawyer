@@ -5,9 +5,19 @@ interface QueryInputProps {
   onSubmit: (question: string) => void;
   isLoading: boolean;
   onAbort?: () => void;
+  canFollowUp?: boolean; // a ruling exists to follow up on
+  followUp?: boolean; // next question continues the conversation
+  onFollowUpChange?: (followUp: boolean) => void;
 }
 
-export function QueryInput({ onSubmit, isLoading, onAbort }: QueryInputProps) {
+export function QueryInput({
+  onSubmit,
+  isLoading,
+  onAbort,
+  canFollowUp = false,
+  followUp = false,
+  onFollowUpChange,
+}: QueryInputProps) {
   const [input, setInput] = useState('');
   const textareaRef = useRef<HTMLTextAreaElement>(null);
 
@@ -35,8 +45,38 @@ export function QueryInput({ onSubmit, isLoading, onAbort }: QueryInputProps) {
     }
   };
 
+  const asksFollowUp = canFollowUp && followUp;
+
   return (
     <div className="border-t border-gray-200 bg-white p-4">
+      {canFollowUp && (
+        <div className="flex items-center justify-between max-w-4xl mx-auto mb-2 text-sm">
+          <span className="text-gray-600">
+            {asksFollowUp
+              ? 'Following up on the ruling above. The lawyer keeps its sources and can search for more.'
+              : 'Asking a new question. The lawyer starts from a fresh search.'}
+          </span>
+          <label className="flex items-center gap-2 text-gray-700 cursor-pointer select-none">
+            <span>Follow up</span>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={asksFollowUp}
+              aria-label="Ask as a follow-up to the ruling above"
+              onClick={() => onFollowUpChange?.(!followUp)}
+              className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${
+                asksFollowUp ? 'bg-primary-600' : 'bg-gray-200'
+              }`}
+            >
+              <span
+                className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                  asksFollowUp ? 'translate-x-6' : 'translate-x-1'
+                }`}
+              />
+            </button>
+          </label>
+        </div>
+      )}
       <div className="flex gap-3 items-end max-w-4xl mx-auto">
         <div className="flex-1 relative">
           <textarea
@@ -44,7 +84,7 @@ export function QueryInput({ onSubmit, isLoading, onAbort }: QueryInputProps) {
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={handleKeyDown}
-            placeholder="Ask a rules question..."
+            placeholder={asksFollowUp ? 'Ask a follow-up question...' : 'Ask a rules question...'}
             disabled={isLoading}
             rows={1}
             className="w-full resize-none rounded-xl border border-gray-300 px-4 py-3 pr-12 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent disabled:bg-gray-50 disabled:text-gray-500"

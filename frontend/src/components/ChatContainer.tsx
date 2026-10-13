@@ -53,9 +53,13 @@ export function ChatContainer({ state, showReasoning, showTranscript }: ChatCont
         <WelcomeMessage />
       ) : (
         <div className="max-w-4xl mx-auto px-4 py-6">
-          {state.messages.map((message) =>
+          {state.messages.map((message, i) =>
             message.role === 'user' ? (
-              <UserMessage key={message.id} content={message.content} />
+              <UserMessage
+                key={message.id}
+                content={message.content}
+                startsConversation={i > 0 && !message.isFollowUp}
+              />
             ) : (
               <AssistantMessage
                 key={message.id}
