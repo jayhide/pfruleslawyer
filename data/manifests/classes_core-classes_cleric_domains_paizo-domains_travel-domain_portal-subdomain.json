@@ -1,0 +1,16 @@
+{
+  "file": "portal-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/travel-domain/portal-subdomain/",
+  "source_name": "Cleric Subdomain: Portal",
+  "sections": [
+    {
+      "id": "portal_subdomain",
+      "title": "Portal Subdomain",
+      "anchor_heading": "# Portal",
+      "description": "The Portal Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

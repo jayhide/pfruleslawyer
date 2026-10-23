@@ -1,0 +1,15 @@
+{
+  "file": "strength-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/strength-domain/",
+  "source_name": "Cleric Domain: Strength Domain",
+  "sections": [
+    {
+      "id": "strength_domain",
+      "title": "Strength Domain",
+      "anchor_heading": "# Strength Domain",
+      "description": "The Strength Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

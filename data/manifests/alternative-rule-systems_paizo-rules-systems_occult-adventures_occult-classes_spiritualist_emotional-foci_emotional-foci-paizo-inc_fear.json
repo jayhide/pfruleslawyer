@@ -1,0 +1,20 @@
+{
+  "file": "fear.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/spiritualist/emotional-foci/emotional-foci-paizo-inc/fear/",
+  "source_name": "Phantom Emotional Focus: Fear",
+  "sections": [
+    {
+      "id": "fear",
+      "title": "Fear Emotional Focus",
+      "anchor_heading": "# Fear",
+      "description": "The spiritualist phantom emotional focus Fear Emotional Focus: skills, saves and the phantom's abilities by level.",
+      "keywords": [],
+      "aliases": [
+        "Fear Phantom",
+        "Fear Focus"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Emotional Foci"
+}

@@ -15,6 +15,7 @@ from pfruleslawyer.preprocessing import (
     load_config,
     url_to_manifest_filename,
     get_urls_to_process,
+    unmatched_entry_urls,
     process_url,
 )
 
@@ -222,7 +223,7 @@ def main():
     if args.stats:
         print(f"\nMatched {len(url_mode_map)} URLs:")
         by_category: dict[str, list[str]] = {}
-        for url, (mode, category, _, _) in url_mode_map.items():
+        for url, (mode, category, _, _, _) in url_mode_map.items():
             if category not in by_category:
                 by_category[category] = []
             by_category[category].append(url)
@@ -265,7 +266,7 @@ def main():
 
     success_count = 0
     for i, url in enumerate(urls_to_process, 1):
-        mode, category, source_name, name_prefix = url_mode_map[url]
+        mode, category, source_name, name_prefix, options = url_mode_map[url]
 
         if args.verbose:
             print(f"\n[{i}/{len(urls_to_process)}] ({category})")
@@ -283,7 +284,8 @@ def main():
             timeout=args.timeout,
             verbose=args.verbose,
             dry_run=args.dry_run,
-            modifier=modifier
+            modifier=modifier,
+            options=options,
         )
 
         if success:

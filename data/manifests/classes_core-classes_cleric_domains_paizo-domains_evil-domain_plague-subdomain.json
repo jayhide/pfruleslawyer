@@ -1,0 +1,16 @@
+{
+  "file": "plague-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/evil-domain/plague-subdomain/",
+  "source_name": "Cleric Subdomain: Plague",
+  "sections": [
+    {
+      "id": "plague_subdomain",
+      "title": "Plague Subdomain",
+      "anchor_heading": "# Plague",
+      "description": "The Plague Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,142 @@
+{
+  "file": "occult-skill-unlocks.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/occult-skill-unlocks/",
+  "sections": [
+    {
+      "id": "occult_skill_unlocks_overview",
+      "title": "Occult Skill Unlocks Overview",
+      "anchor_heading": "# Occult Skill Unlocks",
+      "description": "Introduces occult skill unlocks, esoteric uses of existing skills available to characters who cast psychic spells or have the Psychic Sensitivity feat. The user must be trained in the skill, cannot take 10, and is limited to using each unlock once per day or per week.",
+      "keywords": [
+        "Occult Skill Unlocks",
+        "skill unlock",
+        "Psychic Sensitivity",
+        "psychic spells",
+        "trained skill requirement",
+        "cannot take 10",
+        "once per day or week limit",
+        "automatic writing",
+        "dowsing",
+        "faith healing",
+        "hypnotism",
+        "phrenology",
+        "prognostication",
+        "psychometry",
+        "read aura"
+      ],
+      "end_at_heading": "### Automatic Writing (Linguistics) {#automatic_writing_linguistics}"
+    },
+    {
+      "id": "automatic_writing_linguistics",
+      "title": "Automatic Writing (Linguistics)",
+      "anchor_heading": "### Automatic Writing (Linguistics) {#automatic_writing_linguistics}",
+      "description": "Using Linguistics to produce mysterious writing that works like augury or divination, with DCs, rank requirements, and chance of coherent results. Once per week, 1 hour.",
+      "keywords": [
+        "automatic writing",
+        "Linguistics",
+        "augury",
+        "divination",
+        "occult skill unlock"
+      ]
+    },
+    {
+      "id": "dowsing_survival",
+      "title": "Dowsing (Survival)",
+      "anchor_heading": "### Dowsing (Survival) {#dowsing_survival}",
+      "description": "Using Survival to locate water, graves, or metals and gems with a dowsing rod; range, DCs, time, and retry rules.",
+      "keywords": [
+        "dowsing",
+        "dowsing rod",
+        "Survival",
+        "find water",
+        "grave dowsing",
+        "locate metal and gems"
+      ]
+    },
+    {
+      "id": "faith_healing_heal",
+      "title": "Faith Healing (Heal)",
+      "anchor_heading": "### Faith Healing (Heal) {#faith_healing_heal}",
+      "description": "Using Heal to restore vitality (suppress ability damage), suspend afflictions, or permanently remove afflictions, with DCs, durations, and limits.",
+      "keywords": [
+        "faith healing",
+        "Heal",
+        "restore vitality",
+        "suspend affliction",
+        "remove affliction",
+        "ability damage"
+      ]
+    },
+    {
+      "id": "hypnotism_diplomacy",
+      "title": "Hypnotism (Diplomacy)",
+      "anchor_heading": "### Hypnotism (Diplomacy) {#hypnotism_diplomacy}",
+      "description": "Using Diplomacy to hypnotize a subject to implant a suggestion or recall memories; DC based on Will save, durations, and retry rules.",
+      "keywords": [
+        "hypnotism",
+        "Diplomacy",
+        "implant suggestion",
+        "recall memory",
+        "trance",
+        "compulsion"
+      ]
+    },
+    {
+      "id": "phrenology_knowledge_arcana",
+      "title": "Phrenology (Knowledge [arcana])",
+      "anchor_heading": "### Phrenology (Knowledge [arcana]) {#phrenology_knowledge_arcana}",
+      "description": "Examining a creature's skull with Knowledge (arcana) to learn race, age, gender, alignment, class, and level or HD; valid targets, DC table, retry.",
+      "keywords": [
+        "phrenology",
+        "Knowledge arcana",
+        "skull",
+        "determine alignment",
+        "determine class",
+        "Hit Dice"
+      ]
+    },
+    {
+      "id": "prognostication_sense_motive",
+      "title": "Prognostication (Sense Motive)",
+      "anchor_heading": "### Prognostication (Sense Motive) {#prognostication_sense_motive}",
+      "description": "Folk divination using Sense Motive to learn a creature's alignment, class, level, and fortune (as augury); DC table, retry, and circumstance bonus from special items.",
+      "keywords": [
+        "prognostication",
+        "Sense Motive",
+        "folk divination",
+        "fortune",
+        "augury",
+        "cartomancy"
+      ]
+    },
+    {
+      "id": "psychometry_appraise",
+      "title": "Psychometry (Appraise)",
+      "anchor_heading": "### Psychometry (Appraise) {#psychometry_appraise}",
+      "description": "Using Appraise to read psychic impressions from objects or places; DC 15, information gained, failure effects, and interaction with charge object and implant false reading.",
+      "keywords": [
+        "psychometry",
+        "Appraise",
+        "psychic imprint",
+        "charge object",
+        "implant false reading"
+      ]
+    },
+    {
+      "id": "read_aura_perception",
+      "title": "Read Aura (Perception)",
+      "anchor_heading": "### Read Aura (Perception) {#read_aura_perception}",
+      "description": "Using Perception to read alignment, emotion, health, or magic auras of creatures and objects; range, DC table, effects of each aura type, and retry.",
+      "keywords": [
+        "read aura",
+        "Perception",
+        "alignment aura",
+        "emotion aura",
+        "health aura",
+        "magic aura"
+      ]
+    }
+  ],
+  "source_name": "Occult Skill Unlocks",
+  "category": "Core Rules"
+}

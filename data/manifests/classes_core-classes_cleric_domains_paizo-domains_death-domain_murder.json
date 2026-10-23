@@ -1,0 +1,16 @@
+{
+  "file": "murder.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/death-domain/murder/",
+  "source_name": "Cleric Subdomain: Murder",
+  "sections": [
+    {
+      "id": "murder",
+      "title": "Murder Subdomain",
+      "anchor_heading": "# Murder",
+      "description": "The Murder Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

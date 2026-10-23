@@ -1,0 +1,16 @@
+{
+  "file": "wind.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/air-domain/wind/",
+  "source_name": "Cleric Subdomain: Wind",
+  "sections": [
+    {
+      "id": "wind",
+      "title": "Wind Subdomain",
+      "anchor_heading": "# Wind",
+      "description": "The Wind Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

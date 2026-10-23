@@ -1,0 +1,16 @@
+{
+  "file": "azata.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/good-domain/azata/",
+  "source_name": "Cleric Subdomain: Azata",
+  "sections": [
+    {
+      "id": "azata",
+      "title": "Azata Subdomain",
+      "anchor_heading": "# Azata",
+      "description": "The Azata Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

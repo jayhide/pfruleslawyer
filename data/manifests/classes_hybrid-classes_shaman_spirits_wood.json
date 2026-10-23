@@ -1,0 +1,19 @@
+{
+  "file": "wood.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/wood/",
+  "source_name": "Shaman Spirit: Wood",
+  "sections": [
+    {
+      "id": "wood",
+      "title": "Wood Spirit",
+      "anchor_heading": "# Wood",
+      "description": "The shaman Wood Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Wood Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

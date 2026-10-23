@@ -1,0 +1,15 @@
+{
+  "file": "law-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/law-domain/",
+  "source_name": "Cleric Domain: Law Domain",
+  "sections": [
+    {
+      "id": "law_domain",
+      "title": "Law Domain",
+      "anchor_heading": "# Law Domain",
+      "description": "The Law Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

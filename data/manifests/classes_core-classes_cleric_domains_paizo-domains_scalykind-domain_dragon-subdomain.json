@@ -1,0 +1,16 @@
+{
+  "file": "dragon-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/scalykind-domain/dragon-subdomain/",
+  "source_name": "Cleric Subdomain: Dragon",
+  "sections": [
+    {
+      "id": "dragon_subdomain",
+      "title": "Dragon Subdomain",
+      "anchor_heading": "# Dragon",
+      "description": "The Dragon Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

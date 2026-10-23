@@ -1,0 +1,19 @@
+{
+  "file": "occult.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/mysteries/paizo-oracle-mysteries/occult/",
+  "source_name": "Oracle Mystery: Occult",
+  "sections": [
+    {
+      "id": "occult",
+      "title": "Occult Mystery",
+      "anchor_heading": "# Occult",
+      "description": "The oracle Occult Mystery: class skills, bonus spells, revelations and final revelation.",
+      "keywords": [],
+      "aliases": [
+        "Occult Oracle"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Mysteries"
+}

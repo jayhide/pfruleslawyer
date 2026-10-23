@@ -1,0 +1,16 @@
+{
+  "file": "fear.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/evil-domain/fear/",
+  "source_name": "Cleric Subdomain: Fear",
+  "sections": [
+    {
+      "id": "fear",
+      "title": "Fear Subdomain",
+      "anchor_heading": "# Fear",
+      "description": "The Fear Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

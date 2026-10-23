@@ -31,6 +31,10 @@ The 6,536 pages under `/bestiary/monster-listings/` are a mix: 3,000-odd first-p
 
 `monster_title_and_aliases()` adds the other names a question might use as `aliases`, which the title index also answers to: the comma-flipped H1 ("Nalfeshnee Demon", "Giant Crab"), a parenthetical that is an alternate name ("Barbazu" for "Bearded Devil (Barbazu)", which then becomes the title "Bearded Devil"), and a name minus its qualifier. A parenthetical counts as an alternate name when it has no digits or commas, no form/variant word, and, if a single word, is not an English word spaCy knows (`Lemmatizer.is_known_word()`): "Barbazu" and "Kayal" are names, "(Giant)", "(Envy)" and "(Human Form)" are qualifiers and stay in the title. 805 of the 3,086 monsters have aliases. 39 titles are shared by two pages (the same monster at two URLs after a site reorganization, or a variant page whose statblock keeps the base name); both are returned on a match.
 
+## Class Option Pages (template mode)
+
+The option pages behind class features (a cleric domain, an oracle mystery, a slayer talent) are indexed title-only by `process_markdown_template()`, one section per page, no LLM. Besides the H1, an entry can shape the title: `title_suffix` qualifies a bare name ("Battle" -> "Battle Mystery"; `apply_title_suffix()` skips names that already end with it), `strip_parenthetical` drops a trailing qualifier (`strip_trailing_parenthetical()`), and `alias_templates` adds further title-index keys from the bare name ("{name} Oracle" -> "Battle Oracle"; an alias that only extends the title is dropped). A suffixed section carries `index_anchor: false`, which tells the vector store not to index its bare H1 as a title key. Ability tags, including qualified ones like "(Ex; Samsaran)", and footnote asterisks ("Bleeding Attack\*") are always removed (`strip_ability_type_suffix()`, `strip_markdown_footnote()`). `from_db.template_options()` collects these fields from the entry and `get_urls_to_process()` carries them as the fifth element of each URL's tuple. Entries can also take `depth` (`url_depth_below()`): since a glob `*` matches across slashes, `depth: 1` restricts a pattern to a folder's direct children and `depth: 2` to the pages nested one level further (domains vs subdomains). `CATEGORY_DESCRIPTION_TEMPLATES` has a description template per option category for the rerankers.
+
 ## Section Size Limit and Deterministic Splitting
 
 The chunking prompt favours large topics, which on chapter-scale pages produced sections of 20k to 300k characters (a 72k "Spell Descriptions" section holding Components, Range, Duration and the rest as sub-headings). `MAX_SECTION_CHARS` (15,000) in `prompts.py` is the limit.
@@ -44,6 +48,8 @@ Asking the LLM to re-chunk such pages was tried and rejected: it regrouped secti
 - The LLM writes only descriptions and keywords for the new children (`SUBSECTION_METADATA_PROMPT`, batched 25 at a time, 4,000-character excerpts). On failure the child keeps a title-derived description.
 
 The split runs automatically in `process_url()` for `full`, `simple` and `class` modes, and across existing manifests with `pfrules-preprocess --split-oversized` (use `--dry-run -v` to preview). Categories with `semantic_weight: 0` are skipped because that content is looked up by title and delivered whole.
+
+Full-mode calls allow `FULL_MODE_MAX_TOKENS` (32,768) output tokens, and thinking tokens count against that budget. The 566k-character Animal Companions page (355 headings) produced a 23k-character JSON that was cut off at the old 16k limit, which surfaced as a JSON parse error; a response that stops on `max_tokens` now raises a `ValueError` saying so.
 
 The chunking prompt also receives a **Document Outline** (each heading with its content size, oversized ones flagged) and a size guideline, and `process_markdown_full()` warns when chapter-scale sections come back, but it no longer retries.
 
@@ -64,7 +70,8 @@ The chunking prompt also receives a **Document Outline** (each heading with its 
 - `split_manifest()` - Both of the above, in place, for one manifest
 - `split_existing_manifests()` - Batch over the manifests directory (`--split-oversized`)
 - `process_markdown_simple()` - Single section with summary
-- `process_markdown_template()` - No-LLM template processing
+- `process_markdown_template()` - No-LLM template processing (`title_suffix`, `strip_parenthetical`, `alias_templates`)
+- `strip_trailing_parenthetical()`, `strip_markdown_footnote()`, `apply_title_suffix()` - Title shaping for option pages
 - `process_markdown_faq()` - FAQ Q&A extraction
 - `process_markdown_class()` - Class document processing
 - `process_markdown_race()` - Race page processing (standard traits, alternate traits, favored class)
@@ -83,7 +90,10 @@ The chunking prompt also receives a **Document Outline** (each heading with its 
 ### from_db.py
 - `load_config()` - Load config from YAML file
 - `process_url()` - Process single URL to manifest
-- `get_urls_to_process()` - Resolve URLs from config patterns
+- `get_urls_to_process()` - Resolve URLs from config patterns to `(mode, category, source_name, name_prefix, options)`
+- `template_options()` - The template title options an entry sets
+- `url_depth_below()` - Path segments below a pattern's base, for the `depth` entry option
+- `unmatched_entry_urls()` - Exact `url`/`urls` in the config that name no cached page (case, trailing slash); printed by `--stats`
 - `is_index_page()` - Check if URL is an index page for auto-exclusion
 - `matches_relative_exclude()` - Check if URL matches a relative exclude pattern
 - `passes_content_filters()` / `filter_matched_by_content()` - Apply an entry's `first_party_only` / `require_statblock` filters to the cached pages

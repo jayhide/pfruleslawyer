@@ -1,0 +1,19 @@
+{
+  "file": "tranquility.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/psychic/psychic-disciplines/psychic-disciplines-paizo-inc/tranquility/",
+  "source_name": "Psychic Discipline: Tranquility",
+  "sections": [
+    {
+      "id": "tranquility",
+      "title": "Tranquility Discipline",
+      "anchor_heading": "# Tranquility",
+      "description": "The psychic Tranquility Discipline: its phrenic pool ability, discipline spells and discipline powers.",
+      "keywords": [],
+      "aliases": [
+        "Tranquility Psychic Discipline"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Psychic Disciplines"
+}

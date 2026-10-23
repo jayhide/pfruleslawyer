@@ -76,6 +76,9 @@ pfruleslawyer/
 │   ├── manifests/               # Section manifests (JSON)
 │   └── vectordb/                # ChromaDB passages + sections.json + lemmatized indices
 │
+├── docs/                        # Project notes
+│   └── content-coverage-audit.md  # What d20pfsrd content is indexed, what is missing, what is skipped
+│
 ├── tests/                       # Test suite
 │   ├── unit/                    # Unit tests
 │   └── integration/             # Integration tests
@@ -106,10 +109,10 @@ poetry run python -m spacy download en_core_web_sm
 ```bash
 poetry run pfrules "How does grappling work?"  # Ask a rules question
 poetry run pfrules --lookup "How does grappling work?"  # Matching sections with snippets, no LLM
+poetry run pfrules --cite "Can I cast a spell while grappled?"  # Judge's research as verbatim quotes, no ruling
 poetry run pfrules-vectordb --build            # Build search index
 poetry run pfrules-preprocess -v               # Process markdown to manifests
 poetry run pfrules-db stats                    # Database statistics
-poetry run pfrules --cite "Can I cast a spell while grappled?"  # Judge's research as verbatim quotes, no ruling
 poetry run pfrules-bench                       # Compare rerankers on hard queries
 poetry run pfrules-server                      # Start web server
 ```
@@ -135,7 +138,9 @@ Root `package.json` provides convenience scripts (`build`, `dev`, `type-check`, 
 
 **Scraping Pipeline** - Scripts in `scraper/` discover URLs, fetch HTML, and convert to markdown. See `scraper/CLAUDE.md`.
 
-**Preprocessing** - LLM-powered section extraction from markdown into manifests. Spells, feats, items and monster statblocks are indexed title-only without an LLM. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
+**Preprocessing** - LLM-powered section extraction from markdown into manifests. Spells, feats, items, magic weapon and armor special abilities, monster statblocks and class feature options (domains, mysteries, talents, schools...) are indexed title-only without an LLM. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
+
+**Content coverage** - `docs/content-coverage-audit.md` lists which parts of d20pfsrd are indexed, which first-party areas are still missing (specific magic items, rings, rods, staves, afflictions, traits...), and which were left out on purpose (optional subsystems, third-party content). Occult Adventures is included; Mythic is not.
 
 **Vector Search** - Semantic search over rules using ChromaDB embeddings. See `src/pfruleslawyer/search/CLAUDE.md`.
 
@@ -143,13 +148,13 @@ Root `package.json` provides convenience scripts (`build`, `dev`, `type-check`, 
 
 **Lookup mode** - The same search without the judge: the ranked sections come back directly, each with the passage most relevant to the question, for users who want a fast link to the rules and will make the ruling themselves. `pfrules --lookup`, `POST /api/lookup`, and the Ruling/Lookup switch in the web UI. An optional extractive tier has Claude Haiku pick verbatim quotes, verified against the text (`--extract`, `extractive`, "Quote with Haiku"). See `src/pfruleslawyer/search/CLAUDE.md` (snippet selection) and `src/pfruleslawyer/rag/CLAUDE.md`.
 
+**Cite mode** - Between lookup and a ruling: the judge runs its full research loop (follow-up searches, link following, follow-up questions) but returns verified verbatim quotations grouped by section, each with a short label and a deep link, instead of a ruling. Lookup mode fails on questions whose answer is spread over several rules or turns on a term the top results only reference; cite mode fixes that at the judge's cost (8-13s, $0.02-0.06 with Sonnet). `pfrules --cite`, `POST /api/cite`, and the Cite position of the Ruling/Lookup/Cite switch in the web UI. See `src/pfruleslawyer/rag/CLAUDE.md`, "Cite mode".
+
 ## Module Documentation
 
 Each directory contains its own CLAUDE.md with detailed documentation:
 
 | Directory | Description |
-**Cite mode** - Between lookup and a ruling: the judge runs its full research loop (follow-up searches, link following, follow-up questions) but returns verified verbatim quotations grouped by section, each with a short label and a deep link, instead of a ruling. Lookup mode fails on questions whose answer is spread over several rules or turns on a term the top results only reference; cite mode fixes that at the judge's cost (8-13s, $0.02-0.06 with Sonnet). `pfrules --cite`, `POST /api/cite`, and the Cite position of the Ruling/Lookup/Cite switch in the web UI. See `src/pfruleslawyer/rag/CLAUDE.md`, "Cite mode".
-
 |-----------|-------------|
 | `src/pfruleslawyer/` | Main Python package |
 | `src/pfruleslawyer/core/` | Domain models (Section, HtmlCacheDB) |

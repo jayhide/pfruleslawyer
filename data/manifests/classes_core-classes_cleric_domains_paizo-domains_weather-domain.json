@@ -1,0 +1,15 @@
+{
+  "file": "weather-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/weather-domain/",
+  "source_name": "Cleric Domain: Weather Domain",
+  "sections": [
+    {
+      "id": "weather_domain",
+      "title": "Weather Domain",
+      "anchor_heading": "# Weather Domain",
+      "description": "The Weather Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

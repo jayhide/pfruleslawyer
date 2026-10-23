@@ -1,0 +1,16 @@
+{
+  "file": "aristocracy-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/nobility-domain/aristocracy-subdomain/",
+  "source_name": "Cleric Subdomain: Aristocracy",
+  "sections": [
+    {
+      "id": "aristocracy_subdomain",
+      "title": "Aristocracy Subdomain",
+      "anchor_heading": "# Aristocracy",
+      "description": "The Aristocracy Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

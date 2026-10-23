@@ -1,0 +1,16 @@
+{
+  "file": "thought.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/knowledge-domain/thought/",
+  "source_name": "Cleric Subdomain: Thought",
+  "sections": [
+    {
+      "id": "thought",
+      "title": "Thought Subdomain",
+      "anchor_heading": "# Thought",
+      "description": "The Thought Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

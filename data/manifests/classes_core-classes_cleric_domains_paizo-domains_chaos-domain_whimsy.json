@@ -1,0 +1,16 @@
+{
+  "file": "whimsy.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/chaos-domain/whimsy/",
+  "source_name": "Cleric Subdomain: Whimsy",
+  "sections": [
+    {
+      "id": "whimsy",
+      "title": "Whimsy Subdomain",
+      "anchor_heading": "# Whimsy",
+      "description": "The Whimsy Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "ash.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/fire-domain/ash/",
+  "source_name": "Cleric Subdomain: Ash",
+  "sections": [
+    {
+      "id": "ash",
+      "title": "Ash Subdomain",
+      "anchor_heading": "# Ash",
+      "description": "The Ash Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

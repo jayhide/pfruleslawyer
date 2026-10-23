@@ -1,0 +1,19 @@
+{
+  "file": "stone.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/stone/",
+  "source_name": "Shaman Spirit: Stone",
+  "sections": [
+    {
+      "id": "stone",
+      "title": "Stone Spirit",
+      "anchor_heading": "# Stone",
+      "description": "The shaman Stone Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Stone Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

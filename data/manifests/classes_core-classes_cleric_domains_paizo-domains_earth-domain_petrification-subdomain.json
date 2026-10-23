@@ -1,0 +1,16 @@
+{
+  "file": "petrification-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/earth-domain/petrification-subdomain/",
+  "source_name": "Cleric Subdomain: Petrification",
+  "sections": [
+    {
+      "id": "petrification_subdomain",
+      "title": "Petrification Subdomain",
+      "anchor_heading": "# Petrification",
+      "description": "The Petrification Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,171 @@
+{
+  "file": "witch-patrons.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/witch/witch-patrons/",
+  "sections": [
+    {
+      "id": "witch_patron_themes_and_spells",
+      "title": "Witch Patron Themes and Spells Table",
+      "anchor_heading": "# Witch Patrons",
+      "description": "Explains that a witch chooses a patron at 1st level when she gains her familiar. The patron adds spells to her spells known and to the familiar's stored spells at 2nd level and every two levels after. Includes the Patron Themes and Spells table, which lists the spells each patron theme grants at levels 2 through 18 (e.g., Agility, Ancestors, Animals, Aurora).",
+      "keywords": [
+        "witch patron",
+        "patron theme",
+        "Patron Themes and Spells table",
+        "patron spells",
+        "witch spells known",
+        "familiar spell list",
+        "Witch Patron Themes and Spells Table",
+        "Agility patron",
+        "Ancestors patron",
+        "Animals patron",
+        "Aurora patron"
+      ],
+      "end_at_heading": "### Special Patrons {#special_patrons}"
+    },
+    {
+      "id": "special_patrons_overview",
+      "title": "Special Patrons Overview",
+      "anchor_heading": "### Special Patrons {#special_patrons}",
+      "description": "General rules for special patrons: they swap out spells of a patron theme at specific levels and grant a hex and drawback at 1st level. A witch cannot change patron or attack the patron without losing spellcasting, hexes, and familiar.",
+      "keywords": [
+        "special patron",
+        "change patron",
+        "lose spellcasting",
+        "patron drawback",
+        "patron hex"
+      ]
+    },
+    {
+      "id": "celestial_agenda",
+      "title": "Celestial Agenda Patron",
+      "anchor_heading": "#### Celestial Agenda {#celestial_agenda}",
+      "description": "Special patron from good celestials: ward hex, must be good alignment, -2 penalty on deceptive/threatening skill checks. Themes Endurance, Healing, Light, Portents; bonus spells castigate, rebuke, greater planar ally.",
+      "keywords": [
+        "Celestial Agenda",
+        "ward hex",
+        "castigate",
+        "rebuke",
+        "good alignment"
+      ]
+    },
+    {
+      "id": "the_condition_of_all",
+      "title": "The Condition of All Patron",
+      "anchor_heading": "#### The Condition of All {#the_condition_of_all}",
+      "description": "Special aeon patron: scar hex, lose spellcasting and hexes if alignment changes. Themes Elements, Time, Transformation, Wisdom; bonus spells forbid action, dismissal, geas/quest.",
+      "keywords": [
+        "The Condition of All",
+        "aeon",
+        "scar hex",
+        "alignment change",
+        "forbid action"
+      ]
+    },
+    {
+      "id": "empath_patron",
+      "title": "Empath Patron",
+      "anchor_heading": "#### Empath {#empath}",
+      "description": "Special patron of collective living experience: tongues hex, -5 penalty on saves against emotion effects. Themes Ancestors, Mind, Spirits, Wisdom; bonus spells burst of insight, analyze aura, retrocognition.",
+      "keywords": [
+        "Empath",
+        "tongues hex",
+        "emotion effects",
+        "burst of insight",
+        "retrocognition"
+      ]
+    },
+    {
+      "id": "fey_gifts",
+      "title": "Fey Gifts Patron",
+      "anchor_heading": "#### Fey Gifts {#fey_gifts}",
+      "description": "Special fey patron: charm hex, GM can force a daily reroll taking the worse result. Themes Agility, Enchantment, Trickery, Winter; bonus spells disguise self, hideous laughter, irresistible dance.",
+      "keywords": [
+        "Fey Gifts",
+        "charm hex",
+        "reroll",
+        "irresistible dance",
+        "fey patron"
+      ]
+    },
+    {
+      "id": "green_whispers",
+      "title": "Green Whispers Patron",
+      "anchor_heading": "#### Green Whispers {#green_whispers}",
+      "description": "Special nature patron: feral speech hex, iron/steel contact deals damage and metal armor prevents casting. Themes Animals, Endurance, Moon, Transformation; bonus spells entangle, plant growth, tree stride.",
+      "keywords": [
+        "Green Whispers",
+        "feral speech hex",
+        "iron",
+        "steel",
+        "metal armor",
+        "plant growth"
+      ]
+    },
+    {
+      "id": "hags_calling",
+      "title": "Hag's Calling Patron",
+      "anchor_heading": "#### Hag\u2019s Calling {#hags_calling}",
+      "description": "Special hag patron: coven hex, cannot use or benefit from aid another. Themes Moon, Plague, Shadow, Vengeance; bonus spells disguise self, sending, commune.",
+      "keywords": [
+        "Hag's Calling",
+        "coven hex",
+        "aid another",
+        "hag",
+        "sending"
+      ]
+    },
+    {
+      "id": "infernal_contract",
+      "title": "Infernal Contract Patron",
+      "anchor_heading": "#### Infernal Contract {#infernal_contract}",
+      "description": "Special daemon/demon/devil patron: misfortune hex, daily self-damage when preparing spells that increases every 5 levels, soul goes to Abaddon/Abyss/Hell. Themes Enchantment, Strength, Trickery, Vengeance; planar ally bonus spells.",
+      "keywords": [
+        "Infernal Contract",
+        "misfortune hex",
+        "self-damage",
+        "planar ally",
+        "daemon",
+        "devil",
+        "demon"
+      ]
+    },
+    {
+      "id": "touched_by_the_outer_gods",
+      "title": "Touched by the Outer Gods Patron",
+      "anchor_heading": "#### Touched by the Outer Gods {#touched_by_the_outer_gods}",
+      "description": "Special alien patron: unnerve beasts hex, -2 on saves against confusion and emotion effects and always affected at least 1 round. Themes Insanity, Occult, Stars, Transformation; bonus spells lesser confusion, dreadscape, compelling rant.",
+      "keywords": [
+        "Touched by the Outer Gods",
+        "unnerve beasts hex",
+        "confusion",
+        "dreadscape",
+        "compelling rant"
+      ]
+    },
+    {
+      "id": "shadowbound",
+      "title": "Shadowbound Patron",
+      "anchor_heading": "#### Shadowbound {#shadowbound}",
+      "description": "Special Plane of Shadow patron: disguise hex, light blindness. Themes Death, Deception, Ethereal, Shadow; bonus spells shadow conjuration, shadow walk, greater shadow evocation.",
+      "keywords": [
+        "Shadowbound",
+        "disguise hex",
+        "light blindness",
+        "shadow conjuration",
+        "shadow walk"
+      ]
+    },
+    {
+      "id": "third_party_witch_patrons",
+      "title": "3rd Party Witch Patrons",
+      "anchor_heading": "### [3rd Party Witch Patrons](https://www.d20pfsrd.com/classes/base-classes/witch/witch-patrons-3rd-party-publishers/) {#3rd_party_witch_patrons}",
+      "description": "Link to witch patrons from third-party publishers.",
+      "keywords": [
+        "3rd party witch patrons",
+        "third-party patrons"
+      ]
+    }
+  ],
+  "source_name": "Witch Patrons",
+  "category": "Classes"
+}

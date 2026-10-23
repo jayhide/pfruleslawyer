@@ -1,0 +1,15 @@
+{
+  "file": "valor-inquisition.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/inquisitor/inquisitions/inquistions-paizo/valor-inquisition/",
+  "source_name": "Inquisition: Valor Inquisition",
+  "sections": [
+    {
+      "id": "valor_inquisition",
+      "title": "Valor Inquisition",
+      "anchor_heading": "# Valor Inquisition",
+      "description": "The inquisitor Valor Inquisition: its granted powers, as an alternative to a domain.",
+      "keywords": []
+    }
+  ],
+  "category": "Inquisitions"
+}

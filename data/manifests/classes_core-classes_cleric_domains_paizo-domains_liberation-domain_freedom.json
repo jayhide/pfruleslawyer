@@ -1,0 +1,16 @@
+{
+  "file": "freedom.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/liberation-domain/freedom/",
+  "source_name": "Cleric Subdomain: Freedom",
+  "sections": [
+    {
+      "id": "freedom",
+      "title": "Freedom Subdomain",
+      "anchor_heading": "# Freedom",
+      "description": "The Freedom Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

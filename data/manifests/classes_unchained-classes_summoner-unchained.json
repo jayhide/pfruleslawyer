@@ -1,0 +1,324 @@
+{
+  "file": "summoner-unchained.md",
+  "source_path": "https://www.d20pfsrd.com/classes/unchained-classes/summoner-unchained/",
+  "source_name": "Class: Unchained Summoner",
+  "category": "Classes",
+  "toc_content": "Contents\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spellcasting](#spellcasting)\n  + [Eidolon](#eidolon)\n  + [Life Link (Su)](#life_link_su)\n  + [Summon Monster I (Sp)](#summon_monster_i_sp)\n  + [Bond Senses (Su)](#bond_senses_su)\n  + [Shield Ally (Ex)](#shield_ally_ex)\n  + [Maker\u2019s Call (Su)](#maker8217s_call_su)\n  + [Transposition (Su)](#transposition_su)\n  + [Aspect (Su)](#aspect_su)\n  + [Greater Shield Ally (Su)](#greater_shield_ally_su)\n  + [Life Bond (Su)](#life_bond_su)\n  + [Merge Forms (Su)](#merge_forms_su)\n  + [Greater Aspect (Su)](#greater_aspect_su)\n  + [Twin Eidolon (Su)](#twin_eidolon_su)\n* [Alternative Capstone Ability](#alternative_capstone_ability)\n  + [Grand Eidolon (Su)](#grand_eidolon_su)",
+  "sections": [
+    {
+      "id": "unchained_summoner_overview",
+      "title": "Unchained Summoner (Class Overview)",
+      "anchor_heading": "# Unchained Summoner",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Overview of the Unchained Summoner class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "unchained summoner",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "unchained_summoner_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Unchained Summoner)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "The unchained summoner is proficient with simple weapons and light armor, and can cast summoner spells in light armor without arcane spell failure. Medium armor, heavy armor, or shields cause arcane spell failure on spells with somatic components. The feature also includes the Spells Known table.",
+      "keywords": [
+        "summoner armor proficiency",
+        "simple weapons",
+        "light armor",
+        "arcane spell failure",
+        "somatic component",
+        "medium armor",
+        "heavy armor",
+        "shield",
+        "spell failure chance",
+        "unchained summoner spells known table",
+        "spells known by level"
+      ]
+    },
+    {
+      "id": "unchained_summoner_spellcasting",
+      "title": "Spellcasting (Unchained Summoner)",
+      "anchor_heading": "#### Spellcasting {#spellcasting}",
+      "description": "The unchained summoner casts spontaneous arcane spells from his own spell list using Charisma, with a fixed number of spells known. He can swap one known spell at 5th level and every third level after that, and he casts cantrips at will.",
+      "keywords": [
+        "summoner spellcasting",
+        "spontaneous casting",
+        "unchained summoner spell list",
+        "Charisma spell DC",
+        "spells known",
+        "spells per day",
+        "bonus spells",
+        "swap known spell",
+        "retrain spell",
+        "cantrips",
+        "0-level spells",
+        "minimum Charisma to cast",
+        "no spell preparation",
+        "metamagic cantrip"
+      ]
+    },
+    {
+      "id": "unchained_summoner_eidolon",
+      "title": "Eidolon (Unchained Summoner)",
+      "anchor_heading": "#### Eidolon {#eidolon}",
+      "description": "The summoner summons an eidolon, an outsider with a chosen subtype, via a 1-minute ritual. The eidolon's stats and evolution pool scale with summoner level. It is sent away only at negative hit points equal to its Constitution score, it does not heal naturally, and it can touch creatures warded by protection from evil.",
+      "keywords": [
+        "eidolon",
+        "summon eidolon",
+        "eidolon subtype",
+        "evolution points",
+        "evolution pool",
+        "1 minute ritual",
+        "dismiss eidolon",
+        "eidolon alignment",
+        "eidolon hit points",
+        "eidolon does not heal naturally",
+        "eidolon death",
+        "banished eidolon",
+        "dispel magic eidolon",
+        "dismissal banishment",
+        "protection from evil",
+        "eidolon rune",
+        "eidolon appearance",
+        "summoner unconscious",
+        "unchained eidolon"
+      ]
+    },
+    {
+      "id": "unchained_summoner_life_link_su",
+      "title": "Life Link (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Life Link (Su) {#life_link_su}",
+      "description": "The summoner can sacrifice his own hit points as a free reaction to prevent damage that would send his eidolon home, at 1 prevented damage per hit point. The eidolon also loses current and maximum hit points when it is more than 100 feet away from the summoner, and it is sent home beyond 10,000 feet.",
+      "keywords": [
+        "life link",
+        "sacrifice hit points",
+        "prevent eidolon damage",
+        "eidolon distance",
+        "100 feet",
+        "1,000 feet",
+        "10,000 feet",
+        "eidolon hit point reduction",
+        "eidolon range limit",
+        "reaction without action",
+        "eidolon sent home",
+        "maximum hit points reduced"
+      ]
+    },
+    {
+      "id": "unchained_summoner_summon_monster_i_sp",
+      "title": "Summon Monster I (Sp) (Unchained Summoner)",
+      "anchor_heading": "#### Summon Monster I (Sp) {#summon_monster_i_sp}",
+      "description": "The summoner casts summon monster as a spell-like ability 3 + Cha modifier times per day, usable only while the eidolon is not summoned. It takes a standard action, lasts 1 minute per level, and the spell level rises every 2 levels from 3rd up to summon monster IX at 17th, with gate or summon monster IX at 19th.",
+      "keywords": [
+        "summon monster",
+        "summon monster I",
+        "summon monster IX",
+        "gate",
+        "spell-like ability",
+        "uses per day",
+        "3 + Charisma modifier",
+        "eidolon not summoned",
+        "1 minute per level",
+        "one summon at a time",
+        "item creation requirements",
+        "spell trigger",
+        "spell completion",
+        "summoned creatures duration",
+        "standard action summon"
+      ]
+    },
+    {
+      "id": "unchained_summoner_bond_senses_su",
+      "title": "Bond Senses (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Bond Senses (Su) {#bond_senses_su}",
+      "description": "As a standard action, the summoner shares all of his eidolon's senses for a number of rounds per day equal to his summoner level. There is no range limit, but both must be on the same plane. He can end it as a free action.",
+      "keywords": [
+        "bond senses",
+        "share senses",
+        "eidolon senses",
+        "see through eidolon",
+        "rounds per day",
+        "same plane",
+        "standard action",
+        "end as free action",
+        "sensory link"
+      ]
+    },
+    {
+      "id": "unchained_summoner_shield_ally_ex",
+      "title": "Shield Ally (Ex) (Unchained Summoner)",
+      "anchor_heading": "#### Shield Ally (Ex) {#shield_ally_ex}",
+      "description": "While within his eidolon's reach, the summoner gains a +2 shield bonus to AC and a +2 circumstance bonus on saving throws. The bonus is lost if the eidolon is grappled, helpless, paralyzed, stunned, or unconscious.",
+      "keywords": [
+        "shield ally",
+        "+2 shield bonus AC",
+        "+2 circumstance bonus saves",
+        "within eidolon reach",
+        "eidolon grappled",
+        "eidolon paralyzed",
+        "eidolon stunned",
+        "eidolon unconscious",
+        "summoner AC bonus"
+      ]
+    },
+    {
+      "id": "unchained_summoner_maker8217s_call_su",
+      "title": "Maker\u2019s Call (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Maker\u2019s Call (Su) {#maker8217s_call_su}",
+      "description": "As a standard action, the summoner calls his eidolon to his side with an effect like dimension door at his caster level. The eidolon appears adjacent to him, the use is wasted if it is out of range, and the ability starts at once per day with another use every four levels after 6th.",
+      "keywords": [
+        "maker's call",
+        "makers call",
+        "dimension door",
+        "teleport eidolon",
+        "call eidolon to side",
+        "uses per day",
+        "eidolon out of range",
+        "standard action",
+        "summon eidolon adjacent"
+      ]
+    },
+    {
+      "id": "unchained_summoner_transposition_su",
+      "title": "Transposition (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Transposition (Su) {#transposition_su}",
+      "description": "The summoner can use maker's call to swap places with his eidolon. If the eidolon is larger, the summoner can appear in any square it occupies, and the eidolon takes his former square or the closest one possible.",
+      "keywords": [
+        "transposition",
+        "swap locations",
+        "swap places with eidolon",
+        "maker's call",
+        "eidolon position",
+        "teleport swap",
+        "larger eidolon squares"
+      ]
+    },
+    {
+      "id": "unchained_summoner_aspect_su",
+      "title": "Aspect (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Aspect (Su) {#aspect_su}",
+      "description": "The summoner can divert up to 2 evolution points from the eidolon's pool to give himself evolutions. He must meet the requirements, cannot take ability increase, and can change them whenever he can change the eidolon's evolutions.",
+      "keywords": [
+        "aspect",
+        "divert evolution points",
+        "summoner evolutions",
+        "evolution pool",
+        "2 evolution points",
+        "ability increase evolution",
+        "evolution requirements",
+        "subtype requirement",
+        "summoner gains evolutions"
+      ]
+    },
+    {
+      "id": "unchained_summoner_greater_shield_ally_su",
+      "title": "Greater Shield Ally (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Greater Shield Ally (Su) {#greater_shield_ally_su}",
+      "description": "Allies within reach of the eidolon gain a +2 shield bonus to AC and a +2 circumstance bonus on saves. The bonuses increase to +4 for the summoner. It is lost if the eidolon is grappled, helpless, paralyzed, stunned, or unconscious.",
+      "keywords": [
+        "greater shield ally",
+        "ally bonus AC",
+        "+2 shield bonus allies",
+        "+4 summoner",
+        "circumstance bonus saves",
+        "eidolon reach",
+        "aura-like ally bonus",
+        "eidolon stunned",
+        "eidolon paralyzed"
+      ]
+    },
+    {
+      "id": "unchained_summoner_life_bond_su",
+      "title": "Life Bond (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Life Bond (Su) {#life_bond_su}",
+      "description": "While the eidolon has at least 1 hit point, damage that would reduce the summoner below 1 hit point (to 0) is transferred to the eidolon one point at a time. Death effects that don't deal damage, and spells like baleful polymorph, flesh to stone, and imprisonment, are unaffected.",
+      "keywords": [
+        "life bond",
+        "transfer damage to eidolon",
+        "excess damage",
+        "summoner protected from harm",
+        "damage redirected",
+        "eidolon negative hit points",
+        "Constitution score threshold",
+        "death effects",
+        "baleful polymorph",
+        "flesh to stone",
+        "imprisonment",
+        "non-damaging effects"
+      ]
+    },
+    {
+      "id": "unchained_summoner_merge_forms_su",
+      "title": "Merge Forms (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Merge Forms (Su) {#merge_forms_su}",
+      "description": "As a full-round action, the summoner merges with his eidolon along with his gear, becoming untargetable and protected for rounds per day equal to his level. He can cast spells by controlling the eidolon. If the eidolon is sent home while merged, he takes 4d6 damage and is stunned for 1 round.",
+      "keywords": [
+        "merge forms",
+        "merge with eidolon",
+        "inside eidolon",
+        "untargetable",
+        "suspended effects",
+        "full-round action",
+        "swift action to end",
+        "rounds per day",
+        "cast spells while merged",
+        "material components",
+        "ejected 4d6 damage",
+        "stunned 1 round",
+        "control eidolon"
+      ]
+    },
+    {
+      "id": "unchained_summoner_greater_aspect_su",
+      "title": "Greater Aspect (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Greater Aspect (Su) {#greater_aspect_su}",
+      "description": "Works like aspect, but the summoner can divert up to 6 evolution points to himself. The eidolon loses only 1 evolution point for every 2 points (or fraction) diverted.",
+      "keywords": [
+        "greater aspect",
+        "divert 6 evolution points",
+        "evolution pool cost",
+        "half cost evolution",
+        "summoner evolutions",
+        "aspect upgrade",
+        "evolution points reduced by half"
+      ]
+    },
+    {
+      "id": "unchained_summoner_twin_eidolon_su",
+      "title": "Twin Eidolon (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Twin Eidolon (Su) {#twin_eidolon_su}",
+      "description": "As a standard action, the summoner assumes his eidolon's shape, copying its evolutions, form, and abilities. His Str, Dex, and Con change to the eidolon's base scores. He keeps his class features and can stay in the form for a number of minutes per day equal to his level, in 1-minute increments.",
+      "keywords": [
+        "twin eidolon",
+        "assume eidolon form",
+        "polymorph into eidolon",
+        "copy evolutions",
+        "Strength Dexterity Constitution change",
+        "gear absorbed",
+        "minutes per day",
+        "1-minute increments",
+        "lose natural attacks",
+        "racial traits lost",
+        "retain class features",
+        "20th level capstone"
+      ]
+    },
+    {
+      "id": "unchained_summoner_grand_eidolon_su",
+      "title": "Grand Eidolon (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Grand Eidolon (Su) {#grand_eidolon_su}",
+      "description": "At 20th level, the eidolon gains 4 additional evolution points that the summoner can spend freely, ignoring subtype-based requirements.",
+      "keywords": [
+        "grand eidolon",
+        "4 additional evolution points",
+        "bonus evolution points",
+        "ignore subtype requirements",
+        "20th level capstone",
+        "eidolon evolution pool increase"
+      ]
+    }
+  ]
+}

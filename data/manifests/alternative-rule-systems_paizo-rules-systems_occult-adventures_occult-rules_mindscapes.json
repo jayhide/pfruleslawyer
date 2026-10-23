@@ -1,0 +1,177 @@
+{
+  "file": "mindscapes.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/mindscapes/",
+  "sections": [
+    {
+      "id": "mindscapes_overview",
+      "title": "Mindscapes Overview",
+      "anchor_heading": "# Mindscapes",
+      "description": "Introduces mindscapes as temporary constructs of the mind on the Astral Plane and distinguishes binary mindscapes (psychic duels, two participants, real-world perception retained) from immersive mindscapes (senses fully replaced). Explains the state of the physical body while the mind is in a mindscape: it takes no actions, loses its Dexterity bonus to AC, and is not helpless.",
+      "keywords": [
+        "mindscape",
+        "mindscapes overview",
+        "binary mindscape",
+        "immersive mindscape",
+        "psychic duel",
+        "Astral Plane",
+        "psychic avatar",
+        "body while in mindscape",
+        "loses Dexterity bonus to AC",
+        "not helpless"
+      ],
+      "end_at_heading": "### Binary Mindscapes {#binary_mindscapes}"
+    },
+    {
+      "id": "creation_and_control",
+      "title": "Creation and Control",
+      "anchor_heading": "### Creation and Control {#creation_and_control}",
+      "description": "Explains how a binary mindscape is created when two psychic creatures enter a mental confrontation, which requires the ability to cast instigate psychic duel. Participants can spend psychic energy on manifestations to damage the opponent or reshape the landscape, neither controls the mindscape, and it is overt, finite and harmful with otherwise normal traits.",
+      "keywords": [
+        "creation and control",
+        "binary mindscape",
+        "instigate psychic duel",
+        "psychic duel",
+        "manifestations",
+        "psychic energy",
+        "shared mental space",
+        "overt finite harmful",
+        "mindscape traits"
+      ]
+    },
+    {
+      "id": "binary_mindscapes_and_control",
+      "title": "Binary Mindscapes and Creation and Control",
+      "anchor_heading": "### Binary Mindscapes {#binary_mindscapes}",
+      "description": "Appearance of binary mindscapes used in psychic duels, how they are created (instigate psychic duel), shared control, manifestations, and their fixed traits.",
+      "keywords": [
+        "binary mindscape",
+        "instigate psychic duel",
+        "manifestations",
+        "psychic duel",
+        "shared mental space",
+        "psychic energy"
+      ]
+    },
+    {
+      "id": "immersive_mindscapes",
+      "title": "Immersive Mindscapes",
+      "anchor_heading": "### Immersive Mindscapes {#immersive_mindscapes}",
+      "description": "Immersive mindscapes: vivid, fully sensory mental worlds sculpted by the creator, who dictates traits; can fool targets using memories or desires.",
+      "keywords": [
+        "immersive mindscape",
+        "creator",
+        "fooled target",
+        "mindscape traits",
+        "memories"
+      ]
+    },
+    {
+      "id": "mindscape_traits",
+      "title": "Mindscape Traits",
+      "anchor_heading": "### Mindscape Traits {#mindscape_traits}",
+      "description": "General rules on mindscape traits superseding Astral Plane traits, mental avatars keeping their statistics, gear working, sentient mindscape responding to will, and creator control.",
+      "keywords": [
+        "mindscape traits",
+        "mental avatar",
+        "planar traits",
+        "sentient mindscape",
+        "alter mindscape"
+      ]
+    },
+    {
+      "id": "transparency",
+      "title": "Transparency (Overt and Veiled)",
+      "anchor_heading": "### Transparency {#transparency}",
+      "description": "Overt vs. veiled mindscapes, whether creatures know they are in a mindscape, exiting with mindscape door, and veiled traps.",
+      "keywords": [
+        "overt",
+        "veiled",
+        "transparency",
+        "mindscape door",
+        "mindscape trap"
+      ]
+    },
+    {
+      "id": "shape_and_size",
+      "title": "Shape and Size, and Feedback",
+      "anchor_heading": "### Shape and Size {#shape_and_size}",
+      "description": "Finite, infinite, and self-contained mindscape shapes, plus feedback: harmful versus harmless mindscapes and whether injuries are real.",
+      "keywords": [
+        "finite",
+        "infinite",
+        "self-contained",
+        "feedback",
+        "harmful",
+        "harmless",
+        "mindscape shape"
+      ]
+    },
+    {
+      "id": "mental_masks",
+      "title": "Mental Masks",
+      "anchor_heading": "### Mental Masks {#mental_masks}",
+      "description": "Psychic creatures aware of being in a mindscape can assume alternate forms to hide identity; non-psychic creatures cannot.",
+      "keywords": [
+        "mental mask",
+        "alternate form",
+        "hide identity",
+        "non-psychic"
+      ]
+    },
+    {
+      "id": "mindscape_gravity",
+      "title": "Mindscape Gravity",
+      "anchor_heading": "### Gravity {#gravity}",
+      "description": "Gravity options within a mindscape: normal, light, heavy, none, and subjective.",
+      "keywords": [
+        "gravity",
+        "normal gravity",
+        "light gravity",
+        "heavy gravity",
+        "no gravity",
+        "subjective gravity"
+      ]
+    },
+    {
+      "id": "mindscape_time",
+      "title": "Mindscape Time",
+      "anchor_heading": "### Time {#time}",
+      "description": "Time flow in mindscapes: normal, slow, and rapid time relative to real-world rounds.",
+      "keywords": [
+        "time",
+        "normal time",
+        "slow time",
+        "rapid time",
+        "mindscape rounds"
+      ]
+    },
+    {
+      "id": "mindscape_alignment",
+      "title": "Mindscape Alignment",
+      "anchor_heading": "### Alignment {#alignment}",
+      "description": "Mildly aligned and strongly aligned mindscapes reflecting the creator's alignment.",
+      "keywords": [
+        "aligned mindscape",
+        "mildly aligned",
+        "strongly aligned",
+        "alignment"
+      ]
+    },
+    {
+      "id": "mindscape_magic",
+      "title": "Mindscape Magic",
+      "anchor_heading": "### Magic {#magic}",
+      "description": "How magic works in mindscapes: normal, dead, or altered magic, including expenditure of spells and divination oddities.",
+      "keywords": [
+        "normal magic",
+        "dead magic",
+        "altered magic",
+        "mindscape magic",
+        "spells consumed",
+        "planar magic traits"
+      ]
+    }
+  ],
+  "source_name": "Mindscapes",
+  "category": "Core Rules"
+}

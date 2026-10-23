@@ -1,0 +1,16 @@
+{
+  "file": "ambush-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/trickery-domain/ambush-subdomain/",
+  "source_name": "Cleric Subdomain: Ambush",
+  "sections": [
+    {
+      "id": "ambush_subdomain",
+      "title": "Ambush Subdomain",
+      "anchor_heading": "# Ambush",
+      "description": "The Ambush Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

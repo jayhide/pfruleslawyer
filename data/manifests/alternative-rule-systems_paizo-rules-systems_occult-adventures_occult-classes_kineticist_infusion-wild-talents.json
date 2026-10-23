@@ -1,0 +1,877 @@
+{
+  "file": "infusion-wild-talents.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/kineticist/infusion-wild-talents/",
+  "sections": [
+    {
+      "id": "blade_rush",
+      "title": "Blade Rush",
+      "anchor_heading": "#### Blade Rush {#blade_rush}",
+      "description": "Form infusion that moves 30 feet, manifests a kinetic blade, and attacks once with +2 attack and -2 AC.",
+      "keywords": [
+        "blade rush",
+        "kinetic blade",
+        "form infusion",
+        "kineticist"
+      ]
+    },
+    {
+      "id": "blade_whirlwind",
+      "title": "Blade Whirlwind",
+      "anchor_heading": "#### Blade Whirlwind {#blade_whirlwind}",
+      "description": "Form infusion that swings a kinetic blade in an arc, attacking all foes within reach.",
+      "keywords": [
+        "blade whirlwind",
+        "kinetic blade",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "blocking_infusion",
+      "title": "Blocking Infusion",
+      "anchor_heading": "#### Blocking Infusion {#blocking_infusion}",
+      "description": "Substance infusion that blocks a chakra on a target hit by a kinetic fist unarmed strike.",
+      "keywords": [
+        "blocking infusion",
+        "block chakras",
+        "kinetic fist",
+        "ki pool"
+      ]
+    },
+    {
+      "id": "bowling_infusion",
+      "title": "Bowling Infusion",
+      "anchor_heading": "#### Bowling Infusion {#bowling_infusion}",
+      "description": "Substance infusion that makes a trip combat maneuver against each damaged target using Constitution.",
+      "keywords": [
+        "bowling infusion",
+        "trip",
+        "combat maneuver",
+        "kinetic blast"
+      ]
+    },
+    {
+      "id": "brilliant_infusion",
+      "title": "Brilliant Infusion",
+      "anchor_heading": "#### Brilliant Infusion {#brilliant_infusion}",
+      "description": "Fire substance infusion that leaves continual flame light along the blast's path or area.",
+      "keywords": [
+        "brilliant infusion",
+        "continual flame",
+        "light",
+        "flash infusion"
+      ]
+    },
+    {
+      "id": "burning_infusion",
+      "title": "Burning Infusion",
+      "anchor_heading": "#### Burning Infusion {#burning_infusion}",
+      "description": "Fire substance infusion that sets foes on fire for 1d6 fire damage per round and boosts fire blasts against them.",
+      "keywords": [
+        "burning infusion",
+        "catch on fire",
+        "fire damage",
+        "kinetic blast"
+      ]
+    },
+    {
+      "id": "chain",
+      "title": "Chain",
+      "anchor_heading": "#### Chain {#chain}",
+      "description": "Electric form infusion that leaps blast from target to target within 30 feet with decreasing damage.",
+      "keywords": [
+        "chain",
+        "electric blast",
+        "form infusion",
+        "chaining"
+      ]
+    },
+    {
+      "id": "chilling_infusion",
+      "title": "Chilling Infusion",
+      "anchor_heading": "#### Chilling Infusion {#chilling_infusion}",
+      "description": "Water substance infusion that staggers foes dealt cold damage for 1 round.",
+      "keywords": [
+        "chilling infusion",
+        "staggered",
+        "cold damage"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud",
+      "anchor_heading": "#### Cloud {#cloud}",
+      "description": "Air or water form infusion that creates a 20-foot-radius damaging cloud that obscures vision.",
+      "keywords": [
+        "cloud",
+        "obscuring mist",
+        "form infusion",
+        "spread"
+      ]
+    },
+    {
+      "id": "cyclone",
+      "title": "Cyclone",
+      "anchor_heading": "#### Cyclone {#cyclone}",
+      "description": "Air form infusion creating a 20-foot-radius burst centered on you dealing half blast damage.",
+      "keywords": [
+        "cyclone",
+        "burst",
+        "air blast",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "dampening_infusion",
+      "title": "Dampening Infusion",
+      "anchor_heading": "#### Dampening Infusion {#dampening_infusion}",
+      "description": "Void substance infusion that works like dazzling infusion with darkness.",
+      "keywords": [
+        "dampening infusion",
+        "dazzling infusion",
+        "void",
+        "negative blast"
+      ]
+    },
+    {
+      "id": "darkness_infusion",
+      "title": "Darkness Infusion and Greater Darkness Infusion",
+      "anchor_heading": "#### Darkness Infusion {#darkness_infusion}",
+      "description": "Void substance infusions that create darkness or deeper darkness along the blast's path or area.",
+      "keywords": [
+        "darkness infusion",
+        "greater darkness infusion",
+        "deeper darkness",
+        "void"
+      ]
+    },
+    {
+      "id": "dazzling_infusion",
+      "title": "Dazzling Infusion",
+      "anchor_heading": "#### Dazzling Infusion {#dazzling_infusion}",
+      "description": "Fire or wood substance infusion that dazzles foes hit by the blast for 1 minute.",
+      "keywords": [
+        "dazzling infusion",
+        "dazzled",
+        "Will save"
+      ]
+    },
+    {
+      "id": "deadly_earth",
+      "title": "Deadly Earth",
+      "anchor_heading": "#### Deadly Earth {#deadly_earth}",
+      "description": "Earth or wood form infusion that creates a 20-foot-radius area of damaging difficult terrain.",
+      "keywords": [
+        "deadly earth",
+        "difficult terrain",
+        "form infusion",
+        "extended range"
+      ]
+    },
+    {
+      "id": "detonation",
+      "title": "Detonation",
+      "anchor_heading": "#### Detonation {#detonation}",
+      "description": "Fire form infusion that explodes in a 20-foot radius around you.",
+      "keywords": [
+        "detonation",
+        "fire blast",
+        "radius",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "disintegrating_infusion",
+      "title": "Disintegrating Infusion",
+      "anchor_heading": "#### Disintegrating Infusion {#disintegrating_infusion}",
+      "description": "Force substance infusion doubling damage and disintegrating creatures reduced to 0 hp, can destroy force effects.",
+      "keywords": [
+        "disintegrating infusion",
+        "disintegrate",
+        "force blast"
+      ]
+    },
+    {
+      "id": "draining_infusion",
+      "title": "Draining Infusion",
+      "anchor_heading": "#### Draining Infusion {#draining_infusion}",
+      "description": "Universal substance infusion that damages only creatures of matching element subtype and reduces burn on a failed save.",
+      "keywords": [
+        "draining infusion",
+        "burn reduction",
+        "elemental subtype",
+        "supercharge"
+      ]
+    },
+    {
+      "id": "elemental_trap",
+      "title": "Elemental Trap",
+      "anchor_heading": "#### Elemental Trap {#elemental_trap}",
+      "description": "Form infusion that creates a magical trap in natural ground that detonates when stepped on.",
+      "keywords": [
+        "elemental trap",
+        "magical trap",
+        "Disable Device",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "energize_weapon",
+      "title": "Energize Weapon",
+      "anchor_heading": "#### Energize Weapon {#energize_weapon}",
+      "description": "Form infusion that adds elemental extra damage to a manufactured weapon's attacks.",
+      "keywords": [
+        "energize weapon",
+        "extra damage",
+        "manufactured weapon",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "enervating_infusion",
+      "title": "Enervating Infusion",
+      "anchor_heading": "#### Enervating Infusion {#enervating_infusion}",
+      "description": "Void substance infusion that inflicts a temporary negative level.",
+      "keywords": [
+        "enervating infusion",
+        "negative level",
+        "void"
+      ]
+    },
+    {
+      "id": "entangling_infusion",
+      "title": "Entangling Infusion",
+      "anchor_heading": "#### Entangling Infusion {#entangling_infusion}",
+      "description": "Substance infusion that entangles damaged foes, with escape options and rooting on a second application.",
+      "keywords": [
+        "entangling infusion",
+        "entangled",
+        "rooted",
+        "Escape Artist"
+      ]
+    },
+    {
+      "id": "eruption",
+      "title": "Eruption",
+      "anchor_heading": "#### Eruption {#eruption}",
+      "description": "Fire form infusion that erupts a 10-foot-radius, 40-foot-high pillar within 120 feet.",
+      "keywords": [
+        "eruption",
+        "pillar",
+        "cylinder",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "explosion",
+      "title": "Explosion",
+      "anchor_heading": "#### Explosion {#explosion}",
+      "description": "Fire form infusion creating a controlled explosion with 5-20 foot radius within 120 feet.",
+      "keywords": [
+        "explosion",
+        "radius",
+        "fire blast",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "extended_range",
+      "title": "Extended Range and Extreme Range",
+      "anchor_heading": "#### Extended Range {#extended_range}",
+      "description": "Universal form infusions extending kinetic blast range to 120 feet and 480 feet.",
+      "keywords": [
+        "extended range",
+        "extreme range",
+        "120 feet",
+        "480 feet"
+      ]
+    },
+    {
+      "id": "fan_of_flames",
+      "title": "Fan of Flames",
+      "anchor_heading": "#### Fan of Flames {#fan_of_flames}",
+      "description": "Fire form infusion creating a 15-foot cone.",
+      "keywords": [
+        "fan of flames",
+        "cone",
+        "fire blast",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "flash_infusion",
+      "title": "Flash Infusion",
+      "anchor_heading": "#### Flash Infusion {#flash_infusion}",
+      "description": "Fire substance infusion that blinds foes for 1 round on a failed Will save.",
+      "keywords": [
+        "flash infusion",
+        "blinded",
+        "Will save"
+      ]
+    },
+    {
+      "id": "flurry_of_blasts",
+      "title": "Flurry of Blasts",
+      "anchor_heading": "#### Flurry of Blasts {#flurry_of_blasts}",
+      "description": "Form infusion shooting multiple low-damage blasts, with rules for multiple hits and substance infusions.",
+      "keywords": [
+        "flurry of blasts",
+        "multiple blasts",
+        "haste",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "focused_blast",
+      "title": "Focused Blast",
+      "anchor_heading": "#### Focused Blast {#focused_blast}",
+      "description": "Form infusion that gives an enhancement bonus on attack rolls and caster level checks against SR.",
+      "keywords": [
+        "focused blast",
+        "enhancement bonus",
+        "spell resistance",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "foe_throw",
+      "title": "Foe Throw",
+      "anchor_heading": "#### Foe Throw {#foe_throw}",
+      "description": "Telekinetic form infusion that throws a creature as the projectile.",
+      "keywords": [
+        "foe throw",
+        "telekinetic blast",
+        "throw creature",
+        "aether"
+      ]
+    },
+    {
+      "id": "force_hook",
+      "title": "Force Hook",
+      "anchor_heading": "#### Force Hook {#force_hook}",
+      "description": "Force blast form infusion that drags you adjacent to the target like force hook charge.",
+      "keywords": [
+        "force hook",
+        "force hook charge",
+        "force blast"
+      ]
+    },
+    {
+      "id": "foxfire_infusion",
+      "title": "Foxfire Infusion",
+      "anchor_heading": "#### Foxfire Infusion {#foxfire_infusion}",
+      "description": "Substance infusion that reveals the target as faerie fire.",
+      "keywords": [
+        "foxfire infusion",
+        "faerie fire",
+        "positive blast"
+      ]
+    },
+    {
+      "id": "fragmentation",
+      "title": "Fragmentation",
+      "anchor_heading": "#### Fragmentation {#fragmentation}",
+      "description": "Form infusion throwing a shattering sphere that damages a target and a 20-foot burst.",
+      "keywords": [
+        "fragmentation",
+        "burst",
+        "shards",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "grappling_infusion",
+      "title": "Grappling Infusion",
+      "anchor_heading": "#### Grappling Infusion {#grappling_infusion}",
+      "description": "Substance infusion for cloud, deadly earth, or wall blasts that grapple damaged creatures.",
+      "keywords": [
+        "grappling infusion",
+        "grapple",
+        "combat maneuver",
+        "wall"
+      ]
+    },
+    {
+      "id": "gusting_infusion",
+      "title": "Gusting Infusion",
+      "anchor_heading": "#### Gusting Infusion {#gusting_infusion}",
+      "description": "Air substance infusion causing the blast to act as gust of wind.",
+      "keywords": [
+        "gusting infusion",
+        "gust of wind",
+        "air blast"
+      ]
+    },
+    {
+      "id": "impale",
+      "title": "Impale",
+      "anchor_heading": "#### Impale {#impale}",
+      "description": "Form infusion extending a spike in a 30-foot line with an attack roll against each creature.",
+      "keywords": [
+        "impale",
+        "line",
+        "piercing",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "kinetic_blade",
+      "title": "Kinetic Blade",
+      "anchor_heading": "#### Kinetic Blade {#kinetic_blade}",
+      "description": "Form infusion creating a melee weapon of energy or elemental matter dealing blast damage.",
+      "keywords": [
+        "kinetic blade",
+        "melee attack",
+        "telekineticist",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "kinetic_fist",
+      "title": "Kinetic Fist",
+      "anchor_heading": "#### Kinetic Fist {#kinetic_fist}",
+      "description": "Form infusion adding blast damage to natural attacks and unarmed strikes.",
+      "keywords": [
+        "kinetic fist",
+        "unarmed strike",
+        "natural attacks",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "kinetic_whip",
+      "title": "Kinetic Whip",
+      "anchor_heading": "#### Kinetic Whip {#kinetic_whip}",
+      "description": "Form infusion functioning as kinetic blade but as a reach weapon that threatens squares.",
+      "keywords": [
+        "kinetic whip",
+        "reach weapon",
+        "attacks of opportunity",
+        "kinetic blade"
+      ]
+    },
+    {
+      "id": "maelstrom",
+      "title": "Maelstrom",
+      "anchor_heading": "#### Maelstrom {#maelstrom}",
+      "description": "Water substance infusion creating a 20-foot-radius whirling maelstrom in a body of water.",
+      "keywords": [
+        "maelstrom",
+        "Swim check",
+        "water blast",
+        "extended range"
+      ]
+    },
+    {
+      "id": "magnetic_infusion",
+      "title": "Magnetic Infusion",
+      "anchor_heading": "#### Magnetic Infusion {#magnetic_infusion}",
+      "description": "Substance infusion making foes magnetic, boosting metal attacks and penalizing Reflex saves.",
+      "keywords": [
+        "magnetic infusion",
+        "metal weapons",
+        "Reflex penalty"
+      ]
+    },
+    {
+      "id": "many_throw",
+      "title": "Many Throw",
+      "anchor_heading": "#### Many Throw {#many_throw}",
+      "description": "Telekinetic form infusion attacking a number of targets equal to kineticist level.",
+      "keywords": [
+        "many throw",
+        "telekinetic blast",
+        "multiple targets"
+      ]
+    },
+    {
+      "id": "mobile_blast",
+      "title": "Mobile Blast",
+      "anchor_heading": "#### Mobile Blast {#mobile_blast}",
+      "description": "Form infusion sending a movable elemental mass that damages creatures in its square each round.",
+      "keywords": [
+        "mobile blast",
+        "move action",
+        "duration",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "penetrating_infusion",
+      "title": "Penetrating Infusion",
+      "anchor_heading": "#### Penetrating Infusion {#penetrating_infusion}",
+      "description": "Substance infusion reducing foe's energy resistance against the blast.",
+      "keywords": [
+        "penetrating infusion",
+        "energy resistance",
+        "searing flame"
+      ]
+    },
+    {
+      "id": "photokinetic_infusion",
+      "title": "Photokinetic Infusion",
+      "anchor_heading": "#### Photokinetic Infusion {#photokinetic_infusion}",
+      "description": "Wood substance infusion with positive blast that deals light damage to undead and minimum damage to living creatures.",
+      "keywords": [
+        "photokinetic infusion",
+        "positive blast",
+        "undead",
+        "sunlight"
+      ]
+    },
+    {
+      "id": "pulling_infusion",
+      "title": "Pulling Infusion",
+      "anchor_heading": "#### Pulling Infusion {#pulling_infusion}",
+      "description": "Void substance infusion making a drag combat maneuver check against damaged targets.",
+      "keywords": [
+        "pulling infusion",
+        "drag",
+        "combat maneuver",
+        "void"
+      ]
+    },
+    {
+      "id": "pure_flame_infusion",
+      "title": "Pure-Flame Infusion",
+      "anchor_heading": "#### Pure-Flame Infusion {#pure-flame_infusion}",
+      "description": "Blue flame substance infusion that ignores spell resistance.",
+      "keywords": [
+        "pure-flame infusion",
+        "blue flame",
+        "spell resistance"
+      ]
+    },
+    {
+      "id": "pushing_infusion",
+      "title": "Pushing Infusion",
+      "anchor_heading": "#### Pushing Infusion {#pushing_infusion}",
+      "description": "Substance infusion making a bull rush check against damaged targets to push them back.",
+      "keywords": [
+        "pushing infusion",
+        "bull rush",
+        "push",
+        "combat maneuver"
+      ]
+    },
+    {
+      "id": "quenching_infusion",
+      "title": "Quenching Infusion",
+      "anchor_heading": "#### Quenching Infusion {#quenching_infusion}",
+      "description": "Water substance infusion extinguishing non-magical or magical fires.",
+      "keywords": [
+        "quenching infusion",
+        "extinguish fire",
+        "water elemental"
+      ]
+    },
+    {
+      "id": "rare_metal_infusion",
+      "title": "Rare-Metal Infusion",
+      "anchor_heading": "#### Rare-Metal Infusion {#rare-metal_infusion}",
+      "description": "Earth substance infusion letting a metal blast bypass damage reduction as adamantine, cold iron, or silver.",
+      "keywords": [
+        "rare-metal infusion",
+        "damage reduction",
+        "adamantine",
+        "cold iron",
+        "silver"
+      ]
+    },
+    {
+      "id": "shepherd_of_souls",
+      "title": "Shepherd of Souls",
+      "anchor_heading": "#### Shepherd of Souls {#shepherd_of_souls}",
+      "description": "Substance infusion making creatures killed by the blast harder to resurrect.",
+      "keywords": [
+        "shepherd of souls",
+        "raise dead",
+        "resurrection",
+        "caster level check"
+      ]
+    },
+    {
+      "id": "singularity",
+      "title": "Singularity",
+      "anchor_heading": "#### Singularity {#singularity}",
+      "description": "Void form infusion creating a growing burst singularity over three turns.",
+      "keywords": [
+        "singularity",
+        "growing burst",
+        "void",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "slick_infusion",
+      "title": "Slick Infusion",
+      "anchor_heading": "#### Slick Infusion {#slick_infusion}",
+      "description": "Water substance infusion leaving slippery difficult terrain in an area of effect.",
+      "keywords": [
+        "slick infusion",
+        "difficult terrain",
+        "Acrobatics",
+        "slick"
+      ]
+    },
+    {
+      "id": "snake",
+      "title": "Snake",
+      "anchor_heading": "#### Snake {#snake}",
+      "description": "Form infusion letting the blast follow a path up to 120 feet to avoid cover.",
+      "keywords": [
+        "snake",
+        "cover",
+        "path",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "spindle",
+      "title": "Spindle",
+      "anchor_heading": "#### Spindle {#spindle}",
+      "description": "Form infusion throwing a 5-by-10-foot spindle damaging creatures in two adjacent squares.",
+      "keywords": [
+        "spindle",
+        "form infusion",
+        "Reflex save",
+        "adjacent squares"
+      ]
+    },
+    {
+      "id": "spore_infusion",
+      "title": "Spore Infusion",
+      "anchor_heading": "#### Spore Infusion {#spore_infusion}",
+      "description": "Wood substance infusion infecting targets with spores and the pulsing puffs disease.",
+      "keywords": [
+        "spore infusion",
+        "pulsing puffs",
+        "disease",
+        "wood blast"
+      ]
+    },
+    {
+      "id": "stylish_infusion",
+      "title": "Stylish Infusion",
+      "anchor_heading": "#### Stylish Infusion {#stylish_infusion}",
+      "description": "Substance infusion allowing unchained monk style strikes during a flurry with kinetic fist.",
+      "keywords": [
+        "stylish infusion",
+        "style strike",
+        "flurry of blows",
+        "kinetic fist"
+      ]
+    },
+    {
+      "id": "spray",
+      "title": "Spray",
+      "anchor_heading": "#### Spray {#spray}",
+      "description": "Water form infusion creating a 30-foot cone dealing half blast damage.",
+      "keywords": [
+        "spray",
+        "cone",
+        "water blast",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "synaptic_infusion",
+      "title": "Synaptic Infusion",
+      "anchor_heading": "#### Synaptic Infusion {#synaptic_infusion}",
+      "description": "Substance infusion that staggers a target for 1 round as a mind-affecting effect.",
+      "keywords": [
+        "synaptic infusion",
+        "staggered",
+        "mind-affecting"
+      ]
+    },
+    {
+      "id": "telekinetic_boomerang",
+      "title": "Telekinetic Boomerang",
+      "anchor_heading": "#### Telekinetic Boomerang {#telekinetic_boomerang}",
+      "description": "Form infusion retaining an aether strand on a thrown object to retrieve it or attack again.",
+      "keywords": [
+        "telekinetic boomerang",
+        "telekinetic blast",
+        "aether strand"
+      ]
+    },
+    {
+      "id": "thundering_infusion",
+      "title": "Thundering Infusion",
+      "anchor_heading": "#### Thundering Infusion {#thundering_infusion}",
+      "description": "Air substance infusion that deafens foes hit by the blast.",
+      "keywords": [
+        "thundering infusion",
+        "deafened",
+        "electric blast"
+      ]
+    },
+    {
+      "id": "torrent",
+      "title": "Torrent",
+      "anchor_heading": "#### Torrent {#torrent}",
+      "description": "Form infusion that hits all foes in a 30-foot line, including errata adding lightning blast.",
+      "keywords": [
+        "torrent",
+        "line",
+        "lightning blast",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "toxic_infusion",
+      "title": "Toxic Infusion and Greater Toxic Infusion",
+      "anchor_heading": "#### Toxic Infusion {#toxic_infusion}",
+      "description": "Wood substance infusions that sicken creatures or expose them to ability-damaging poison.",
+      "keywords": [
+        "toxic infusion",
+        "greater toxic infusion",
+        "sickened",
+        "poison",
+        "wood blast"
+      ]
+    },
+    {
+      "id": "tremor",
+      "title": "Tremor",
+      "anchor_heading": "#### Tremor {#tremor}",
+      "description": "Earth form infusion letting blasts affect burrowing or incorporeal creatures within the same surface.",
+      "keywords": [
+        "tremor",
+        "burrowing",
+        "incorporeal",
+        "earth blast"
+      ]
+    },
+    {
+      "id": "turning_blast",
+      "title": "Turning Blast",
+      "anchor_heading": "#### Turning Blast {#turning_blast}",
+      "description": "Substance infusion making damaged undead flee for 1 round unless they save.",
+      "keywords": [
+        "turning blast",
+        "undead",
+        "flee",
+        "Will save"
+      ]
+    },
+    {
+      "id": "unblinking_flame_infusion",
+      "title": "Unblinking Flame Infusion",
+      "anchor_heading": "#### Unblinking Flame Infusion {#unblinking_flame_infusion}",
+      "description": "Fire monastery infusion granting true seeing on the target after a kinetic fist strike.",
+      "keywords": [
+        "unblinking flame infusion",
+        "true seeing",
+        "kinetic fist",
+        "monastery"
+      ]
+    },
+    {
+      "id": "unbreaking_waves_infusion",
+      "title": "Unbreaking Waves Infusion",
+      "anchor_heading": "#### Unbreaking Waves Infusion {#unbreaking_waves_infusion}",
+      "description": "Water monastery infusion making reposition or trip checks with kinetic fist.",
+      "keywords": [
+        "unbreaking waves infusion",
+        "reposition",
+        "trip",
+        "kinetic fist"
+      ]
+    },
+    {
+      "id": "unfolding_wind_infusion",
+      "title": "Unfolding Wind Infusion",
+      "anchor_heading": "#### Unfolding Wind Infusion {#unfolding_wind_infusion}",
+      "description": "Air monastery infusion allowing 5-foot moves without AoO around unarmed strikes.",
+      "keywords": [
+        "unfolding wind infusion",
+        "move 5 feet",
+        "kinetic fist",
+        "attacks of opportunity"
+      ]
+    },
+    {
+      "id": "untwisting_iron_infusion",
+      "title": "Untwisting Iron Infusion",
+      "anchor_heading": "#### Untwisting Iron Infusion {#untwisting_iron_infusion}",
+      "description": "Earth monastery infusion increasing flesh of stone DR/adamantine on unarmed hits.",
+      "keywords": [
+        "untwisting iron infusion",
+        "flesh of stone",
+        "DR/adamantine",
+        "kinetic fist"
+      ]
+    },
+    {
+      "id": "unnerving_infusion",
+      "title": "Unnerving Infusion",
+      "anchor_heading": "#### Unnerving Infusion {#unnerving_infusion}",
+      "description": "Void substance infusion that shakens living foes dealt negative energy damage.",
+      "keywords": [
+        "unnerving infusion",
+        "shaken",
+        "negative energy"
+      ]
+    },
+    {
+      "id": "unraveling_infusion",
+      "title": "Unraveling Infusion",
+      "anchor_heading": "#### Unraveling Infusion {#unraveling_infusion}",
+      "description": "Fire substance infusion that attempts a dispel magic check on a foe before damage.",
+      "keywords": [
+        "unraveling infusion",
+        "dispel magic",
+        "caster level check",
+        "fire blast"
+      ]
+    },
+    {
+      "id": "vampiric_infusion",
+      "title": "Vampiric Infusion",
+      "anchor_heading": "#### Vampiric Infusion {#vampiric_infusion}",
+      "description": "Void substance infusion letting you activate void healer on yourself when the blast hits.",
+      "keywords": [
+        "vampiric infusion",
+        "void healer",
+        "healing"
+      ]
+    },
+    {
+      "id": "wall",
+      "title": "Wall",
+      "anchor_heading": "#### Wall {#wall}",
+      "description": "Form infusion creating a damaging wall of elements that provides cover.",
+      "keywords": [
+        "wall",
+        "wall infusion",
+        "cover",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "weighing_infusion",
+      "title": "Weighing Infusion",
+      "anchor_heading": "#### Weighing Infusion {#weighing_infusion}",
+      "description": "Void substance infusion functioning as entangling infusion by increasing weight.",
+      "keywords": [
+        "weighing infusion",
+        "entangling infusion",
+        "gravity blast"
+      ]
+    },
+    {
+      "id": "whip_hurricane",
+      "title": "Whip Hurricane",
+      "anchor_heading": "#### Whip Hurricane {#whip_hurricane}",
+      "description": "Form infusion functioning as blade whirlwind but with a kinetic whip.",
+      "keywords": [
+        "whip hurricane",
+        "blade whirlwind",
+        "kinetic whip"
+      ]
+    }
+  ],
+  "source_name": "Kineticist Infusion Wild Talents",
+  "category": "Classes"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "enhancement.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/transmutation/enhancement/",
+  "source_name": "Focused Arcane School: Enhancement",
+  "sections": [
+    {
+      "id": "enhancement",
+      "title": "Enhancement School",
+      "anchor_heading": "# Enhancement",
+      "description": "The wizard Enhancement School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

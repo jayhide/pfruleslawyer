@@ -1,0 +1,19 @@
+{
+  "file": "abjuration.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/abjuration/",
+  "source_name": "Arcane School: Abjuration",
+  "sections": [
+    {
+      "id": "abjuration",
+      "title": "Abjuration School",
+      "anchor_heading": "# Abjuration",
+      "description": "The wizard Abjuration School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Abjuration Specialist"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

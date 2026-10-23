@@ -1,0 +1,15 @@
+{
+  "file": "fire-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/fire-domain/",
+  "source_name": "Cleric Domain: Fire Domain",
+  "sections": [
+    {
+      "id": "fire_domain",
+      "title": "Fire Domain",
+      "anchor_heading": "# Fire Domain",
+      "description": "The Fire Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

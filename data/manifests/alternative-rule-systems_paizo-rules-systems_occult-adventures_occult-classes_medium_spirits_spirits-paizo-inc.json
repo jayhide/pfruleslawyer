@@ -1,0 +1,277 @@
+{
+  "file": "spirits-paizo-inc.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/medium/spirits/spirits-paizo-inc/",
+  "sections": [
+    {
+      "id": "archmage_spirit",
+      "title": "Archmage Spirit",
+      "anchor_heading": "#### Archmage {#archmage}",
+      "description": "The archmage legend spirit for mediums: spirit bonus, seance boon, favored locations, influence penalty, taboos, and lesser through supreme spirit powers (archmage arcana, arcane surge, wild arcana, legendary archmage).",
+      "keywords": [
+        "archmage",
+        "archmage arcana",
+        "arcane surge",
+        "wild arcana",
+        "legendary archmage",
+        "medium spirit"
+      ]
+    },
+    {
+      "id": "champion_spirit",
+      "title": "Champion Spirit",
+      "anchor_heading": "#### Champion {#champion}",
+      "description": "The champion legend spirit for mediums: spirit bonus, seance boon, influence penalty, taboos, and spirit powers (champion's prowess, sudden attack, fleet charge, legendary champion).",
+      "keywords": [
+        "champion",
+        "champion's prowess",
+        "sudden attack",
+        "fleet charge",
+        "legendary champion",
+        "medium spirit"
+      ]
+    },
+    {
+      "id": "guardian_spirit",
+      "title": "Guardian Spirit",
+      "anchor_heading": "#### Guardian {#guardian}",
+      "description": "The guardian legend spirit for mediums: spirit bonus, seance boon, influence penalty, taboos, and spirit powers (guardian's shield, absorb blow, sudden block, legendary guardian).",
+      "keywords": [
+        "guardian",
+        "guardian's shield",
+        "absorb blow",
+        "sudden block",
+        "legendary guardian",
+        "medium spirit"
+      ]
+    },
+    {
+      "id": "hierophant_spirit",
+      "title": "Hierophant Spirit",
+      "anchor_heading": "#### Hierophant {#hierophant}",
+      "description": "The hierophant legend spirit for mediums: spirit bonus, seance boon, influence penalty, taboos, and spirit powers (divine surge, energy font, overflowing grace, legendary hierophant).",
+      "keywords": [
+        "hierophant",
+        "divine surge",
+        "energy font",
+        "overflowing grace",
+        "legendary hierophant",
+        "medium spirit"
+      ]
+    },
+    {
+      "id": "marshal_spirit",
+      "title": "Marshal Spirit",
+      "anchor_heading": "#### Marshal {#marshal}",
+      "description": "The marshal legend spirit for mediums: spirit bonus, seance boon, influence penalty, taboos, and spirit powers (marshal's order, inspiring call, decisive strike, legendary marshal).",
+      "keywords": [
+        "marshal",
+        "marshal's order",
+        "inspiring call",
+        "decisive strike",
+        "legendary marshal",
+        "medium spirit"
+      ]
+    },
+    {
+      "id": "trickster_spirit",
+      "title": "Trickster Spirit",
+      "anchor_heading": "#### Trickster {#trickster}",
+      "description": "The trickster legend spirit for mediums: spirit bonus, seance boon, influence penalty, taboos, and spirit powers (trickster's edge, surprise strike, transfer magic, legendary trickster).",
+      "keywords": [
+        "trickster",
+        "trickster's edge",
+        "surprise strike",
+        "transfer magic",
+        "legendary trickster",
+        "medium spirit"
+      ]
+    },
+    {
+      "id": "legendary_spirits_overview",
+      "title": "Legendary Spirits Overview",
+      "anchor_heading": "## Legendary Spirits {#legendary_spirits}",
+      "description": "Explains how a medium gains a legendary spirit: perform a deed, swear an oath, and succeed at an ability check (DC 10 + 1/2 medium's level). Breaking the oath or calling another spirit of the same legend causes the legendary spirit to leave forever. A legendary spirit replaces some abilities of its base legend (e.g., favored locations, taboos, lesser and intermediate spirit powers) but keeps the rest.",
+      "keywords": [
+        "legendary spirits",
+        "legendary spirit",
+        "medium",
+        "oath",
+        "deed",
+        "ability check",
+        "broken oath",
+        "spirit bonus",
+        "seance boon",
+        "influence penalty",
+        "favored locations",
+        "taboos",
+        "lesser spirit power",
+        "intermediate spirit power",
+        "greater spirit power",
+        "supreme spirit power",
+        "the Butcher",
+        "champion spirit"
+      ],
+      "end_at_heading": "### Legendary Archmage {#legendary_archmage}"
+    },
+    {
+      "id": "legendary_archmage",
+      "title": "Legendary Archmage",
+      "anchor_heading": "### Legendary Archmage {#legendary_archmage}",
+      "description": "Legendary archmage spirit with modified powers: legendary arcana, project servitor, wild arcana, personal spire (demiplane).",
+      "keywords": [
+        "legendary archmage",
+        "legendary arcana",
+        "project servitor",
+        "personal spire",
+        "demiplane"
+      ]
+    },
+    {
+      "id": "butcher_champion",
+      "title": "Butcher (Champion)",
+      "anchor_heading": "### Butcher (Champion) {#butcher_champion}",
+      "description": "The Butcher legendary champion spirit: gaining favor, favored locations, taboo, bladesharp, bloodletter.",
+      "keywords": [
+        "Butcher",
+        "bladesharp",
+        "bloodletter",
+        "bleed",
+        "legendary champion spirit"
+      ]
+    },
+    {
+      "id": "would_be_king_champion",
+      "title": "The Would-Be King (Champion)",
+      "anchor_heading": "### The Would-Be King (Champion) {#the_would-be_king_champion}",
+      "description": "The Would-Be King legendary champion spirit: gaining favor, taboo, challenge, and death curse linnorm rage powers.",
+      "keywords": [
+        "Would-Be King",
+        "challenge",
+        "death curse",
+        "linnorm",
+        "rage powers"
+      ]
+    },
+    {
+      "id": "deceiver_trickster",
+      "title": "Deceiver (Trickster)",
+      "anchor_heading": "### Deceiver (Trickster) {#deceiver_trickster}",
+      "description": "The Deceiver legendary trickster spirit: gaining favor, spirit bonus, favored locations, skilled deceiver, shift blame.",
+      "keywords": [
+        "Deceiver",
+        "skilled deceiver",
+        "shift blame",
+        "Bluff"
+      ]
+    },
+    {
+      "id": "twice_damned_prince_trickster",
+      "title": "The Twice-Damned Prince (Trickster)",
+      "anchor_heading": "### The Twice-Damned Prince (Trickster) {#the_twice-damned_prince_trickster}",
+      "description": "The Twice-Damned Prince legendary trickster spirit: gaining favor, favored locations, taboo, master duelist.",
+      "keywords": [
+        "Twice-Damned Prince",
+        "master duelist",
+        "Guild of Thieves"
+      ]
+    },
+    {
+      "id": "heretic_hierophant",
+      "title": "Heretic (Hierophant)",
+      "anchor_heading": "### Heretic (Hierophant) {#heretic_hierophant}",
+      "description": "The Heretic legendary hierophant spirit: gaining favor, spirit bonus, seance boon, heresy, false font, stolen grace.",
+      "keywords": [
+        "Heretic",
+        "heresy",
+        "false font",
+        "stolen grace",
+        "inquisitor spells"
+      ]
+    },
+    {
+      "id": "lich_archmage",
+      "title": "Lich (Archmage)",
+      "anchor_heading": "### Lich (Archmage) {#lich_archmage}",
+      "description": "The Lich legendary archmage spirit: gaining favor, seance boon, taboo, necromantic arcana, lesser lichdom and proto-phylactery.",
+      "keywords": [
+        "Lich",
+        "necromantic arcana",
+        "lesser lichdom",
+        "proto-phylactery",
+        "phylactery"
+      ]
+    },
+    {
+      "id": "terminator_guardian",
+      "title": "Terminator (Guardian)",
+      "anchor_heading": "### Terminator (Guardian) {#terminator_guardian}",
+      "description": "The Terminator legendary guardian spirit: gaining favor, favored locations, bloodless, emotionless killer.",
+      "keywords": [
+        "Terminator",
+        "bloodless",
+        "emotionless killer"
+      ]
+    },
+    {
+      "id": "slumbering_spirit_marshal",
+      "title": "Slumbering Spirit (Marshal)",
+      "anchor_heading": "### Slumbering Spirit (Marshal) {#slumbering_spirit_marshal}",
+      "description": "The Slumbering Spirit legendary marshal spirit: gaining favor, taboo, phalanx defense, slumbering sword (replaces decisive strike).",
+      "keywords": [
+        "Slumbering Spirit",
+        "phalanx defense",
+        "slumbering sword"
+      ]
+    },
+    {
+      "id": "father_of_legends_marshal",
+      "title": "Father of Legends (Marshal)",
+      "anchor_heading": "### Father of Legends (Marshal) {#father_of_legends_marshal}",
+      "description": "The Father of Legends legendary marshal spirit: gaining favor, taboo, song of valor, saga of future kings.",
+      "keywords": [
+        "Father of Legends",
+        "song of valor",
+        "saga of future kings",
+        "morale bonus"
+      ]
+    },
+    {
+      "id": "warmonger_marshal",
+      "title": "Warmonger (Marshal)",
+      "anchor_heading": "### Warmonger (Marshal) {#warmonger_marshal}",
+      "description": "The Warmonger legendary marshal spirit: gaining favor, favored locations, no mercy, warmonger's way, inspiring call.",
+      "keywords": [
+        "Warmonger",
+        "no mercy",
+        "warmonger's way",
+        "spirit surge"
+      ]
+    },
+    {
+      "id": "kelksiomides_hierophant",
+      "title": "Kelksiomides (Hierophant)",
+      "anchor_heading": "### Kelksiomides (Hierophant) {#kelksiomides_hierophant}",
+      "description": "The Kelksiomides legendary hierophant spirit: gaining favor, spirit bonus, taboo, student of the earth, divine overseer.",
+      "keywords": [
+        "Kelksiomides",
+        "student of the earth",
+        "divine overseer",
+        "druid spells"
+      ]
+    },
+    {
+      "id": "psomeira_champion",
+      "title": "Psomeira (Champion)",
+      "anchor_heading": "### Psomeira (Champion) {#psomeira_champion}",
+      "description": "The Psomeira legendary champion spirit: gaining favor, seance boon, taboo, divine vengeance, spiritual force.",
+      "keywords": [
+        "Psomeira",
+        "divine vengeance",
+        "spiritual force",
+        "once per day spells"
+      ]
+    }
+  ],
+  "source_name": "Medium Legendary Spirits",
+  "category": "Classes"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "time.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/mysteries/paizo-oracle-mysteries/time/",
+  "source_name": "Oracle Mystery: Time",
+  "sections": [
+    {
+      "id": "time",
+      "title": "Time Mystery",
+      "anchor_heading": "# Time",
+      "description": "The oracle Time Mystery: class skills, bonus spells, revelations and final revelation.",
+      "keywords": [],
+      "aliases": [
+        "Time Oracle"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Mysteries"
+}

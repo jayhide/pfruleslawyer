@@ -1,0 +1,19 @@
+{
+  "file": "frost.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/frost/",
+  "source_name": "Shaman Spirit: Frost",
+  "sections": [
+    {
+      "id": "frost",
+      "title": "Frost Spirit",
+      "anchor_heading": "# Frost",
+      "description": "The shaman Frost Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Frost Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

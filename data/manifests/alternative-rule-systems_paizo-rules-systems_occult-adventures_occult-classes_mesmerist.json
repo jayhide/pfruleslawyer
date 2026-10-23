@@ -1,0 +1,346 @@
+{
+  "file": "mesmerist.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/mesmerist/",
+  "source_name": "Class: Mesmerist",
+  "category": "Classes",
+  "toc_content": "Contents\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spell Casting](#spell_casting)\n  + [Consummate Liar](#consummate_liar)\n  + [Hypnotic Stare (Su)](#hypnotic_stare_su)\n  + [Mesmerist Tricks (Su)](#mesmerist_tricks_su)\n  + [Painful Stare (Su)](#painful_stare_su)\n* [Stare Feats](#stare_feats)\n  + [Towering Ego (Su)](#towering_ego_su)\n  + [Bold Stare (Su)](#bold_stare_su)\n  + [Touch Treatment (Su)](#touch_treatment_su)\n  + [Manifold Tricks (Su)](#manifold_tricks_su)\n  + [Mental Potency (Ex)](#mental_potency_ex)\n  + [Glib Lie (Su)](#glib_lie_su)\n  + [Masterful Tricks (Su)](#masterful_tricks_su)\n  + [Rule Minds (Su)](#rule_minds_su)\n* [Alternative Capstone Ability](#alternative_capstone_ability)\n  + [Piercing Gaze (Su)](#piercing_gaze_su)\n* [Devilbane Gazes](#devilbane_gazes)",
+  "sections": [
+    {
+      "id": "mesmerist_overview",
+      "title": "Mesmerist (Class Overview)",
+      "anchor_heading": "# Mesmerist",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Overview of the Mesmerist class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "mesmerist",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "mesmerist_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Mesmerist)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Mesmerists are proficient with all simple weapons plus the hand crossbow, sap, sword cane, and whip, and with light armor. They have no shield proficiency.",
+      "keywords": [
+        "mesmerist proficiencies",
+        "hand crossbow",
+        "sap",
+        "sword cane",
+        "whip",
+        "light armor",
+        "no shields",
+        "armor proficiency",
+        "weapon proficiency",
+        "simple weapons"
+      ]
+    },
+    {
+      "id": "mesmerist_spell_casting",
+      "title": "Spell Casting (Mesmerist)",
+      "anchor_heading": "#### Spell Casting {#spell_casting}",
+      "description": "Mesmerists cast Charisma-based psychic spells from the mesmerist list as spontaneous casters, with no preparation needed. Includes spells known progression, DC formula, spell swapping at 5th level and every 3 levels after, and knacks.",
+      "keywords": [
+        "mesmerist spells known",
+        "spontaneous casting",
+        "psychic spells",
+        "mesmerist spell list",
+        "Charisma spell DC",
+        "knacks",
+        "0-level spells",
+        "swap spell known",
+        "bonus spells per day",
+        "spells per day",
+        "spell slots",
+        "Charisma 10 + spell level"
+      ]
+    },
+    {
+      "id": "mesmerist_consummate_liar",
+      "title": "Consummate Liar (Mesmerist)",
+      "anchor_heading": "#### Consummate Liar {#consummate_liar}",
+      "description": "Adds 1/2 mesmerist level (min 1) as a bonus on Bluff checks. Lets the mesmerist qualify for Improved Feint and Greater Feint without Combat Expertise or Int 13.",
+      "keywords": [
+        "consummate liar",
+        "Bluff bonus",
+        "Improved Feint",
+        "Greater Feint",
+        "feint prerequisites",
+        "ignore Combat Expertise",
+        "ignore Intelligence 13",
+        "feat prerequisite waiver",
+        "feinting"
+      ]
+    },
+    {
+      "id": "mesmerist_hypnotic_stare_su",
+      "title": "Hypnotic Stare (Su) (Mesmerist)",
+      "anchor_heading": "#### Hypnotic Stare (Su) {#hypnotic_stare_su}",
+      "description": "Swift action to stare at one creature within 30 feet, imposing a \u20132 penalty on its Will saves (\u20133 at 8th level). It is a psychic, mind-affecting effect that lasts until the mesmerist changes targets or the target dies or moves beyond 30 feet, and it can be used while blinded with a DC 20 concentration check.",
+      "keywords": [
+        "hypnotic stare",
+        "stare penalty",
+        "Will save penalty",
+        "swift action",
+        "30 feet",
+        "mind-affecting",
+        "psychic effect",
+        "not a gaze attack",
+        "used while blinded",
+        "concentration DC 20",
+        "stare stacking",
+        "witch evil eye hex stacking",
+        "target forgets stare"
+      ]
+    },
+    {
+      "id": "mesmerist_mesmerist_tricks_su",
+      "title": "Mesmerist Tricks (Su) (Mesmerist)",
+      "anchor_heading": "#### Mesmerist Tricks (Su) {#mesmerist_tricks_su}",
+      "description": "Mesmerist implants triggerable magical suggestions in allies or himself with a standard action touch, then triggers them as a free action when a condition is met. Uses per day equal to 1/2 level + Cha mod; includes the full list of tricks such as Astounding Avoidance, Compel Alacrity, Mesmeric Mirror, Misdirection, Psychosomatic Surge, Shadow Splinter, Spectral Smoke, and Vanish Arrow.",
+      "keywords": [
+        "mesmerist tricks",
+        "implant trick",
+        "trigger trick",
+        "free action trigger",
+        "trick uses per day",
+        "tricks known",
+        "trick DC",
+        "telepathic connection",
+        "astounding avoidance",
+        "compel alacrity",
+        "chain of eyes",
+        "false flanker",
+        "fearsome guise",
+        "fleet in shadows",
+        "gift of will",
+        "levitation buffer",
+        "linked reaction",
+        "mask misery",
+        "meek facade",
+        "mesmeric mirror",
+        "mesmeric pantomime",
+        "misdirection",
+        "psychic impression",
+        "psychosomatic surge",
+        "reflect fear",
+        "reflection of weakness",
+        "see in darkness",
+        "sensory blank",
+        "shadow splinter",
+        "slip bonds",
+        "spectral smoke",
+        "telepathic link",
+        "umbral shield",
+        "unwitting messenger",
+        "vanish arrow",
+        "voice of reason",
+        "medium range trigger"
+      ]
+    },
+    {
+      "id": "mesmerist_painful_stare_su",
+      "title": "Painful Stare (Su) (Mesmerist)",
+      "anchor_heading": "#### Painful Stare (Su) {#painful_stare_su}",
+      "description": "When an attack hits the target of the hypnotic stare, the mesmerist can add extra damage equal to 1/2 class level (min 1) as a free action, once per round. If it boosts his own attack, the bonus is 1d6 per 3 levels as non-multiplied precision damage.",
+      "keywords": [
+        "painful stare",
+        "extra damage",
+        "precision damage",
+        "1d6 per 3 levels",
+        "free action",
+        "once per round",
+        "not multiplied on critical",
+        "stare feats",
+        "Compounded Pain",
+        "hypnotic stare damage",
+        "1/2 class level damage"
+      ]
+    },
+    {
+      "id": "mesmerist_towering_ego_su",
+      "title": "Towering Ego (Su) (Mesmerist)",
+      "anchor_heading": "#### Towering Ego (Su) {#towering_ego_su}",
+      "description": "At 2nd level, the mesmerist adds his Charisma bonus (min 0) to Will saving throws. The bonus is lost if he cannot provide the emotional component of psychic spells.",
+      "keywords": [
+        "towering ego",
+        "Charisma to Will saves",
+        "Will save bonus",
+        "emotional component",
+        "psychic spell components",
+        "2nd level"
+      ]
+    },
+    {
+      "id": "mesmerist_bold_stare_su",
+      "title": "Bold Stare (Su) (Mesmerist)",
+      "anchor_heading": "#### Bold Stare (Su) {#bold_stare_su}",
+      "description": "At 3rd level and every 4 levels thereafter, the mesmerist picks a bold stare improvement that adds a further effect to the hypnotic stare, such as extending its penalty to other rolls or imposing conditions. Options include Allure, Disorientation, Distracted, Psychic Inception, Sapped Magic, Sluggishness, Susceptibility, Timidity, and Unaided.",
+      "keywords": [
+        "bold stare",
+        "bold stare improvement",
+        "hypnotic stare penalty extension",
+        "allure",
+        "disorientation",
+        "disquiet",
+        "distracted",
+        "infiltration",
+        "lethality",
+        "nightblindness",
+        "nightmare",
+        "oscillation",
+        "psychic inception",
+        "restriction",
+        "sabotage",
+        "sapped magic",
+        "sensed",
+        "sluggishness",
+        "susceptibility",
+        "timidity",
+        "unaided",
+        "stare penalty to attack rolls",
+        "affect mindless creatures",
+        "immune to mind-affecting"
+      ]
+    },
+    {
+      "id": "mesmerist_touch_treatment_su",
+      "title": "Touch Treatment (Su) (Mesmerist)",
+      "anchor_heading": "#### Touch Treatment (Su) {#touch_treatment_su}",
+      "description": "Uses per day equal to 3 + Cha mod. The mesmerist touches a creature (standard action, or swift on himself) to remove one condition from the minor, moderate (6th), or greater (10th) lists. At 14th level he can instead replicate break enchantment.",
+      "keywords": [
+        "touch treatment",
+        "remove condition",
+        "minor conditions",
+        "moderate conditions",
+        "greater conditions",
+        "fascinated",
+        "shaken",
+        "confused",
+        "dazed",
+        "frightened",
+        "sickened",
+        "cowering",
+        "nauseated",
+        "panicked",
+        "stunned",
+        "break enchantment",
+        "swift action self-heal",
+        "3 + Charisma per day"
+      ]
+    },
+    {
+      "id": "mesmerist_manifold_tricks_su",
+      "title": "Manifold Tricks (Su) (Mesmerist)",
+      "anchor_heading": "#### Manifold Tricks (Su) {#manifold_tricks_su}",
+      "description": "At 5th level, the mesmerist can have two tricks implanted at once, gaining one more every 4 levels beyond 5th. Each creature can still hold only one trick, and replacing a trick over the maximum dismisses one while still spending a daily use.",
+      "keywords": [
+        "manifold tricks",
+        "multiple tricks implanted",
+        "concurrent tricks",
+        "two tricks at a time",
+        "dismiss trick",
+        "5th level",
+        "number of implanted tricks"
+      ]
+    },
+    {
+      "id": "mesmerist_mental_potency_ex",
+      "title": "Mental Potency (Ex) (Mesmerist)",
+      "anchor_heading": "#### Mental Potency (Ex) {#mental_potency_ex}",
+      "description": "At 5th level, the mesmerist's enchantment and illusion spells affect more HD and, for multi-target spells, more creatures, starting at +1 and rising to +4 at 20th level.",
+      "keywords": [
+        "mental potency",
+        "extra HD affected",
+        "enchantment spells",
+        "illusion spells",
+        "additional creatures",
+        "sleep",
+        "hypnotism",
+        "color spray",
+        "HD limit increase",
+        "+4 at 20th level",
+        "number of targets increase"
+      ]
+    },
+    {
+      "id": "mesmerist_glib_lie_su",
+      "title": "Glib Lie (Su) (Mesmerist)",
+      "anchor_heading": "#### Glib Lie (Su) {#glib_lie_su}",
+      "description": "At 11th level, creatures using truth-detecting magic on the mesmerist must succeed at a caster level check against DC 15 + mesmerist level, as with glibness. It does not grant glibness's Bluff bonus.",
+      "keywords": [
+        "glib lie",
+        "truth-detecting magic",
+        "zone of truth",
+        "detect lies",
+        "caster level check",
+        "DC 15 + class level",
+        "glibness",
+        "11th level",
+        "deceive divination"
+      ]
+    },
+    {
+      "id": "mesmerist_masterful_tricks_su",
+      "title": "Masterful Tricks (Su) (Mesmerist)",
+      "anchor_heading": "#### Masterful Tricks (Su) {#masterful_tricks_su}",
+      "description": "At 12th level and every 2 levels after, the mesmerist can take a masterful trick in place of a normal trick. Each use consumes two daily trick uses. Options include Allay Pain, Avian Escape, Cursed Sanction, Faked Death, Free in Body, Mental Fallback, Spatial Switch, Spell Anticipation, Vision of Blood, and Willful Ignorance.",
+      "keywords": [
+        "masterful tricks",
+        "masterful trick",
+        "two uses of mesmerist trick",
+        "allay pain",
+        "avian escape",
+        "concealing veil",
+        "cursed sanction",
+        "faked death",
+        "free in body",
+        "greater mask misery",
+        "greater sensory blank",
+        "mental fallback",
+        "shadow blend",
+        "spatial switch",
+        "spell anticipation",
+        "umbral transformation",
+        "vision of blood",
+        "willful ignorance",
+        "12th level"
+      ]
+    },
+    {
+      "id": "mesmerist_rule_minds_su",
+      "title": "Rule Minds (Su) (Mesmerist)",
+      "anchor_heading": "#### Rule Minds (Su) {#rule_minds_su}",
+      "description": "At 20th level, when the mesmerist affects his hypnotic stare target with a saving-throw enchantment spell, the target makes a second Will save at the spell's DC (\u20135 if non-humanoid). On a failure it becomes a permanent thrall as with dominate monster, limited to one enthralled creature at a time.",
+      "keywords": [
+        "rule minds",
+        "permanent enslavement",
+        "thrall",
+        "dominate monster",
+        "second Will save",
+        "enchantment spell",
+        "capstone",
+        "20th level",
+        "one enthralled creature",
+        "non-humanoid DC reduction",
+        "24 hours immunity"
+      ]
+    },
+    {
+      "id": "mesmerist_piercing_gaze_su",
+      "title": "Piercing Gaze (Su) (Mesmerist)",
+      "anchor_heading": "#### Piercing Gaze (Su) {#piercing_gaze_su}",
+      "description": "At 20th level, the mesmerist's hypnotic stare penalty increases by 2.",
+      "keywords": [
+        "piercing gaze",
+        "stare penalty increase",
+        "+2 stare penalty",
+        "20th level",
+        "hypnotic stare improvement",
+        "capstone"
+      ]
+    }
+  ]
+}

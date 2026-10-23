@@ -1,0 +1,16 @@
+{
+  "file": "moon.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/darkness-domain/moon/",
+  "source_name": "Cleric Subdomain: Moon",
+  "sections": [
+    {
+      "id": "moon",
+      "title": "Moon Subdomain",
+      "anchor_heading": "# Moon",
+      "description": "The Moon Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

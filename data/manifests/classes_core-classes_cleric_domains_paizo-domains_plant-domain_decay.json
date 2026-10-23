@@ -1,0 +1,16 @@
+{
+  "file": "decay.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/plant-domain/decay/",
+  "source_name": "Cleric Subdomain: Decay",
+  "sections": [
+    {
+      "id": "decay",
+      "title": "Decay Subdomain",
+      "anchor_heading": "# Decay",
+      "description": "The Decay Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

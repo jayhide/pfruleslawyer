@@ -1,0 +1,353 @@
+{
+  "file": "antipaladin.md",
+  "source_path": "https://www.d20pfsrd.com/classes/alternate-classes/antipaladin/",
+  "source_name": "Class: Antipaladin",
+  "category": "Classes",
+  "toc_content": "Contents\n* [Class skills](#class_skills)\n  + [Class Features](#class_features)\n    - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n    - [Aura of Evil (Ex)](#aura_of_evil_ex)\n    - [Detect Good (Sp)](#detect_good_sp)\n    - [Smite Good (Su)](#smite_good_su)\n    - [Unholy Resilience (Su)](#unholy_resilience_su)\n    - [Touch of Corruption (Su)](#touch_of_corruption_su)\n    - [Aura of Cowardice (Su)](#aura_of_cowardice_su)\n    - [Plague Bringer (Ex)](#plague_bringer_ex)\n    - [Cruelty (Su)](#cruelty_su)\n    - [Channel Negative Energy (Su)](#channel_negative_energy_su)\n    - [Spells](#spells)\n    - [Fiendish Boon (Sp)](#fiendish_boon_sp)\n    - [Aura of Despair (Su)](#aura_of_despair_su)\n    - [Aura of Vengeance (Su)](#aura_of_vengeance_su)\n    - [Aura of Sin (Su)](#aura_of_sin_su)\n    - [Aura of Depravity (Su)](#aura_of_depravity_su)\n    - [Unholy Champion (Su)](#unholy_champion_su)\n  + [Alternative Capstone Ability](#alternative_capstone_ability)\n    - [Tip of the Spear (Su)](#tip_of_the_spear_su)\n* [Fall from Grace](#fall_from_grace)\n* [Code of Conduct](#code_of_conduct)\n  + [Associates](#associates)\n* [Ex-AntiPaladins](#ex-antipaladins)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
+  "sections": [
+    {
+      "id": "antipaladin_overview",
+      "title": "Antipaladin (Class Overview)",
+      "anchor_heading": "# Antipaladin",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Overview of the Antipaladin class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "antipaladin",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "antipaladin_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Antipaladin)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Antipaladins are proficient with all simple and martial weapons, all armor (light, medium, heavy), and all shields except tower shields.",
+      "keywords": [
+        "antipaladin proficiency",
+        "armor proficiency",
+        "weapon proficiency",
+        "tower shield",
+        "heavy armor",
+        "martial weapons",
+        "simple weapons",
+        "starting proficiencies"
+      ]
+    },
+    {
+      "id": "antipaladin_aura_of_evil_ex",
+      "title": "Aura of Evil (Ex) (Antipaladin)",
+      "anchor_heading": "#### Aura of Evil (Ex) {#aura_of_evil_ex}",
+      "description": "The antipaladin's evil aura has a power equal to his antipaladin level, as detected by detect evil. A paladin who uses smite evil on him deals 2 damage per paladin level on the first successful attack.",
+      "keywords": [
+        "aura of evil",
+        "detect evil",
+        "aura power",
+        "paladin smite evil on antipaladin",
+        "evil aura strength",
+        "antipaladin level aura",
+        "2 damage per paladin level"
+      ]
+    },
+    {
+      "id": "antipaladin_detect_good_sp",
+      "title": "Detect Good (Sp) (Antipaladin)",
+      "anchor_heading": "#### Detect Good (Sp) {#detect_good_sp}",
+      "description": "At will, the antipaladin can cast detect good. As a move action he can concentrate on one item or individual within 60 feet to learn whether it is good and the strength of its aura as if studied for 3 rounds.",
+      "keywords": [
+        "detect good",
+        "at-will spell-like ability",
+        "move action concentrate",
+        "60 feet",
+        "aura strength",
+        "detect good single target",
+        "good aura"
+      ]
+    },
+    {
+      "id": "antipaladin_smite_good_su",
+      "title": "Smite Good (Su) (Antipaladin)",
+      "anchor_heading": "#### Smite Good (Su) {#smite_good_su}",
+      "description": "As a swift action, the antipaladin smites one good target, adding his Charisma bonus to attack rolls and his level to damage, with double damage on the first hit against good outsiders, dragons, and divine casters. Smite attacks bypass DR, and he gains a Charisma-based deflection bonus to AC against the target. Uses per day increase at 4th level and every three levels after, to a maximum of seven.",
+      "keywords": [
+        "smite good",
+        "swift action",
+        "Charisma bonus to attack",
+        "antipaladin level damage",
+        "bypass DR",
+        "deflection bonus to AC",
+        "good outsider",
+        "good dragon",
+        "uses per day",
+        "smite wasted on non-good target",
+        "smite ends when target dies"
+      ]
+    },
+    {
+      "id": "antipaladin_unholy_resilience_su",
+      "title": "Unholy Resilience (Su) (Antipaladin)",
+      "anchor_heading": "#### Unholy Resilience (Su) {#unholy_resilience_su}",
+      "description": "At 2nd level, the antipaladin adds his Charisma bonus (if any) to all saving throws.",
+      "keywords": [
+        "unholy resilience",
+        "Charisma bonus to saves",
+        "saving throw bonus",
+        "divine grace equivalent",
+        "all saving throws",
+        "2nd level"
+      ]
+    },
+    {
+      "id": "antipaladin_touch_of_corruption_su",
+      "title": "Touch of Corruption (Su) (Antipaladin)",
+      "anchor_heading": "#### Touch of Corruption (Su) {#touch_of_corruption_su}",
+      "description": "At 2nd level, the antipaladin can make a standard-action touch attack, without provoking attacks of opportunity, that deals 1d6 damage per two levels. Alternatively he can heal undead for the same amount. Uses per day equal to 1/2 level + Charisma modifier, and it works like paladin lay on hands for feats and effects.",
+      "keywords": [
+        "touch of corruption",
+        "touch attack",
+        "1d6 per two levels",
+        "heal undead",
+        "uses per day",
+        "lay on hands equivalent",
+        "Extra Lay On Hands",
+        "standard action no attack of opportunity",
+        "negative energy damage",
+        "fiendish flame"
+      ]
+    },
+    {
+      "id": "antipaladin_aura_of_cowardice_su",
+      "title": "Aura of Cowardice (Su) (Antipaladin)",
+      "anchor_heading": "#### Aura of Cowardice (Su) {#aura_of_cowardice_su}",
+      "description": "At 3rd level, enemies within 10 feet take a -4 penalty on saving throws against fear, and fear immunity is negated within the aura. It works only while the antipaladin is conscious.",
+      "keywords": [
+        "aura of cowardice",
+        "fear saves -4",
+        "negates fear immunity",
+        "10 feet aura",
+        "enemies within 10 feet",
+        "immune to fear lose immunity",
+        "3rd level aura",
+        "unconscious or dead"
+      ]
+    },
+    {
+      "id": "antipaladin_plague_bringer_ex",
+      "title": "Plague Bringer (Ex) (Antipaladin)",
+      "anchor_heading": "#### Plague Bringer (Ex) {#plague_bringer_ex}",
+      "description": "At 3rd level, the antipaladin is immune to the effects of disease, though he can still contract and spread diseases to others.",
+      "keywords": [
+        "plague bringer",
+        "disease immunity",
+        "carrier of disease",
+        "divine health equivalent",
+        "spread disease",
+        "immune to disease damage"
+      ]
+    },
+    {
+      "id": "antipaladin_cruelty_su",
+      "title": "Cruelty (Su) (Antipaladin)",
+      "anchor_heading": "#### Cruelty (Su) {#cruelty_su}",
+      "description": "At 3rd level and every three levels thereafter, the antipaladin selects a cruelty that adds a Fortitude-negated status effect (fatigued, shaken, sickened, dazed, staggered, cursed, blinded, paralyzed, stunned, etc.) to his touch of corruption damage. The effect is chosen when the touch is used, and the save DC is 10 + 1/2 level + Charisma modifier.",
+      "keywords": [
+        "cruelty",
+        "cruelties",
+        "touch of corruption effect",
+        "paladin mercy equivalent",
+        "Fortitude save DC",
+        "fatigued",
+        "shaken",
+        "sickened",
+        "dazed",
+        "diseased",
+        "staggered",
+        "cursed",
+        "exhausted",
+        "frightened",
+        "nauseated",
+        "poisoned",
+        "blinded",
+        "deafened",
+        "paralyzed",
+        "stunned",
+        "prerequisite cruelty",
+        "cannot change cruelty"
+      ]
+    },
+    {
+      "id": "antipaladin_channel_negative_energy_su",
+      "title": "Channel Negative Energy (Su) (Antipaladin)",
+      "anchor_heading": "#### Channel Negative Energy (Su) {#channel_negative_energy_su}",
+      "description": "At 4th level, the antipaladin can channel negative energy like a cleric, using his antipaladin level as his effective cleric level. Each use consumes two uses of touch of corruption and is Charisma-based.",
+      "keywords": [
+        "channel negative energy",
+        "channel energy",
+        "effective cleric level",
+        "consumes two touch of corruption uses",
+        "Charisma-based channel DC",
+        "undead healing",
+        "4th level"
+      ]
+    },
+    {
+      "id": "antipaladin_spells",
+      "title": "Spells (Antipaladin)",
+      "anchor_heading": "#### Spells {#spells}",
+      "description": "From 4th level, the antipaladin prepares and casts divine spells from the antipaladin spell list, using Charisma. His caster level is antipaladin level minus 3, and his daily spells follow the paladin progression.",
+      "keywords": [
+        "antipaladin spells",
+        "antipaladin spell list",
+        "divine spellcasting",
+        "prepared spells",
+        "Charisma 10 + spell level",
+        "spell save DC",
+        "bonus spells",
+        "caster level level minus 3",
+        "1 hour prayer meditation",
+        "spells per day",
+        "no caster level through 3rd"
+      ]
+    },
+    {
+      "id": "antipaladin_fiendish_boon_sp",
+      "title": "Fiendish Boon (Sp) (Antipaladin)",
+      "anchor_heading": "#### Fiendish Boon (Sp) {#fiendish_boon_sp}",
+      "description": "Antipaladin 5th-level fiendish boon, chosen permanently as either a fiendish spirit bond that enhances a weapon or a fiendish servant. The weapon bond gives an enhancement bonus and special properties for 1 minute per level, with daily uses, a cap on bonuses, and penalties if the weapon is destroyed. The servant bond works like summon monster III with a permanent duration and a single chaotic evil creature or fiendish animal.",
+      "keywords": [
+        "fiendish boon",
+        "Fiendish Boon (Sp)",
+        "fiendish spirit",
+        "weapon bond",
+        "fiendish servant",
+        "enhancement bonus",
+        "weapon special abilities",
+        "unholy light",
+        "summon monster III",
+        "fiendish animal",
+        "destroyed bonded weapon penalty",
+        "antipaladin"
+      ],
+      "end_at_heading": "##### 3rd Party Options"
+    },
+    {
+      "id": "3rd_party_options",
+      "title": "3rd Party Options (Antipaladin)",
+      "anchor_heading": "##### 3rd Party Options",
+      "description": "Third-party variant fiendish boons from The Antipaladin's Almanac that an antipaladin may choose instead of the standard boons. All are supernatural abilities. The section covers the Asura Bond (fast healing), Daemon Bond (extra damage from negative energy), Demodand Bond (gloom, a saving throw bonus and sacred damage resistance for allies) and the start of the Demon Bond. They cannot be taken with an archetype that alters or replaces fiendish boon.",
+      "keywords": [
+        "3rd Party Options",
+        "variant fiendish boon",
+        "The Antipaladin's Almanac",
+        "Asura Bond",
+        "Daemon Bond",
+        "Demodand Bond",
+        "Demon Bond",
+        "fast healing",
+        "twilight haze",
+        "profane bonus",
+        "sacred damage resistance",
+        "fiendish boon",
+        "antipaladin"
+      ]
+    },
+    {
+      "id": "antipaladin_aura_of_despair_su",
+      "title": "Aura of Despair (Su) (Antipaladin)",
+      "anchor_heading": "#### Aura of Despair (Su) {#aura_of_despair_su}",
+      "description": "At 8th level, enemies within 10 feet take a -2 penalty on all saving throws. This does not stack with aura of cowardice and works only while the antipaladin is conscious.",
+      "keywords": [
+        "aura of despair",
+        "-2 penalty all saves",
+        "10 feet",
+        "enemies within aura",
+        "does not stack with aura of cowardice",
+        "8th level aura",
+        "unconscious or dead"
+      ]
+    },
+    {
+      "id": "antipaladin_aura_of_vengeance_su",
+      "title": "Aura of Vengeance (Su) (Antipaladin)",
+      "anchor_heading": "#### Aura of Vengeance (Su) {#aura_of_vengeance_su}",
+      "description": "At 11th level, the antipaladin can expend two uses of smite good as a free action to give all allies within 10 feet the ability to smite good using his bonuses. Allies must use it by the start of his next turn, the bonuses last 1 minute, and good creatures gain no benefit.",
+      "keywords": [
+        "aura of vengeance",
+        "share smite good",
+        "allies smite",
+        "expend two smite uses",
+        "free action",
+        "10 feet allies",
+        "1 minute duration",
+        "11th level",
+        "good creatures no benefit"
+      ]
+    },
+    {
+      "id": "antipaladin_aura_of_sin_su",
+      "title": "Aura of Sin (Su) (Antipaladin)",
+      "anchor_heading": "#### Aura of Sin (Su) {#aura_of_sin_su}",
+      "description": "At 14th level, the antipaladin's weapons count as evil-aligned for overcoming DR, as do attacks made against enemies within 10 feet of him. It functions only while he is conscious.",
+      "keywords": [
+        "aura of sin",
+        "evil-aligned weapons",
+        "overcome damage reduction",
+        "DR/evil",
+        "attacks against enemies within 10 feet",
+        "allies bypass DR evil",
+        "14th level",
+        "unconscious or dead"
+      ]
+    },
+    {
+      "id": "antipaladin_aura_of_depravity_su",
+      "title": "Aura of Depravity (Su) (Antipaladin)",
+      "anchor_heading": "#### Aura of Depravity (Su) {#aura_of_depravity_su}",
+      "description": "At 17th level, the antipaladin gains DR 5/good, and enemies within 10 feet take a -4 penalty on saving throws against compulsion effects. It functions only while he is conscious.",
+      "keywords": [
+        "aura of depravity",
+        "DR 5/good",
+        "damage reduction",
+        "compulsion effects",
+        "-4 saves vs compulsion",
+        "10 feet",
+        "17th level",
+        "unconscious or dead"
+      ]
+    },
+    {
+      "id": "antipaladin_unholy_champion_su",
+      "title": "Unholy Champion (Su) (Antipaladin)",
+      "anchor_heading": "#### Unholy Champion (Su) {#unholy_champion_su}",
+      "description": "At 20th level, the antipaladin's DR increases to 10/good. Smite good against an evil-hating good outsider also applies a banishment effect and then ends the smite, and his channel negative energy and touch of corruption deal maximum damage.",
+      "keywords": [
+        "unholy champion",
+        "capstone",
+        "20th level",
+        "DR 10/good",
+        "banishment on smite",
+        "good outsider",
+        "maximum damage channel",
+        "maximum damage touch of corruption",
+        "smite ends after banishment",
+        "unholy symbol"
+      ]
+    },
+    {
+      "id": "antipaladin_tip_of_the_spear_su",
+      "title": "Tip of the Spear (Su) (Antipaladin)",
+      "anchor_heading": "#### Tip of the Spear (Su) {#tip_of_the_spear_su}",
+      "description": "At 20th level, the antipaladin gains three additional daily uses of smite good and can smite foes regardless of their alignment.",
+      "keywords": [
+        "tip of the spear",
+        "smite any alignment",
+        "three additional smite uses",
+        "smite non-good targets",
+        "20th level capstone",
+        "smite regardless of alignment",
+        "extra smite good uses"
+      ]
+    }
+  ]
+}

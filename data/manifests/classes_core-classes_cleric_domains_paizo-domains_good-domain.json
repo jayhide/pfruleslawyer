@@ -1,0 +1,15 @@
+{
+  "file": "good-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/good-domain/",
+  "source_name": "Cleric Domain: Good Domain",
+  "sections": [
+    {
+      "id": "good_domain",
+      "title": "Good Domain",
+      "anchor_heading": "# Good Domain",
+      "description": "The Good Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

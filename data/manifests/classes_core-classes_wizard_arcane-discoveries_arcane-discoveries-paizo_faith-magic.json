@@ -1,0 +1,15 @@
+{
+  "file": "faith-magic.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-discoveries/arcane-discoveries-paizo/faith-magic/",
+  "source_name": "Arcane Discovery: Faith Magic",
+  "sections": [
+    {
+      "id": "faith_magic",
+      "title": "Faith Magic",
+      "anchor_heading": "# Faith Magic",
+      "description": "The wizard arcane discovery Faith Magic: prerequisites and benefit.",
+      "keywords": []
+    }
+  ],
+  "category": "Arcane Discoveries"
+}

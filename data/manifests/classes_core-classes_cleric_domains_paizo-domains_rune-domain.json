@@ -1,0 +1,15 @@
+{
+  "file": "rune-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/rune-domain/",
+  "source_name": "Cleric Domain: Rune Domain",
+  "sections": [
+    {
+      "id": "rune_domain",
+      "title": "Rune Domain",
+      "anchor_heading": "# Rune Domain",
+      "description": "The Rune Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

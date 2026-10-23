@@ -1,0 +1,16 @@
+{
+  "file": "archon.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/law-domain/archon/",
+  "source_name": "Cleric Subdomain: Archon",
+  "sections": [
+    {
+      "id": "archon",
+      "title": "Archon Subdomain",
+      "anchor_heading": "# Archon",
+      "description": "The Archon Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

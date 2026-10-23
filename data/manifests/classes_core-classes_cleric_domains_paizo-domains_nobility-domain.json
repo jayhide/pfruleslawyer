@@ -1,0 +1,15 @@
+{
+  "file": "nobility-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/nobility-domain/",
+  "source_name": "Cleric Domain: Nobility Domain",
+  "sections": [
+    {
+      "id": "nobility_domain",
+      "title": "Nobility Domain",
+      "anchor_heading": "# Nobility Domain",
+      "description": "The Nobility Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

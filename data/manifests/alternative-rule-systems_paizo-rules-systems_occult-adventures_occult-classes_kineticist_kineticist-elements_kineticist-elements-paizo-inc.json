@@ -1,0 +1,154 @@
+{
+  "file": "kineticist-elements-paizo-inc.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/kineticist/kineticist-elements/kineticist-elements-paizo-inc/",
+  "sections": [
+    {
+      "id": "element_benefits_overview",
+      "title": "Kinetic Element Benefits Overview",
+      "anchor_heading": "### [Aether](#Aether) | [Air](#Air) | [Earth](#Earth) | [Fire](#Fire) | [Light](#Light) | [Poison](#Poison) | [Sound](#Sound) | [Time](#Time) | [Viscera](#Viscera) | [Void](#Void) | [Water](#Water) | [Wood](#Wood) {#aether_air_earth_fire_light_poison_sound_time_viscera_void_water_wood}",
+      "description": "General benefits a kineticist gets when choosing an element: class skills, basic manipulation, simple blast (physical vs energy blast damage), defense, wild talent eligibility and universal wild talents, and saturation.",
+      "keywords": [
+        "kineticist element",
+        "simple blast",
+        "physical blast",
+        "energy blast",
+        "universal wild talents",
+        "saturation",
+        "expanded element",
+        "elemental saturation",
+        "basic manipulation"
+      ]
+    },
+    {
+      "id": "aether_element",
+      "title": "Aether Element (Telekineticist)",
+      "anchor_heading": "### Aether {#aether}",
+      "description": "Telekineticist class skills, basic telekinesis, telekinetic blast, force ward defense, aether wild talent list, saturation and primal aether.",
+      "keywords": [
+        "aether",
+        "telekineticist",
+        "basic telekinesis",
+        "telekinetic blast",
+        "force ward",
+        "primal aether",
+        "aether saturation"
+      ]
+    },
+    {
+      "id": "air_element",
+      "title": "Air Element (Aerokineticist)",
+      "anchor_heading": "### Air {#air}",
+      "description": "Aerokineticist class skills, basic aerokinesis, air blast, electric blast, enveloping winds defense, talent list, saturation and hurricane queen.",
+      "keywords": [
+        "air",
+        "aerokineticist",
+        "basic aerokinesis",
+        "air blast",
+        "electric blast",
+        "enveloping winds",
+        "hurricane queen",
+        "air saturation"
+      ]
+    },
+    {
+      "id": "earth_element",
+      "title": "Earth Element (Geokineticist)",
+      "anchor_heading": "### Earth {#earth}",
+      "description": "Geokineticist class skills, basic geokinesis, earth blast, flesh of stone defense, talent list, saturation and earth child.",
+      "keywords": [
+        "earth",
+        "geokineticist",
+        "basic geokinesis",
+        "earth blast",
+        "flesh of stone",
+        "earth child",
+        "earth saturation"
+      ]
+    },
+    {
+      "id": "fire_element",
+      "title": "Fire Element (Pyrokineticist)",
+      "anchor_heading": "### Fire {#fire}",
+      "description": "Pyrokineticist class skills, basic pyrokinesis, fire blast, searing flesh defense, talent list, saturation and purging flame.",
+      "keywords": [
+        "fire",
+        "pyrokineticist",
+        "basic pyrokinesis",
+        "fire blast",
+        "searing flesh",
+        "purging flame",
+        "fire saturation"
+      ]
+    },
+    {
+      "id": "void_element",
+      "title": "Void Element (Chaokineticist)",
+      "anchor_heading": "### Void {#void}",
+      "description": "Chaokineticist class skills, basic chaokinesis, gravity blast, negative blast, emptiness defense, and void wild talent list.",
+      "keywords": [
+        "void",
+        "chaokineticist",
+        "basic chaokinesis",
+        "gravity blast",
+        "negative blast",
+        "emptiness"
+      ]
+    },
+    {
+      "id": "water_element",
+      "title": "Water Element (Hydrokineticist)",
+      "anchor_heading": "### Water {#water}",
+      "description": "Hydrokineticist class skills, basic hydrokinesis, cold blast, water blast, shroud of water defense, talent list, saturation and water alteration.",
+      "keywords": [
+        "water",
+        "hydrokineticist",
+        "basic hydrokinesis",
+        "cold blast",
+        "water blast",
+        "shroud of water",
+        "water alteration"
+      ]
+    },
+    {
+      "id": "wood_element",
+      "title": "Wood Element (Phytokineticist)",
+      "anchor_heading": "### Wood {#wood}",
+      "description": "Phytokineticist class skills, basic phytokinesis, positive blast, wood blast, flesh of wood defense, and wood wild talent list.",
+      "keywords": [
+        "wood",
+        "phytokineticist",
+        "basic phytokinesis",
+        "positive blast",
+        "wood blast",
+        "flesh of wood"
+      ]
+    },
+    {
+      "id": "composite_blasts_rules",
+      "title": "Composite Blasts Overview and Damage",
+      "anchor_heading": "## Composite Blasts {#composite_blasts-2}",
+      "description": "How composite blasts work, access via expanded element, and physical/energy composite damage; includes full descriptions of each composite blast (aetheric boost, autumn, blizzard, blue flame, charged water, force, gravitic boost, ice, magma, metal, mud, negative admixture, plasma, positive admixture, sandstorm, spring, steam, summer, thunderstorm, verdant, void, winter) with prerequisites, burn, and damage types.",
+      "keywords": [
+        "composite blast",
+        "composite blasts",
+        "aetheric boost",
+        "gravitic boost",
+        "negative admixture",
+        "positive admixture",
+        "magma blast",
+        "steam blast",
+        "plasma blast",
+        "blizzard blast",
+        "mud blast",
+        "metal blast",
+        "ice blast",
+        "void blast",
+        "verdant blast",
+        "force blast",
+        "burn 2"
+      ]
+    }
+  ],
+  "source_name": "Kineticist Elements",
+  "category": "Classes"
+}

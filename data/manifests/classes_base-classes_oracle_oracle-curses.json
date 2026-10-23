@@ -1,0 +1,800 @@
+{
+  "file": "oracle-curses.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/oracle-curses/",
+  "sections": [
+    {
+      "id": "about_oracle_curses",
+      "title": "About Oracle Curses",
+      "anchor_heading": "## About Oracle Curses {#about_oracle_curses}",
+      "description": "Explains that every oracle has a curse that gives both a benefit and a hindrance. The curse is chosen at 1st level and cannot be changed, and it cannot be removed or dispelled without a deity's aid. Its effects are based on oracle level plus one for every two levels or Hit Dice other than oracle.",
+      "keywords": [
+        "About Oracle Curses",
+        "oracle curse",
+        "oracle's curse",
+        "curse choice at 1st level",
+        "curse cannot be changed",
+        "curse removal",
+        "oracle level",
+        "non-oracle levels or Hit Dice"
+      ],
+      "end_at_heading": "### Curse Descriptions {#curse_descriptions}"
+    },
+    {
+      "id": "aboleth",
+      "title": "Aboleth Curse",
+      "anchor_heading": "#### Aboleth {#aboleth}",
+      "description": "Oracle curse with a penalty on saves against mind-affecting effects and added enchantment and illusion spells known.",
+      "keywords": [
+        "aboleth curse",
+        "mind-affecting save penalty",
+        "charm person",
+        "modify memory"
+      ]
+    },
+    {
+      "id": "accursed",
+      "title": "Accursed Curse",
+      "anchor_heading": "#### Accursed {#accursed}",
+      "description": "Oracle curse that denies morale bonuses but grants a bonus on saves against curses, and eventual immunity to curse effects.",
+      "keywords": [
+        "accursed curse",
+        "morale bonus",
+        "curse immunity",
+        "ill omen"
+      ]
+    },
+    {
+      "id": "albinism",
+      "title": "Albinism Curse (Lizardfolk)",
+      "anchor_heading": "#### Albinism {#albinism}",
+      "description": "Lizardfolk oracle curse with light sensitivity, penalties against fire and light spells, sunlight nonlethal damage, and vision upgrades.",
+      "keywords": [
+        "albinism curse",
+        "light sensitivity",
+        "sunlight nonlethal damage",
+        "lizardfolk oracle"
+      ]
+    },
+    {
+      "id": "blackened",
+      "title": "Blackened Curse",
+      "anchor_heading": "#### Blackened {#blackened}",
+      "description": "Oracle curse with a penalty on weapon attack rolls and added fire spells known.",
+      "keywords": [
+        "blackened curse",
+        "weapon attack penalty",
+        "burning hands",
+        "fire spells"
+      ]
+    },
+    {
+      "id": "clouded_vision",
+      "title": "Clouded Vision Curse",
+      "anchor_heading": "#### Clouded Vision {#clouded_vision}",
+      "description": "Oracle curse limiting sight to 30 feet, with darkvision, blindsense and blindsight at higher levels.",
+      "keywords": [
+        "clouded vision curse",
+        "darkvision",
+        "blindsense",
+        "blindsight"
+      ]
+    },
+    {
+      "id": "cold_blooded_lizardfolk",
+      "title": "Cold-Blooded (Lizardfolk) Curse",
+      "anchor_heading": "#### Cold-Blooded Lizardfolk {#cold-blooded_lizardfolk}",
+      "description": "Lizardfolk and reptilian oracle curse with a penalty on cold saves, staggering, slowed poisons, and extra move actions with readied actions.",
+      "keywords": [
+        "cold-blooded curse",
+        "lizardfolk",
+        "cold save penalty",
+        "reptilian",
+        "readied action move"
+      ]
+    },
+    {
+      "id": "consumed",
+      "title": "Consumed Curse",
+      "anchor_heading": "#### Consumed {#consumed}",
+      "description": "Oracle curse adding nonlethal damage to lethal damage taken, with auto-stabilization, resistance to disease and poison, and temporary hit points.",
+      "keywords": [
+        "consumed curse",
+        "nonlethal damage",
+        "stabilize",
+        "starvation",
+        "temporary hit points"
+      ]
+    },
+    {
+      "id": "covetous",
+      "title": "Covetous Curse",
+      "anchor_heading": "#### Covetous {#covetous}",
+      "description": "Oracle curse requiring costly clothing and jewelry, with sickened for noncompliance or theft, and bonuses on Appraise and Use Magic Device.",
+      "keywords": [
+        "covetous curse",
+        "fine clothing",
+        "sickened",
+        "Appraise",
+        "steal CMD"
+      ]
+    },
+    {
+      "id": "deaf",
+      "title": "Deaf Curse",
+      "anchor_heading": "#### Deaf {#deaf}",
+      "description": "Oracle curse making you deafened but giving free Silent Spell, with scent and tremorsense at higher levels.",
+      "keywords": [
+        "deaf curse",
+        "deafened",
+        "silent spell",
+        "initiative penalty",
+        "tremorsense"
+      ]
+    },
+    {
+      "id": "deep_one",
+      "title": "Deep One Curse",
+      "anchor_heading": "#### Deep One {#deep_one}",
+      "description": "Oracle curse reducing land speed and granting a swim speed, natural armor, underwater caster level, and freedom of movement underwater.",
+      "keywords": [
+        "deep one curse",
+        "swim speed",
+        "underwater",
+        "water descriptor"
+      ]
+    },
+    {
+      "id": "demonic",
+      "title": "Demonic Curse",
+      "anchor_heading": "#### Demonic {#demonic}",
+      "description": "Oracle curse barring good and lawful spells, with Diplomacy penalty, Bluff and Intimidate bonuses, fear save bonus, poison immunity and chaotic evil weapons.",
+      "keywords": [
+        "demonic curse",
+        "good lawful descriptor",
+        "Bluff Intimidate",
+        "poison immunity"
+      ]
+    },
+    {
+      "id": "elemental_imbalance",
+      "title": "Elemental Imbalance Curse",
+      "anchor_heading": "#### Elemental Imbalance {#elemental_imbalance}",
+      "description": "Oracle curse choosing air, earth, fire or water, with vulnerability to an opposed energy type and spells added per element.",
+      "keywords": [
+        "elemental imbalance curse",
+        "vulnerability",
+        "energy resistance",
+        "air earth fire water"
+      ]
+    },
+    {
+      "id": "ghoul",
+      "title": "Ghoul Curse",
+      "anchor_heading": "#### Ghoul {#ghoul}",
+      "description": "Oracle curse with fast starvation, a morale bonus for feeding on flesh of your own race, ghoul touch, paralysis and disease immunity, and heroes' feast.",
+      "keywords": [
+        "ghoul curse",
+        "starvation",
+        "raw flesh",
+        "ghoul touch",
+        "paralysis immunity"
+      ]
+    },
+    {
+      "id": "god_meddled",
+      "title": "God-Meddled Curse",
+      "anchor_heading": "#### God-Meddled {#god-meddled}",
+      "description": "Oracle curse with a random d20 effect whenever a divine spell targets you, plus a table of effects and later saving throw bonuses.",
+      "keywords": [
+        "god-meddled curse",
+        "divine spell",
+        "d20 table",
+        "confused immunity"
+      ]
+    },
+    {
+      "id": "haunted",
+      "title": "Haunted Curse (with FAQ)",
+      "anchor_heading": "#### HauntedFAQ {#hauntedfaq}",
+      "description": "Oracle curse where retrieving stored items takes a standard action and dropped items land randomly, plus FAQ on spell component pouches and drawing weapons.",
+      "keywords": [
+        "haunted curse",
+        "retrieve stored item",
+        "spell component pouch",
+        "draw weapon",
+        "mage hand"
+      ]
+    },
+    {
+      "id": "hellbound",
+      "title": "Hellbound Curse",
+      "anchor_heading": "#### Hellbound {#hellbound}",
+      "description": "Oracle curse barring good and chaotic spells, with Diplomacy penalty, Bluff and Intimidate bonuses, charm save bonus, fire immunity and lawful evil weapons.",
+      "keywords": [
+        "hellbound curse",
+        "good chaotic descriptor",
+        "fire immunity",
+        "charm save"
+      ]
+    },
+    {
+      "id": "hive",
+      "title": "Hive Curse",
+      "anchor_heading": "#### Hive {#hive}",
+      "description": "Oracle curse with social and animal skill penalties, a hurled acid sphere, and heat protection, natural armor and acid resistance.",
+      "keywords": [
+        "hive curse",
+        "acid sphere",
+        "Handle Animal penalty",
+        "acid resistance 20"
+      ]
+    },
+    {
+      "id": "hunger",
+      "title": "Hunger Curse",
+      "anchor_heading": "#### Hunger {#hunger}",
+      "description": "Oracle curse denying nourishment magic, granting a bite attack and starting combat sickened, with grab and blood drain later.",
+      "keywords": [
+        "hunger curse",
+        "bite attack",
+        "sickened",
+        "grab",
+        "blood drain"
+      ]
+    },
+    {
+      "id": "infested_goblin",
+      "title": "Infested (Goblin) Curse",
+      "anchor_heading": "#### Infested Goblin {#infested_goblin}",
+      "description": "Goblin oracle curse with vermin plaguing you: Diplomacy and Handle Animal penalties, bonuses against vermin poison and swarm distraction, swarm DR and immunity.",
+      "keywords": [
+        "infested goblin curse",
+        "vermin swarm",
+        "distraction",
+        "swarm DR",
+        "goblin oracle"
+      ]
+    },
+    {
+      "id": "lame",
+      "title": "Lame Curse",
+      "anchor_heading": "#### Lame {#lame}",
+      "description": "Oracle curse reducing base land speed but granting immunity to fatigue and exhaustion and to armor and encumbrance speed reduction.",
+      "keywords": [
+        "lame curse",
+        "base speed reduction",
+        "fatigued immunity",
+        "exhausted immunity"
+      ]
+    },
+    {
+      "id": "legalistic",
+      "title": "Legalistic Curse",
+      "anchor_heading": "#### Legalistic {#legalistic}",
+      "description": "Oracle curse that makes you sickened when you break your word, with vow bonuses, social bonuses, and penalties on those who break their word to you.",
+      "keywords": [
+        "legalistic curse",
+        "break your word",
+        "sickened",
+        "morale bonus vow"
+      ]
+    },
+    {
+      "id": "lich",
+      "title": "Lich Curse",
+      "anchor_heading": "#### Lich {#lich}",
+      "description": "Oracle curse that treats you as undead for positive and negative energy, adds undead spells, and grants death effect immunity.",
+      "keywords": [
+        "lich curse",
+        "positive energy damage",
+        "negative energy healing",
+        "undead anatomy",
+        "death effects"
+      ]
+    },
+    {
+      "id": "lycanthropy",
+      "title": "Lycanthropy Curse",
+      "anchor_heading": "#### Lycanthropy {#lycanthropy}",
+      "description": "Oracle curse that stops you speaking in combat (like tongues), with Handle Animal bonus, animal spells, beast shape, and DR/silver.",
+      "keywords": [
+        "lycanthropy curse",
+        "cannot speak combat",
+        "beast shape",
+        "DR silver",
+        "Handle Animal"
+      ]
+    },
+    {
+      "id": "plagued",
+      "title": "Plagued Curse",
+      "anchor_heading": "#### Plagued {#plagued}",
+      "description": "Oracle curse with a disease save penalty but sickened immunity, boosted disease DCs, and eventual disease immunity.",
+      "keywords": [
+        "plagued curse",
+        "disease save penalty",
+        "sickened immunity",
+        "pox pustules"
+      ]
+    },
+    {
+      "id": "possessed",
+      "title": "Possessed Curse",
+      "anchor_heading": "#### Possessed {#possessed}",
+      "description": "Oracle curse with concentration penalty, attacks of opportunity when concentrating, better saves against possession, and possession spells.",
+      "keywords": [
+        "possessed curse",
+        "concentration penalty",
+        "dazed stunned confused",
+        "possession"
+      ]
+    },
+    {
+      "id": "powerless_prophecy",
+      "title": "Powerless Prophecy Curse",
+      "anchor_heading": "#### Powerless Prophecy {#powerless_prophecy}",
+      "description": "Oracle curse granting uncanny dodge but no actions in a surprise round and staggered in the first round otherwise, with initiative and insight bonuses.",
+      "keywords": [
+        "powerless prophecy curse",
+        "uncanny dodge",
+        "surprise round",
+        "staggered",
+        "initiative bonus"
+      ]
+    },
+    {
+      "id": "pranked",
+      "title": "Pranked Curse",
+      "anchor_heading": "#### Pranked {#pranked}",
+      "description": "Oracle curse with initiative penalty and a 25% chance to fail to retrieve a stored item, plus fey-themed spells. Can replace haunted for a possessed oracle.",
+      "keywords": [
+        "pranked curse",
+        "initiative penalty",
+        "retrieve stored item",
+        "faerie fire"
+      ]
+    },
+    {
+      "id": "promethean",
+      "title": "Promethean Curse",
+      "anchor_heading": "#### Promethean {#promethean}",
+      "description": "Oracle curse dealing daily Constitution damage while ignoring the first point of ability damage each day, with bonuses on saves against ability damage and drain.",
+      "keywords": [
+        "promethean curse",
+        "Constitution damage",
+        "ability drain",
+        "ability damage save"
+      ]
+    },
+    {
+      "id": "putrid",
+      "title": "Putrid Curse",
+      "anchor_heading": "#### Putrid {#putrid}",
+      "description": "Oracle curse that fouls nearby liquids and potions, nauseating drinkers, with noxious slime that sickens adjacent creatures and DR 10/\u2014.",
+      "keywords": [
+        "putrid curse",
+        "stagnant water",
+        "potions nauseated",
+        "slime",
+        "purify food and drink"
+      ]
+    },
+    {
+      "id": "reclusive",
+      "title": "Reclusive Curse",
+      "anchor_heading": "#### Reclusive {#reclusive}",
+      "description": "Oracle curse requiring allies to make touch attacks and you to save against all spells in combat, with self-spell benefits, charm immunity and spell resistance.",
+      "keywords": [
+        "reclusive curse",
+        "touch spells allies",
+        "saving throw ally spells",
+        "spell resistance",
+        "Extend Spell"
+      ]
+    },
+    {
+      "id": "scourge",
+      "title": "Scourge Curse",
+      "anchor_heading": "#### Scourge {#scourge}",
+      "description": "Oracle curse creating natural hazards around you, with woodland stride and decay-themed spells.",
+      "keywords": [
+        "scourge curse",
+        "natural hazards",
+        "woodland stride",
+        "curse terrain"
+      ]
+    },
+    {
+      "id": "shadowbound",
+      "title": "Shadowbound Curse",
+      "anchor_heading": "#### Shadowbound {#shadowbound}",
+      "description": "Oracle curse making you blinded in light and dazzled while lit, with darkvision and shadow spells.",
+      "keywords": [
+        "shadowbound curse",
+        "blinded bright light",
+        "dazzled",
+        "darkvision",
+        "shadow conjuration"
+      ]
+    },
+    {
+      "id": "site_bound",
+      "title": "Site-Bound Curse",
+      "anchor_heading": "#### Site-Bound {#site-bound}",
+      "description": "Oracle curse binding you to a 10-foot square site, with sickened, nauseated and Constitution damage outside the radius and a caster level bonus inside.",
+      "keywords": [
+        "site-bound curse",
+        "bonded site",
+        "radius",
+        "Constitution damage",
+        "caster level bonus"
+      ]
+    },
+    {
+      "id": "tongues",
+      "title": "Tongues Curse",
+      "anchor_heading": "#### Tongues {#tongues}",
+      "description": "Oracle curse restricting you in combat to speaking and understanding one chosen language, with additional languages at higher levels.",
+      "keywords": [
+        "tongues curse",
+        "combat language",
+        "bonus language",
+        "speak in tongues"
+      ]
+    },
+    {
+      "id": "vampirism",
+      "title": "Vampirism Curse",
+      "anchor_heading": "#### Vampirism {#vampirism}",
+      "description": "Oracle curse that treats you as undead for energy effects, with channel resistance, vampiric touch and DR 5/magic.",
+      "keywords": [
+        "vampirism curse",
+        "channel resistance",
+        "vampiric touch",
+        "DR 5/magic"
+      ]
+    },
+    {
+      "id": "wasting",
+      "title": "Wasting Curse",
+      "anchor_heading": "#### Wasting {#wasting}",
+      "description": "Oracle curse with Charisma skill penalties but disease save bonus, and immunity to sickened, disease and nauseated.",
+      "keywords": [
+        "wasting curse",
+        "Charisma skill penalty",
+        "disease immunity",
+        "sickened nauseated immunity"
+      ]
+    },
+    {
+      "id": "wolf_scarred_face",
+      "title": "Wolf-scarred Face Curse",
+      "anchor_heading": "#### Wolf-scarred Face {#wolf-scarred_face}",
+      "description": "Oracle curse with a 20% verbal spell failure chance and a natural bite attack that improves with level, plus magic fang.",
+      "keywords": [
+        "wolf-scarred face curse",
+        "verbal component failure",
+        "bite attack",
+        "magic fang"
+      ]
+    },
+    {
+      "id": "wrecker",
+      "title": "Wrecker Curse",
+      "anchor_heading": "#### Wrecker {#wrecker}",
+      "description": "Oracle curse making held objects broken, with Disable Device bonuses, hardness reduction, bypassing construct DR, and weapons collapsing to dust.",
+      "keywords": [
+        "wrecker curse",
+        "broken condition",
+        "hardness",
+        "Disable Device",
+        "constructs"
+      ]
+    },
+    {
+      "id": "wrecking_mysticism_kitsune",
+      "title": "Wrecking Mysticism (Kitsune) Curse",
+      "anchor_heading": "#### Wrecking Mysticism (Kitsune) {#wrecking_mysticism_kitsune}",
+      "description": "Kitsune oracle curse increasing poison, sickened and nauseated durations by 50%, allowing Magical Tail in place of a mystery spell.",
+      "keywords": [
+        "wrecking mysticism",
+        "kitsune",
+        "Magical Tail",
+        "poison duration",
+        "mystery spell"
+      ]
+    },
+    {
+      "id": "aged_3pp",
+      "title": "Aged Curse [3PP]",
+      "anchor_heading": "#### Aged [3PP] {#aged_3pp}",
+      "description": "Third-party oracle curse making you venerable with old-age physical effects, improving to middle-aged, disease immunity, and no death from old age.",
+      "keywords": [
+        "aged curse",
+        "venerable",
+        "old age",
+        "disease immunity"
+      ]
+    },
+    {
+      "id": "branded_3pp",
+      "title": "Branded Curse [3PP]",
+      "anchor_heading": "#### Branded [3PP] {#branded_3pp}",
+      "description": "Third-party oracle curse with an undisguisable brand and a fire branding touch that penalizes saves, plus fire resistance.",
+      "keywords": [
+        "branded curse",
+        "branding touch",
+        "fire damage",
+        "fire resistance"
+      ]
+    },
+    {
+      "id": "catatonic_3pp",
+      "title": "Catatonic Curse [3PP]",
+      "anchor_heading": "#### Catatonic [3PP] {#catatonic_3pp}",
+      "description": "Third-party oracle curse that leaves you staggered with an initiative penalty, immune to confusion, with insight bonuses in surprise rounds.",
+      "keywords": [
+        "catatonic curse",
+        "staggered",
+        "confusion immunity",
+        "flat-footed",
+        "insight bonus"
+      ]
+    },
+    {
+      "id": "child_3pp",
+      "title": "Child Curse [3PP]",
+      "anchor_heading": "#### Child [3PP] {#child_3pp}",
+      "description": "Third-party oracle curse with a childlike body: Strength penalty, Escape Artist and Stealth bonus, tailored armor, and a bonus revelation.",
+      "keywords": [
+        "child curse",
+        "Strength penalty",
+        "Escape Artist",
+        "Stealth",
+        "bonus revelation"
+      ]
+    },
+    {
+      "id": "chilled_3pp",
+      "title": "Chilled Curse [3PP]",
+      "anchor_heading": "#### Chilled [3PP] {#chilled_3pp}",
+      "description": "Third-party oracle curse with Dexterity and Strength skill penalties, limited running, temperature immunity, and a boosted chill touch.",
+      "keywords": [
+        "chilled curse",
+        "chill touch",
+        "running",
+        "cold descriptor",
+        "Strength damage"
+      ]
+    },
+    {
+      "id": "choleric_3pp",
+      "title": "Choleric Curse [3PP]",
+      "anchor_heading": "#### Choleric [3PP] {#choleric_3pp}",
+      "description": "Third-party oracle curse where taking damage or losing an opposed check triggers rage, with a Wisdom check to act normally, vicious weapons, and casting while raging.",
+      "keywords": [
+        "choleric curse",
+        "rage",
+        "vicious weapon",
+        "cast while raging"
+      ]
+    },
+    {
+      "id": "feral_3pp",
+      "title": "Feral Curse [3PP]",
+      "anchor_heading": "#### Feral [3PP] {#feral_3pp}",
+      "description": "Third-party oracle curse with a Diplomacy penalty, counting as an animal, wild empathy, and wild shape.",
+      "keywords": [
+        "feral curse",
+        "wild empathy",
+        "wild shape",
+        "animal type",
+        "beast shape"
+      ]
+    },
+    {
+      "id": "foretold_3pp",
+      "title": "Foretold Curse [3PP]",
+      "anchor_heading": "#### Foretold [3PP] {#foretold_3pp}",
+      "description": "Third-party oracle curse with easier checks to learn about you, a Will penalty against divination, daily take 10, and a bonus revelation.",
+      "keywords": [
+        "foretold curse",
+        "prophecy",
+        "take 10",
+        "divination penalty",
+        "bonus revelation"
+      ]
+    },
+    {
+      "id": "forgotten_3pp",
+      "title": "Forgotten Curse [3PP]",
+      "anchor_heading": "#### Forgotten [3PP] {#forgotten_3pp}",
+      "description": "Third-party oracle curse with a Charisma skill penalty, memory and disguise spells, and constant nondetection.",
+      "keywords": [
+        "forgotten curse",
+        "memory lapse",
+        "nondetection",
+        "Charisma skill penalty"
+      ]
+    },
+    {
+      "id": "forsaken_3pp",
+      "title": "Forsaken Curse [3PP]",
+      "anchor_heading": "#### Forsaken [3PP] {#forsaken_3pp}",
+      "description": "Third-party oracle curse preventing aid another, flanking benefit and ally substitution, with environmental save bonus, auto-stabilize, and returning from the dead.",
+      "keywords": [
+        "forsaken curse",
+        "aid another",
+        "flanking",
+        "raise dead",
+        "resurrection"
+      ]
+    },
+    {
+      "id": "frenetic_3pp",
+      "title": "Frenetic Curse [3PP]",
+      "anchor_heading": "#### Frenetic [3PP] {#frenetic_3pp}",
+      "description": "Third-party oracle curse forbidding take 10 but letting you roll initiative twice or three times, with Reflex bonus and stance feats.",
+      "keywords": [
+        "frenetic curse",
+        "take 10",
+        "take 20",
+        "roll initiative twice",
+        "Wind Stance"
+      ]
+    },
+    {
+      "id": "friendless_3pp",
+      "title": "Friendless Curse [3PP]",
+      "anchor_heading": "#### Friendless [3PP] {#friendless_3pp}",
+      "description": "Third-party oracle curse removing Charisma bonus to Diplomacy but adding it to Sense Motive and enchantment saves, with nondetection and mind blank.",
+      "keywords": [
+        "friendless curse",
+        "Diplomacy",
+        "Sense Motive",
+        "mind blank",
+        "nondetection"
+      ]
+    },
+    {
+      "id": "infested_3pp",
+      "title": "Infested Curse [3PP]",
+      "anchor_heading": "#### Infested [3PP] {#infested_3pp}",
+      "description": "Third-party oracle curse with Charisma skill penalty, parasite immunity, sickened and nauseated immunity, and summoning a grub swarm.",
+      "keywords": [
+        "infested curse",
+        "parasites",
+        "rot grub swarm",
+        "summon swarm"
+      ]
+    },
+    {
+      "id": "melancholy_3pp",
+      "title": "Melancholy Curse [3PP]",
+      "anchor_heading": "#### Melancholy [3PP] {#melancholy_3pp}",
+      "description": "Third-party oracle curse keeping you shaken but immune to frightened and panicked, then emotion immunity and an aura of despair.",
+      "keywords": [
+        "melancholy curse",
+        "shaken",
+        "emotion immunity",
+        "frightened immunity"
+      ]
+    },
+    {
+      "id": "merciful_3pp",
+      "title": "Merciful Curse [3PP]",
+      "anchor_heading": "#### Merciful [3PP] {#merciful_3pp}",
+      "description": "Third-party oracle curse compelling you to heal adjacent wounded allies and barring coup de grace, granting lay on hands and mercies.",
+      "keywords": [
+        "merciful curse",
+        "lay on hands",
+        "mercy",
+        "coup de grace",
+        "healing compulsion"
+      ]
+    },
+    {
+      "id": "odious_3pp",
+      "title": "Odious Curse [3PP]",
+      "anchor_heading": "#### Odious [3PP] {#odious_3pp}",
+      "description": "Third-party oracle curse granting the stench quality with a Diplomacy penalty, then breath holding, stinking cloud and disease immunity.",
+      "keywords": [
+        "odious curse",
+        "stench",
+        "Diplomacy penalty",
+        "stinking cloud"
+      ]
+    },
+    {
+      "id": "phlegmatic_3pp",
+      "title": "Phlegmatic Curse [3PP]",
+      "anchor_heading": "#### Phlegmatic [3PP] {#phlegmatic_3pp}",
+      "description": "Third-party oracle curse capping initiative at curse level but preventing flat-footedness, with a luck bonus to AC when moving little and fear immunity.",
+      "keywords": [
+        "phlegmatic curse",
+        "initiative cap",
+        "flat-footed",
+        "luck bonus AC",
+        "fear immunity"
+      ]
+    },
+    {
+      "id": "ravenous_3pp",
+      "title": "Ravenous Curse [3PP]",
+      "anchor_heading": "#### Ravenous [3PP] {#ravenous_3pp}",
+      "description": "Third-party oracle curse with starvation limits and ingested poison immunity, then a grabbing bite and swallow whole.",
+      "keywords": [
+        "ravenous curse",
+        "swallow whole",
+        "grab",
+        "bite attack",
+        "starvation"
+      ]
+    },
+    {
+      "id": "sanguine_3pp",
+      "title": "Sanguine Curse [3PP]",
+      "anchor_heading": "#### Sanguine [3PP] {#sanguine_3pp}",
+      "description": "Third-party oracle curse with Perception and Sense Motive penalties, luck bonus in surprise rounds and against traps, aura of courage, and compulsion immunity.",
+      "keywords": [
+        "sanguine curse",
+        "aura of courage",
+        "Perception penalty",
+        "compulsion immunity",
+        "luck bonus"
+      ]
+    },
+    {
+      "id": "sedentary_3pp",
+      "title": "Sedentary Curse [3PP]",
+      "anchor_heading": "#### Sedentary [3PP] {#sedentary_3pp}",
+      "description": "Third-party oracle curse limiting speed to 5 feet and capping Strength and Dexterity, with extra orisons, Charisma to initiative, and Will save rerolls.",
+      "keywords": [
+        "sedentary curse",
+        "movement 5 feet",
+        "Will save reroll",
+        "mage hand",
+        "initiative Charisma"
+      ]
+    },
+    {
+      "id": "unchained_3pp",
+      "title": "Unchained Curse [3PP]",
+      "anchor_heading": "#### Unchained [3PP] {#unchained_3pp}",
+      "description": "Third-party oracle curse removing your alignment aura, eventually leaving you with no alignment, free multiclassing, and alignment spells.",
+      "keywords": [
+        "unchained curse",
+        "no alignment",
+        "detect evil",
+        "alignment spells",
+        "break enchantment"
+      ]
+    },
+    {
+      "id": "waking_dreamer_3pp",
+      "title": "Waking Dreamer Curse [3PP]",
+      "anchor_heading": "#### Waking Dreamer [3PP] {#waking_dreamer_3pp}",
+      "description": "Third-party oracle curse with Perception and illusion save penalties, sleep immunity, and sleep and dream spells.",
+      "keywords": [
+        "waking dreamer curse",
+        "sleep immunity",
+        "Perception penalty",
+        "illusion save"
+      ]
+    },
+    {
+      "id": "wan_3pp",
+      "title": "Wan Curse [3PP]",
+      "anchor_heading": "#### Wan [3PP] {#wan_3pp}",
+      "description": "Third-party oracle curse making you fatigued but immune to exhausted, with inflict spells and exhaustion spells.",
+      "keywords": [
+        "wan curse",
+        "fatigued",
+        "exhausted immunity",
+        "ray of exhaustion"
+      ]
+    }
+  ],
+  "source_name": "Oracle Curses",
+  "category": "Classes"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "trap-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/artifice-domain/trap-subdomain/",
+  "source_name": "Cleric Subdomain: Trap",
+  "sections": [
+    {
+      "id": "trap_subdomain",
+      "title": "Trap Subdomain",
+      "anchor_heading": "# Trap",
+      "description": "The Trap Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

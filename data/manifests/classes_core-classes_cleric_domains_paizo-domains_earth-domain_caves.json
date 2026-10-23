@@ -1,0 +1,16 @@
+{
+  "file": "caves.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/earth-domain/caves/",
+  "source_name": "Cleric Subdomain: Caves",
+  "sections": [
+    {
+      "id": "caves",
+      "title": "Caves Subdomain",
+      "anchor_heading": "# Caves",
+      "description": "The Caves Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

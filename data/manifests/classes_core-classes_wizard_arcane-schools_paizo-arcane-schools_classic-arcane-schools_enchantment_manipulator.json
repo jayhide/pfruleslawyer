@@ -1,0 +1,16 @@
+{
+  "file": "manipulator.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/enchantment/manipulator/",
+  "source_name": "Focused Arcane School: Manipulator",
+  "sections": [
+    {
+      "id": "manipulator",
+      "title": "Manipulator School",
+      "anchor_heading": "# Manipulator",
+      "description": "The wizard Manipulator School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

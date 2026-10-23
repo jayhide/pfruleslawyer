@@ -1,0 +1,186 @@
+"""Tests for config entry resolution and template-mode title options.
+
+Covers the ``depth`` entry option, ``template_options()``, and the title
+shaping that ``process_markdown_template`` does for option pages whose H1 is
+a bare word ("Battle", "Cloud") or carries a qualifier ("Juju (PZO9436)").
+"""
+
+from pfruleslawyer.preprocessing.from_db import (
+    resolve_urls_for_entry,
+    template_options,
+    unmatched_entry_urls,
+    url_depth_below,
+)
+from pfruleslawyer.preprocessing.processor import (
+    apply_title_suffix,
+    process_markdown_template,
+    strip_ability_type_suffix,
+    strip_markdown_footnote,
+    strip_trailing_parenthetical,
+)
+
+DOMAINS = "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/"
+URLS = [
+    DOMAINS,
+    DOMAINS + "air-domain/",
+    DOMAINS + "air-domain/cloud/",
+    DOMAINS + "air-domain/lightning-subdomain/",
+    DOMAINS + "animal-domain/",
+    "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/gods-pantheons/",
+]
+
+
+class TestDepth:
+    def test_depth_counts_segments_below_pattern_base(self):
+        pattern = DOMAINS + "*"
+        assert url_depth_below(DOMAINS, pattern) == 0
+        assert url_depth_below(DOMAINS + "air-domain/", pattern) == 1
+        assert url_depth_below(DOMAINS + "air-domain", pattern) == 1
+        assert url_depth_below(DOMAINS + "air-domain/cloud/", pattern) == 2
+
+    def test_url_outside_base_is_negative(self):
+        assert url_depth_below("https://www.d20pfsrd.com/feats/", DOMAINS + "*") == -1
+
+    def test_entry_depth_one_takes_domains_only(self):
+        entry = {"pattern": DOMAINS + "*", "depth": 1}
+        urls = [u for u, _, _ in resolve_urls_for_entry(entry, URLS)]
+        assert urls == [DOMAINS + "air-domain/", DOMAINS + "animal-domain/"]
+
+    def test_entry_depth_two_takes_subdomains_only(self):
+        entry = {"pattern": DOMAINS + "*", "depth": 2}
+        urls = [u for u, _, _ in resolve_urls_for_entry(entry, URLS)]
+        assert urls == [DOMAINS + "air-domain/cloud/", DOMAINS + "air-domain/lightning-subdomain/"]
+
+    def test_without_depth_a_glob_matches_every_level(self):
+        entry = {"pattern": DOMAINS + "*", "exclude_index_pages": True}
+        urls = [u for u, _, _ in resolve_urls_for_entry(entry, URLS)]
+        assert len(urls) == 4
+        assert DOMAINS not in urls
+
+
+class TestTemplateOptions:
+    def test_only_template_keys_are_picked_up(self):
+        entry = {
+            "pattern": "x/*", "mode": "template", "category": "Oracle Mysteries",
+            "title_suffix": "Mystery", "alias_templates": ["{name} Oracle"],
+            "strip_parenthetical": True, "depth": 1,
+        }
+        assert template_options(entry) == {
+            "title_suffix": "Mystery",
+            "alias_templates": ["{name} Oracle"],
+            "strip_parenthetical": True,
+        }
+
+    def test_entry_without_options_gives_empty_dict(self):
+        assert template_options({"pattern": "x/*", "mode": "template"}) == {}
+
+
+class TestTitleHelpers:
+    def test_ability_type_with_qualifier_is_stripped(self):
+        assert strip_ability_type_suffix("Eternal Opposition (Ex; Samsaran)") == "Eternal Opposition"
+        assert strip_ability_type_suffix("Mind Trick (Su, Sp)") == "Mind Trick"
+        assert strip_ability_type_suffix("Fast Study") == "Fast Study"
+
+    def test_trailing_parenthetical(self):
+        assert strip_trailing_parenthetical("Ancients’ Flight (Oratory)") == "Ancients’ Flight"
+        assert strip_trailing_parenthetical("Juju (PAP39/PZO9039)") == "Juju"
+        assert strip_trailing_parenthetical("Order of the Beast (ACG)") == "Order of the Beast"
+        assert strip_trailing_parenthetical("Ronin/Knight Errant") == "Ronin/Knight Errant"
+
+    def test_markdown_footnote(self):
+        assert strip_markdown_footnote("Bleeding Attack\\*") == "Bleeding Attack"
+        assert strip_markdown_footnote("Bleeding Attack*") == "Bleeding Attack"
+        assert strip_markdown_footnote("Bleeding Attack") == "Bleeding Attack"
+        assert strip_markdown_footnote("Bleeding Attack\\* (Ex)") == "Bleeding Attack (Ex)"
+
+    def test_title_suffix_is_added_once(self):
+        assert apply_title_suffix("Battle", "Mystery") == "Battle Mystery"
+        assert apply_title_suffix("Doubt Oracle Curse", "Curse") == "Doubt Oracle Curse"
+        assert apply_title_suffix("Air Domain", "Domain") == "Air Domain"
+        assert apply_title_suffix("Cloud", None) == "Cloud"
+
+
+class TestTemplateManifest:
+    def test_bare_name_gets_suffix_and_aliases(self):
+        manifest = process_markdown_template(
+            "# Battle\n\nSpirit magic spells...", "https://x/oracle/mysteries/paizo-oracle-mysteries/battle/",
+            "Oracle Mysteries", title_suffix="Mystery", alias_templates=["{name} Oracle"],
+        )
+        section = manifest["sections"][0]
+        assert section["title"] == "Battle Mystery"
+        assert section["aliases"] == ["Battle Oracle"]
+        assert section["anchor_heading"] == "# Battle"
+        assert section["index_anchor"] is False
+        assert "Battle Mystery" in section["description"]
+
+    def test_parenthetical_is_dropped_before_suffix(self):
+        manifest = process_markdown_template(
+            "# Juju (PZO9436)\n\n...", "https://x/juju-faiths-philosophies/",
+            "Oracle Mysteries", title_suffix="Mystery", strip_parenthetical=True,
+        )
+        assert manifest["sections"][0]["title"] == "Juju Mystery"
+
+    def test_ability_tag_with_qualifier_and_footnote(self):
+        manifest = process_markdown_template(
+            "# Bleeding Attack\\* (Ex)\n\n...", "https://x/bleeding-attack/", "Rogue Talents",
+        )
+        assert manifest["sections"][0]["title"] == "Bleeding Attack"
+        assert "aliases" not in manifest["sections"][0]
+
+    def test_footnote_inside_ability_tag(self):
+        manifest = process_markdown_template(
+            "# Crippling Strike (Ex\\*)\n\n...", "https://x/crippling-strike-ex/", "Rogue Talents",
+        )
+        assert manifest["sections"][0]["title"] == "Crippling Strike"
+
+    def test_alias_equal_to_title_is_not_repeated(self):
+        manifest = process_markdown_template(
+            "# Air\n\n...", "https://x/air/", "Arcane Schools",
+            title_suffix="Elemental School", alias_templates=["{name} School", "{name} Elemental School"],
+        )
+        section = manifest["sections"][0]
+        assert section["title"] == "Air Elemental School"
+        assert section["aliases"] == ["Air School"]
+
+    def test_alias_that_extends_the_title_is_dropped(self):
+        manifest = process_markdown_template(
+            "# Doubt Oracle Curse\n\n...", "https://x/doubt-oracle-curse/", "Oracle Curses",
+            title_suffix="Curse", alias_templates=["{name} Oracle Curse"],
+        )
+        section = manifest["sections"][0]
+        assert section["title"] == "Doubt Oracle Curse"
+        assert "aliases" not in section
+
+    def test_default_behaviour_unchanged(self):
+        manifest = process_markdown_template("# Fireball\n\n...", "https://x/fireball/", "Spells")
+        section = manifest["sections"][0]
+        assert section["title"] == "Fireball"
+        assert "aliases" not in section
+        assert "index_anchor" not in section
+
+
+class TestUnmatchedEntryUrls:
+    def test_case_and_trailing_slash_differences_are_reported(self):
+        config = {"entries": [
+            {"url": "https://www.d20pfsrd.com/classes/core-classes/bard/", "mode": "class"},
+            {"urls": [
+                "https://www.d20pfsrd.com/CLASSES/ALTERNATE-CLASSES/ninja/",
+                "https://www.d20pfsrd.com/classes/unchained-classes/barbarian-unchained",
+                "https://www.d20pfsrd.com/classes/alternate-classes/samurai/",
+            ], "mode": "class"},
+            {"pattern": "https://www.d20pfsrd.com/feats/*", "mode": "template"},
+        ]}
+        cached = [
+            "https://www.d20pfsrd.com/classes/core-classes/bard/",
+            "https://www.d20pfsrd.com/classes/alternate-classes/ninja/",
+            "https://www.d20pfsrd.com/classes/unchained-classes/barbarian-unchained/",
+            "https://www.d20pfsrd.com/classes/alternate-classes/samurai/",
+        ]
+        assert unmatched_entry_urls(config, cached) == [
+            "https://www.d20pfsrd.com/CLASSES/ALTERNATE-CLASSES/ninja/",
+            "https://www.d20pfsrd.com/classes/unchained-classes/barbarian-unchained",
+        ]
+
+    def test_all_matched_is_empty(self):
+        config = {"entries": [{"url": "https://x/a/", "mode": "full"}]}
+        assert unmatched_entry_urls(config, ["https://x/a/"]) == []

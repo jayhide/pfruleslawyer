@@ -1,0 +1,15 @@
+{
+  "file": "war-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/war-domain/",
+  "source_name": "Cleric Domain: War Domain",
+  "sections": [
+    {
+      "id": "war_domain",
+      "title": "War Domain",
+      "anchor_heading": "# War Domain",
+      "description": "The War Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

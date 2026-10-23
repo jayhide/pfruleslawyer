@@ -1,0 +1,19 @@
+{
+  "file": "flame.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/flame/",
+  "source_name": "Shaman Spirit: Flame",
+  "sections": [
+    {
+      "id": "flame",
+      "title": "Flame Spirit",
+      "anchor_heading": "# Flame",
+      "description": "The shaman Flame Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Flame Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

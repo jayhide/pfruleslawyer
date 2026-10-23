@@ -1,0 +1,15 @@
+{
+  "file": "order-inquisition.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/inquisitor/inquisitions/inquistions-paizo/order-inquisition/",
+  "source_name": "Inquisition: Order Inquisition",
+  "sections": [
+    {
+      "id": "order_inquisition",
+      "title": "Order Inquisition",
+      "anchor_heading": "# Order Inquisition",
+      "description": "The inquisitor Order Inquisition: its granted powers, as an alternative to a domain.",
+      "keywords": []
+    }
+  ],
+  "category": "Inquisitions"
+}

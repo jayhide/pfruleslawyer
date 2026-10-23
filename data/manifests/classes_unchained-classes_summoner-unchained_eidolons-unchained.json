@@ -1,0 +1,501 @@
+{
+  "file": "eidolons-unchained.md",
+  "source_path": "https://www.d20pfsrd.com/classes/unchained-classes/summoner-unchained/eidolons-unchained/",
+  "sections": [
+    {
+      "id": "eidolon_base_statistics",
+      "title": "Eidolon Base Statistics Table and Column Explanations",
+      "anchor_heading": "# Eidolons Unchained",
+      "description": "Introduces the Eidolon Base Statistics table, which gives an eidolon's HD, BAB, saves, skill ranks, feats, armor bonus, Str/Dex bonus, evolution pool, max attacks and special abilities by summoner class level. Notes that each eidolon's base form modifies these values and that eidolons count as outsiders for spell targeting.",
+      "keywords": [
+        "Eidolon Base Statistics",
+        "eidolon HD",
+        "eidolon BAB",
+        "good saves",
+        "poor saves",
+        "eidolon skill ranks",
+        "eidolon feats",
+        "armor bonus",
+        "Str/Dex bonus",
+        "evolution pool",
+        "max attacks",
+        "eidolon special abilities",
+        "base form",
+        "outsider"
+      ],
+      "end_at_heading": "### Eidolon Skills {#eidolon_skills}"
+    },
+    {
+      "id": "eidolon_special_abilities",
+      "title": "Eidolon Special Abilities (Darkvision, Link, Share Spells, Evasion, Devotion, Multiattack, etc.)",
+      "anchor_heading": "#### Darkvision (Ex) {#darkvision_ex}",
+      "description": "Abilities all eidolons gain as they level: darkvision, link (communication and shared magic item slots), share spells, evasion, ability score increase, devotion, multiattack, and improved evasion.",
+      "keywords": [
+        "eidolon darkvision",
+        "link",
+        "share spells",
+        "shared magic item slots",
+        "eidolon evasion",
+        "devotion",
+        "multiattack",
+        "improved evasion",
+        "ability score increase"
+      ]
+    },
+    {
+      "id": "eidolon_skills",
+      "title": "Eidolon Skills",
+      "anchor_heading": "### Eidolon Skills {#eidolon_skills}",
+      "description": "Class skills for eidolons, the four additional chosen class skills, and free Fly class skill.",
+      "keywords": [
+        "eidolon class skills",
+        "eidolon skills",
+        "fly class skill"
+      ]
+    },
+    {
+      "id": "base_forms",
+      "title": "Eidolon Base Forms",
+      "anchor_heading": "### Base Forms {#base_forms}",
+      "description": "Base form rules, natural attack damage, Small eidolon modifiers, and starting statistics for aberrant, biped, quadruped, and serpentine forms.",
+      "keywords": [
+        "base form",
+        "aberrant",
+        "biped",
+        "quadruped",
+        "serpentine",
+        "Small eidolon",
+        "starting statistics",
+        "natural attacks"
+      ]
+    },
+    {
+      "id": "eidolon_subtypes_overview",
+      "title": "Eidolon Subtypes Overview",
+      "anchor_heading": "### Eidolon Subtypes {#eidolon_subtypes}",
+      "description": "Explains that a summoner chooses his eidolon's subtype when first calling it and cannot change it later. The subtype sets base statistics, abilities, theme and available evolutions. Describes the entry format: name, description, alignment, base form(s) and base evolutions, which are gained free of evolution pool cost.",
+      "keywords": [
+        "Eidolon Subtypes",
+        "eidolon subtype",
+        "subtype alignment",
+        "base form restrictions",
+        "base evolutions",
+        "free evolutions",
+        "subtype choice permanent"
+      ],
+      "end_at_heading": "#### Aberration {#aberration}"
+    },
+    {
+      "id": "subtype_aberration",
+      "title": "Aberration Eidolon",
+      "anchor_heading": "#### Aberration {#aberration}",
+      "description": "Aberration subtype eidolon: alignment, base forms, class skills, and level-based base evolutions.",
+      "keywords": [
+        "aberration eidolon",
+        "aberrant eidolon",
+        "mind-affecting immunity",
+        "blindsight"
+      ]
+    },
+    {
+      "id": "subtype_aeon",
+      "title": "Aeon Eidolon",
+      "anchor_heading": "#### Aeon {#aeon}",
+      "description": "Aeon subtype eidolon: neutral, deflection bonus instead of armor, emotion/time influence ability, and level progression.",
+      "keywords": [
+        "aeon eidolon",
+        "envisaging",
+        "moment of prescience",
+        "deflection bonus"
+      ]
+    },
+    {
+      "id": "subtype_agathion",
+      "title": "Agathion Eidolon",
+      "anchor_heading": "#### Agathion {#agathion}",
+      "description": "Agathion subtype eidolon: neutral good, resistances, lay on hands, DR 5/evil, level progression.",
+      "keywords": [
+        "agathion eidolon",
+        "lay on hands",
+        "speak with animals"
+      ]
+    },
+    {
+      "id": "subtype_ancestor",
+      "title": "Ancestor Eidolon",
+      "anchor_heading": "#### Ancestor {#ancestor}",
+      "description": "Ancestor subtype eidolon: racial traits of the summoner's race, simple class templates, bonus feat, level progression.",
+      "keywords": [
+        "ancestor eidolon",
+        "simple class template",
+        "racial traits"
+      ]
+    },
+    {
+      "id": "subtype_angel",
+      "title": "Angel Eidolon",
+      "anchor_heading": "#### Angel {#angel}",
+      "description": "Angel subtype eidolon: any good alignment, resistances, wings, DR 5/evil, protective aura, level progression.",
+      "keywords": [
+        "angel eidolon",
+        "protective aura",
+        "truespeech"
+      ]
+    },
+    {
+      "id": "subtype_archon",
+      "title": "Archon Eidolon",
+      "anchor_heading": "#### Archon {#archon}",
+      "description": "Archon subtype eidolon: lawful good, skilled Intimidate, aura of menace, greater teleport at 20th level.",
+      "keywords": [
+        "archon eidolon",
+        "aura of menace",
+        "greater teleport"
+      ]
+    },
+    {
+      "id": "subtype_astral",
+      "title": "Astral Eidolon",
+      "anchor_heading": "#### Astral {#astral}",
+      "description": "Astral subtype eidolon: aging immunity, melding with summoned creatures to augment summoning, level progression.",
+      "keywords": [
+        "astral eidolon",
+        "meld with summoned creature",
+        "augment summoning",
+        "aging immunity"
+      ]
+    },
+    {
+      "id": "subtype_azata",
+      "title": "Azata Eidolon",
+      "anchor_heading": "#### Azata {#azata}",
+      "description": "Azata subtype eidolon: chaotic good, weapon training, wings, energy form at 20th level.",
+      "keywords": [
+        "azata eidolon",
+        "energy form",
+        "incorporeal"
+      ]
+    },
+    {
+      "id": "subtype_daemon",
+      "title": "Daemon Eidolon",
+      "anchor_heading": "#### Daemon {#daemon}",
+      "description": "Daemon subtype eidolon: neutral evil, resistances, DR 5/good, soul devouring at 20th level.",
+      "keywords": [
+        "daemon eidolon",
+        "devour soul",
+        "profane bonus"
+      ]
+    },
+    {
+      "id": "subtype_deepwater",
+      "title": "Deepwater Eidolon",
+      "anchor_heading": "#### Deepwater Eidolon {#deepwater_eidolon}",
+      "description": "Deepwater subtype eidolon: serpentine form, gills, swim, jet, poison tail slap and tentacles, level progression.",
+      "keywords": [
+        "deepwater eidolon",
+        "jet",
+        "gills",
+        "swim"
+      ]
+    },
+    {
+      "id": "subtype_demon",
+      "title": "Demon Eidolon",
+      "anchor_heading": "#### Demon {#demon}",
+      "description": "Demon subtype eidolon: chaotic evil, resistances, poison immunity, telepathy, true seeing at 20th level.",
+      "keywords": [
+        "demon eidolon",
+        "true seeing",
+        "telepathy"
+      ]
+    },
+    {
+      "id": "subtype_devil",
+      "title": "Devil Eidolon",
+      "anchor_heading": "#### Devil {#devil}",
+      "description": "Devil subtype eidolon: lawful evil, biped, skilled Bluff and Diplomacy, see in darkness, regeneration.",
+      "keywords": [
+        "devil eidolon",
+        "see in darkness",
+        "regeneration"
+      ]
+    },
+    {
+      "id": "subtype_div",
+      "title": "Div Eidolon",
+      "anchor_heading": "#### Div {#div}",
+      "description": "Div subtype eidolon: neutral evil, compulsion, fire resistance, DR 5/good, greater teleport at 20th level.",
+      "keywords": [
+        "div eidolon",
+        "compulsion",
+        "greater teleport"
+      ]
+    },
+    {
+      "id": "subtype_elemental",
+      "title": "Elemental Eidolon",
+      "anchor_heading": "#### Elemental {#elemental}",
+      "description": "Elemental subtype eidolon: choose air, earth, fire, or water; element-specific evolutions at each level.",
+      "keywords": [
+        "elemental eidolon",
+        "air",
+        "earth",
+        "fire",
+        "water",
+        "whirlwind",
+        "vortex"
+      ]
+    },
+    {
+      "id": "subtype_genie",
+      "title": "Genie Eidolon",
+      "anchor_heading": "#### Genie {#genie}",
+      "description": "Genie subtype eidolon: grow in size, flight/burrow/swim choice, plane shift, evolution surge, level progression.",
+      "keywords": [
+        "genie eidolon",
+        "plane shift",
+        "grow in size"
+      ]
+    },
+    {
+      "id": "subtype_inevitable",
+      "title": "Inevitable Eidolon",
+      "anchor_heading": "#### Inevitable {#inevitable}",
+      "description": "Inevitable subtype eidolon: lawful neutral, counts as construct and outsider, save bonuses and immunities, DR 5/chaotic.",
+      "keywords": [
+        "inevitable eidolon",
+        "construct",
+        "immunity to paralysis",
+        "DR chaotic"
+      ]
+    },
+    {
+      "id": "subtype_kami",
+      "title": "Kami Eidolon",
+      "anchor_heading": "#### Kami {#kami}",
+      "description": "Kami subtype eidolon: non-evil, native subtype, ward declaration, merge with ward, fast healing.",
+      "keywords": [
+        "kami eidolon",
+        "ward",
+        "merge with ward",
+        "native"
+      ]
+    },
+    {
+      "id": "subtype_kyton",
+      "title": "Kyton Eidolon",
+      "anchor_heading": "#### Kyton {#kyton}",
+      "description": "Kyton subtype eidolon: lawful evil, spiked chain proficiency, unnerving gaze, regeneration.",
+      "keywords": [
+        "kyton eidolon",
+        "unnerving gaze",
+        "spiked chain"
+      ]
+    },
+    {
+      "id": "subtype_protean",
+      "title": "Protean Eidolon",
+      "anchor_heading": "#### Protean {#protean}",
+      "description": "Protean subtype eidolon: chaotic neutral, serpentine, grab, constrict, amorphous anatomy, change shape.",
+      "keywords": [
+        "protean eidolon",
+        "amorphous anatomy",
+        "change shape",
+        "freedom of movement"
+      ]
+    },
+    {
+      "id": "subtype_psychopomp",
+      "title": "Psychopomp Eidolon",
+      "anchor_heading": "#### Psychopomp {#psychopomp}",
+      "description": "Psychopomp subtype eidolon: neutral, immunity to death effects, spirit touch, spiritsense, DR/adamantine.",
+      "keywords": [
+        "psychopomp eidolon",
+        "spirit touch",
+        "spiritsense",
+        "DR adamantine"
+      ]
+    },
+    {
+      "id": "subtype_radiant",
+      "title": "Radiant Eidolon",
+      "anchor_heading": "#### Radiant {#radiant}",
+      "description": "Radiant subtype eidolon: positive energy affinity, glow, healing bonus, cure serious wounds, breath of life.",
+      "keywords": [
+        "radiant eidolon",
+        "positive energy plane",
+        "breath of life",
+        "ghost touch"
+      ]
+    },
+    {
+      "id": "subtype_shadow",
+      "title": "Shadow Eidolon",
+      "anchor_heading": "#### Shadow {#shadow}",
+      "description": "Shadow subtype eidolon: any nongood, darkness spell-like abilities, concealment, DR/magic, shadow step.",
+      "keywords": [
+        "shadow eidolon",
+        "darkness",
+        "deeper darkness",
+        "shadow step"
+      ]
+    },
+    {
+      "id": "subtype_storykin",
+      "title": "Storykin Eidolon",
+      "anchor_heading": "#### Storykin {#storykin}",
+      "description": "Storykin subtype eidolon: harrow card determines base form, alignment, and suit-based abilities; level progression.",
+      "keywords": [
+        "storykin eidolon",
+        "harrow card",
+        "harrow suit"
+      ]
+    },
+    {
+      "id": "subtype_tapestry_warped",
+      "title": "Tapestry-warped Eidolon",
+      "anchor_heading": "#### Tapestry-warped {#tapestry-warped}",
+      "description": "Tapestry-warped subtype eidolon: aberrant evolutions access, true strike, tentacled mass form, alien consciousness, transmogrify.",
+      "keywords": [
+        "tapestry-warped eidolon",
+        "true strike",
+        "alien consciousness",
+        "transmogrify"
+      ]
+    },
+    {
+      "id": "subtype_twinned",
+      "title": "Twinned Eidolon",
+      "anchor_heading": "#### Twinned {#twinned}",
+      "description": "Twinned subtype eidolon: restricted to twinned summoners, summoner spell casting, shared slot, skilled Disguise.",
+      "keywords": [
+        "twinned eidolon",
+        "shared slot",
+        "twinned summoner"
+      ]
+    },
+    {
+      "id": "subtype_void",
+      "title": "Void Eidolon",
+      "anchor_heading": "#### Void {#void}",
+      "description": "Void subtype eidolon: negative energy affinity, energy drain bite, lifesense, wings, DR/adamantine.",
+      "keywords": [
+        "void eidolon",
+        "negative energy affinity",
+        "energy drain",
+        "lifesense"
+      ]
+    },
+    {
+      "id": "eidolons_and_alignment",
+      "title": "Eidolons and Alignment",
+      "anchor_heading": "### Eidolons and Alignment {#eidolons_and_alignment}",
+      "description": "How summoners control eidolons, eidolons refusing actions against their alignment, and alignment shifts more than one step from the summoner.",
+      "keywords": [
+        "eidolon alignment",
+        "refuse orders",
+        "alignment shift",
+        "eidolon control"
+      ]
+    },
+    {
+      "id": "evolutions_overview",
+      "title": "Evolutions Overview",
+      "anchor_heading": "### Evolutions {#evolutions}",
+      "description": "Explains how eidolons spend evolution points on evolutions, which can be changed on each summoner level-up. Covers prerequisites, how primary, secondary and single natural attacks use attack bonus and Strength damage, and the rules that points can't be saved and each evolution can be taken once unless noted.",
+      "keywords": [
+        "Evolutions",
+        "evolution points",
+        "evolution pool",
+        "natural attacks",
+        "primary natural attack",
+        "secondary natural attack",
+        "single natural attack",
+        "evolution cost",
+        "evolution prerequisites",
+        "Strength damage modifier"
+      ],
+      "end_at_heading": "#### 1-Point Evolutions {#1-point_evolutions}"
+    },
+    {
+      "id": "evolutions_1_point",
+      "title": "1-Point Evolutions",
+      "anchor_heading": "#### 1-Point Evolutions {#1-point_evolutions}",
+      "description": "Evolutions costing 1 point: bite, claws, climb, gills, improved damage, improved natural armor, magic attacks, mount, pincers, pull, push, reach, resistance, scent, skilled, slam, sting, swim, tail, tail slap, tentacle, tentacle mass, wing buffet, basic psychic magic.",
+      "keywords": [
+        "1-point evolution",
+        "bite",
+        "claws",
+        "resistance",
+        "improved natural armor",
+        "slam",
+        "tail slap",
+        "wing buffet",
+        "basic psychic magic",
+        "skilled",
+        "scent",
+        "reach",
+        "mount"
+      ]
+    },
+    {
+      "id": "evolutions_2_point",
+      "title": "2-Point Evolutions",
+      "anchor_heading": "#### 2-Point Evolutions {#2-point_evolutions}",
+      "description": "Evolutions costing 2 points: ability increase, blood frenzy, constrict, energy attacks, flight, gore, grab, immunity, intermediate psychic magic, limbs, poison, rake, rend, trample, tremorsense, trip, weapon training.",
+      "keywords": [
+        "2-point evolution",
+        "ability increase",
+        "flight",
+        "grab",
+        "immunity",
+        "limbs",
+        "poison",
+        "rake",
+        "rend",
+        "trample",
+        "trip",
+        "weapon training",
+        "energy attacks",
+        "constrict"
+      ]
+    },
+    {
+      "id": "evolutions_3_point",
+      "title": "3-Point Evolutions",
+      "anchor_heading": "#### 3-Point Evolutions {#3-point_evolutions}",
+      "description": "Evolutions costing 3 points: advanced psychic magic, alien consciousness, blindsense, burrow, damage reduction, frightful presence, pounce, swallow whole, web.",
+      "keywords": [
+        "3-point evolution",
+        "blindsense",
+        "burrow",
+        "frightful presence",
+        "pounce",
+        "swallow whole",
+        "web",
+        "alien consciousness",
+        "damage reduction"
+      ]
+    },
+    {
+      "id": "evolutions_4_point",
+      "title": "4-Point Evolutions",
+      "anchor_heading": "#### 4-Point Evolutions {#4-point_evolutions}",
+      "description": "Evolutions costing 4 points: amorphous, blindsight, breath weapon, disease, fast healing, large (and Huge), spell resistance, superior psychic magic.",
+      "keywords": [
+        "4-point evolution",
+        "large",
+        "huge",
+        "breath weapon",
+        "fast healing",
+        "spell resistance",
+        "blindsight",
+        "disease",
+        "amorphous"
+      ]
+    }
+  ],
+  "source_name": "Unchained Eidolons",
+  "category": "Core Rules"
+}

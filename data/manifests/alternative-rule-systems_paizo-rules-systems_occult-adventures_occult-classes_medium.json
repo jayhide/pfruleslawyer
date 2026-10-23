@@ -1,0 +1,376 @@
+{
+  "file": "medium.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/medium/",
+  "source_name": "Class: Medium",
+  "category": "Classes",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Spell Casting](#spell_casting)\n  - [Spirit (Su)](#spirit_su)\n  - [Spirit Bonus (Su)](#spirit_bonus_su)\n  - [Spirit Surge (Su)](#spirit_surge_su)\n  - [Shared Seance (Su)](#shared_seance_su)\n  - [Taboo (Ex)](#taboo_ex)\n  - [Haunt Channeler (Su)](#haunt_channeler_su)\n  - [Location Channel (Sp)](#location_channel_sp)\n  - [Connection Channel (Sp)](#connection_channel_sp)\n  - [Propitiation (Su)](#propitiation_su)\n  - [Ask the Spirits (Sp)](#ask_the_spirits_sp)\n  - [Astral Journey (Sp)](#astral_journey_sp)\n  - [Trance of Three (Su)](#trance_of_three_su)\n  - [Spacious Soul (Su)](#spacious_soul_su)\n  - [Spirit Mastery (Ex)](#spirit_mastery_ex)\n  - [Astral Beacon (Su)](#astral_beacon_su)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Hardened Soul (Su)](#hardened_soul_su)\n* [Spirits](#spirits)\n  + [Archmage](#archmage)\n  + [Berserker](#berserker)\n    - [Berserker\u2019s Fury (Lesser, Su)](#berserkers_fury_lesser_su)\n    - [Rage Powers (Intermediate, Su)](#rage_powers_intermediate_su)\n* [Legendary Spirits](#legendary_spirits)\n  + [Legendary Archmage](#legendary_archmage)",
+  "sections": [
+    {
+      "id": "medium_overview",
+      "title": "Medium (Class Overview)",
+      "anchor_heading": "# Medium",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Overview of the Medium class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "medium",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "medium_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Medium)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Mediums are proficient with all simple weapons, light armor, and medium armor, but not with shields.",
+      "keywords": [
+        "medium proficiencies",
+        "simple weapons",
+        "light armor",
+        "medium armor",
+        "no shields",
+        "medium shield proficiency",
+        "arcane spell failure medium armor",
+        "starting proficiencies"
+      ]
+    },
+    {
+      "id": "medium_spell_casting",
+      "title": "Spell Casting (Medium)",
+      "anchor_heading": "#### Spell Casting {#spell_casting}",
+      "description": "Mediums cast a limited number of psychic spells from the medium spell list without preparation, using Charisma for save DCs and minimum casting score. Includes spells known progression, spell swapping at 5th level and every 3 levels, and 0-level knacks that don't consume slots.",
+      "keywords": [
+        "medium spells known",
+        "medium spell list",
+        "psychic spells",
+        "Charisma-based spellcasting",
+        "spontaneous casting",
+        "knacks",
+        "0-level spells",
+        "spell DC 10 + spell level",
+        "swap known spell",
+        "bonus spells Charisma",
+        "spells per day",
+        "medium spellcasting"
+      ]
+    },
+    {
+      "id": "medium_spirit_su",
+      "title": "Spirit (Su) (Medium)",
+      "anchor_heading": "#### Spirit (Su) {#spirit_su}",
+      "description": "Each day the medium performs a 1-hour seance to channel a spirit of a chosen legend from an appropriate location, gaining its seance boon, lesser power, and higher powers at 6th, 11th, and 17th level. The spirit gains influence over the medium, with escalating penalties at 3 influence and loss of control at 5; channeling a weaker spirit forgoes powers to gain free spirit surges.",
+      "keywords": [
+        "spirit",
+        "seance",
+        "channel spirit",
+        "legend",
+        "favored location",
+        "seance boon",
+        "lesser spirit power",
+        "intermediate spirit power",
+        "greater spirit power",
+        "supreme spirit power",
+        "spirit influence",
+        "influence 3 penalty",
+        "influence 5 NPC",
+        "initiative penalty",
+        "possession bonus",
+        "weaker spirit",
+        "forgo spirit powers",
+        "participate in seance",
+        "24 hours",
+        "medium spirits list",
+        "channel from any location"
+      ]
+    },
+    {
+      "id": "medium_spirit_bonus_su",
+      "title": "Spirit Bonus (Su) (Medium)",
+      "anchor_heading": "#### Spirit Bonus (Su) {#spirit_bonus_su}",
+      "description": "While channeling a spirit, the medium gains a spirit bonus on certain checks and statistics determined by the spirit. The bonus is +1 at 1st level and increases by 1 at 4th level and every 4 levels thereafter.",
+      "keywords": [
+        "spirit bonus",
+        "spirit bonus progression",
+        "+1 at 1st level",
+        "increases every 4 levels",
+        "bonus on checks depends on spirit",
+        "medium spirit bonus scaling"
+      ]
+    },
+    {
+      "id": "medium_spirit_surge_su",
+      "title": "Spirit Surge (Su) (Medium)",
+      "anchor_heading": "#### Spirit Surge (Su) {#spirit_surge_su}",
+      "description": "After failing a d20 roll modified by his spirit bonus, the medium can allow his spirit 1 additional point of influence to add 1d6 to the result as a free-action-like effect (no action), once per round. The die increases to 1d8 at 10th level and 1d10 at 20th.",
+      "keywords": [
+        "spirit surge",
+        "spirit surge die",
+        "1d6 bonus failed roll",
+        "1d8",
+        "1d10",
+        "extra influence",
+        "once per round",
+        "reroll alternative",
+        "add to failed check",
+        "no action",
+        "surge without influence"
+      ]
+    },
+    {
+      "id": "medium_shared_seance_su",
+      "title": "Shared Seance (Su) (Medium)",
+      "anchor_heading": "#### Shared Seance (Su) {#shared_seance_su}",
+      "description": "At 2nd level, allies who participate in the medium's seance gain the channeled spirit's seance boon for 24 hours.",
+      "keywords": [
+        "shared seance",
+        "seance boon allies",
+        "share spirit benefits",
+        "participating allies",
+        "2nd level medium",
+        "party buff 24 hours"
+      ]
+    },
+    {
+      "id": "medium_taboo_ex",
+      "title": "Taboo (Ex) (Medium)",
+      "anchor_heading": "#### Taboo (Ex) {#taboo_ex}",
+      "description": "At 2nd level the medium may accept a single taboo during his seance, gaining two free spirit surges without influence. Breaking the taboo imposes a \u20132 penalty for 1 hour and gives the spirit 1 influence; reaching 5 influence this way banishes the spirit and bars that legend for a week.",
+      "keywords": [
+        "taboo",
+        "break taboo",
+        "taboo penalty",
+        "-2 penalty",
+        "free spirit surge",
+        "banish spirit",
+        "influence from taboo",
+        "legend lockout 1 week",
+        "starts with 2 influence",
+        "appease spirit",
+        "example taboos"
+      ]
+    },
+    {
+      "id": "medium_haunt_channeler_su",
+      "title": "Haunt Channeler (Su) (Medium)",
+      "anchor_heading": "#### Haunt Channeler (Su) {#haunt_channeler_su}",
+      "description": "At 3rd level the medium can always act in the surprise round against a haunt, touch it to deal 1d6 per 2 levels damage as positive energy and ask it one question, or forgo his save to funnel the entire haunt into himself, being possessed for 24 hours unless he succeeds at a Will save.",
+      "keywords": [
+        "haunt channeler",
+        "haunts",
+        "surprise round haunt",
+        "touch haunt damage",
+        "positive energy damage to haunt",
+        "ask haunt a question",
+        "funnel haunt",
+        "haunt possession",
+        "forgo saving throw",
+        "Will save DC 20 + 1/2 level",
+        "haunt interaction"
+      ]
+    },
+    {
+      "id": "medium_location_channel_sp",
+      "title": "Location Channel (Sp) (Medium)",
+      "anchor_heading": "#### Location Channel (Sp) {#location_channel_sp}",
+      "description": "At 5th level the medium performs a special seance at a person's death site or a location precious to them, calling that spirit into his body like call spirit so allies can question it. Duration is 1 round per medium level, and the medium can end it early with a Will save.",
+      "keywords": [
+        "location channel",
+        "call spirit",
+        "speak with the dead",
+        "site of death",
+        "seance questions",
+        "spirit possesses medium",
+        "1 round per level",
+        "24 hour retry restriction",
+        "end seance early Will save",
+        "question dead person",
+        "necromancy divination dead"
+      ]
+    },
+    {
+      "id": "medium_connection_channel_sp",
+      "title": "Connection Channel (Sp) (Medium)",
+      "anchor_heading": "#### Connection Channel (Sp) {#connection_channel_sp}",
+      "description": "At 7th level the medium can use location channel at any location if he has some connection to the deceased, and can substitute a seance participant's greater familiarity to determine the call spirit DC.",
+      "keywords": [
+        "connection channel",
+        "location channel anywhere",
+        "connection to deceased",
+        "familiarity call spirit DC",
+        "substitute participant familiarity",
+        "call spirit DC",
+        "7th level medium"
+      ]
+    },
+    {
+      "id": "medium_propitiation_su",
+      "title": "Propitiation (Su) (Medium)",
+      "anchor_heading": "#### Propitiation (Su) {#propitiation_su}",
+      "description": "At 9th level, once per day the medium can perform a roughly 10-minute ritual to reduce his channeled spirit's influence over him by 1 point, to a minimum of 1. The ritual requires no additional cost.",
+      "keywords": [
+        "propitiation",
+        "reduce influence",
+        "mollify spirit",
+        "10 minute ritual",
+        "once per day",
+        "minimum 1 influence",
+        "lower spirit influence",
+        "no cost ritual",
+        "9th level medium"
+      ]
+    },
+    {
+      "id": "medium_ask_the_spirits_sp",
+      "title": "Ask the Spirits (Sp) (Medium)",
+      "anchor_heading": "#### Ask the Spirits (Sp) {#ask_the_spirits_sp}",
+      "description": "At 13th level the medium can send his consciousness to the Astral Plane any number of times per day to seek advice, as contact other plane, and automatically succeeds on the Intelligence check to avoid Intelligence and Charisma loss.",
+      "keywords": [
+        "ask the spirits",
+        "contact other plane",
+        "Astral Plane",
+        "unlimited per day",
+        "divination advice",
+        "avoid Intelligence Charisma damage",
+        "automatic Intelligence check",
+        "13th level medium"
+      ]
+    },
+    {
+      "id": "medium_astral_journey_sp",
+      "title": "Astral Journey (Sp) (Medium)",
+      "anchor_heading": "#### Astral Journey (Sp) {#astral_journey_sp}",
+      "description": "At 14th level the medium enters a deep coma to project himself onto the Astral Plane as astral projection, but only himself, with no access to other planes and with projected gear lacking magical properties.",
+      "keywords": [
+        "astral journey",
+        "astral projection",
+        "deep coma",
+        "project self only",
+        "no other planes",
+        "gear nonmagical",
+        "Astral Plane travel",
+        "14th level medium"
+      ]
+    },
+    {
+      "id": "medium_trance_of_three_su",
+      "title": "Trance of Three (Su) (Medium)",
+      "anchor_heading": "#### Trance of Three (Su) {#trance_of_three_su}",
+      "description": "At 15th level, as a swift action, the medium takes 1 influence from his primary spirit to gain another legend's intermediate spirit power for 1 round per level. Limited-use powers are tracked across the day, influence incurred goes to the primary spirit, and the medium gains no spirit bonus from the secondary spirit; it can be ended as a free action.",
+      "keywords": [
+        "trance of three",
+        "secondary spirit",
+        "second legend",
+        "borrow intermediate power",
+        "swift action",
+        "1 round per level",
+        "influence primary spirit",
+        "limited uses per day tracking",
+        "no spirit bonus from secondary",
+        "end as free action",
+        "15th level medium"
+      ]
+    },
+    {
+      "id": "medium_spacious_soul_su",
+      "title": "Spacious Soul (Su) (Medium)",
+      "anchor_heading": "#### Spacious Soul (Su) {#spacious_soul_su}",
+      "description": "At 18th level the medium can use an immediate action to take in the spirit of a dead ally who participated in that day's seance, suppressing his own spirit abilities. They share the body, alternating control or contesting with opposed Charisma checks, and the ally retains its spells and limited-use abilities, but cannot regain them.",
+      "keywords": [
+        "spacious soul",
+        "ally spirit",
+        "fallen ally",
+        "immediate action",
+        "dead ally in medium",
+        "share body",
+        "opposed Charisma check",
+        "suppresses spirit bonus and surge",
+        "ally's base attack bonus caster level",
+        "end as standard action",
+        "Will save to expel ally",
+        "18th level medium"
+      ]
+    },
+    {
+      "id": "medium_spirit_mastery_ex",
+      "title": "Spirit Mastery (Ex) (Medium)",
+      "anchor_heading": "#### Spirit Mastery (Ex) {#spirit_mastery_ex}",
+      "description": "At 19th level the medium gains two additional spirit surges per day without influence regardless of taboo or weaker spirit. When channeling a weaker spirit, he gains four additional free surges per forgone power instead of two.",
+      "keywords": [
+        "spirit mastery",
+        "extra spirit surge",
+        "additional two surges",
+        "four surges per forgone power",
+        "no influence surge",
+        "taboo stacking",
+        "weaker spirit",
+        "19th level medium"
+      ]
+    },
+    {
+      "id": "medium_astral_beacon_su",
+      "title": "Astral Beacon (Su) (Medium)",
+      "anchor_heading": "#### Astral Beacon (Su) {#astral_beacon_su}",
+      "description": "At 20th level, as a free action, the medium can channel spirits of the five legends he did not contact for 1 round, gaining their intermediate, greater, and supreme powers. Unlike trance of three, those spirits can gain influence over him, and influence from their abilities counts toward their own totals.",
+      "keywords": [
+        "astral beacon",
+        "channel all legends",
+        "five other legends",
+        "free action",
+        "1 round",
+        "intermediate greater supreme powers",
+        "influence from other spirits",
+        "compare trance of three",
+        "20th level medium",
+        "capstone"
+      ]
+    },
+    {
+      "id": "medium_hardened_soul_su",
+      "title": "Hardened Soul (Su) (Medium)",
+      "anchor_heading": "#### Hardened Soul (Su) {#hardened_soul_su}",
+      "description": "At 20th level the medium does not lose control as an NPC until a spirit's influence reaches 8, and his spirit surge die increases to 2d8.",
+      "keywords": [
+        "hardened soul",
+        "influence 8",
+        "NPC threshold",
+        "spirit surge 2d8",
+        "2d8",
+        "20th level medium",
+        "capstone",
+        "resist spirit takeover"
+      ]
+    },
+    {
+      "id": "medium_berserkers_fury_lesser_su",
+      "title": "Berserker\u2019s Fury (Lesser, Su) (Medium)",
+      "anchor_heading": "#### Berserker\u2019s Fury (Lesser, Su) {#berserkers_fury_lesser_su}",
+      "description": "While channeling the Berserker, the medium can enter a barbarian-style rage as a free action for rounds per day equal to his Constitution modifier plus spirit bonus. The rounds need not be consecutive.",
+      "keywords": [
+        "Berserker spirit",
+        "berserker's fury",
+        "rage",
+        "free action rage",
+        "rounds per day Constitution modifier plus spirit bonus",
+        "lesser spirit power",
+        "barbarian rage medium",
+        "Berserker legend"
+      ]
+    },
+    {
+      "id": "medium_rage_powers_intermediate_su",
+      "title": "Rage Powers (Intermediate, Su) (Medium)",
+      "anchor_heading": "#### Rage Powers (Intermediate, Su) {#rage_powers_intermediate_su}",
+      "description": "When channeling the Berserker, the medium selects any two rage powers to apply to his rage, and can choose different ones each time he channels the Berserker.",
+      "keywords": [
+        "rage powers",
+        "Berserker intermediate power",
+        "select two rage powers",
+        "change rage powers each seance",
+        "barbarian rage powers",
+        "Berserker legend",
+        "6th level spirit power"
+      ]
+    }
+  ]
+}

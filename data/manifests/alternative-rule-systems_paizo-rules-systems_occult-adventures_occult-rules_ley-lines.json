@@ -1,0 +1,54 @@
+{
+  "file": "ley-lines.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/ley-lines/",
+  "sections": [
+    {
+      "id": "ley_lines_overview_and_qualities",
+      "title": "Ley Lines and Their Qualities",
+      "anchor_heading": "# Ley Lines",
+      "description": "Introduction to ley lines as conduits of magical energy, their psychic and planar influences on cultures and bloodlines, and how ley line size relates to an effective caster level of 1 to 20.",
+      "keywords": [
+        "ley line",
+        "ley lines",
+        "ley line caster level",
+        "ley line size",
+        "psychic impressions",
+        "conduits of magical energy"
+      ]
+    },
+    {
+      "id": "finding_ley_lines",
+      "title": "Finding Ley Lines",
+      "anchor_heading": "### Finding Ley Lines {#finding_ley_lines}",
+      "description": "How to detect and locate ley lines: detect magic, true seeing, divination spells, dowsing, the color of a ley line by caster level, local effects that make them visible, and how they stay in place and attract monuments and lairs.",
+      "keywords": [
+        "detect ley lines",
+        "detect magic",
+        "true seeing",
+        "ley line color",
+        "dowsing",
+        "menhir circle",
+        "ley line map"
+      ]
+    },
+    {
+      "id": "using_ley_lines",
+      "title": "Using Ley Lines (Attunement and Destruction)",
+      "anchor_heading": "### Using Ley Lines {#using_ley_lines}",
+      "description": "Tapping accessible ley line sites: attunement time, Spellcraft DC, caster level bonus, coven benefits, special abilities, breaking attunement with dispel magic, and damaging or destroying a ley line with mage's disjunction, including the antimagic field consequences.",
+      "keywords": [
+        "ley line attunement",
+        "attuned",
+        "Spellcraft DC",
+        "caster level bonus",
+        "coven",
+        "dispel attunement",
+        "mage's disjunction",
+        "destroying ley line",
+        "antimagic field"
+      ]
+    }
+  ],
+  "source_name": "Ley Lines",
+  "category": "Core Rules"
+}

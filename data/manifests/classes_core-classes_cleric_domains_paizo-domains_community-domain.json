@@ -1,0 +1,15 @@
+{
+  "file": "community-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/community-domain/",
+  "source_name": "Cleric Domain: Community Domain",
+  "sections": [
+    {
+      "id": "community_domain",
+      "title": "Community Domain",
+      "anchor_heading": "# Community Domain",
+      "description": "The Community Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

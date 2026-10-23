@@ -1,0 +1,16 @@
+{
+  "file": "industry-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/artifice-domain/industry-subdomain/",
+  "source_name": "Cleric Subdomain: Industry",
+  "sections": [
+    {
+      "id": "industry_subdomain",
+      "title": "Industry Subdomain",
+      "anchor_heading": "# Industry",
+      "description": "The Industry Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

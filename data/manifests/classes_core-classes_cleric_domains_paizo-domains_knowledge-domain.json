@@ -1,0 +1,15 @@
+{
+  "file": "knowledge-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/knowledge-domain/",
+  "source_name": "Cleric Domain: Knowledge Domain",
+  "sections": [
+    {
+      "id": "knowledge_domain",
+      "title": "Knowledge Domain",
+      "anchor_heading": "# Knowledge Domain",
+      "description": "The Knowledge Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

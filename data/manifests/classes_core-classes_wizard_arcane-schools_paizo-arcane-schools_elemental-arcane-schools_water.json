@@ -1,0 +1,19 @@
+{
+  "file": "water.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/elemental-arcane-schools/water/",
+  "source_name": "Elemental Arcane School: Water",
+  "sections": [
+    {
+      "id": "water",
+      "title": "Water Elemental School",
+      "anchor_heading": "# Water",
+      "description": "The wizard Water Elemental School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Water School"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

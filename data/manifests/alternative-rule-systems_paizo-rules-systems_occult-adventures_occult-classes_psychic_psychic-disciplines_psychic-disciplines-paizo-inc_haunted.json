@@ -1,0 +1,19 @@
+{
+  "file": "haunted.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/psychic/psychic-disciplines/psychic-disciplines-paizo-inc/haunted/",
+  "source_name": "Psychic Discipline: Haunted",
+  "sections": [
+    {
+      "id": "haunted",
+      "title": "Haunted Discipline",
+      "anchor_heading": "# Haunted",
+      "description": "The psychic Haunted Discipline: its phrenic pool ability, discipline spells and discipline powers.",
+      "keywords": [],
+      "aliases": [
+        "Haunted Psychic Discipline"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Psychic Disciplines"
+}

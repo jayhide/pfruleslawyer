@@ -1,0 +1,16 @@
+{
+  "file": "insect-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/animal-domain/insect-subdomain/",
+  "source_name": "Cleric Subdomain: Insect",
+  "sections": [
+    {
+      "id": "insect_subdomain",
+      "title": "Insect Subdomain",
+      "anchor_heading": "# Insect",
+      "description": "The Insect Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

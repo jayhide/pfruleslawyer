@@ -1,0 +1,19 @@
+{
+  "file": "wind.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/wind/",
+  "source_name": "Shaman Spirit: Wind",
+  "sections": [
+    {
+      "id": "wind",
+      "title": "Wind Spirit",
+      "anchor_heading": "# Wind",
+      "description": "The shaman Wind Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Wind Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

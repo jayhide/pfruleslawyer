@@ -1,0 +1,16 @@
+{
+  "file": "slavery.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/law-domain/slavery/",
+  "source_name": "Cleric Subdomain: Slavery",
+  "sections": [
+    {
+      "id": "slavery",
+      "title": "Slavery Subdomain",
+      "anchor_heading": "# Slavery",
+      "description": "The Slavery Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "totem-guide-companion-archetype.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/druid/animal-companions/animal-companion-archetypes/totem-guide-companion-archetype/",
+  "source_name": "Animal Companion Archetype: Totem Guide (Companion Archetype)",
+  "sections": [
+    {
+      "id": "totem_guide_companion_archetype",
+      "title": "Totem Guide Companion Archetype",
+      "anchor_heading": "# Totem Guide (Companion Archetype)",
+      "description": "Complete description of the Totem Guide Companion Archetype archetype, including altered or replaced class features.",
+      "keywords": [],
+      "aliases": [
+        "Totem Guide Animal Companion Archetype"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Archetypes"
+}

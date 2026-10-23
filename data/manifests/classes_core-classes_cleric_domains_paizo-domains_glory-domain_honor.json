@@ -1,0 +1,16 @@
+{
+  "file": "honor.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/glory-domain/honor/",
+  "source_name": "Cleric Subdomain: Honor",
+  "sections": [
+    {
+      "id": "honor",
+      "title": "Honor Subdomain",
+      "anchor_heading": "# Honor",
+      "description": "The Honor Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

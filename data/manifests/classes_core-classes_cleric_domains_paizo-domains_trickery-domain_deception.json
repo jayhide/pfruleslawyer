@@ -1,0 +1,16 @@
+{
+  "file": "deception.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/trickery-domain/deception/",
+  "source_name": "Cleric Subdomain: Deception",
+  "sections": [
+    {
+      "id": "deception",
+      "title": "Deception Subdomain",
+      "anchor_heading": "# Deception",
+      "description": "The Deception Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

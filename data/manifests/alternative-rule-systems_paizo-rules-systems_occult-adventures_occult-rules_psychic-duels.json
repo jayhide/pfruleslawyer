@@ -1,0 +1,130 @@
+{
+  "file": "psychic-duels.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/psychic-duels/",
+  "sections": [
+    {
+      "id": "instigating_psychic_duel",
+      "title": "Instigating A Psychic Duel",
+      "anchor_heading": "### Instigating A Psychic Duel {#instigating_a_psychic_duel}",
+      "description": "How a psychic duel begins via the instigate psychic duel spell, the binary mindscape, initiative, the free swift-action manifestation outside combat, and the unresponsive physical bodies of duelists.",
+      "keywords": [
+        "psychic duel",
+        "instigate psychic duel",
+        "binary mindscape",
+        "instigating",
+        "unresponsive body",
+        "initiative"
+      ]
+    },
+    {
+      "id": "running_psychic_duels",
+      "title": "Running Psychic Duels",
+      "anchor_heading": "### Running Psychic Duels {#running_psychic_duels}",
+      "description": "How combat works inside a binary mindscape: which statistics carry over, which abilities apply or don't, limits on spells, and how damage and healing carry over to the physical body.",
+      "keywords": [
+        "psychic duel statistics",
+        "mindscape",
+        "regeneration",
+        "fast healing",
+        "mental actions",
+        "damage to physical body",
+        "healing in duel"
+      ]
+    },
+    {
+      "id": "generating_manifestation_points",
+      "title": "Generating Manifestation Points",
+      "anchor_heading": "#### Generating Manifestation Points {#generating_manifestation_points}",
+      "description": "Explains how combatants in a psychic duel generate manifestation points (MP). It covers manifesting level, the per-manifestation MP cap, the four MP sources (ability scores, class features, sacrificed spells, sacrificed spell-like abilities), and the fatigue, exhaustion, and unconsciousness penalties for drawing MP from ability scores.",
+      "keywords": [
+        "Generating Manifestation Points",
+        "manifestation points",
+        "MP",
+        "manifesting level",
+        "maximum MP per manifestation",
+        "MP from ability scores",
+        "MP from class features",
+        "arcane pool",
+        "grit",
+        "ki pool",
+        "panache",
+        "phrenic pool",
+        "sacrificing spells",
+        "sacrificing spell-like abilities",
+        "psychic duel",
+        "fatigued",
+        "exhausted",
+        "unconscious",
+        "\u20134 penalty to Intelligence, Wisdom, and Charisma",
+        "binary mindscape"
+      ]
+    },
+    {
+      "id": "creating_psychic_manifestations",
+      "title": "Creating Psychic Manifestations (Offensive Manifestations)",
+      "anchor_heading": "#### Creating Psychic Manifestations {#creating_psychic_manifestations}",
+      "description": "Rules for creating offensive manifestations: concentration, sensory effects, attack type (AC, touch AC, or saving throw), damage dice by MP spent, damage die type, critical hits, and conditions (blinded, confused, dazed, entangled, nauseated, shaken) with their MP costs.",
+      "keywords": [
+        "offensive manifestation",
+        "manifestation damage",
+        "damage dice table",
+        "touch AC",
+        "saving throw DC",
+        "conditions",
+        "blinded",
+        "confused",
+        "dazed",
+        "entangled",
+        "nauseated",
+        "shaken",
+        "untyped damage"
+      ]
+    },
+    {
+      "id": "defensive_manifestations",
+      "title": "Defensive Manifestations",
+      "anchor_heading": "#### Defensive Manifestation (Action Type Varies) {#defensive_manifestation_action_type_varies}",
+      "description": "Defensive manifestation options in a psychic duel: evasive mind, hardened mind, thought barrier, disruptive counter, nimble mind, and psychic redirect, with MP costs and action types.",
+      "keywords": [
+        "defensive manifestation",
+        "evasive mind",
+        "hardened mind",
+        "thought barrier",
+        "disruptive counter",
+        "nimble mind",
+        "psychic redirect"
+      ]
+    },
+    {
+      "id": "thought_form_creature",
+      "title": "Thought-Form Creature",
+      "anchor_heading": "#### Thought-Form Creature (1-Round Action) {#thought-form_creature_1-round_action}",
+      "description": "Creating and controlling thought-form creatures: base statistics, psychic backlash, and MP-cost augmentations (attack bonus, extra attacks, AC, saves, hit points, damage, protective ability).",
+      "keywords": [
+        "thought-form creature",
+        "psychic backlash",
+        "thought-form augmentations",
+        "protective ability",
+        "thrall",
+        "extra attacks"
+      ]
+    },
+    {
+      "id": "concluding_psychic_duel",
+      "title": "Concluding A Psychic Duel",
+      "anchor_heading": "### Concluding A Psychic Duel {#concluding_a_psychic_duel}",
+      "description": "Ways a psychic duel ends: reaching 0 hit points, mutual agreement, mindscape door, spell duration ending, or being shaken out of torpor by an adjacent creature with a touch attack granting a new save.",
+      "keywords": [
+        "end psychic duel",
+        "concluding",
+        "mindscape door",
+        "shake out of torpor",
+        "0 hit points",
+        "new saving throw",
+        "agree to end"
+      ]
+    }
+  ],
+  "source_name": "Psychic Duels",
+  "category": "Core Rules"
+}

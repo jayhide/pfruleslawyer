@@ -1,0 +1,183 @@
+{
+  "file": "esoteric-planes.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/esoteric-planes/",
+  "sections": [
+    {
+      "id": "esoteric_planes_overview",
+      "title": "Esoteric Planes Overview",
+      "anchor_heading": "# Esoteric Planes",
+      "description": "Introduces the esoteric (occult) view of the planes, in which the Inner Sphere is organized around the Positive and Negative Energy Planes, the Material and Ethereal Planes, and the Astral Plane. Describes the occult belief that positive and negative energy are two halves of one cycle of life and death, and that mastering this leads to reincarnation and immortality. This is lore and background only, with no game mechanics, and the text cuts off mid-sentence.",
+      "keywords": [
+        "Esoteric Planes Overview",
+        "esoteric tradition",
+        "ancient wisdom",
+        "Great Beyond",
+        "Inner Sphere",
+        "Outer Sphere",
+        "Positive Energy Plane",
+        "Negative Energy Plane",
+        "Cosmic Fire",
+        "Ethereal Plane",
+        "Astral Plane",
+        "Material Plane",
+        "Elemental Planes",
+        "occultism",
+        "reincarnation"
+      ],
+      "end_at_heading": "### Positive Energy Plane {#positive_energy_plane}"
+    },
+    {
+      "id": "positive_energy_plane",
+      "title": "Positive Energy Plane",
+      "anchor_heading": "### Positive Energy Plane {#positive_energy_plane}",
+      "description": "The esoteric view of the Positive Energy Plane: source of life and souls, its danger to mortal visitors, and its inhabitants (jyoti, manasaputras). Divine beings cannot enter.",
+      "keywords": [
+        "Positive Energy Plane",
+        "jyoti",
+        "manasaputras",
+        "Cosmic Fire",
+        "solar kumaras",
+        "souls"
+      ]
+    },
+    {
+      "id": "negative_energy_plane",
+      "title": "Negative Energy Plane",
+      "anchor_heading": "### Negative Energy Plane {#negative_energy_plane}",
+      "description": "The esoteric view of the Negative Energy Plane: entropy, undead, incorporeal undead, black hole portals, sceaduinar, and nightshades.",
+      "keywords": [
+        "Negative Energy Plane",
+        "entropy",
+        "sceaduinar",
+        "nightshade",
+        "undead",
+        "black holes"
+      ]
+    },
+    {
+      "id": "material_plane",
+      "title": "Material Plane",
+      "anchor_heading": "### Material Plane {#material_plane}",
+      "description": "The Material Plane as the realm of incarnate existence, a planar crossroads coexistent with the Ethereal and Shadow Planes, and its ley lines including the River of Souls.",
+      "keywords": [
+        "Material Plane",
+        "ley lines",
+        "River of Souls",
+        "planar crossroads",
+        "incarnation"
+      ]
+    },
+    {
+      "id": "ethereal_plane",
+      "title": "Ethereal Plane",
+      "anchor_heading": "### Ethereal Plane {#ethereal_plane}",
+      "description": "The Ethereal Plane: how it overlaps the Inner Sphere, invisibility from other planes, ethereal inhabitants, phantoms and spiritualists, etheric doubles, auras, chakras, ki, and demiplanes.",
+      "keywords": [
+        "Ethereal Plane",
+        "etheric double",
+        "aura",
+        "chakras",
+        "ki",
+        "ectoplasm",
+        "phantom",
+        "ethereal jaunt",
+        "etherealness",
+        "demiplane",
+        "Psychic Sensitivity"
+      ]
+    },
+    {
+      "id": "dimension_of_dreams",
+      "title": "Dimension of Dreams",
+      "anchor_heading": "### Dimension of Dreams {#dimension_of_dreams}",
+      "description": "Rules for the Dimension of Dreams: lucid bodies versus physical bodies, dream demiplanes, Lucid Dreamer, shared dreams, nightmare creatures, night hags, and the planar traits (flowing time, highly morphic with Charisma checks for impossible feats, wild magic).",
+      "keywords": [
+        "Dimension of Dreams",
+        "lucid body",
+        "dreamscape",
+        "Lucid Dreamer",
+        "highly morphic",
+        "impossible feats",
+        "dream council",
+        "night hag",
+        "Nightmare Lords",
+        "Leng",
+        "animate dream",
+        "dream travel"
+      ]
+    },
+    {
+      "id": "nightmare_dreamscapes",
+      "title": "Nightmare Dreamscapes",
+      "anchor_heading": "#### Nightmare Dreamscapes {#nightmare_dreamscapes}",
+      "description": "Guidelines for naturally occurring nightmares: triggers and 20% chance, increased DC for fantastic feats, and random tables for gravity and size and shape.",
+      "keywords": [
+        "nightmare dreamscape",
+        "naturally occurring nightmare",
+        "nightmare gravity table",
+        "size and shape",
+        "fantastic feats"
+      ]
+    },
+    {
+      "id": "supernatural_nightmares",
+      "title": "Supernatural Nightmares",
+      "anchor_heading": "### Supernatural Nightmares {#supernatural_nightmares}",
+      "description": "Nightmares created deliberately by a malevolent entity, penalties for failing the goal, and how the nightmare spell can ensnare a target in a nightmare dreamscape.",
+      "keywords": [
+        "supernatural nightmare",
+        "nightmare spell",
+        "night terrors",
+        "malevolent entity",
+        "nightmare features per caster level"
+      ]
+    },
+    {
+      "id": "goal_of_a_nightmare",
+      "title": "Goal of a Nightmare",
+      "anchor_heading": "### Goal of a Nightmare {#goal_of_a_nightmare}",
+      "description": "Nightmare goals needed to escape a nightmare: reach a creature, reach a location, or take a test, with a random table.",
+      "keywords": [
+        "nightmare goal",
+        "reach a creature",
+        "reach a location",
+        "take a test",
+        "escape nightmare"
+      ]
+    },
+    {
+      "id": "nightmare_features",
+      "title": "Nightmare Features",
+      "anchor_heading": "### Nightmare Features {#nightmare_features}",
+      "description": "Table and descriptions of nightmare features that complicate a nightmare: being chased, false awakening, incompetent, no gear, unable to move, unable to speak.",
+      "keywords": [
+        "nightmare features",
+        "being chased",
+        "false awakening",
+        "incompetent",
+        "no gear",
+        "unable to move",
+        "unable to speak"
+      ]
+    },
+    {
+      "id": "astral_plane",
+      "title": "Astral Plane",
+      "anchor_heading": "### Astral Plane {#astral_plane}",
+      "description": "The Astral Plane: astral bodies and silver cords, subjective directional gravity movement rules with the DC 16 Wisdom check, River of Souls, Purgatory, and astral inhabitants.",
+      "keywords": [
+        "Astral Plane",
+        "astral body",
+        "silver cord",
+        "astral projection",
+        "subjective directional gravity",
+        "River of Souls",
+        "psychopomp",
+        "plane shift",
+        "robe of stars"
+      ]
+    }
+  ],
+  "source_name": "Esoteric Planes",
+  "category": "Core Rules"
+}

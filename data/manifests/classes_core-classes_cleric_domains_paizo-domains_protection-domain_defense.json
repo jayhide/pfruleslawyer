@@ -1,0 +1,16 @@
+{
+  "file": "defense.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/protection-domain/defense/",
+  "source_name": "Cleric Subdomain: Defense",
+  "sections": [
+    {
+      "id": "defense",
+      "title": "Defense Subdomain",
+      "anchor_heading": "# Defense",
+      "description": "The Defense Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

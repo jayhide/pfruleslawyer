@@ -35,9 +35,14 @@ Current exclusion patterns:
 - `/3rd-party`, `3pp-` - Third-party publisher content
 - `/extras/` - Community creations, review queues
 - `/work-area/` - Internal work pages
-- `/alternative-rule-systems/` - Mixed first/third-party, excluded for now
+- `/alternative-rule-systems/` - Third-party systems, except the allow-listed Paizo subtree below
+- `/other-rules/` - Ultimate Campaign and Ultimate Intrigue optional subsystems (downtime, kingdom building, hero points, mass combat...)
 - `/subscribe/`, `/gaming-accessories/`, `/d20pfsrd-com-publishing-products/` - Non-rules content
 - Third-party archetypes detected by checking for `paizo` in archetype folder paths
+
+`ALLOW_PREFIXES` re-admits first-party subtrees inside an excluded area: `/alternative-rule-systems/paizo-rules-systems/occult-adventures/` (the Occult Adventures hardcover: six classes, their archetypes, psychic magic, occult rules). Inside an allowed subtree the global patterns do not apply; `ALLOWED_SUBTREE_EXCLUDES` drops the third-party folders that sit beside the Paizo ones there (rituals from other publishers, Legendary Games, Necromancers of the Northwest, SHM Publishing, Paizo Fans United), and third-party archetype folders are caught as everywhere else. Mythic Adventures sits in the same `paizo-rules-systems` folder and stays excluded as an optional system.
+
+The site returns HTTP 410 to requests without a browser User-Agent; `scrape_html.py` sends one. A sitemap fetched in October 2026 listed 45,430 page URLs against the 41,959 in `sitemap_urls.txt` from January 2026; only the Occult Adventures URLs have been added to the URL lists since.
 
 ## HTML Scraping
 

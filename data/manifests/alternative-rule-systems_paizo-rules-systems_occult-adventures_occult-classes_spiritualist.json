@@ -1,0 +1,609 @@
+{
+  "file": "spiritualist.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/spiritualist/",
+  "source_name": "Class: Spiritualist",
+  "category": "Classes",
+  "toc_content": "Contents\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spell Casting](#spell_casting)\n  + [Phantom](#phantom)\n  + [Shared Consciousness (Su)](#shared_consciousness_su)\n  + [Etheric Tether (Su)](#etheric_tether_su)\n  + [Bonded Senses (Su)](#bonded_senses_su)\n  + [Bonded Manifestation (Su)](#bonded_manifestation_su)\n  + [Spiritual Interference (Ex or Su)](#spiritual_interference_ex_or_su)\n  + [Detect Undead (Sp)](#detect_undead_sp)\n  + [Phantom Recall (Su)](#phantom_recall_su)\n  + [Calm Spirit (Sp)](#calm_spirit_sp)\n  + [See Invisibility (Sp)](#see_invisibility_sp)\n  + [Fused Consciousness (Su)](#fused_consciousness_su)\n  + [Greater Spiritual Interference (Ex or Su)](#greater_spiritual_interference_ex_or_su)\n  + [Spiritual Bond (Su)](#spiritual_bond_su)\n  + [Call Spirit (Sp)](#call_spirit_sp)\n  + [Dual Bond (Su)](#dual_bond_su)\n  + [Empowered Consciousness (Su)](#empowered_consciousness_su)\n* [Alternative Capstone Ability](#alternative_capstone_ability)\n  + [Potent Phantom (Su)](#potent_phantom_su)\n* [Phantoms](#phantoms)\n  + [Class Level](#class_level)\n  + [HD](#hd)\n  + [BAB](#bab)\n  + [Good/Bad Saves](#goodbad_saves)\n  + [Skills](#skills)\n  + [Feats](#feats)\n  + [Armor Bonus](#armor_bonus)\n  + [Dex/Cha Bonus](#dexcha_bonus)\n  + [Slam Damage](#slam_damage)\n  + [Special](#special)\n  + [Darkvision (Ex)](#darkvision_ex)\n  + [Link (Su)](#link_su)\n  + [Share Spells (Su)](#share_spells_su)\n  + [Deliver Touch Spells (Su)](#deliver_touch_spells_su)\n  + [Magic Attacks (Su)](#magic_attacks_su)\n  + [Ability Score Increase (Ex)](#ability_score_increase_ex)\n  + [Devotion (Ex)](#devotion_ex)\n  + [Incorporeal Flight (Su)](#incorporeal_flight_su)\n* [Phantom Statistics](#phantom_statistics)\n  + [Full Manifestation Forms](#full_manifestation_forms)\n  + [Phase Lurch (Su)](#phase_lurch_su)\n* [Emotional Focus](#emotional_focus)",
+  "sections": [
+    {
+      "id": "spiritualist_overview",
+      "title": "Spiritualist (Class Overview)",
+      "anchor_heading": "# Spiritualist",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Overview of the Spiritualist class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "spiritualist",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "spiritualist_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Spiritualist)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "The spiritualist is proficient with all simple weapons, kukris, saps, and scythes, and with light armor. She has no shield proficiency.",
+      "keywords": [
+        "spiritualist proficiencies",
+        "kukri proficiency",
+        "sap proficiency",
+        "scythe proficiency",
+        "light armor proficiency",
+        "spiritualist weapon proficiency",
+        "spiritualist armor"
+      ]
+    },
+    {
+      "id": "spiritualist_spell_casting",
+      "title": "Spell Casting (Spiritualist)",
+      "anchor_heading": "#### Spell Casting {#spell_casting}",
+      "description": "The spiritualist casts Wisdom-based psychic spells from the spiritualist list spontaneously, as a spontaneous caster with limited spells known. She can swap one known spell at 5th level and every third level thereafter, and she knows a fixed number of knacks (0-level spells) that can be cast at will.",
+      "keywords": [
+        "spiritualist spells known",
+        "spiritualist spell list",
+        "psychic spells",
+        "spontaneous casting",
+        "Wisdom spellcasting",
+        "knacks",
+        "0-level spells",
+        "swap known spell",
+        "spell save DC",
+        "bonus spells Wisdom",
+        "spiritualist spells per day"
+      ]
+    },
+    {
+      "id": "spiritualist_phantom",
+      "title": "Phantom (Spiritualist)",
+      "anchor_heading": "#### Phantom {#phantom}",
+      "description": "The spiritualist is bonded to a phantom spirit that can stay in her consciousness, partially manifest, or fully manifest as an ectoplasmic or incorporeal creature. Covers the 1-minute manifestation ritual, switching forms as a full-round action, healing, banishment, 24-hour return restrictions, item use, and incompatibility with eidolons and shadows.",
+      "keywords": [
+        "phantom",
+        "manifest phantom",
+        "fully manifested phantom",
+        "ectoplasmic form",
+        "incorporeal form",
+        "phantom banished",
+        "Ethereal Plane",
+        "phantom healing",
+        "phantom hit points",
+        "return phantom to consciousness",
+        "phantom and eidolon",
+        "phantom dispel magic",
+        "phantom dies",
+        "summoner eidolon conflict",
+        "phantom magic items",
+        "change manifestation form"
+      ]
+    },
+    {
+      "id": "spiritualist_shared_consciousness_su",
+      "title": "Shared Consciousness (Su) (Spiritualist)",
+      "anchor_heading": "#### Shared Consciousness (Su) {#shared_consciousness_su}",
+      "description": "While the phantom is confined in her consciousness, the spiritualist gains Skill Focus in two skills from the phantom's emotional focus and a +4 bonus (+8 at 12th level) on saves against mind-affecting effects. Once per day, she can shunt a failed mind-affecting effect into the phantom's consciousness as an immediate action, losing these benefits for its duration.",
+      "keywords": [
+        "shared consciousness",
+        "Skill Focus",
+        "emotional focus",
+        "mind-affecting saves bonus",
+        "shunt mind-affecting effect",
+        "immediate action",
+        "phantom in consciousness",
+        "+4 save mind-affecting",
+        "+8 save mind-affecting",
+        "dispel magic break enchantment shunted effect"
+      ]
+    },
+    {
+      "id": "spiritualist_etheric_tether_su",
+      "title": "Etheric Tether (Su) (Spiritualist)",
+      "anchor_heading": "#### Etheric Tether (Su) {#etheric_tether_su}",
+      "description": "The spiritualist can sacrifice her own hit points as a free reaction to prevent damage to her manifested phantom, with each hit point preventing 1 damage. The phantom must stay within 50 feet of her; ectoplasmic phantoms can be stretched up to 100 feet with concentration, while incorporeal phantoms must stay within range and line of effect.",
+      "keywords": [
+        "etheric tether",
+        "tether range 50 feet",
+        "sacrifice hit points",
+        "prevent phantom damage",
+        "phantom distance limit",
+        "100 feet tether",
+        "tether broken",
+        "concentration full-round action",
+        "phantom snaps back",
+        "incorporeal phantom line of effect",
+        "24 hours cannot summon"
+      ]
+    },
+    {
+      "id": "spiritualist_bonded_senses_su",
+      "title": "Bonded Senses (Su) (Spiritualist)",
+      "anchor_heading": "#### Bonded Senses (Su) {#bonded_senses_su}",
+      "description": "As a standard action, the spiritualist shares all senses of her manifested phantom for a number of rounds per day equal to her level. The rounds need not be consecutive, there is no range limit as long as they are on the same plane, and she can end it as a free action.",
+      "keywords": [
+        "bonded senses",
+        "share senses",
+        "phantom senses",
+        "see through phantom",
+        "rounds per day",
+        "standard action",
+        "same plane",
+        "free action to end",
+        "spiritualist 2nd level"
+      ]
+    },
+    {
+      "id": "spiritualist_bonded_manifestation_su",
+      "title": "Bonded Manifestation (Su) (Spiritualist)",
+      "anchor_heading": "#### Bonded Manifestation (Su) {#bonded_manifestation_su}",
+      "description": "As a swift action, the spiritualist partially manifests her phantom in her own body for 3 + level rounds per day, choosing ectoplasmic form (shield bonus to AC, tendrils, armor bonus, multi-target attack) or incorporeal form (ranged concealment, ghost touch, invisibility, incorporeal subtype with flight). The phantom must be in her consciousness and cannot be damaged, dismissed, or banished during this time.",
+      "keywords": [
+        "bonded manifestation",
+        "swift action",
+        "ectoplasmic shield",
+        "+4 shield bonus",
+        "ectoplasmic tendrils",
+        "+6 armor bonus",
+        "concealment ranged attacks",
+        "ghost touch",
+        "invisibility standard action",
+        "incorporeal subtype",
+        "fly speed 30 feet",
+        "rounds per day 3 + level",
+        "tendril attack full-round",
+        "roll attack twice",
+        "partial manifestation"
+      ]
+    },
+    {
+      "id": "spiritualist_spiritual_interference_ex_or_su",
+      "title": "Spiritual Interference ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-) or [Su](https://www.d20pfsrd.com/magic#TOC-Supernatural-Abilities-Su-)) (Spiritualist)",
+      "anchor_heading": "#### Spiritual Interference ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-) or [Su](https://www.d20pfsrd.com/magic#TOC-Supernatural-Abilities-Su-)) {#spiritual_interference_ex_or_su}",
+      "description": "When within reach of her ectoplasmic phantom, the spiritualist gains a +2 shield bonus to AC and a +2 circumstance bonus on saves. Within 30 feet of an incorporeal phantom, she gains +2 circumstance on saves against mind-affecting effects.",
+      "keywords": [
+        "spiritual interference",
+        "+2 shield bonus AC",
+        "+2 circumstance bonus saves",
+        "phantom reach",
+        "ectoplasmic phantom adjacent",
+        "incorporeal phantom 30 feet",
+        "phantom grappled helpless unconscious",
+        "mind-affecting save bonus"
+      ]
+    },
+    {
+      "id": "spiritualist_detect_undead_sp",
+      "title": "Detect Undead (Sp) (Spiritualist)",
+      "anchor_heading": "#### Detect Undead (Sp) {#detect_undead_sp}",
+      "description": "The spiritualist can use detect undead at will as a spell-like ability, with caster level equal to her spiritualist level.",
+      "keywords": [
+        "detect undead",
+        "at will",
+        "spell-like ability",
+        "spiritualist 5th level",
+        "caster level",
+        "Ethereal Plane connection"
+      ]
+    },
+    {
+      "id": "spiritualist_phantom_recall_su",
+      "title": "Phantom Recall (Su) (Spiritualist)",
+      "anchor_heading": "#### Phantom Recall (Su) {#phantom_recall_su}",
+      "description": "As a swift or immediate action, the spiritualist calls her manifested phantom to her side or back into her consciousness, functioning as dimension door. She can activate bonded manifestation as part of recalling it into her consciousness for 1 extra round, and gets one use per day plus one more per 4 levels beyond 6th.",
+      "keywords": [
+        "phantom recall",
+        "dimension door",
+        "swift action",
+        "immediate action",
+        "call phantom to side",
+        "return phantom to consciousness",
+        "uses per day",
+        "extra round bonded manifestation",
+        "teleport phantom"
+      ]
+    },
+    {
+      "id": "spiritualist_calm_spirit_sp",
+      "title": "Calm Spirit (Sp) (Spiritualist)",
+      "anchor_heading": "#### Calm Spirit (Sp) {#calm_spirit_sp}",
+      "description": "The spiritualist can use calm spirit as a spell-like ability once per day, gaining an additional use at 11th level and every 4 levels thereafter, up to 4 times per day at 19th level.",
+      "keywords": [
+        "calm spirit",
+        "spell-like ability",
+        "uses per day",
+        "spiritualist 7th level",
+        "incorporeal creature calm",
+        "4 times per day 19th level"
+      ]
+    },
+    {
+      "id": "spiritualist_see_invisibility_sp",
+      "title": "See Invisibility (Sp) (Spiritualist)",
+      "anchor_heading": "#### See Invisibility (Sp) {#see_invisibility_sp}",
+      "description": "The spiritualist can use see invisibility as a spell-like ability once per day, with a duration of 10 minutes.",
+      "keywords": [
+        "see invisibility",
+        "spell-like ability",
+        "once per day",
+        "10 minutes duration",
+        "spiritualist 9th level",
+        "detect invisible creatures"
+      ]
+    },
+    {
+      "id": "spiritualist_fused_consciousness_su",
+      "title": "Fused Consciousness (Su) (Spiritualist)",
+      "anchor_heading": "#### Fused Consciousness (Su) {#fused_consciousness_su}",
+      "description": "At 10th level, the spiritualist always benefits from bonded senses while her phantom is manifested. She also keeps the emotional focus skill ranks and mind-affecting save bonus while it is manifested, and can shunt mind-affecting effects even then, which makes the phantom retreat into her consciousness.",
+      "keywords": [
+        "fused consciousness",
+        "bonded senses always active",
+        "emotional focus benefits while manifested",
+        "shunt mind-affecting effect manifested phantom",
+        "Skill Focus while manifested",
+        "spiritualist 10th level",
+        "phantom retreats"
+      ]
+    },
+    {
+      "id": "spiritualist_greater_spiritual_interference_ex_or_su",
+      "title": "Greater Spiritual Interference ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-) or [Su](https://www.d20pfsrd.com/magic#TOC-Supernatural-Abilities-Su-)) (Spiritualist)",
+      "anchor_heading": "#### Greater Spiritual Interference ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-) or [Su](https://www.d20pfsrd.com/magic#TOC-Supernatural-Abilities-Su-)) {#greater_spiritual_interference_ex_or_su}",
+      "description": "Allies within the ectoplasmic phantom's reach gain +2 shield bonus to AC and +2 circumstance bonus on saves, which rise to +4 for the spiritualist. Allies within 30 feet of an incorporeal phantom gain +2 on saves against mind-affecting effects (+4 for the spiritualist).",
+      "keywords": [
+        "greater spiritual interference",
+        "ally AC bonus",
+        "ally saving throw bonus",
+        "+4 spiritualist bonus",
+        "allies within phantom reach",
+        "incorporeal phantom 30 feet allies",
+        "mind-affecting save bonus allies",
+        "spiritualist 12th level"
+      ]
+    },
+    {
+      "id": "spiritualist_spiritual_bond_su",
+      "title": "Spiritual Bond (Su) (Spiritualist)",
+      "anchor_heading": "#### Spiritual Bond (Su) {#spiritual_bond_su}",
+      "description": "While the phantom has 1 or more hit points, damage that would reduce the spiritualist below 0 hit points is transferred to the phantom instead. Transfer continues until the phantom reaches negative hit points equal to its Constitution score, after which excess damage goes to the spiritualist; it applies only to hit point damage.",
+      "keywords": [
+        "spiritual bond",
+        "transfer damage to phantom",
+        "redirect damage",
+        "prevent death",
+        "phantom absorbs damage",
+        "negative hit points Constitution score",
+        "spiritualist 14th level",
+        "hit point damage only"
+      ]
+    },
+    {
+      "id": "spiritualist_call_spirit_sp",
+      "title": "Call Spirit (Sp) (Spiritualist)",
+      "anchor_heading": "#### Call Spirit (Sp) {#call_spirit_sp}",
+      "description": "The spiritualist can use the call spirit spell as a spell-like ability once per day.",
+      "keywords": [
+        "call spirit",
+        "spell-like ability",
+        "once per day",
+        "spiritualist 16th level",
+        "contact dead spirit"
+      ]
+    },
+    {
+      "id": "spiritualist_dual_bond_su",
+      "title": "Dual Bond (Su) (Spiritualist)",
+      "anchor_heading": "#### Dual Bond (Su) {#dual_bond_su}",
+      "description": "At 17th level, the spiritualist's daily rounds of bonded manifestation increase to 3 + twice her spiritualist level.",
+      "keywords": [
+        "dual bond",
+        "bonded manifestation rounds per day",
+        "3 + twice level",
+        "spiritualist 17th level",
+        "increase bonded manifestation duration"
+      ]
+    },
+    {
+      "id": "spiritualist_empowered_consciousness_su",
+      "title": "Empowered Consciousness (Su) (Spiritualist)",
+      "anchor_heading": "#### Empowered Consciousness (Su) {#empowered_consciousness_su}",
+      "description": "While her phantom is confined in her consciousness, the spiritualist is immune to mind-affecting effects and to possession effects such as magic jar.",
+      "keywords": [
+        "empowered consciousness",
+        "immune mind-affecting",
+        "immunity possession",
+        "magic jar",
+        "spiritualist 20th level",
+        "phantom in consciousness",
+        "capstone"
+      ]
+    },
+    {
+      "id": "spiritualist_potent_phantom_su",
+      "title": "Potent Phantom (Su) (Spiritualist)",
+      "anchor_heading": "#### Potent Phantom (Su) {#potent_phantom_su}",
+      "description": "At 20th level, the phantom gains a second emotional focus and all the skills and powers it grants, without changing the phantom's saving throws.",
+      "keywords": [
+        "potent phantom",
+        "second emotional focus",
+        "two emotional foci",
+        "spiritualist 20th level",
+        "capstone",
+        "phantom saving throws unchanged"
+      ]
+    },
+    {
+      "id": "spiritualist_class_level",
+      "title": "Class Level (Spiritualist)",
+      "anchor_heading": "#### Class Level {#class_level}",
+      "description": "The first column of the phantom progression table, giving the spiritualist class level that determines the phantom's statistics.",
+      "keywords": [
+        "phantom progression table",
+        "spiritualist class level",
+        "phantom level",
+        "manifested phantom base statistics"
+      ]
+    },
+    {
+      "id": "spiritualist_hd",
+      "title": "HD (Spiritualist)",
+      "anchor_heading": "#### HD {#hd}",
+      "description": "The number of d10 Hit Dice the phantom has, modified by its Constitution as normal.",
+      "keywords": [
+        "phantom HD",
+        "phantom hit dice",
+        "d10 hit dice",
+        "phantom hit points",
+        "phantom Constitution"
+      ]
+    },
+    {
+      "id": "spiritualist_bab",
+      "title": "BAB (Spiritualist)",
+      "anchor_heading": "#### BAB {#bab}",
+      "description": "The phantom's base attack bonus equals its Hit Dice. Phantoms do not gain additional natural weapon attacks at higher BAB.",
+      "keywords": [
+        "phantom BAB",
+        "phantom base attack bonus",
+        "no iterative attacks",
+        "phantom natural weapons",
+        "phantom attack bonus"
+      ]
+    },
+    {
+      "id": "spiritualist_goodbad_saves",
+      "title": "Good/Bad Saves (Spiritualist)",
+      "anchor_heading": "#### Good/Bad Saves {#goodbad_saves}",
+      "description": "Lists the phantom's base saves. It has two good saves and one bad save, determined by its emotional focus.",
+      "keywords": [
+        "phantom saves",
+        "phantom good saves",
+        "phantom bad save",
+        "emotional focus saves",
+        "phantom Fortitude Reflex Will"
+      ]
+    },
+    {
+      "id": "spiritualist_skills",
+      "title": "Skills (Spiritualist)",
+      "anchor_heading": "#### Skills {#skills}",
+      "description": "Lists the phantom's total skill ranks, which can go in any skill but are limited by Hit Dice and by needing appropriate appendages. Intelligence above the base value adds ranks per Hit Die, and the choices are permanent once made.",
+      "keywords": [
+        "phantom skill ranks",
+        "phantom skills",
+        "phantom Intelligence skill ranks",
+        "skill ranks fixed",
+        "phantom appendage skills"
+      ]
+    },
+    {
+      "id": "spiritualist_feats",
+      "title": "Feats (Spiritualist)",
+      "anchor_heading": "#### Feats {#feats}",
+      "description": "The total number of feats the phantom has. Any feat it qualifies for may be chosen (appendages permitting), and phantom feats are permanent once selected.",
+      "keywords": [
+        "phantom feats",
+        "phantom feat selection",
+        "feats set once chosen",
+        "phantom appendage feats"
+      ]
+    },
+    {
+      "id": "spiritualist_armor_bonus",
+      "title": "Armor Bonus (Spiritualist)",
+      "anchor_heading": "#### Armor Bonus {#armor_bonus}",
+      "description": "The increase to the phantom's natural armor bonus in ectoplasmic form, or deflection bonus in incorporeal form. The phantom cannot wear armor, since it interferes with the spiritualist's connection.",
+      "keywords": [
+        "phantom armor bonus",
+        "phantom natural armor",
+        "phantom deflection bonus",
+        "phantom AC",
+        "phantom cannot wear armor",
+        "ectoplasmic natural armor"
+      ]
+    },
+    {
+      "id": "spiritualist_dexcha_bonus",
+      "title": "Dex/Cha Bonus (Spiritualist)",
+      "anchor_heading": "#### Dex/Cha Bonus {#dexcha_bonus}",
+      "description": "A bonus added to the phantom's Dexterity and Charisma scores.",
+      "keywords": [
+        "phantom Dex Cha bonus",
+        "phantom Dexterity",
+        "phantom Charisma",
+        "phantom ability scores"
+      ]
+    },
+    {
+      "id": "spiritualist_slam_damage",
+      "title": "Slam Damage (Spiritualist)",
+      "anchor_heading": "#### Slam Damage {#slam_damage}",
+      "description": "The phantom has two slam attacks, with damage determined by its size and the spiritualist's level (Small, Medium, and Large tables). The damage stays the same regardless of the phantom's apparent weapons or attacks.",
+      "keywords": [
+        "phantom slam damage",
+        "two slam attacks",
+        "phantom natural attacks",
+        "Small phantom",
+        "Large phantom",
+        "phantom size damage table",
+        "Table 1-11",
+        "Table 1-12",
+        "1d4 1d8 2d6 3d8"
+      ]
+    },
+    {
+      "id": "spiritualist_special",
+      "title": "Special (Spiritualist)",
+      "anchor_heading": "#### Special {#special}",
+      "description": "The Special column of the phantom progression table, listing abilities phantoms gain as the spiritualist levels, each described separately.",
+      "keywords": [
+        "phantom special abilities",
+        "phantom progression",
+        "phantom abilities by level"
+      ]
+    },
+    {
+      "id": "spiritualist_darkvision_ex",
+      "title": "Darkvision (Ex) (Spiritualist)",
+      "anchor_heading": "#### Darkvision (Ex) {#darkvision_ex}",
+      "description": "The phantom has darkvision out to 60 feet.",
+      "keywords": [
+        "phantom darkvision",
+        "darkvision 60 feet",
+        "phantom senses"
+      ]
+    },
+    {
+      "id": "spiritualist_link_su",
+      "title": "Link (Su) (Spiritualist)",
+      "anchor_heading": "#### Link (Su) {#link_su}",
+      "description": "The spiritualist and her phantom share a mental link allowing free-action communication on the same plane, even off her turn, as long as both are conscious. They also share magic item slots, and in a conflict the spiritualist's items stay active while the phantom's go dormant.",
+      "keywords": [
+        "phantom link",
+        "telepathic communication",
+        "free action",
+        "share magic item slots",
+        "phantom magic items",
+        "item slot conflict",
+        "command phantom",
+        "same plane"
+      ]
+    },
+    {
+      "id": "spiritualist_share_spells_su",
+      "title": "Share Spells (Su) (Spiritualist)",
+      "anchor_heading": "#### Share Spells (Su) {#share_spells_su}",
+      "description": "The spiritualist can cast spells with a target of 'you' on her phantom as touch-range spells, even if the spell wouldn't normally affect an outsider. This doesn't extend to spell-like or other non-spell abilities.",
+      "keywords": [
+        "share spells",
+        "phantom touch range",
+        "target you spell on phantom",
+        "cast spell on phantom",
+        "outsider type spells",
+        "non-spell abilities not shared"
+      ]
+    },
+    {
+      "id": "spiritualist_deliver_touch_spells_su",
+      "title": "Deliver Touch Spells (Su) (Spiritualist)",
+      "anchor_heading": "#### Deliver Touch Spells (Su) {#deliver_touch_spells_su}",
+      "description": "A fully manifested phantom can deliver the spiritualist's touch spells as an immediate action, if it is within 30 feet (50 feet at 12th level) and visible to her. The phantom must make the attack roll for damaging spells, can't hold the charge, and the spell is lost if it doesn't touch a target.",
+      "keywords": [
+        "deliver touch spells",
+        "phantom touch attack",
+        "immediate action",
+        "30 feet",
+        "50 feet 12th level",
+        "touch spell delivery",
+        "cannot hold charge",
+        "touch up to six willing targets",
+        "phantom attack roll"
+      ]
+    },
+    {
+      "id": "spiritualist_magic_attacks_su",
+      "title": "Magic Attacks (Su) (Spiritualist)",
+      "anchor_heading": "#### Magic Attacks (Su) {#magic_attacks_su}",
+      "description": "An ectoplasmic phantom's slam attacks count as magic for overcoming damage reduction. At 10th level its weapons also count as the phantom's alignment for overcoming DR.",
+      "keywords": [
+        "phantom magic attacks",
+        "slam attacks magic",
+        "overcome damage reduction",
+        "alignment damage reduction",
+        "10th level phantom",
+        "ectoplasmic form"
+      ]
+    },
+    {
+      "id": "spiritualist_ability_score_increase_ex",
+      "title": "Ability Score Increase (Ex) (Spiritualist)",
+      "anchor_heading": "#### Ability Score Increase (Ex) {#ability_score_increase_ex}",
+      "description": "The phantom adds 1 to one of its ability scores.",
+      "keywords": [
+        "phantom ability score increase",
+        "+1 ability score",
+        "phantom level-up"
+      ]
+    },
+    {
+      "id": "spiritualist_devotion_ex",
+      "title": "Devotion (Ex) (Spiritualist)",
+      "anchor_heading": "#### Devotion (Ex) {#devotion_ex}",
+      "description": "The phantom gains a +4 morale bonus on Will saves against enchantment spells and effects.",
+      "keywords": [
+        "phantom devotion",
+        "+4 morale bonus",
+        "Will save enchantment",
+        "phantom saving throws"
+      ]
+    },
+    {
+      "id": "spiritualist_incorporeal_flight_su",
+      "title": "Incorporeal Flight (Su) (Spiritualist)",
+      "anchor_heading": "#### Incorporeal Flight (Su) {#incorporeal_flight_su}",
+      "description": "A phantom manifested in incorporeal form has a fly speed of 40 feet with good maneuverability.",
+      "keywords": [
+        "phantom incorporeal flight",
+        "fly speed 40 feet",
+        "good maneuverability",
+        "incorporeal phantom movement"
+      ]
+    },
+    {
+      "id": "spiritualist_full_manifestation_forms",
+      "title": "Full Manifestation Forms (Spiritualist)",
+      "anchor_heading": "#### Full Manifestation Forms {#full_manifestation_forms}",
+      "description": "Each time she fully manifests the phantom, the spiritualist chooses ectoplasmic or incorporeal form, which modifies its base statistics. Ectoplasmic form grants damage reduction (5/slashing, then 5/magic at 5th, 10/magic at 10th, 15/magic at 15th, DR 15/\u2014 at 20th).",
+      "keywords": [
+        "full manifestation forms",
+        "ectoplasmic form",
+        "incorporeal form",
+        "phantom damage reduction",
+        "DR 5/slashing",
+        "DR 5/magic",
+        "DR 10/magic",
+        "DR 15/\u2014",
+        "Table 1-11 manifested phantom statistics",
+        "choose manifestation form"
+      ]
+    },
+    {
+      "id": "spiritualist_phase_lurch_su",
+      "title": "Phase Lurch (Su) (Spiritualist)",
+      "anchor_heading": "#### Phase Lurch (Su) {#phase_lurch_su}",
+      "description": "An ectoplasmic phantom can pass through walls and obstacles at half speed, but must begin and end its turn outside them and can't pass through corporeal creatures. The incorporeal form appears within 30 feet as an apparition with the incorporeal subtype and a Charisma-based deflection bonus. It can't attack corporeal creatures except by delivering touch spells, but can slam other incorporeal creatures.",
+      "keywords": [
+        "phase lurch",
+        "pass through walls",
+        "ectoplasmic phantom obstacles",
+        "incorporeal phantom",
+        "incorporeal subtype",
+        "deflection bonus Charisma",
+        "phantom cannot attack corporeal",
+        "slam incorporeal creatures",
+        "holy water positive energy immune",
+        "30 feet apparition",
+        "silvery mucus"
+      ]
+    }
+  ]
+}

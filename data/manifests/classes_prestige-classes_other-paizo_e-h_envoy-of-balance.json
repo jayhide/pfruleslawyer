@@ -1,0 +1,171 @@
+{
+  "file": "envoy-of-balance.md",
+  "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/e-h/envoy-of-balance/",
+  "source_name": "Prestige Class: Envoy of Balance",
+  "category": "Classes",
+  "toc_content": "Contents\n+ [Requirements](#requirements)\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Spells per Day](#spells_per_day)\n  - [Incisive Spells (Su)](#incisive_spells_su)\n  - [Endowment (Su)](#endowment_su)\n  - [Contravening Armament (Su)](#contravening_armament_su)\n  - [Ethical Paradox (Su)](#ethical_paradox_su)\n  - [Retributive Symmetry (Su)](#retributive_symmetry_su)\n  - [Scales of Mortality (Su)](#scales_of_mortality_su)\n* [Ex-Envoys of Balance](#ex-envoys_of_balance)",
+  "sections": [
+    {
+      "id": "envoy_of_balance_overview",
+      "title": "Envoy of Balance (Class Overview)",
+      "anchor_heading": "# Envoy of Balance",
+      "end_at_heading": "### Requirements {#requirements}",
+      "description": "Overview of the Envoy of Balance class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "envoy of balance",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "envoy_of_balance_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Envoy of Balance)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "The envoy of balance gains no new weapon or armor proficiencies from the prestige class.",
+      "keywords": [
+        "envoy of balance proficiencies",
+        "envoy of balance armor",
+        "envoy of balance weapons",
+        "no additional proficiency",
+        "envoy of balance prestige class"
+      ]
+    },
+    {
+      "id": "envoy_of_balance_spells_per_day",
+      "title": "Spells per Day (Envoy of Balance)",
+      "anchor_heading": "#### Spells per Day {#spells_per_day}",
+      "description": "Each envoy of balance level advances spellcasting in a previous spellcasting class, granting additional spells per day, spells known (for spontaneous casters), and effective caster level. No other class benefits are gained. Characters with multiple spellcasting classes choose which class advances.",
+      "keywords": [
+        "envoy of balance spellcasting progression",
+        "spells per day",
+        "spells known",
+        "effective caster level",
+        "prestige class spellcasting advancement",
+        "multiple spellcasting classes",
+        "envoy of balance caster level"
+      ]
+    },
+    {
+      "id": "envoy_of_balance_incisive_spells_su",
+      "title": "Incisive Spells (Su) (Envoy of Balance)",
+      "anchor_heading": "#### Incisive Spells (Su) {#incisive_spells_su}",
+      "description": "Grants a +1 bonus on caster level checks to overcome spell resistance of creatures with an alignment subtype, increasing to +2 at 9th level.",
+      "keywords": [
+        "incisive spells",
+        "spell resistance",
+        "caster level check bonus",
+        "alignment subtype",
+        "outsiders with alignment subtype",
+        "envoy of balance 9th level",
+        "overcome SR"
+      ]
+    },
+    {
+      "id": "envoy_of_balance_endowment_su",
+      "title": "Endowment (Su) (Envoy of Balance)",
+      "anchor_heading": "#### Endowment (Su) {#endowment_su}",
+      "description": "At 2nd, 4th, 6th, and 8th level the envoy picks an endowment from a list: aligned annulment, aligned counter, planar parity, spiritual equilibrium, twinned channeling, or utterly inscrutable. These cover alignment-based dispelling and counterspelling, summoned creature bonuses, channel energy flexibility, and a mind blank effect.",
+      "keywords": [
+        "endowment",
+        "aligned annulment",
+        "aligned counter",
+        "planar parity",
+        "spiritual equilibrium",
+        "twinned channeling",
+        "utterly inscrutable",
+        "alignment descriptor counterspell",
+        "dispel opposite alignment spell",
+        "Improved Counterspell",
+        "protection from evil summoned creatures",
+        "counterpoised simple template",
+        "channel energy cleric level",
+        "Versatile Channeler",
+        "Selective Channeling",
+        "spontaneous casting cure inflict",
+        "mind blank",
+        "positive and negative energy simultaneously",
+        "endowment prerequisites"
+      ]
+    },
+    {
+      "id": "envoy_of_balance_contravening_armament_su",
+      "title": "Contravening Armament (Su) (Envoy of Balance)",
+      "anchor_heading": "#### Contravening Armament (Su) {#contravening_armament_su}",
+      "description": "At 3rd level, the envoy's natural and manufactured weapons bypass alignment-based damage reduction. As a standard action she can touch an ally to transfer this for 1 minute (she loses it meanwhile), usable a number of times per day equal to half her class level.",
+      "keywords": [
+        "contravening armament",
+        "bypass damage reduction",
+        "alignment-based DR",
+        "DR/chaotic DR/evil DR/good DR/lawful",
+        "transfer to ally",
+        "touch ally",
+        "natural weapons",
+        "manufactured weapons",
+        "uses per day half class level"
+      ]
+    },
+    {
+      "id": "envoy_of_balance_ethical_paradox_su",
+      "title": "Ethical Paradox (Su) (Envoy of Balance)",
+      "anchor_heading": "#### Ethical Paradox (Su) {#ethical_paradox_su}",
+      "description": "At 5th level, the envoy is unaffected by spells and magical effects based on her alignment or faith and does not trigger alignment- or religion-based glyphs, symbols, traps, or sensors. She counts as the most favorable alignment or faith for harmful effects but gains no benefits from effects for a specific alignment unless she actually has it.",
+      "keywords": [
+        "ethical paradox",
+        "alignment-based spells immunity",
+        "faith-based effects",
+        "glyph of warding",
+        "symbol",
+        "magical traps",
+        "magical sensors",
+        "holy word",
+        "unholy blight",
+        "protection from alignment",
+        "most favorable alignment",
+        "religion-based triggers",
+        "smite",
+        "detect alignment"
+      ]
+    },
+    {
+      "id": "envoy_of_balance_retributive_symmetry_su",
+      "title": "Retributive Symmetry (Su) (Envoy of Balance)",
+      "anchor_heading": "#### Retributive Symmetry (Su) {#retributive_symmetry_su}",
+      "description": "At 7th level, once per day as an immediate action, the envoy makes a spell targeting her affect both her and its caster at full effect, as if both had spell turning and rolled the appropriate result on its table.",
+      "keywords": [
+        "retributive symmetry",
+        "spell turning",
+        "immediate action",
+        "reflect spell",
+        "once per day",
+        "spell affects caster",
+        "targeted spell",
+        "spell turning table"
+      ]
+    },
+    {
+      "id": "envoy_of_balance_scales_of_mortality_su",
+      "title": "Scales of Mortality (Su) (Envoy of Balance)",
+      "anchor_heading": "#### Scales of Mortality (Su) {#scales_of_mortality_su}",
+      "description": "At 10th level, once per day the envoy makes a melee touch attack that casts power word kill on a living non-neutral target, turning the remains to dust like disintegrate. If it kills, she can within 1 hour touch another dead creature of equal or lower HD with an opposed alignment to revive it as by true resurrection.",
+      "keywords": [
+        "scales of mortality",
+        "killing touch",
+        "power word kill",
+        "melee touch attack",
+        "neutral target immune",
+        "disintegrate remains",
+        "true resurrection",
+        "revive opposite alignment",
+        "reviving touch",
+        "hit dice limit",
+        "capstone",
+        "10th level",
+        "once per day",
+        "standard action",
+        "no material component"
+      ]
+    }
+  ]
+}

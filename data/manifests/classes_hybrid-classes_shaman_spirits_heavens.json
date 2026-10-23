@@ -1,0 +1,19 @@
+{
+  "file": "heavens.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/heavens/",
+  "source_name": "Shaman Spirit: Heavens",
+  "sections": [
+    {
+      "id": "heavens",
+      "title": "Heavens Spirit",
+      "anchor_heading": "# Heavens",
+      "description": "The shaman Heavens Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Heavens Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

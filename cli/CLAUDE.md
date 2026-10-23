@@ -51,7 +51,7 @@ poetry run pfrules-vectordb              # show stats
 ### pfrules-preprocess
 Process markdown into manifests:
 ```bash
-poetry run pfrules-preprocess --stats    # show what would be processed
+poetry run pfrules-preprocess --stats    # show what would be processed; warns about config URLs that match no cached page
 poetry run pfrules-preprocess --dry-run  # preview without API calls
 poetry run pfrules-preprocess -v         # process all
 poetry run pfrules-preprocess --category "Spells"  # specific category

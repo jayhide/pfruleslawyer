@@ -1,0 +1,124 @@
+{
+  "file": "witch-s-familiar.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/witch/witch-s-familiar/",
+  "sections": [
+    {
+      "id": "witch_familiar_overview_and_table",
+      "title": "Witch's Familiar Overview and Familiar List",
+      "anchor_heading": "# Witch\u2019s Familiar",
+      "description": "Introduces the witch's familiar, which uses the wizard arcane bond rules with the witch's level as effective wizard level. Covers stacking levels from multiple familiar-granting classes, storing only witch spells, and the replacement ritual (1 day later, 500 gp per witch level, 8 hours) along with the starting spells a new familiar knows.",
+      "keywords": [
+        "Witch's Familiar",
+        "witch familiar",
+        "familiar",
+        "arcane bond",
+        "effective wizard level",
+        "familiar replacement ritual",
+        "familiar stored spells",
+        "familiar spells known",
+        "stacking familiar levels",
+        "familiar list"
+      ],
+      "end_at_heading": "### Familiar Basics {#familiar_basics}"
+    },
+    {
+      "id": "familiar_basics",
+      "title": "Familiar Basics (Statistics Changes)",
+      "anchor_heading": "### Familiar Basics {#familiar_basics}",
+      "description": "How a familiar's statistics are modified: Hit Dice, hit points, attacks, saving throws and skills, and the master-level table of natural armor adjustment, Intelligence and special abilities, with explanations of the natural armor and Int columns.",
+      "keywords": [
+        "familiar hit points",
+        "familiar hit dice",
+        "familiar attacks",
+        "familiar saving throws",
+        "familiar skills",
+        "familiar class skills",
+        "natural armor adjustment",
+        "familiar Intelligence",
+        "master class level"
+      ]
+    },
+    {
+      "id": "familiar_core_abilities",
+      "title": "Familiar Abilities: Alertness, Empathic Link, Improved Evasion, Share Spells, Store Spells",
+      "anchor_heading": "#### Alertness ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) {#alertness_ex}",
+      "description": "Abilities gained at 1st level: Alertness feat for the master, empathic link to 1 mile, improved evasion, share spells with the familiar, and storing the witch's spells, including patron bonus spells.",
+      "keywords": [
+        "alertness",
+        "empathic link",
+        "improved evasion",
+        "share spells",
+        "store spells",
+        "familiar stores spells",
+        "patron spells"
+      ]
+    },
+    {
+      "id": "familiar_deliver_touch_spells",
+      "title": "Deliver Touch Spells",
+      "anchor_heading": "#### Deliver Touch Spells ([Su](https://www.d20pfsrd.com/magic#TOC-Supernatural-Abilities-Su-)) {#deliver_touch_spells_su}",
+      "description": "At 3rd level the familiar can deliver touch spells or hexes for the witch, including contact requirements.",
+      "keywords": [
+        "deliver touch spells",
+        "familiar toucher",
+        "touch spell",
+        "hex",
+        "familiar delivers hex"
+      ]
+    },
+    {
+      "id": "familiar_communication_abilities",
+      "title": "Speak with Master and Speak with Animals of Its Kind",
+      "anchor_heading": "#### Speak with Master ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) {#speak_with_master_ex}",
+      "description": "Verbal communication between familiar and master at 5th level, and communication with animals of the familiar's kind at 7th level.",
+      "keywords": [
+        "speak with master",
+        "speak with animals of its kind",
+        "familiar communication",
+        "familiar language"
+      ]
+    },
+    {
+      "id": "familiar_high_level_abilities",
+      "title": "Familiar Spell Resistance and Scry on Familiar",
+      "anchor_heading": "#### Spell Resistance ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) {#spell_resistance_ex}",
+      "description": "High-level familiar abilities: spell resistance equal to master's level + 5 at 11th level, and scrying on the familiar once per day at 13th level.",
+      "keywords": [
+        "familiar spell resistance",
+        "scry on familiar",
+        "scrying",
+        "caster level check"
+      ]
+    },
+    {
+      "id": "adding_spells_to_familiar",
+      "title": "Adding Spells to a Witch's Familiar",
+      "anchor_heading": "### Adding Spells to a Witch\u2019s Familiar {#adding_spells_to_a_witchs_familiar}",
+      "description": "Methods for a witch to add spells to her familiar: two spells per level gained, familiar teaching familiar (Spellcraft DC 15 + spell level), and learning from a scroll.",
+      "keywords": [
+        "adding spells to familiar",
+        "familiar teaching familiar",
+        "learn from scroll",
+        "familiar learns spells",
+        "Spellcraft DC 15 + spell level",
+        "dead witch familiar"
+      ]
+    },
+    {
+      "id": "small_and_vermin_familiars",
+      "title": "Small and Vermin Familiars",
+      "anchor_heading": "### Small and Vermin Familiars {#small_and_vermin_familiars}",
+      "description": "Rules for Small-sized familiars (threatening, flanking, carrying) and vermin familiars (gain Intelligence, lose mindless, communication with their kind).",
+      "keywords": [
+        "small familiar",
+        "vermin familiar",
+        "flank",
+        "mindless",
+        "bag of holding",
+        "vermin communication"
+      ]
+    }
+  ],
+  "source_name": "Witch's Familiar",
+  "category": "Classes"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "air-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/air-domain/",
+  "source_name": "Cleric Domain: Air Domain",
+  "sections": [
+    {
+      "id": "air_domain",
+      "title": "Air Domain",
+      "anchor_heading": "# Air Domain",
+      "description": "The Air Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

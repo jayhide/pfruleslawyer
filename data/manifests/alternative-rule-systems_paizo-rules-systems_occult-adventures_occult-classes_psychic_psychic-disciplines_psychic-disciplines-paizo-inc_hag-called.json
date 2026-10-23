@@ -1,0 +1,19 @@
+{
+  "file": "hag-called.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/psychic/psychic-disciplines/psychic-disciplines-paizo-inc/hag-called/",
+  "source_name": "Psychic Discipline: Hag-Called",
+  "sections": [
+    {
+      "id": "hag_called",
+      "title": "Hag-Called Discipline",
+      "anchor_heading": "# Hag-Called",
+      "description": "The psychic Hag-Called Discipline: its phrenic pool ability, discipline spells and discipline powers.",
+      "keywords": [],
+      "aliases": [
+        "Hag-Called Psychic Discipline"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Psychic Disciplines"
+}

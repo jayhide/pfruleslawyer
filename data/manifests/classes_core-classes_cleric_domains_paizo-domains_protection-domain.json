@@ -1,0 +1,15 @@
+{
+  "file": "protection-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/protection-domain/",
+  "source_name": "Cleric Domain: Protection Domain",
+  "sections": [
+    {
+      "id": "protection_domain",
+      "title": "Protection Domain",
+      "anchor_heading": "# Protection Domain",
+      "description": "The Protection Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

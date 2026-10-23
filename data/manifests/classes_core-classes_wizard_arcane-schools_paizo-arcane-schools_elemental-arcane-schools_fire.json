@@ -1,0 +1,19 @@
+{
+  "file": "fire.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/elemental-arcane-schools/fire/",
+  "source_name": "Elemental Arcane School: Fire",
+  "sections": [
+    {
+      "id": "fire",
+      "title": "Fire Elemental School",
+      "anchor_heading": "# Fire",
+      "description": "The wizard Fire Elemental School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Fire School"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

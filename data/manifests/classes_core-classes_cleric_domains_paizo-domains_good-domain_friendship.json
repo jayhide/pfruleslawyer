@@ -1,0 +1,16 @@
+{
+  "file": "friendship.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/good-domain/friendship/",
+  "source_name": "Cleric Subdomain: Friendship",
+  "sections": [
+    {
+      "id": "friendship",
+      "title": "Friendship Subdomain",
+      "anchor_heading": "# Friendship",
+      "description": "The Friendship Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

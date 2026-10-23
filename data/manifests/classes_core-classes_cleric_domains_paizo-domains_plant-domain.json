@@ -1,0 +1,15 @@
+{
+  "file": "plant-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/plant-domain/",
+  "source_name": "Cleric Domain: Plant Domain",
+  "sections": [
+    {
+      "id": "plant_domain",
+      "title": "Plant Domain",
+      "anchor_heading": "# Plant Domain",
+      "description": "The Plant Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

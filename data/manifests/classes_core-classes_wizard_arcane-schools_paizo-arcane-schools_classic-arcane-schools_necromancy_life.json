@@ -1,0 +1,16 @@
+{
+  "file": "life.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/necromancy/life/",
+  "source_name": "Focused Arcane School: Life",
+  "sections": [
+    {
+      "id": "life",
+      "title": "Life School",
+      "anchor_heading": "# Life",
+      "description": "The wizard Life School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

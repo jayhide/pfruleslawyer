@@ -1,0 +1,15 @@
+{
+  "file": "water-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/water-domain/",
+  "source_name": "Cleric Domain: Water Domain",
+  "sections": [
+    {
+      "id": "water_domain",
+      "title": "Water Domain",
+      "anchor_heading": "# Water Domain",
+      "description": "The Water Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

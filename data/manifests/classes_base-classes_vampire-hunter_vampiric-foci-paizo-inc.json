@@ -1,0 +1,145 @@
+{
+  "file": "vampiric-foci-paizo-inc.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/vampire-hunter/vampiric-foci-paizo-inc/",
+  "sections": [
+    {
+      "id": "vampiric_foci_overview",
+      "title": "Vampiric Foci Overview and Usage Rules",
+      "anchor_heading": "# Vampiric Foci \u2013 Paizo, Inc.",
+      "description": "General rules for the vampire hunter's vampiric foci: selecting a focus at 1st level, learning additional foci at 8th and 16th level, activating as a swift action, ending as a free action, minutes per day equal to level, 1-minute cooldown, one focus at a time, no stacking of benefits or temporary hit points.",
+      "keywords": [
+        "vampiric focus",
+        "vampiric foci",
+        "vampire hunter",
+        "swift action",
+        "minutes per day",
+        "cooldown",
+        "temporary hit points stacking"
+      ]
+    },
+    {
+      "id": "vampiric_agility",
+      "title": "Vampiric Agility",
+      "anchor_heading": "#### Vampiric Agility {#vampiric_agility}",
+      "description": "Vampiric focus granting increased movement speeds (+5 ft, +10 ft at 8th), evasion at 8th level, and improved evasion at 16th level.",
+      "keywords": [
+        "vampiric agility",
+        "movement speed",
+        "evasion",
+        "improved evasion"
+      ]
+    },
+    {
+      "id": "vampiric_call",
+      "title": "Vampiric Call",
+      "anchor_heading": "#### Vampiric Call {#vampiric_call}",
+      "description": "Vampiric focus summoning swarming night creatures that grant temporary hit points equal to level, plus a +2 deflection bonus to AC at 8th level (+4 at 16th).",
+      "keywords": [
+        "vampiric call",
+        "temporary hit points",
+        "deflection bonus",
+        "swarm"
+      ]
+    },
+    {
+      "id": "vampiric_cunning",
+      "title": "Vampiric Cunning",
+      "anchor_heading": "#### Vampiric Cunning {#vampiric_cunning}",
+      "description": "Vampiric focus giving Perception and Stealth bonus equal to half level, moving at normal speed while using Stealth at 8th, and Stealth while charging at 16th.",
+      "keywords": [
+        "vampiric cunning",
+        "Stealth",
+        "Perception",
+        "charging",
+        "stealth while charging"
+      ]
+    },
+    {
+      "id": "vampiric_heart",
+      "title": "Vampiric Heart",
+      "anchor_heading": "#### Vampiric Heart {#vampiric_heart}",
+      "description": "Vampiric focus granting cold and electricity resistance, undetectable heartbeat (hides from lifesense), and at 16th level a once-per-day gaseous form escape when reduced to 0 hp.",
+      "keywords": [
+        "vampiric heart",
+        "energy resistance",
+        "lifesense",
+        "gaseous form",
+        "undetectable"
+      ]
+    },
+    {
+      "id": "vampiric_might",
+      "title": "Vampiric Might",
+      "anchor_heading": "#### Vampiric Might {#vampiric_might}",
+      "description": "Vampiric focus giving enhancement bonus to Strength (+2/+4/+6) and weapons treated as magical for overcoming damage reduction.",
+      "keywords": [
+        "vampiric might",
+        "Strength",
+        "enhancement bonus",
+        "damage reduction"
+      ]
+    },
+    {
+      "id": "vampiric_momentum",
+      "title": "Vampiric Momentum",
+      "anchor_heading": "#### Vampiric Momentum {#vampiric_momentum}",
+      "description": "Vampiric focus granting feather fall, spider climb and ignoring difficult terrain at 8th, and freedom of movement plus walking across air/water at 16th.",
+      "keywords": [
+        "vampiric momentum",
+        "feather fall",
+        "spider climb",
+        "freedom of movement",
+        "difficult terrain"
+      ]
+    },
+    {
+      "id": "vampiric_presence",
+      "title": "Vampiric Presence",
+      "anchor_heading": "#### Vampiric Presence {#vampiric_presence}",
+      "description": "Vampiric focus giving Charisma enhancement bonus (+2/+4/+6), charm person at 8th level, and dominate person at 16th level as spell-like abilities.",
+      "keywords": [
+        "vampiric presence",
+        "Charisma",
+        "charm person",
+        "dominate person",
+        "spell-like ability"
+      ]
+    },
+    {
+      "id": "vampiric_resilience",
+      "title": "Vampiric Resilience",
+      "anchor_heading": "#### Vampiric Resilience {#vampiric_resilience}",
+      "description": "Vampiric focus protecting against energy drain, negating the first two/four/six negative levels each activation.",
+      "keywords": [
+        "vampiric resilience",
+        "energy drain",
+        "negative level"
+      ]
+    },
+    {
+      "id": "vampiric_resolve",
+      "title": "Vampiric Resolve",
+      "anchor_heading": "#### Vampiric Resolve {#vampiric_resolve}",
+      "description": "Vampiric focus granting +2 on Will saves against mind-affecting effects, a reroll on activation, and immunity to mind-affecting effects at 16th level.",
+      "keywords": [
+        "vampiric resolve",
+        "Will save",
+        "mind-affecting",
+        "reroll saving throw"
+      ]
+    },
+    {
+      "id": "vampiric_sight",
+      "title": "Vampiric Sight",
+      "anchor_heading": "#### Vampiric Sight {#vampiric_sight}",
+      "description": "Vampiric focus granting darkvision 60 ft (increasing at 8th level) and blindsense 30 ft at 16th level.",
+      "keywords": [
+        "vampiric sight",
+        "darkvision",
+        "blindsense"
+      ]
+    }
+  ],
+  "source_name": "Vampiric Foci",
+  "category": "Classes"
+}

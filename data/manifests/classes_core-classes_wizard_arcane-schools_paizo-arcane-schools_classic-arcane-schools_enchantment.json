@@ -1,0 +1,19 @@
+{
+  "file": "enchantment.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/enchantment/",
+  "source_name": "Arcane School: Enchantment",
+  "sections": [
+    {
+      "id": "enchantment",
+      "title": "Enchantment School",
+      "anchor_heading": "# Enchantment",
+      "description": "The wizard Enchantment School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Enchantment Specialist"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

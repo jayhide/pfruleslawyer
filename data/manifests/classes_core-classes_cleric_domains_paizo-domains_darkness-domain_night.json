@@ -1,0 +1,16 @@
+{
+  "file": "night.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/darkness-domain/night/",
+  "source_name": "Cleric Subdomain: Night",
+  "sections": [
+    {
+      "id": "night",
+      "title": "Night Subdomain",
+      "anchor_heading": "# Night",
+      "description": "The Night Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

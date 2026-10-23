@@ -1,0 +1,15 @@
+{
+  "file": "magic-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/magic-domain/",
+  "source_name": "Cleric Domain: Magic Domain",
+  "sections": [
+    {
+      "id": "magic_domain",
+      "title": "Magic Domain",
+      "anchor_heading": "# Magic Domain",
+      "description": "The Magic Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

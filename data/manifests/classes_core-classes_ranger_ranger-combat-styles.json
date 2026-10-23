@@ -1,0 +1,396 @@
+{
+  "file": "ranger-combat-styles.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/ranger/ranger-combat-styles/",
+  "sections": [
+    {
+      "id": "archery",
+      "title": "Archery Combat Style",
+      "anchor_heading": "#### Archery {#archery}",
+      "description": "Ranger archery combat style feat list: bonus feats at 2nd level, plus additions at 6th and 10th level.",
+      "keywords": [
+        "archery combat style",
+        "ranger archery",
+        "Far Shot",
+        "Rapid Shot",
+        "Manyshot",
+        "Point Blank Master"
+      ]
+    },
+    {
+      "id": "crossbow",
+      "title": "Crossbow Combat Style",
+      "anchor_heading": "#### Crossbow {#crossbow}",
+      "description": "Ranger crossbow combat style feat list by level.",
+      "keywords": [
+        "crossbow combat style",
+        "ranger crossbow",
+        "Rapid Reload",
+        "Crossbow Mastery",
+        "Deadly Aim"
+      ]
+    },
+    {
+      "id": "deceptive",
+      "title": "Deceptive Combat Style",
+      "anchor_heading": "#### Deceptive {#deceptive}",
+      "description": "Ranger deceptive combat style (Ultimate Intrigue) feat list focused on feinting.",
+      "keywords": [
+        "deceptive combat style",
+        "ranger feint",
+        "Improved Feint",
+        "Greater Feint",
+        "Disengaging Feint",
+        "Misdirection Tactics"
+      ]
+    },
+    {
+      "id": "elemental",
+      "title": "Elemental Combat Style",
+      "anchor_heading": "#### Elemental {#elemental}",
+      "description": "Ranger elemental combat style feat list (elemental-heritage feats and stances).",
+      "keywords": [
+        "elemental combat style",
+        "Aquadynamic Focus",
+        "Scorching Weapons",
+        "Wind Stance",
+        "Lightning Stance",
+        "Blazing Aura"
+      ]
+    },
+    {
+      "id": "menacing",
+      "title": "Menacing Combat Style",
+      "anchor_heading": "#### Menacing {#menacing}",
+      "description": "Ranger menacing combat style (Ultimate Intrigue) feat list focused on intimidation.",
+      "keywords": [
+        "menacing combat style",
+        "ranger intimidation",
+        "Dazzling Display",
+        "Enforcer",
+        "Shatter Defenses",
+        "Dreadful Carnage"
+      ]
+    },
+    {
+      "id": "mounted_combat",
+      "title": "Mounted Combat Style",
+      "anchor_heading": "#### Mounted Combat {#mounted_combat}",
+      "description": "Ranger mounted combat style feat list by level.",
+      "keywords": [
+        "mounted combat style",
+        "ranger mounted",
+        "Ride-By Attack",
+        "Spirited Charge",
+        "Trick Riding",
+        "Unseat"
+      ]
+    },
+    {
+      "id": "natural_weapon",
+      "title": "Natural Weapon Combat Style",
+      "anchor_heading": "#### Natural Weapon {#natural_weapon}",
+      "description": "Ranger natural weapon combat style feat list by level.",
+      "keywords": [
+        "natural weapon combat style",
+        "Improved Natural Attack",
+        "Rending Claws",
+        "Multiattack",
+        "Vital Strike",
+        "Eldritch Claws"
+      ]
+    },
+    {
+      "id": "thrown_weapon",
+      "title": "Thrown Weapon Combat Style",
+      "anchor_heading": "#### Thrown Weapon {#thrown_weapon}",
+      "description": "Ranger thrown weapon combat style feat list by level.",
+      "keywords": [
+        "thrown weapon combat style",
+        "Distance Thrower",
+        "Close-Quarters Thrower",
+        "False Opening",
+        "Quick Draw"
+      ]
+    },
+    {
+      "id": "two_handed_weapon",
+      "title": "Two-Handed Weapon Combat Style",
+      "anchor_heading": "#### Two-Handed Weapon {#two-handed_weapon}",
+      "description": "Ranger two-handed weapon combat style feat list by level.",
+      "keywords": [
+        "two-handed weapon combat style",
+        "Power Attack",
+        "Cleave",
+        "Great Cleave",
+        "Pushing Assault",
+        "Improved Sunder"
+      ]
+    },
+    {
+      "id": "two_weapon_combat",
+      "title": "Two-Weapon Combat Style",
+      "anchor_heading": "#### Two-Weapon Combat {#two-weapon_combat}",
+      "description": "Ranger two-weapon combat style feat list by level.",
+      "keywords": [
+        "two-weapon combat style",
+        "Two-Weapon Fighting",
+        "Double Slice",
+        "Greater Two-Weapon Fighting",
+        "Two-Weapon Rend"
+      ]
+    },
+    {
+      "id": "underhanded",
+      "title": "Underhanded Combat Style",
+      "anchor_heading": "#### Underhanded {#underhanded}",
+      "description": "Ranger underhanded combat style (Ultimate Intrigue) feat list, including the Combat Expertise Intelligence 13 allowance.",
+      "keywords": [
+        "underhanded combat style",
+        "dirty trick",
+        "steal",
+        "Combat Expertise",
+        "Improved Steal",
+        "Quick Dirty Trick"
+      ]
+    },
+    {
+      "id": "weapon_and_shield",
+      "title": "Weapon and Shield Combat Style",
+      "anchor_heading": "#### Weapon and Shield {#weapon_and_shield}",
+      "description": "Ranger weapon and shield combat style feat list by level.",
+      "keywords": [
+        "weapon and shield combat style",
+        "Shield Focus",
+        "Shield Slam",
+        "Shield Master",
+        "Greater Shield Focus",
+        "Bashing Finish"
+      ]
+    },
+    {
+      "id": "divine_combat_styles_intro",
+      "title": "Divine Combat Styles Overview",
+      "anchor_heading": "### Divine Combat Styles {#divine_combat_styles}",
+      "description": "Introduction to divine ranger combat styles tied to Golarion deities; requires worshiping the associated deity and GM approval.",
+      "keywords": [
+        "divine combat styles",
+        "ranger deity",
+        "worship deity",
+        "Paizo gods combat style"
+      ]
+    },
+    {
+      "id": "charging_throw",
+      "title": "Charging Throw Combat Style",
+      "anchor_heading": "#### Charging Throw {#charging_throw}",
+      "description": "Divine ranger Charging Throw style feat list.",
+      "keywords": [
+        "charging throw combat style",
+        "Charging Hurler",
+        "Improved Charging Hurler",
+        "Opening Volley",
+        "Pinning Knockout"
+      ]
+    },
+    {
+      "id": "dirty_combat",
+      "title": "Dirty Combat Style",
+      "anchor_heading": "#### Dirty Combat {#dirty_combat}",
+      "description": "Divine ranger Dirty Combat style feat list.",
+      "keywords": [
+        "dirty combat style",
+        "Agile Maneuvers",
+        "Improved Dirty Trick",
+        "Disengaging Flourish",
+        "Critical Focus"
+      ]
+    },
+    {
+      "id": "fencing",
+      "title": "Fencing Combat Style",
+      "anchor_heading": "#### Fencing {#fencing}",
+      "description": "Divine ranger Fencing style feat list.",
+      "keywords": [
+        "fencing combat style",
+        "Catch Off-Guard",
+        "Lunge",
+        "Disarming Strike",
+        "Improved Critical rapier"
+      ]
+    },
+    {
+      "id": "guardian",
+      "title": "Guardian Combat Style",
+      "anchor_heading": "#### Guardian {#guardian}",
+      "description": "Divine ranger Guardian style feat list.",
+      "keywords": [
+        "guardian combat style",
+        "Bodyguard",
+        "In Harm's Way",
+        "Step Up",
+        "Shield Master"
+      ]
+    },
+    {
+      "id": "merciful",
+      "title": "Merciful Combat Style",
+      "anchor_heading": "#### Merciful {#merciful}",
+      "description": "Divine ranger Merciful style feat list.",
+      "keywords": [
+        "merciful combat style",
+        "Bludgeoner",
+        "Greater Sunder",
+        "Felling Smash",
+        "Sundering Strike"
+      ]
+    },
+    {
+      "id": "mighty_strike",
+      "title": "Mighty Strike Combat Style",
+      "anchor_heading": "#### Mighty Strike {#mighty_strike}",
+      "description": "Divine ranger Mighty Strike style feat list.",
+      "keywords": [
+        "mighty strike combat style",
+        "Improved Bull Rush",
+        "Cleaving Finish",
+        "Death or Glory",
+        "Improved Vital Strike"
+      ]
+    },
+    {
+      "id": "mobility",
+      "title": "Mobility Combat Style",
+      "anchor_heading": "#### Mobility {#mobility}",
+      "description": "Divine ranger Mobility style feat list.",
+      "keywords": [
+        "mobility combat style",
+        "Improved Initiative",
+        "Nimble Moves",
+        "Sidestep",
+        "Spring Attack",
+        "Whirlwind Attack"
+      ]
+    },
+    {
+      "id": "reactive",
+      "title": "Reactive Combat Style",
+      "anchor_heading": "#### Reactive {#reactive}",
+      "description": "Divine ranger Reactive style feat list.",
+      "keywords": [
+        "reactive combat style",
+        "Snap Shot",
+        "Improved Snap Shot",
+        "Clustered Shots",
+        "Pinpoint Targeting"
+      ]
+    },
+    {
+      "id": "rip_and_tear",
+      "title": "Rip and Tear Combat Style",
+      "anchor_heading": "#### Rip and Tear {#rip_and_tear}",
+      "description": "Divine ranger Rip and Tear style feat list.",
+      "keywords": [
+        "rip and tear combat style",
+        "Furious Focus",
+        "Bloody Assault",
+        "Dreadful Carnage",
+        "Vital Strike"
+      ]
+    },
+    {
+      "id": "sawtooth_sabre",
+      "title": "Sawtooth Sabre Combat Style",
+      "anchor_heading": "#### Sawtooth Sabre {#sawtooth_sabre}",
+      "description": "Divine ranger Sawtooth Sabre style feat list.",
+      "keywords": [
+        "sawtooth sabre combat style",
+        "Exotic Weapon Proficiency sawtooth sabre",
+        "Two-Weapon Feint",
+        "Improved Two-Weapon Feint"
+      ]
+    },
+    {
+      "id": "short_sword",
+      "title": "Short Sword Combat Style",
+      "anchor_heading": "#### Short Sword {#short_sword}",
+      "description": "Divine ranger Short Sword style feat list.",
+      "keywords": [
+        "short sword combat style",
+        "Blind-Fight",
+        "Greater Blind-Fight",
+        "Wave Strike",
+        "Deadly Finish"
+      ]
+    },
+    {
+      "id": "spiked_chain",
+      "title": "Spiked Chain Combat Style",
+      "anchor_heading": "#### Spiked Chain {#spiked_chain}",
+      "description": "Divine ranger Spiked Chain style feat list.",
+      "keywords": [
+        "spiked chain combat style",
+        "Exotic Weapon Proficiency spiked chain",
+        "Disruptive",
+        "Improved Trip",
+        "Bleeding Critical",
+        "Pin Down"
+      ]
+    },
+    {
+      "id": "thrown_weaponry",
+      "title": "Thrown Weaponry Combat Style",
+      "anchor_heading": "#### Thrown Weaponry {#thrown_weaponry}",
+      "description": "Divine ranger Thrown Weaponry style feat list.",
+      "keywords": [
+        "thrown weaponry combat style",
+        "Quick Draw",
+        "Rapid Shot",
+        "Distance Thrower",
+        "Close-Quarters Thrower"
+      ]
+    },
+    {
+      "id": "trident",
+      "title": "Trident Combat Style",
+      "anchor_heading": "#### Trident {#trident}",
+      "description": "Divine ranger Trident style feat list.",
+      "keywords": [
+        "trident combat style",
+        "Two-Handed Thrower",
+        "Impaling Critical trident",
+        "Strike Back",
+        "Lunge"
+      ]
+    },
+    {
+      "id": "unarmed",
+      "title": "Unarmed Combat Style",
+      "anchor_heading": "#### Unarmed {#unarmed}",
+      "description": "Divine ranger Unarmed style feat list.",
+      "keywords": [
+        "unarmed combat style",
+        "Improved Unarmed Strike",
+        "Monastic Legacy",
+        "Ki Throw",
+        "Stunning Fist",
+        "Improved Grapple"
+      ]
+    },
+    {
+      "id": "whip",
+      "title": "Whip Combat Style",
+      "anchor_heading": "#### Whip {#whip}",
+      "description": "Divine ranger Whip style feat list.",
+      "keywords": [
+        "whip combat style",
+        "Whip Mastery",
+        "Improved Whip Mastery",
+        "Greater Whip Mastery",
+        "Greater Trip",
+        "Exotic Weapon Proficiency whip"
+      ]
+    }
+  ],
+  "source_name": "Ranger Combat Styles",
+  "category": "Classes"
+}

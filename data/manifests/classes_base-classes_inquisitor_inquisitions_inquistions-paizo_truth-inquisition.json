@@ -1,0 +1,15 @@
+{
+  "file": "truth-inquisition.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/inquisitor/inquisitions/inquistions-paizo/truth-inquisition/",
+  "source_name": "Inquisition: Truth Inquisition",
+  "sections": [
+    {
+      "id": "truth_inquisition",
+      "title": "Truth Inquisition",
+      "anchor_heading": "# Truth Inquisition",
+      "description": "The inquisitor Truth Inquisition: its granted powers, as an alternative to a domain.",
+      "keywords": []
+    }
+  ],
+  "category": "Inquisitions"
+}

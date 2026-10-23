@@ -1,0 +1,19 @@
+{
+  "file": "life.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/life/",
+  "source_name": "Shaman Spirit: Life",
+  "sections": [
+    {
+      "id": "life",
+      "title": "Life Spirit",
+      "anchor_heading": "# Life",
+      "description": "The shaman Life Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Life Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

@@ -1,0 +1,460 @@
+{
+  "file": "occultist.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/occultist/",
+  "source_name": "Class: Occultist",
+  "category": "Classes",
+  "toc_content": "Contents\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spell Casting](#spell_casting)\n  + [Focus Powers (Su)](#focus_powers_su)\n  + [Implements (Su)](#implements_su)\n  + [Knacks](#knacks)\n  + [Mental Focus (Su)](#mental_focus_su)\n  + [Magic Item Skill (Ex)](#magic_item_skill_ex)\n  + [Object Reading (Su)](#object_reading_su)\n  + [Shift Focus (Su)](#shift_focus_su)\n  + [Aura Sight (Su)](#aura_sight_su)\n  + [Magic Circles (Su)](#magic_circles_su)\n  + [Outside Contact (Su)](#outside_contact_su)\n  + [Binding Circles (Su)](#binding_circles_su)\n  + [Fast Circles (Su)](#fast_circles_su)\n  + [Implement Mastery (Su)](#implement_mastery_su)\n* [Alternative Capstone Ability](#alternative_capstone_ability)\n  + [Collector of the Strange (Su)](#collector_of_the_strange_su)\n* [Occultist Spells](#occultist_spells)\n  + [0-Level Occultist Spells](#0-level_occultist_spells)\n  + [1st-Level Occultist Spells](#1st-level_occultist_spells)\n  + [2nd-Level Occultist Spells](#2nd-level_occultist_spells)\n  + [3rd-Level Occultist Spells](#3rd-level_occultist_spells)\n  + [4th-Level Occultist Spells](#4th-level_occultist_spells)\n  + [5th-Level Occultist Spells](#5th-level_occultist_spells)\n  + [6th-Level Occultist Spells](#6th-level_occultist_spells)",
+  "sections": [
+    {
+      "id": "occultist_overview",
+      "title": "Occultist (Class Overview)",
+      "anchor_heading": "# Occultist",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Overview of the Occultist class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "occultist",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "occultist_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Occultist)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Occultists are proficient with all simple and martial weapons, light armor, medium armor, and shields except tower shields.",
+      "keywords": [
+        "occultist proficiencies",
+        "martial weapons",
+        "medium armor",
+        "light armor",
+        "tower shield",
+        "shield proficiency",
+        "armor proficiency occultist",
+        "arcane spell failure"
+      ]
+    },
+    {
+      "id": "occultist_spell_casting",
+      "title": "Spell Casting (Occultist)",
+      "anchor_heading": "#### Spell Casting {#spell_casting}",
+      "description": "Occultists cast psychic spells spontaneously from the occultist spell list, using Intelligence. Spells known are limited by the implement schools learned (one spell per level per school), and spells can be swapped at 5th level and every 3 levels after.",
+      "keywords": [
+        "occultist spellcasting",
+        "psychic spells",
+        "spontaneous casting",
+        "spells known",
+        "Intelligence spell DC",
+        "bonus spells Intelligence",
+        "implement component",
+        "swap spells known",
+        "spells per day",
+        "occultist spell list",
+        "no spell preparation"
+      ]
+    },
+    {
+      "id": "occultist_focus_powers_su",
+      "title": "Focus Powers (Su) (Occultist)",
+      "anchor_heading": "#### Focus Powers (Su) {#focus_powers_su}",
+      "description": "Occultists gain the base focus power of each implement school they know plus additional focus powers at 1st, 3rd, and every 2 levels afterward. Focus powers are activated by expending mental focus, with save DC 10 + 1/2 level + Int modifier.",
+      "keywords": [
+        "focus powers",
+        "base focus power",
+        "focus power save DC",
+        "implement school powers",
+        "expend mental focus",
+        "new focus power levels",
+        "focus power prerequisites",
+        "occultist level requirement"
+      ]
+    },
+    {
+      "id": "occultist_implements_su",
+      "title": "Implements (Su) (Occultist)",
+      "anchor_heading": "#### Implements (Su) {#implements_su}",
+      "description": "Occultists learn implement schools (two at 1st level, more at 2nd and every 4 levels, max seven), each adding spells and a base focus power. Each day they pick an implement object per school, which must be held to cast spells of that school or else a concentration check (DC 20 + spell level) is required and caster level drops to minimum.",
+      "keywords": [
+        "implement schools",
+        "implement",
+        "implement item",
+        "casting without implement",
+        "concentration check DC 20 + spell level",
+        "minimum caster level",
+        "select school multiple times",
+        "Use Magic Device unknown school",
+        "non-magical implement",
+        "magic item slot",
+        "daily implement selection",
+        "resonant power",
+        "spell list school"
+      ]
+    },
+    {
+      "id": "occultist_knacks",
+      "title": "Knacks (Occultist)",
+      "anchor_heading": "#### Knacks {#knacks}",
+      "description": "Each time an occultist selects an implement school (including repeated selections), he learns one 0-level psychic spell (knack) that can be cast unlimited times per day. Knacks modified with metamagic use spell slots as normal.",
+      "keywords": [
+        "knacks",
+        "0-level spells",
+        "cantrips",
+        "orisons",
+        "unlimited casting",
+        "knack metamagic",
+        "implement school knack",
+        "at-will cantrips"
+      ]
+    },
+    {
+      "id": "occultist_mental_focus_su",
+      "title": "Mental Focus (Su) (Occultist)",
+      "anchor_heading": "#### Mental Focus (Su) {#mental_focus_su}",
+      "description": "The occultist has a pool of mental focus equal to level + Intelligence modifier, refreshed daily, which he invests into implements to grant resonant powers and fuel focus powers. Generic focus held in his body costs double to spend, and investing requires 8 hours of sleep and 1 hour of preparation.",
+      "keywords": [
+        "mental focus",
+        "mental focus pool",
+        "invest focus",
+        "resonant power",
+        "generic focus",
+        "double cost generic focus",
+        "refresh focus 8 hours sleep",
+        "1 hour preparing implements",
+        "lend implement to ally",
+        "lost or destroyed implement",
+        "focus points level + Int modifier",
+        "expend focus"
+      ]
+    },
+    {
+      "id": "occultist_magic_item_skill_ex",
+      "title": "Magic Item Skill (Ex) (Occultist)",
+      "anchor_heading": "#### Magic Item Skill (Ex) {#magic_item_skill_ex}",
+      "description": "At 2nd level, an occultist gains a bonus on Use Magic Device checks equal to half his occultist level.",
+      "keywords": [
+        "magic item skill",
+        "Use Magic Device bonus",
+        "UMD bonus",
+        "1/2 occultist level",
+        "2nd level occultist",
+        "use magic items"
+      ]
+    },
+    {
+      "id": "occultist_object_reading_su",
+      "title": "Object Reading (Su) (Occultist)",
+      "anchor_heading": "#### Object Reading (Su) {#object_reading_su}",
+      "description": "At 2nd level, an occultist can spend 1 minute handling an item at will to learn magic item properties and command word, any historical significance, and information about its last user if recently used (within 1 day per class level). It reveals curses only if class level is at least item caster level.",
+      "keywords": [
+        "object reading",
+        "psychometry",
+        "handle item 1 minute",
+        "identify magic item properties",
+        "command word",
+        "item history",
+        "last user of item",
+        "detect curse item",
+        "caster level of item",
+        "at will"
+      ]
+    },
+    {
+      "id": "occultist_shift_focus_su",
+      "title": "Shift Focus (Su) (Occultist)",
+      "anchor_heading": "#### Shift Focus (Su) {#shift_focus_su}",
+      "description": "At 4th level, the occultist can spend 1 minute shifting mental focus from one implement to another, losing 1 point in the transfer. Generic focus cannot be shifted into an implement, and shifting can reduce resonant power in the source implement.",
+      "keywords": [
+        "shift focus",
+        "move mental focus between implements",
+        "lose 1 point of focus",
+        "1 minute quiet contemplation",
+        "resonant power reduction",
+        "generic focus cannot shift",
+        "transfer focus"
+      ]
+    },
+    {
+      "id": "occultist_aura_sight_su",
+      "title": "Aura Sight (Su) (Occultist)",
+      "anchor_heading": "#### Aura Sight (Su) {#aura_sight_su}",
+      "description": "At 5th level, the occultist can read creature auras as a standard action, functioning as the aura sight spell with 1 round duration.",
+      "keywords": [
+        "aura sight",
+        "read auras",
+        "standard action",
+        "aura sight spell",
+        "5th level occultist",
+        "creature auras",
+        "detect alignment aura strength"
+      ]
+    },
+    {
+      "id": "occultist_magic_circles_su",
+      "title": "Magic Circles (Su) (Occultist)",
+      "anchor_heading": "#### Magic Circles (Su) {#magic_circles_su}",
+      "description": "At 8th level, the occultist can draw a permanent magic circle against an alignment he chooses (not one of his own components) in 1 minute by expending 1 mental focus. Only one such circle can exist at a time, and it lasts until physically broken by a living creature.",
+      "keywords": [
+        "magic circles",
+        "magic circle against alignment",
+        "draw circle 1 minute",
+        "chalk salt blood powdered silver",
+        "expend 1 mental focus",
+        "one circle at a time",
+        "broken circle",
+        "permanent magic circle",
+        "not own alignment component"
+      ]
+    },
+    {
+      "id": "occultist_outside_contact_su",
+      "title": "Outside Contact (Su) (Occultist)",
+      "anchor_heading": "#### Outside Contact (Su) {#outside_contact_su}",
+      "description": "At 8th level, the occultist learns the true name of an outsider (3 HD or less) and can expend extra focus to lure it into his magic circle like lesser planar binding for 10 minutes. He can bargain via Diplomacy/Intimidate for a piece of divination-style information, gaining additional outsiders, questions, and message/object delivery at higher levels.",
+      "keywords": [
+        "outside contact",
+        "true name outsider",
+        "lesser planar binding",
+        "bargain outsider",
+        "Diplomacy Intimidate opposed Sense Motive",
+        "20 gp payment",
+        "information divination",
+        "calling",
+        "additional questions",
+        "deliver message",
+        "deliver object 1 pound",
+        "outsider 3 Hit Dice",
+        "1d3 hours",
+        "16th level message delivery"
+      ]
+    },
+    {
+      "id": "occultist_binding_circles_su",
+      "title": "Binding Circles (Su) (Occultist)",
+      "anchor_heading": "#### Binding Circles (Su) {#binding_circles_su}",
+      "description": "At 12th level, the occultist can expend an extra mental focus to make a magic circle an invisible binding circle trap that imprisons a creature of the chosen alignment who steps inside. Victims get a Reflex save to avoid it and a Will save each hour to escape; it can be spotted with Perception or disarmed with Disable Device (DC 25 + 1/2 level).",
+      "keywords": [
+        "binding circles",
+        "binding circle trap",
+        "invisible circle",
+        "Reflex save dive out",
+        "Will save each hour escape",
+        "Perception DC 25 + 1/2 level",
+        "Disable Device",
+        "trap",
+        "imprison creature",
+        "circle breaks from outside effect",
+        "12th level occultist"
+      ]
+    },
+    {
+      "id": "occultist_fast_circles_su",
+      "title": "Fast Circles (Su) (Occultist)",
+      "anchor_heading": "#### Fast Circles (Su) {#fast_circles_su}",
+      "description": "At 16th level, the occultist can draw a magic circle as a full-round action, but it lasts only 1 minute per level (1 round per level for a binding circle), except when used with outside contact (10 minutes).",
+      "keywords": [
+        "fast circles",
+        "full-round action circle",
+        "draw magic circle quickly",
+        "circle duration 1 minute per level",
+        "binding circle duration rounds",
+        "16th level occultist"
+      ]
+    },
+    {
+      "id": "occultist_implement_mastery_su",
+      "title": "Implement Mastery (Su) (Occultist)",
+      "anchor_heading": "#### Implement Mastery (Su) {#implement_mastery_su}",
+      "description": "At 20th level, the occultist masters one implement school: its focus powers gain +4 DC and +4 effective occultist level, he gains 4 extra mental focus usable only in that school's implements, and those implements gain +20 hardness while holding focus.",
+      "keywords": [
+        "implement mastery",
+        "capstone",
+        "20th level occultist",
+        "+4 DC focus powers",
+        "+4 occultist level",
+        "4 extra mental focus",
+        "hardness +20 implement",
+        "mastered school"
+      ]
+    },
+    {
+      "id": "occultist_collector_of_the_strange_su",
+      "title": "Collector of the Strange (Su) (Occultist)",
+      "anchor_heading": "#### Collector of the Strange (Su) {#collector_of_the_strange_su}",
+      "description": "At 20th level, the occultist gains two new focus powers and 6 extra mental focus, but no more than one-third of his focus points may be invested in any single implement school.",
+      "keywords": [
+        "collector of the strange",
+        "20th level capstone",
+        "two additional focus powers",
+        "6 extra mental focus",
+        "one-third focus limit per school",
+        "mental focus pool increase"
+      ]
+    },
+    {
+      "id": "occultist_0-level_occultist_spells",
+      "title": "0-Level Occultist Spells (Occultist)",
+      "anchor_heading": "#### 0-Level Occultist Spells {#0-level_occultist_spells}",
+      "description": "Lists the 0-level (knack) spells available to occultists, organized by implement school (abjuration through transmutation).",
+      "keywords": [
+        "0-level occultist spells",
+        "occultist knack list",
+        "cantrip list occultist",
+        "resistance",
+        "detect magic",
+        "light",
+        "mage hand",
+        "guidance",
+        "daze",
+        "bleed",
+        "read magic",
+        "telekinetic projectile",
+        "detect psychic significance"
+      ]
+    },
+    {
+      "id": "occultist_1st-level_occultist_spells",
+      "title": "1st-Level Occultist Spells (Occultist)",
+      "anchor_heading": "#### 1st-Level Occultist Spells {#1st-level_occultist_spells}",
+      "description": "Lists the 1st-level occultist spells organized by implement school (abjuration, conjuration, divination, enchantment, evocation, illusion, necromancy, transmutation).",
+      "keywords": [
+        "1st-level occultist spells",
+        "occultist spell list level 1",
+        "mage armor",
+        "shield",
+        "cure light wounds",
+        "identify",
+        "object reading spell",
+        "magic weapon",
+        "charm person",
+        "sleep",
+        "burning hands",
+        "disguise self",
+        "feather fall",
+        "enlarge person",
+        "unseen servant"
+      ]
+    },
+    {
+      "id": "occultist_2nd-level_occultist_spells",
+      "title": "2nd-Level Occultist Spells (Occultist)",
+      "anchor_heading": "#### 2nd-Level Occultist Spells {#2nd-level_occultist_spells}",
+      "description": "Lists the 2nd-level occultist spells organized by implement school.",
+      "keywords": [
+        "2nd-level occultist spells",
+        "occultist spell list level 2",
+        "invisibility",
+        "mirror image",
+        "glitterdust",
+        "locate object",
+        "see invisibility",
+        "levitate",
+        "resist energy",
+        "analyze aura",
+        "rope trick",
+        "spider climb",
+        "flaming sphere",
+        "darkvision",
+        "heat metal",
+        "scare"
+      ]
+    },
+    {
+      "id": "occultist_3rd-level_occultist_spells",
+      "title": "3rd-Level Occultist Spells (Occultist)",
+      "anchor_heading": "#### 3rd-Level Occultist Spells {#3rd-level_occultist_spells}",
+      "description": "Lists the 3rd-level occultist spells organized by implement school.",
+      "keywords": [
+        "3rd-level occultist spells",
+        "occultist spell list level 3",
+        "fireball",
+        "lightning bolt",
+        "haste",
+        "fly",
+        "dispel magic",
+        "magic circle against evil",
+        "hold person",
+        "suggestion",
+        "clairaudience/clairvoyance",
+        "animate dead",
+        "phantom steed",
+        "displacement",
+        "major image",
+        "retrocognition"
+      ]
+    },
+    {
+      "id": "occultist_4th-level_occultist_spells",
+      "title": "4th-Level Occultist Spells (Occultist)",
+      "anchor_heading": "#### 4th-Level Occultist Spells {#4th-level_occultist_spells}",
+      "description": "Lists the 4th-level occultist spells organized by implement school.",
+      "keywords": [
+        "4th-level occultist spells",
+        "occultist spell list level 4",
+        "dimension door",
+        "stoneskin",
+        "freedom of movement",
+        "break enchantment",
+        "scrying",
+        "confusion",
+        "wall of fire",
+        "ice storm",
+        "fear",
+        "possession",
+        "cure critical wounds",
+        "dimensional anchor",
+        "death ward",
+        "arcane eye"
+      ]
+    },
+    {
+      "id": "occultist_5th-level_occultist_spells",
+      "title": "5th-Level Occultist Spells (Occultist)",
+      "anchor_heading": "#### 5th-Level Occultist Spells {#5th-level_occultist_spells}",
+      "description": "Lists the 5th-level occultist spells organized by implement school.",
+      "keywords": [
+        "5th-level occultist spells",
+        "occultist spell list level 5",
+        "teleport",
+        "planar binding lesser",
+        "dominate person",
+        "cone of cold",
+        "wall of force",
+        "true seeing",
+        "overland flight",
+        "telekinesis",
+        "fabricate",
+        "create demiplane lesser",
+        "secret chest",
+        "greater dispel magic",
+        "seeming",
+        "remote viewing"
+      ]
+    },
+    {
+      "id": "occultist_6th-level_occultist_spells",
+      "title": "6th-Level Occultist Spells (Occultist)",
+      "anchor_heading": "#### 6th-Level Occultist Spells {#6th-level_occultist_spells}",
+      "description": "Lists the 6th-level occultist spells, the highest level occultists cast, organized by implement school.",
+      "keywords": [
+        "6th-level occultist spells",
+        "occultist spell list level 6",
+        "heal",
+        "harm",
+        "disintegrate",
+        "chain lightning",
+        "planar binding",
+        "globe of invulnerability",
+        "antimagic field",
+        "legend lore",
+        "greater scrying",
+        "transformation",
+        "contingency",
+        "project image",
+        "permanent image",
+        "symbol of death",
+        "occultist archetypes"
+      ]
+    }
+  ]
+}

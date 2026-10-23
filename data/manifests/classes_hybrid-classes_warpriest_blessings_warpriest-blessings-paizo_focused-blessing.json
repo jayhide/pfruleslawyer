@@ -1,0 +1,159 @@
+{
+  "file": "focused-blessing.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/warpriest/blessings/warpriest-blessings-paizo/focused-blessing/",
+  "sections": [
+    {
+      "id": "focused_blessings_overview",
+      "title": "Focused Blessings Overview",
+      "anchor_heading": "# Focused Blessings",
+      "description": "General rules for focused blessings: they correspond to subdomains, replace the associated blessing's minor or major blessing, interact with cleric domains, and use a saving throw DC of 10 + 1/2 warpriest level + Wisdom modifier.",
+      "keywords": [
+        "focused blessing",
+        "subdomain",
+        "associated blessing",
+        "replacement blessing",
+        "warpriest",
+        "saving throw DC",
+        "cleric domains"
+      ]
+    },
+    {
+      "id": "birth_focused_blessing",
+      "title": "Birth Focused Blessing",
+      "anchor_heading": "### Birth",
+      "description": "Birth focused blessing, associated with Healing. Inured to Suffering (major) replaces fast healing and grants immunity to pain effects for 1 minute.",
+      "keywords": [
+        "Birth",
+        "Inured to Suffering",
+        "pain effects",
+        "Healing blessing"
+      ]
+    },
+    {
+      "id": "cooperation_focused_blessing",
+      "title": "Cooperation Focused Blessing",
+      "anchor_heading": "### Cooperation",
+      "description": "Cooperation focused blessing, associated with Community. Team Effort (minor) replaces communal aid and shares a teamwork feat with a touched ally.",
+      "keywords": [
+        "Cooperation",
+        "Team Effort",
+        "teamwork feat",
+        "Community blessing"
+      ]
+    },
+    {
+      "id": "freedom_focused_blessing",
+      "title": "Freedom Focused Blessing",
+      "anchor_heading": "### Freedom",
+      "description": "Freedom focused blessing, associated with Liberation. Greater Liberation (major) replaces freedom's shout and extends liberation to 1 minute.",
+      "keywords": [
+        "Freedom",
+        "Greater Liberation",
+        "Liberation blessing"
+      ]
+    },
+    {
+      "id": "generation_focused_blessing",
+      "title": "Generation Focused Blessing",
+      "anchor_heading": "### Generation",
+      "description": "Generation focused blessing, associated with Fertility. Energy Boost (major) replaces fast healing and makes attacks deal damage as a size larger for 1 minute.",
+      "keywords": [
+        "Generation",
+        "Energy Boost",
+        "Fertility blessing",
+        "size larger damage"
+      ]
+    },
+    {
+      "id": "joy_focused_blessing",
+      "title": "Joy Focused Blessing",
+      "anchor_heading": "### Joy",
+      "description": "Joy focused blessing, associated with Chaos. Touch of Joy (minor) replaces anarchic strike with a touch attack imposing hideous laughter for 1 round.",
+      "keywords": [
+        "Joy",
+        "Touch of Joy",
+        "hideous laughter",
+        "Chaos blessing"
+      ]
+    },
+    {
+      "id": "martyr_focused_blessing",
+      "title": "Martyr Focused Blessing",
+      "anchor_heading": "### Martyr",
+      "description": "Martyr focused blessing, associated with Nobility. Martyr's Sacrifice (major) replaces lead by example and works like shield other with 50 ft range.",
+      "keywords": [
+        "Martyr",
+        "Martyr's Sacrifice",
+        "shield other",
+        "Nobility blessing"
+      ]
+    },
+    {
+      "id": "nourishment_focused_blessing",
+      "title": "Nourishment Focused Blessing",
+      "anchor_heading": "### Nourishment",
+      "description": "Nourishment focused blessing, associated with Fertility. Excess of Vitality (minor) replaces blessed growth and grants temporary hit points by touch.",
+      "keywords": [
+        "Nourishment",
+        "Excess of Vitality",
+        "temporary hit points",
+        "Fertility blessing"
+      ]
+    },
+    {
+      "id": "restoration_focused_blessing",
+      "title": "Restoration Focused Blessing",
+      "anchor_heading": "### Restoration",
+      "description": "Restoration focused blessing, associated with Healing. Ameliorating Touch (minor) replaces powerful healer and suppresses fatigued, shaken, or sickened for 1 minute.",
+      "keywords": [
+        "Restoration",
+        "Ameliorating Touch",
+        "fatigued",
+        "shaken",
+        "sickened",
+        "powerful healer"
+      ]
+    },
+    {
+      "id": "resurrection_focused_blessing",
+      "title": "Resurrection Focused Blessing",
+      "anchor_heading": "### Resurrection",
+      "description": "Resurrection focused blessing, associated with Healing. Return of the Fallen (major) replaces fast healing and temporarily revives an ally as raise dead, leaving them staggered before dying.",
+      "keywords": [
+        "Resurrection",
+        "Return of the Fallen",
+        "raise dead",
+        "staggered",
+        "revive"
+      ]
+    },
+    {
+      "id": "song_focused_blessing",
+      "title": "Song Focused Blessing",
+      "anchor_heading": "### Song",
+      "description": "Song focused blessing, associated with Charm. Songstrike (minor) replaces charming presence and adds 1d4 sonic damage to a weapon for 1 minute.",
+      "keywords": [
+        "Song",
+        "Songstrike",
+        "sonic damage",
+        "Charm blessing",
+        "charming presence"
+      ]
+    },
+    {
+      "id": "whimsy_focused_blessing",
+      "title": "Whimsy Focused Blessing",
+      "anchor_heading": "### Whimsy",
+      "description": "Whimsy focused blessing, associated with Chaos. Killing Joke (major) replaces battle companion and staggers nearby opponents for 1 round (Will negates).",
+      "keywords": [
+        "Whimsy",
+        "Killing Joke",
+        "staggered",
+        "Will save",
+        "battle companion"
+      ]
+    }
+  ],
+  "source_name": "Warpriest Focused Blessings",
+  "category": "Classes"
+}

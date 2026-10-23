@@ -1,0 +1,16 @@
+{
+  "file": "divine.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/magic-domain/divine/",
+  "source_name": "Cleric Subdomain: Divine",
+  "sections": [
+    {
+      "id": "divine",
+      "title": "Divine Subdomain",
+      "anchor_heading": "# Divine",
+      "description": "The Divine Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

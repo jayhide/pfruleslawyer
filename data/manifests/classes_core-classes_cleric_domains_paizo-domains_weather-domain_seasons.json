@@ -1,0 +1,16 @@
+{
+  "file": "seasons.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/weather-domain/seasons/",
+  "source_name": "Cleric Subdomain: Seasons",
+  "sections": [
+    {
+      "id": "seasons",
+      "title": "Seasons Subdomain",
+      "anchor_heading": "# Seasons",
+      "description": "The Seasons Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

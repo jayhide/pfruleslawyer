@@ -1,0 +1,16 @@
+{
+  "file": "tyranny.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/law-domain/tyranny/",
+  "source_name": "Cleric Subdomain: Tyranny",
+  "sections": [
+    {
+      "id": "tyranny",
+      "title": "Tyranny Subdomain",
+      "anchor_heading": "# Tyranny",
+      "description": "The Tyranny Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

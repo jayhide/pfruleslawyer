@@ -1,0 +1,96 @@
+{
+  "file": "occult-locations.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/occult-locations/",
+  "sections": [
+    {
+      "id": "loci_spirits",
+      "title": "Loci Spirits and Loci Spirit Rules",
+      "anchor_heading": "### Loci Spirits {#loci_spirits}",
+      "description": "Overview of loci spirits (benevolent living locations), their alignment and aura, area radius, permanent effects (energized, protective, sacred), ceremonial effects and ceremony checks, manifestation types (singular, coterie, boon), and the table of acts that reduce or restore a loci spirit's hit points.",
+      "keywords": [
+        "loci spirit",
+        "permanent effects",
+        "energized",
+        "protective",
+        "sacred",
+        "ceremonial effect",
+        "ceremony",
+        "manifestation type",
+        "singular",
+        "coterie",
+        "boon",
+        "occult location"
+      ]
+    },
+    {
+      "id": "loci_spirit_corruption",
+      "title": "Loci Spirit Corruption",
+      "anchor_heading": "### Corruption {#corruption}",
+      "description": "How loci spirits resist corruption using hit points equal to twice CR, what happens when reduced to 0 hp (becomes a haunt with fear effects), and how a corrupted spirit can be purified by restoring hit points.",
+      "keywords": [
+        "corrupted loci spirit",
+        "corruption",
+        "purify",
+        "purification",
+        "loci spirit hit points",
+        "haunt",
+        "fear effect"
+      ]
+    },
+    {
+      "id": "elements_of_a_loci_spirit",
+      "title": "Elements of a Loci Spirit",
+      "anchor_heading": "### Elements of a Loci Spirit {#elements_of_a_loci_spirit}",
+      "description": "Explains the stat block format for loci spirits: name, CR, XP, alignment, permanent effects, manifestation type, area, caster level, hp, weakness, ceremony, effect, and corruption effect.",
+      "keywords": [
+        "loci spirit stat block",
+        "loci spirit format",
+        "ceremony",
+        "corruption effect",
+        "caster level",
+        "weakness"
+      ]
+    },
+    {
+      "id": "creating_a_loci_spirit",
+      "title": "Creating a Loci Spirit",
+      "anchor_heading": "### Creating a Loci Spirit {#creating_a_loci_spirit}",
+      "description": "Step-by-step process for building a loci spirit: base CR from spell level, actual CR, caster level, hit points, ceremony DC, save DCs, and corruption effect and attack.",
+      "keywords": [
+        "create loci spirit",
+        "loci spirit CR",
+        "ceremony DC",
+        "base CR",
+        "loci spirit save DC",
+        "building a loci spirit"
+      ]
+    },
+    {
+      "id": "loci_spirit_cr_modifiers",
+      "title": "CR Modifiers for Loci Spirits",
+      "anchor_heading": "### Sample Loci Spirits {#sample_loci_spirits}",
+      "description": "Table of CR modifiers for loci spirits (extra skill checks, extra permanent effects, manifestation type, hard to heal, susceptible to corruption) with footnotes.",
+      "keywords": [
+        "CR modifiers",
+        "hard to heal",
+        "susceptible to corruption",
+        "loci spirit CR table"
+      ]
+    },
+    {
+      "id": "sample_loci_spirits",
+      "title": "Sample Loci Spirits: Benevolent Priest, Ghostly Warriors, Hero's Call",
+      "anchor_heading": "#### Benevolent Priest CR 5 {#benevolent_priest_cr_5}",
+      "description": "Three example loci spirit stat blocks: Benevolent Priest (CR 5), Ghostly Warriors (CR 5), and Hero's Call (CR 4), with ceremonies, effects, and corruption effects.",
+      "keywords": [
+        "Benevolent Priest",
+        "Ghostly Warriors",
+        "Hero's Call",
+        "sample loci spirit",
+        "example loci spirit"
+      ]
+    }
+  ],
+  "source_name": "Occult Locations",
+  "category": "Core Rules"
+}

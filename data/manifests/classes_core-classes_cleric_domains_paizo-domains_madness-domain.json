@@ -1,0 +1,15 @@
+{
+  "file": "madness-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/madness-domain/",
+  "source_name": "Cleric Domain: Madness Domain",
+  "sections": [
+    {
+      "id": "madness_domain",
+      "title": "Madness Domain",
+      "anchor_heading": "# Madness Domain",
+      "description": "The Madness Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

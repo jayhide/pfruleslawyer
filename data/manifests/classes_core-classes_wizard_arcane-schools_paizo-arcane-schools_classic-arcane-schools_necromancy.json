@@ -1,0 +1,19 @@
+{
+  "file": "necromancy.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/necromancy/",
+  "source_name": "Arcane School: Necromancy",
+  "sections": [
+    {
+      "id": "necromancy",
+      "title": "Necromancy School",
+      "anchor_heading": "# Necromancy",
+      "description": "The wizard Necromancy School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Necromancy Specialist"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

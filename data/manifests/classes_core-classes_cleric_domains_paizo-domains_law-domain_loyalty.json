@@ -1,0 +1,16 @@
+{
+  "file": "loyalty.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/law-domain/loyalty/",
+  "source_name": "Cleric Subdomain: Loyalty",
+  "sections": [
+    {
+      "id": "loyalty",
+      "title": "Loyalty Subdomain",
+      "anchor_heading": "# Loyalty",
+      "description": "The Loyalty Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

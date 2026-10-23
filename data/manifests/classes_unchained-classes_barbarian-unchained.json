@@ -1,0 +1,290 @@
+{
+  "file": "barbarian-unchained.md",
+  "source_path": "https://www.d20pfsrd.com/classes/unchained-classes/barbarian-unchained/",
+  "source_name": "Class: Unchained Barbarian",
+  "category": "Classes",
+  "toc_content": "Contents\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Fast Movement (Ex)](#fast_movement_ex)\n  + [Rage (Ex)](#rage_ex)\n  + [Rage Powers](#rage_powers)\n  + [Uncanny Dodge](#uncanny_dodge)\n  + [Danger Sense](#danger_sense)\n  + [Improved Uncanny Dodge](#improved_uncanny_dodge)\n  + [Damage Reduction](#damage_reduction)\n  + [Greater Rage](#greater_rage)\n  + [Indomitable Will](#indomitable_will)\n  + [Tireless Rage](#tireless_rage)\n  + [Mighty Rage](#mighty_rage)\n* [Alternative Capstone Ability](#alternative_capstone_ability)\n  + [Unstoppable (Ex)](#unstoppable_ex)",
+  "sections": [
+    {
+      "id": "unchained_barbarian_overview",
+      "title": "Unchained Barbarian (Class Overview)",
+      "anchor_heading": "# Unchained Barbarian",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Overview of the Unchained Barbarian class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "unchained barbarian",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Unchained Barbarian)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "The unchained barbarian is proficient with all simple and martial weapons, light and medium armor, and shields except tower shields.",
+      "keywords": [
+        "unchained barbarian proficiencies",
+        "barbarian armor proficiency",
+        "barbarian weapon proficiency",
+        "simple and martial weapons",
+        "light armor",
+        "medium armor",
+        "no heavy armor",
+        "tower shield",
+        "shield proficiency"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_fast_movement_ex",
+      "title": "Fast Movement (Ex) (Unchained Barbarian)",
+      "anchor_heading": "#### Fast Movement (Ex) {#fast_movement_ex}",
+      "description": "Grants the barbarian a +10 ft. bonus to base speed while wearing no, light, or medium armor and not carrying a heavy load. The bonus is applied before load or armor modifies speed and stacks with other base speed bonuses.",
+      "keywords": [
+        "fast movement",
+        "barbarian speed bonus",
+        "+10 feet base speed",
+        "heavy load",
+        "medium armor speed",
+        "base speed",
+        "stacks with other speed bonuses",
+        "barbarian movement speed"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_rage_ex",
+      "title": "Rage (Ex) (Unchained Barbarian)",
+      "anchor_heading": "#### Rage (Ex) {#rage_ex}",
+      "description": "The barbarian can rage for 4 + Con modifier rounds per day plus 2 per level after 1st, as a free action. While raging she gets +2 to melee attack and damage, thrown weapon damage, and Will saves, takes -2 AC, and gains 2 temporary hit points per Hit Die. She is fatigued after the rage ends, and skill and concentration restrictions apply while raging.",
+      "keywords": [
+        "rage",
+        "unchained rage",
+        "rounds of rage per day",
+        "rage temporary hit points",
+        "temporary hit points per Hit Die",
+        "-2 AC penalty",
+        "+2 melee attack and damage",
+        "Will save bonus",
+        "fatigued after rage",
+        "end rage free action",
+        "rage skill restrictions",
+        "rage concentration spellcasting",
+        "cannot cast spells while raging",
+        "bear's endurance rage rounds",
+        "rage unconscious ends",
+        "enter rage while fatigued",
+        "Constitution modifier rage rounds",
+        "rage temp HP not replenished within 1 minute"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_rage_powers",
+      "title": "Rage Powers (Unchained Barbarian)",
+      "anchor_heading": "#### Rage Powers {#rage_powers}",
+      "description": "At 2nd level and every 2 levels thereafter the barbarian chooses a rage power usable only while raging. The class lists unmodified rage powers from the original barbarian and new or revised powers, including stance rage powers (activated as a move action, only one stance at a time).",
+      "keywords": [
+        "rage powers",
+        "unchained rage powers",
+        "stance rage power",
+        "rage stance",
+        "accurate stance",
+        "powerful stance",
+        "guarded stance",
+        "reckless stance",
+        "calm stance",
+        "elemental stance",
+        "knockdown stance",
+        "strength stance",
+        "taunting stance",
+        "regenerative stance",
+        "animal fury",
+        "auspicious mark",
+        "bleeding blow",
+        "clear mind",
+        "crippling blow",
+        "deadly accuracy",
+        "eater of magic",
+        "energy absorption",
+        "energy resistance rage power",
+        "fearless rage",
+        "flesh wound",
+        "ground breaker",
+        "greater ground breaker",
+        "increased damage reduction",
+        "inspire ferocity",
+        "internal fortitude",
+        "intimidating glare",
+        "knockback",
+        "lethal accuracy",
+        "low-light vision rage power",
+        "mighty swing",
+        "night vision",
+        "no escape",
+        "perfect clarity",
+        "protect vitals",
+        "quick reflexes",
+        "raging climber",
+        "raging leaper",
+        "raging swimmer",
+        "reflexive dodge",
+        "renewed vigor",
+        "renewed vitality",
+        "roused anger",
+        "scent rage power",
+        "sharpened accuracy",
+        "shove aside",
+        "greater shove aside",
+        "smasher",
+        "sprint",
+        "superstition",
+        "swift foot",
+        "terrifying howl",
+        "unexpected strike",
+        "witch hunter",
+        "unmodified rage powers",
+        "totem rage powers",
+        "rage power prerequisites",
+        "switch stance move action"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_uncanny_dodge",
+      "title": "Uncanny Dodge (Unchained Barbarian)",
+      "anchor_heading": "#### Uncanny Dodge {#uncanny_dodge}",
+      "description": "At 2nd level the barbarian cannot be caught flat-footed or lose Dex bonus to AC when immobilized, though a successful feint still denies it. If she already has uncanny dodge from another class, she gains improved uncanny dodge instead.",
+      "keywords": [
+        "uncanny dodge",
+        "flat-footed",
+        "lose Dexterity bonus to AC",
+        "feint",
+        "immobilized",
+        "uncanny dodge stacking",
+        "barbarian 2nd level",
+        "improved uncanny dodge from multiple classes"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_danger_sense",
+      "title": "Danger Sense (Unchained Barbarian)",
+      "anchor_heading": "#### Danger Sense {#danger_sense}",
+      "description": "At 3rd level the barbarian gains +1 on Reflex saves against traps, +1 dodge bonus to AC against traps, and +1 on Perception checks to avoid being surprised. The bonuses increase by 1 every 3 levels (max +6 at 18th), count as trap sense for prerequisites, and stack with trap sense from other classes.",
+      "keywords": [
+        "danger sense",
+        "trap sense replacement",
+        "Reflex saves vs traps",
+        "dodge bonus AC traps",
+        "Perception avoid surprise",
+        "counts as trap sense",
+        "stacks with trap sense",
+        "+6 at 18th level",
+        "trap sense archetype replacement"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_improved_uncanny_dodge",
+      "title": "Improved Uncanny Dodge (Unchained Barbarian)",
+      "anchor_heading": "#### Improved Uncanny Dodge {#improved_uncanny_dodge}",
+      "description": "At 5th level the barbarian can't be flanked, so she can't be sneak attacked by flanking unless the attacker has at least 4 more sneak attack class levels than her barbarian level. Levels from classes with uncanny dodge stack to determine this threshold.",
+      "keywords": [
+        "improved uncanny dodge",
+        "cannot be flanked",
+        "flanking immunity",
+        "sneak attack flanking",
+        "4 more levels rogue",
+        "uncanny dodge level stacking",
+        "barbarian 5th level"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_damage_reduction",
+      "title": "Damage Reduction (Unchained Barbarian)",
+      "anchor_heading": "#### Damage Reduction {#damage_reduction}",
+      "description": "At 7th level the barbarian subtracts 1 from damage taken from weapons or natural attacks, rising by 1 at 10th level and every 3 levels after (max 5 at 19th). It can reduce damage to 0 but not below.",
+      "keywords": [
+        "damage reduction",
+        "DR/\u2014",
+        "barbarian DR",
+        "unchained barbarian damage reduction",
+        "weapon and natural attack damage",
+        "DR progression",
+        "DR 5/\u2014 at 19th level",
+        "stacks with increased damage reduction",
+        "always-on DR not only while raging"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_greater_rage",
+      "title": "Greater Rage (Unchained Barbarian)",
+      "anchor_heading": "#### Greater Rage {#greater_rage}",
+      "description": "At 11th level the rage bonus on melee attack, melee and thrown damage, and Will saves increases to +3, and rage temporary hit points rise to 3 per Hit Die.",
+      "keywords": [
+        "greater rage",
+        "+3 rage bonus",
+        "3 temporary hit points per Hit Die",
+        "rage upgrade 11th level",
+        "rage bonus progression",
+        "barbarian 11th level"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_indomitable_will",
+      "title": "Indomitable Will (Unchained Barbarian)",
+      "anchor_heading": "#### Indomitable Will {#indomitable_will}",
+      "description": "At 14th level the barbarian gains +4 on Will saves against enchantment spells while raging, stacking with her other bonuses including rage's Will bonus.",
+      "keywords": [
+        "indomitable will",
+        "+4 Will save enchantment",
+        "enchantment spells while raging",
+        "stacks with rage Will bonus",
+        "barbarian 14th level",
+        "morale bonus Will saves"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_tireless_rage",
+      "title": "Tireless Rage (Unchained Barbarian)",
+      "anchor_heading": "#### Tireless Rage {#tireless_rage}",
+      "description": "At 17th level the barbarian is no longer fatigued when her rage ends. If she re-enters a rage within 1 minute of ending one, she gains no temporary hit points from the new rage.",
+      "keywords": [
+        "tireless rage",
+        "no fatigue after rage",
+        "fatigued",
+        "re-enter rage within 1 minute",
+        "no temporary hit points second rage",
+        "barbarian 17th level",
+        "rage fatigue removal"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_mighty_rage",
+      "title": "Mighty Rage (Unchained Barbarian)",
+      "anchor_heading": "#### Mighty Rage {#mighty_rage}",
+      "description": "At 20th level the rage bonus on melee attack, melee and thrown damage, and Will saves increases to +4, and rage temporary hit points rise to 4 per Hit Die.",
+      "keywords": [
+        "mighty rage",
+        "+4 rage bonus",
+        "4 temporary hit points per Hit Die",
+        "rage upgrade 20th level",
+        "rage bonus progression",
+        "barbarian 20th level"
+      ]
+    },
+    {
+      "id": "unchained_barbarian_unstoppable_ex",
+      "title": "Unstoppable (Ex) (Unchained Barbarian)",
+      "anchor_heading": "#### Unstoppable (Ex) {#unstoppable_ex}",
+      "description": "At 20th level the barbarian gains DR 3/\u2014 or increases existing damage reduction by 3, and gains resistance to acid, cold, electricity, and fire equal to her DR/\u2014 value.",
+      "keywords": [
+        "unstoppable",
+        "DR 3/\u2014",
+        "capstone",
+        "20th level capstone",
+        "energy resistance acid cold electricity fire",
+        "increase damage reduction by 3",
+        "barbarian capstone",
+        "energy resistance equals DR"
+      ]
+    }
+  ]
+}

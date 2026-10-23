@@ -1,0 +1,15 @@
+{
+  "file": "bleeding-attack.md",
+  "source_path": "https://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo-rogue-talents/bleeding-attack/",
+  "source_name": "Unchained Rogue Talent: Bleeding Attack (Ex)",
+  "sections": [
+    {
+      "id": "bleeding_attack",
+      "title": "Bleeding Attack",
+      "anchor_heading": "# Bleeding Attack\\* (Ex)",
+      "description": "Rules and description for Bleeding Attack.",
+      "keywords": []
+    }
+  ],
+  "category": "Rogue Talents"
+}

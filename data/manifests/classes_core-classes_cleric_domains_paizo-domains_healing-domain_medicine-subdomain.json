@@ -1,0 +1,16 @@
+{
+  "file": "medicine-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/healing-domain/medicine-subdomain/",
+  "source_name": "Cleric Subdomain: Medicine",
+  "sections": [
+    {
+      "id": "medicine_subdomain",
+      "title": "Medicine Subdomain",
+      "anchor_heading": "# Medicine",
+      "description": "The Medicine Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

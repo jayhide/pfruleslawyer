@@ -1,0 +1,16 @@
+{
+  "file": "entropy-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/chaos-domain/entropy-subdomain/",
+  "source_name": "Cleric Subdomain: Entropy",
+  "sections": [
+    {
+      "id": "entropy_subdomain",
+      "title": "Entropy Subdomain",
+      "anchor_heading": "# Entropy",
+      "description": "The Entropy Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

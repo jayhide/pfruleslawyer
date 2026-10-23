@@ -1,0 +1,19 @@
+{
+  "file": "battle.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/mysteries/paizo-oracle-mysteries/battle/",
+  "source_name": "Oracle Mystery: Battle",
+  "sections": [
+    {
+      "id": "battle",
+      "title": "Battle Mystery",
+      "anchor_heading": "# Battle",
+      "description": "The oracle Battle Mystery: class skills, bonus spells, revelations and final revelation.",
+      "keywords": [],
+      "aliases": [
+        "Battle Oracle"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Mysteries"
+}

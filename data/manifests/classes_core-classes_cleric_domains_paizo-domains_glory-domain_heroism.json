@@ -1,0 +1,16 @@
+{
+  "file": "heroism.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/glory-domain/heroism/",
+  "source_name": "Cleric Subdomain: Heroism",
+  "sections": [
+    {
+      "id": "heroism",
+      "title": "Heroism Subdomain",
+      "anchor_heading": "# Heroism",
+      "description": "The Heroism Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

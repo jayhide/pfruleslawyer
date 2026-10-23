@@ -1,0 +1,16 @@
+{
+  "file": "wards.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/rune-domain/wards/",
+  "source_name": "Cleric Subdomain: Wards",
+  "sections": [
+    {
+      "id": "wards",
+      "title": "Wards Subdomain",
+      "anchor_heading": "# Wards",
+      "description": "The Wards Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

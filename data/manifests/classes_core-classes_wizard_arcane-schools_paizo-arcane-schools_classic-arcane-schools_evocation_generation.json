@@ -1,0 +1,16 @@
+{
+  "file": "generation.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/evocation/generation/",
+  "source_name": "Focused Arcane School: Generation",
+  "sections": [
+    {
+      "id": "generation",
+      "title": "Generation School",
+      "anchor_heading": "# Generation",
+      "description": "The wizard Generation School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

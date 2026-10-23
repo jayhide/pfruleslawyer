@@ -1,0 +1,15 @@
+{
+  "file": "sin.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/inquisitor/inquisitions/inquistions-paizo/sin/",
+  "source_name": "Inquisition: Sin Inquisition",
+  "sections": [
+    {
+      "id": "sin",
+      "title": "Sin Inquisition",
+      "anchor_heading": "# Sin Inquisition",
+      "description": "The inquisitor Sin Inquisition: its granted powers, as an alternative to a domain.",
+      "keywords": []
+    }
+  ],
+  "category": "Inquisitions"
+}

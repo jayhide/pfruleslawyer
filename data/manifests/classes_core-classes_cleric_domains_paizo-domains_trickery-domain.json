@@ -1,0 +1,15 @@
+{
+  "file": "trickery-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/trickery-domain/",
+  "source_name": "Cleric Domain: Trickery Domain",
+  "sections": [
+    {
+      "id": "trickery_domain",
+      "title": "Trickery Domain",
+      "anchor_heading": "# Trickery Domain",
+      "description": "The Trickery Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

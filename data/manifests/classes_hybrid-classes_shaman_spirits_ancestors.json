@@ -1,0 +1,19 @@
+{
+  "file": "ancestors.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/ancestors/",
+  "source_name": "Shaman Spirit: Ancestors",
+  "sections": [
+    {
+      "id": "ancestors",
+      "title": "Ancestors Spirit",
+      "anchor_heading": "# Ancestors",
+      "description": "The shaman Ancestors Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Ancestors Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

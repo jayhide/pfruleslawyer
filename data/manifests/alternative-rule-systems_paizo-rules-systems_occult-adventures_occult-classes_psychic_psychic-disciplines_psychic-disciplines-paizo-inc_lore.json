@@ -1,0 +1,19 @@
+{
+  "file": "lore.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/psychic/psychic-disciplines/psychic-disciplines-paizo-inc/lore/",
+  "source_name": "Psychic Discipline: Lore",
+  "sections": [
+    {
+      "id": "lore",
+      "title": "Lore Discipline",
+      "anchor_heading": "# Lore",
+      "description": "The psychic Lore Discipline: its phrenic pool ability, discipline spells and discipline powers.",
+      "keywords": [],
+      "aliases": [
+        "Lore Psychic Discipline"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Psychic Disciplines"
+}

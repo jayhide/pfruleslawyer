@@ -1,0 +1,16 @@
+{
+  "file": "devil.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/evil-domain/devil/",
+  "source_name": "Cleric Subdomain: Devil",
+  "sections": [
+    {
+      "id": "devil",
+      "title": "Devil Subdomain",
+      "anchor_heading": "# Devil",
+      "description": "The Devil Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

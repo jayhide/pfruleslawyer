@@ -1,0 +1,16 @@
+{
+  "file": "construct.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/artifice-domain/construct/",
+  "source_name": "Cleric Subdomain: Construct",
+  "sections": [
+    {
+      "id": "construct",
+      "title": "Construct Subdomain",
+      "anchor_heading": "# Construct",
+      "description": "The Construct Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

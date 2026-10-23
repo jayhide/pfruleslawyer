@@ -1,0 +1,16 @@
+{
+  "file": "lightning-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/air-domain/lightning-subdomain/",
+  "source_name": "Cleric Subdomain: Lightning",
+  "sections": [
+    {
+      "id": "lightning_subdomain",
+      "title": "Lightning Subdomain",
+      "anchor_heading": "# Lightning",
+      "description": "The Lightning Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

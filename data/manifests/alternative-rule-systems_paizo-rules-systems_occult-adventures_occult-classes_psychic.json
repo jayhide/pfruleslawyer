@@ -1,0 +1,256 @@
+{
+  "file": "psychic.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/psychic/",
+  "source_name": "Class: Psychic",
+  "category": "Classes",
+  "toc_content": "Contents\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spell Casting](#spell_casting)\n  + [Phrenic Pool (Su)](#phrenic_pool_su)\n  + [Phrenic Amplifications](#phrenic_amplifications)\n* [Psi-Tech Discoveries](#psi-tech_discoveries)\n  + [Psychic Discipline (Ex or Sp)](#psychic_discipline_ex_or_sp)\n  + [Detect Thoughts (Sp)](#detect_thoughts_sp)\n  + [Telepathic Bond (Sp)](#telepathic_bond_sp)\n  + [Major Amplifications](#major_amplifications)\n  + [Telepathy (Su)](#telepathy_su)\n  + [Remade Self (Sp)](#remade_self_sp)\n* [Alternative Capstone Ability](#alternative_capstone_ability)\n  + [Phrenic Mastery (Su)](#phrenic_mastery_su)\n* [Psychic Disciplines](#psychic_disciplines)",
+  "sections": [
+    {
+      "id": "psychic_overview",
+      "title": "Psychic (Class Overview)",
+      "anchor_heading": "# Psychic",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Overview of the Psychic class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "psychic",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "psychic_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Psychic)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "The psychic is proficient with all simple weapons but with no armor and no shields.",
+      "keywords": [
+        "psychic weapon proficiency",
+        "psychic armor proficiency",
+        "simple weapons",
+        "no armor",
+        "no shields",
+        "psychic starting proficiencies",
+        "arcane spell failure psychic",
+        "can psychic wear armor"
+      ]
+    },
+    {
+      "id": "psychic_spell_casting",
+      "title": "Spell Casting (Psychic)",
+      "anchor_heading": "#### Spell Casting {#spell_casting}",
+      "description": "The psychic casts spontaneous psychic spells from the psychic spell list, using Intelligence for spell DCs, bonus spells and the minimum score needed. It covers spells known, spells per day, swapping a known spell at even levels, and at-will knacks.",
+      "keywords": [
+        "psychic spellcasting",
+        "psychic spells known",
+        "spontaneous caster",
+        "Intelligence spellcasting",
+        "psychic spell list",
+        "spell save DC 10 + spell level + Int",
+        "swap known spell",
+        "knacks",
+        "0-level spells",
+        "no spell preparation",
+        "bonus spells Intelligence",
+        "psychic spells per day",
+        "metamagic knack slot"
+      ]
+    },
+    {
+      "id": "psychic_phrenic_pool_su",
+      "title": "Phrenic Pool (Su) (Psychic)",
+      "anchor_heading": "#### Phrenic Pool (Su) {#phrenic_pool_su}",
+      "description": "A pool of supernatural mental energy points used to fuel phrenic amplifications. Its maximum is 1/2 psychic level plus Wisdom or Charisma modifier (set by discipline), and it refills after 8 hours of rest or meditation.",
+      "keywords": [
+        "phrenic pool",
+        "phrenic points",
+        "psychic pool points",
+        "1/2 psychic level + Wisdom or Charisma",
+        "pool replenish 8 hours rest",
+        "meditation",
+        "psychic discipline pool ability",
+        "recharge phrenic pool",
+        "mental energy pool"
+      ]
+    },
+    {
+      "id": "psychic_phrenic_amplifications",
+      "title": "Phrenic Amplifications (Psychic)",
+      "anchor_heading": "#### Phrenic Amplifications {#phrenic_amplifications}",
+      "description": "The psychic learns amplifications at 1st level and every 4 levels after (3rd, 7th, and so on). Each is activated by spending phrenic pool points while casting a linked spell, one amplification per spell. The list covers biokinetic healing, complex countermeasure, conjured armor, defensive prognostication, dragon's breath focus, focused force, intense focus, mind's eye, mindshield, mindtouch, ongoing defense, overpowering mind, perfect body, phrenic strike, psychic defense, psychofeedback, relentless casting, telempathic restoration, transfer fear, undercast surge, whisper of ancients, and will of the dead.",
+      "keywords": [
+        "phrenic amplification",
+        "amplifications",
+        "linked spell",
+        "spend phrenic pool points",
+        "one amplification per spell",
+        "biokinetic healing",
+        "complex countermeasure",
+        "conjured armor",
+        "defensive prognostication",
+        "dragon's breath focus",
+        "focused force",
+        "intense focus",
+        "mind's eye",
+        "mindshield",
+        "mindtouch",
+        "ongoing defense",
+        "overpowering mind",
+        "perfect body",
+        "phrenic strike",
+        "psychic defense",
+        "psychofeedback",
+        "relentless casting",
+        "telempathic restoration",
+        "transfer fear",
+        "undercast surge",
+        "whisper of ancients",
+        "will of the dead",
+        "spell resistance caster level check",
+        "Will save DC increase",
+        "concentration bonus",
+        "undead immunity mind-affecting",
+        "touch spell unarmed strike",
+        "force damage die size",
+        "amplification list"
+      ]
+    },
+    {
+      "id": "psychic_psychic_discipline_ex_or_sp",
+      "title": "Psychic Discipline ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-) or [Sp](https://www.d20pfsrd.com/magic#TOC-Spell-Like-Abilities-Sp-)) (Psychic)",
+      "anchor_heading": "#### Psychic Discipline ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-) or [Sp](https://www.d20pfsrd.com/magic#TOC-Spell-Like-Abilities-Sp-)) {#psychic_discipline_ex_or_sp}",
+      "description": "At 1st level the psychic chooses a permanent discipline that grants discipline powers at 1st, 5th, and 13th levels and bonus spells known at 1st, 4th, and every 2 levels to 18th. The discipline also sets whether Wisdom or Charisma powers the phrenic pool, and discipline ability DCs use 10 + 1/2 level + Intelligence modifier.",
+      "keywords": [
+        "psychic discipline",
+        "discipline powers",
+        "discipline spells",
+        "additional spells known",
+        "discipline spells can't be swapped",
+        "choose discipline 1st level",
+        "phrenic pool ability score",
+        "Wisdom or Charisma pool",
+        "discipline save DC",
+        "abomination",
+        "discipline abilities 5th 13th level",
+        "can discipline be changed"
+      ]
+    },
+    {
+      "id": "psychic_detect_thoughts_sp",
+      "title": "Detect Thoughts (Sp) (Psychic)",
+      "anchor_heading": "#### Detect Thoughts (Sp) {#detect_thoughts_sp}",
+      "description": "At 2nd level the psychic can cast detect thoughts once per day as a spell-like ability, or expend any unused spell slot of 1st level or higher to cast it, using the slot's level for the Will save DC. If she already knows detect thoughts, she may swap it for a different 1st-level spell.",
+      "keywords": [
+        "detect thoughts",
+        "detect thoughts spell-like ability",
+        "2nd level psychic",
+        "once per day",
+        "expend unused spell slot",
+        "Will save DC slot level",
+        "swap known spell 1st level",
+        "free spell known replacement",
+        "read surface thoughts"
+      ]
+    },
+    {
+      "id": "psychic_telepathic_bond_sp",
+      "title": "Telepathic Bond (Sp) (Psychic)",
+      "anchor_heading": "#### Telepathic Bond (Sp) {#telepathic_bond_sp}",
+      "description": "At 9th level the psychic can cast telepathic bond once per day as a spell-like ability (caster level = psychic level, and she must be included in the bond), or expend any unused spell slot of 4th level or higher. Higher slots give no benefit except to accommodate metamagic. If she already knows it, she may swap it for a different 4th-level spell.",
+      "keywords": [
+        "telepathic bond",
+        "telepathic bond spell-like ability",
+        "9th level psychic",
+        "once per day",
+        "expend 4th-level slot",
+        "metamagic feats higher slot",
+        "Extend Spell telepathic bond",
+        "full-round action",
+        "can't leave herself out",
+        "swap known spell 4th level",
+        "telepathic link allies"
+      ]
+    },
+    {
+      "id": "psychic_major_amplifications",
+      "title": "Major Amplifications (Psychic)",
+      "anchor_heading": "#### Major Amplifications {#major_amplifications}",
+      "description": "At 11th level and every 4 levels after, the psychic can choose a major amplification in place of a phrenic amplification. These are more powerful, costlier effects: deflection field, dispelling pulse, dual amplification, mimic metamagic, space-rending spell, subordinate spell, synaptic shock, telepathic targeting, and turning shield.",
+      "keywords": [
+        "major amplification",
+        "major amplifications",
+        "11th level psychic",
+        "deflection field",
+        "reflect ranged attack",
+        "dispelling pulse",
+        "dispel magic on hit",
+        "dual amplification",
+        "two amplifications one spell",
+        "mimic metamagic",
+        "metamagic without level increase",
+        "quicken spell phrenic points",
+        "space-rending spell",
+        "teleport as dimension door",
+        "subordinate spell",
+        "cast two spells at once",
+        "synaptic shock",
+        "confused 1 round",
+        "telepathic targeting",
+        "turning shield",
+        "spell turning",
+        "phrenic pool cost"
+      ]
+    },
+    {
+      "id": "psychic_telepathy_su",
+      "title": "Telepathy (Su) (Psychic)",
+      "anchor_heading": "#### Telepathy (Su) {#telepathy_su}",
+      "description": "At 17th level the psychic can communicate telepathically with any creature within 100 feet that has a language, including several at once. If she already knows telepathy, she may swap it for a different 5th-level spell.",
+      "keywords": [
+        "telepathy",
+        "telepathy 100 feet",
+        "17th level psychic",
+        "communicate mentally",
+        "creature with a language",
+        "multiple creatures telepathic conversation",
+        "swap known spell 5th level",
+        "replace telepathy spell"
+      ]
+    },
+    {
+      "id": "psychic_remade_self_sp",
+      "title": "Remade Self (Sp) (Psychic)",
+      "anchor_heading": "#### Remade Self (Sp) {#remade_self_sp}",
+      "description": "At 20th level the psychic permanently picks one constant spell-like ability: arcane sight, fly, haste, heroism, nondetection, or tongues. While it is active, each time she casts a psychic spell she can link one amplification or major amplification costing 1 point for free, in addition to the normal one-per-spell limit.",
+      "keywords": [
+        "remade self",
+        "20th level psychic capstone",
+        "constant spell-like ability",
+        "arcane sight",
+        "fly",
+        "haste",
+        "heroism",
+        "nondetection",
+        "tongues",
+        "free amplification",
+        "no phrenic point cost",
+        "second amplification per spell",
+        "amplification point cost of 1"
+      ]
+    },
+    {
+      "id": "psychic_phrenic_mastery_su",
+      "title": "Phrenic Mastery (Su) (Psychic)",
+      "anchor_heading": "#### Phrenic Mastery (Su) {#phrenic_mastery_su}",
+      "description": "At 20th level the psychic's phrenic pool increases by 6 and she gains two new phrenic amplifications.",
+      "keywords": [
+        "phrenic mastery",
+        "20th level psychic",
+        "phrenic pool +6",
+        "two new amplifications",
+        "psychic capstone",
+        "bonus phrenic amplifications"
+      ]
+    }
+  ]
+}

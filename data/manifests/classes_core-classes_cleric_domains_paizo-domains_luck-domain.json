@@ -1,0 +1,15 @@
+{
+  "file": "luck-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/luck-domain/",
+  "source_name": "Cleric Domain: Luck Domain",
+  "sections": [
+    {
+      "id": "luck_domain",
+      "title": "Luck Domain",
+      "anchor_heading": "# Luck Domain",
+      "description": "The Luck Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "revolution.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/liberation-domain/revolution/",
+  "source_name": "Cleric Subdomain: Revolution",
+  "sections": [
+    {
+      "id": "revolution",
+      "title": "Revolution Subdomain",
+      "anchor_heading": "# Revolution",
+      "description": "The Revolution Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

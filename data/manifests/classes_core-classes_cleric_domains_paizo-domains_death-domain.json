@@ -1,0 +1,15 @@
+{
+  "file": "death-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/death-domain/",
+  "source_name": "Cleric Domain: Death Domain",
+  "sections": [
+    {
+      "id": "death_domain",
+      "title": "Death Domain",
+      "anchor_heading": "# Death Domain",
+      "description": "The Death Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "corruption-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/evil-domain/corruption-subdomain/",
+  "source_name": "Cleric Subdomain: Corruption",
+  "sections": [
+    {
+      "id": "corruption_subdomain",
+      "title": "Corruption Subdomain",
+      "anchor_heading": "# Corruption",
+      "description": "The Corruption Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

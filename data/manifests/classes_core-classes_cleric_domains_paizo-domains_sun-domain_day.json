@@ -1,0 +1,16 @@
+{
+  "file": "day.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/sun-domain/day/",
+  "source_name": "Cleric Subdomain: Day",
+  "sections": [
+    {
+      "id": "day",
+      "title": "Day Subdomain",
+      "anchor_heading": "# Day",
+      "description": "The Day Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

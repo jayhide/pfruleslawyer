@@ -9,6 +9,13 @@
 # Prevents title matches when ambiguous terms appear in specific contexts.
 # Keys are lemmatized (lowercase) to match the title index format.
 disambiguation_rules:
+  chain:  # the kineticist "Chain" infusion vs chained/unchained classes and chain armor
+    negative_contexts:
+      - chained
+      - unchained
+      - chain shirt
+      - chainmail
+      - spiked chain
   medium:
     negative_contexts:
       - medium armor
@@ -70,6 +77,8 @@ category_weights:
   Investigator Talents: *title_only
   Wondrous Items: *title_only
   Weapons: *title_only
+  Weapon Special Abilities: *title_only
+  Armor Special Abilities: *title_only
   Rage Powers: *title_only
   Sorcerer Bloodlines: *title_only
   Bloodrager Bloodlines: *title_only
@@ -87,6 +96,23 @@ category_weights:
 
   # Monster statblocks - reached by the creature's name only (see monster mode)
   Monsters: *title_only
+
+  # Class feature options: one short page per named option
+  Cleric Domains: *title_only
+  Arcane Schools: *title_only
+  Arcane Discoveries: *title_only
+  Oracle Mysteries: *title_only
+  Oracle Curses: *title_only
+  Cavalier Orders: *title_only
+  Samurai Orders: *title_only
+  Inquisitions: *title_only
+  Bardic Masterpieces: *title_only
+  Skald Sagas: *title_only
+  Slayer Talents: *title_only
+  Ninja Tricks: *title_only
+  Shaman Spirits: *title_only
+  Psychic Disciplines: *title_only
+  Emotional Foci: *title_only
 
 # =============================================================================
 # Entries
@@ -194,6 +220,38 @@ entries:
     category: Core Rules
     name: Exploration & Movement
 
+  # Added 2026-10-21; each has entries in config/markdown_modifications.yaml
+  # where the page carries third-party or optional-subsystem sections.
+  - url: https://www.d20pfsrd.com/gamemastering/environment/environmental-rules/
+    mode: full
+    category: Core Rules
+    name: Environmental Rules
+
+  - url: https://www.d20pfsrd.com/magic-items/
+    mode: full
+    category: Core Rules
+    name: Magic Items (Overview and Rules)
+
+  - url: https://www.d20pfsrd.com/magic-items/magic-item-creation/
+    mode: full
+    category: Core Rules
+    name: Magic Item Creation
+
+  - url: https://www.d20pfsrd.com/equipment/damaging-objects/
+    mode: full
+    category: Core Rules
+    name: Damaging Objects
+
+  - url: https://www.d20pfsrd.com/gamemastering/vision-and-light/
+    mode: full
+    category: Core Rules
+    name: Vision and Light
+
+  - url: https://www.d20pfsrd.com/gamemastering/combat/space-reach-threatened-area-templates/
+    mode: full
+    category: Core Rules
+    name: Space, Reach, and Threatened Area Templates
+
   - urls:
       - https://www.d20pfsrd.com/equipment/special-materials/
       - https://www.d20pfsrd.com/magic-items/wondrous-items/
@@ -227,7 +285,7 @@ entries:
   # ---------------------------------------------------------------------------
   - urls:
       # Core Classes (using Unchained where available)
-      - https://www.d20pfsrd.com/classes/unchained-classes/barbarian-unchained
+      - https://www.d20pfsrd.com/classes/unchained-classes/barbarian-unchained/
       - https://www.d20pfsrd.com/classes/core-classes/bard/
       - https://www.d20pfsrd.com/classes/core-classes/cleric/
       - https://www.d20pfsrd.com/classes/core-classes/druid/
@@ -239,9 +297,9 @@ entries:
       - https://www.d20pfsrd.com/classes/core-classes/wizard/
       - https://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/
       # Alternate Classes
-      - https://www.d20pfsrd.com/CLASSES/ALTERNATE-CLASSES/antipaladin/
-      - https://www.d20pfsrd.com/CLASSES/ALTERNATE-CLASSES/ninja/
-      - https://www.d20pfsrd.com/CLASSES/ALTERNATE-CLASSES/samurai/
+      - https://www.d20pfsrd.com/classes/alternate-classes/antipaladin/
+      - https://www.d20pfsrd.com/classes/alternate-classes/ninja/
+      - https://www.d20pfsrd.com/classes/alternate-classes/samurai/
       # Hybrid Classes
       - https://www.d20pfsrd.com/classes/hybrid-classes/arcanist/
       - https://www.d20pfsrd.com/classes/hybrid-classes/bloodrager/
@@ -253,7 +311,7 @@ entries:
       - https://www.d20pfsrd.com/classes/hybrid-classes/slayer/
       - https://www.d20pfsrd.com/classes/hybrid-classes/swashbuckler/
       - https://www.d20pfsrd.com/classes/hybrid-classes/warpriest/
-      - https://www.d20pfsrd.com/classes/unchained-classes/summoner-unchained
+      - https://www.d20pfsrd.com/classes/unchained-classes/summoner-unchained/
       # Base Classes
       - https://www.d20pfsrd.com/classes/base-classes/alchemist/
       - https://www.d20pfsrd.com/classes/base-classes/cavalier/
@@ -378,6 +436,29 @@ entries:
     category: Weapons
     name_prefix: Weapon
     exclude_index_pages: true
+
+  # Magic weapon and armor/shield special abilities ("keen", "fortification"):
+  # one short page per ability, reached by its name. The folder roots are
+  # link lists and stay out; a few pages are third-party by copyright.
+  # "Sniping (MM)" and "Sniping (RTT)" are two Paizo versions, so the
+  # parenthetical is dropped and both index as "Sniping".
+  - pattern: https://www.d20pfsrd.com/magic-items/magic-weapons/magic-weapon-special-abilities/*
+    mode: template
+    category: Weapon Special Abilities
+    name_prefix: Weapon Special Ability
+    strip_parenthetical: true
+    first_party_only: true
+    exclude:
+      - https://www.d20pfsrd.com/magic-items/magic-weapons/magic-weapon-special-abilities/
+
+  - pattern: https://www.d20pfsrd.com/magic-items/magic-armor/magic-armor-and-shield-special-abilities/*
+    mode: template
+    category: Armor Special Abilities
+    name_prefix: Armor Special Ability
+    strip_parenthetical: true
+    first_party_only: true
+    exclude:
+      - https://www.d20pfsrd.com/magic-items/magic-armor/magic-armor-and-shield-special-abilities/
 
   # ---------------------------------------------------------------------------
   # Feats
@@ -566,3 +647,319 @@ entries:
     exclude:
       - "*/templates/*"
       - "*/summoned-creature-*/"
+
+  # ---------------------------------------------------------------------
+  # Class feature options (title-only). The class manifests describe each
+  # feature in a paragraph; these are the option pages themselves. A page
+  # whose H1 is a bare word ("Battle", "Cloud") gets a title_suffix so the
+  # indexed title is "Battle Mystery", and alias_templates add the other
+  # phrasings a question uses ("Battle Oracle"). See docs/content-coverage-audit.md.
+  # ---------------------------------------------------------------------
+
+  # Cleric domains (depth 1) and the subdomains nested under them (depth 2)
+  - pattern: https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/*
+    mode: template
+    category: Cleric Domains
+    name_prefix: Cleric Domain
+    depth: 1
+  - pattern: https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/*
+    mode: template
+    category: Cleric Domains
+    name_prefix: Cleric Subdomain
+    title_suffix: Subdomain
+    depth: 2
+
+  # Wizard arcane schools: the classic schools, the focused schools under
+  # each, the elemental schools and their focused schools
+  - pattern: https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/*
+    mode: template
+    category: Arcane Schools
+    name_prefix: Arcane School
+    title_suffix: School
+    alias_templates: ["{name} Specialist"]
+    depth: 1
+  - pattern: https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/*
+    mode: template
+    category: Arcane Schools
+    name_prefix: Focused Arcane School
+    title_suffix: School
+    depth: 2
+  - pattern: https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/elemental-arcane-schools/*
+    mode: template
+    category: Arcane Schools
+    name_prefix: Elemental Arcane School
+    title_suffix: Elemental School
+    alias_templates: ["{name} School"]
+    depth: 1
+  - pattern: https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/elemental-arcane-schools/*
+    mode: template
+    category: Arcane Schools
+    name_prefix: Focused Elemental School
+    title_suffix: School
+    depth: 2
+  - pattern: https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-discoveries/arcane-discoveries-paizo/*
+    mode: template
+    category: Arcane Discoveries
+    name_prefix: Arcane Discovery
+    exclude_index_pages: true
+
+  # Oracle mysteries and curses
+  - pattern: https://www.d20pfsrd.com/classes/base-classes/oracle/mysteries/paizo-oracle-mysteries/*
+    mode: template
+    category: Oracle Mysteries
+    name_prefix: Oracle Mystery
+    title_suffix: Mystery
+    strip_parenthetical: true
+    alias_templates: ["{name} Oracle"]
+    exclude_index_pages: true
+  - url: https://www.d20pfsrd.com/classes/base-classes/oracle/oracle-curses/
+    mode: full
+    category: Classes
+    name: Oracle Curses
+  - pattern: https://www.d20pfsrd.com/classes/base-classes/oracle/oracle-curses/*
+    mode: template
+    category: Oracle Curses
+    name_prefix: Oracle Curse
+    title_suffix: Curse
+    strip_parenthetical: true
+    alias_templates: ["{name} Oracle Curse"]
+    exclude_index_pages: true
+
+  # Cavalier and samurai orders, inquisitions
+  - pattern: https://www.d20pfsrd.com/classes/base-classes/cavalier/orders/paizo-cavalier-orders/*
+    mode: template
+    category: Cavalier Orders
+    name_prefix: Cavalier Order
+    strip_parenthetical: true
+    exclude_index_pages: true
+  - pattern: https://www.d20pfsrd.com/classes/alternate-classes/samurai/samurai-orders/paizo-samurai-orders/*
+    mode: template
+    category: Samurai Orders
+    name_prefix: Samurai Order
+    exclude_index_pages: true
+  - pattern: https://www.d20pfsrd.com/classes/base-classes/inquisitor/inquisitions/inquistions-paizo/*
+    mode: template
+    category: Inquisitions
+    name_prefix: Inquisition
+    exclude_index_pages: true
+
+  # Bardic masterpieces and skald sagas ("Ancients' Flight (Oratory)")
+  - pattern: https://www.d20pfsrd.com/classes/core-classes/bard/bardic-masterpieces/masterpieces/*
+    mode: template
+    category: Bardic Masterpieces
+    name_prefix: Bardic Masterpiece
+    strip_parenthetical: true
+    exclude_index_pages: true
+  - pattern: https://www.d20pfsrd.com/classes/hybrid-classes/skald/skald-sagas/sagas/*
+    mode: template
+    category: Skald Sagas
+    name_prefix: Skald Saga
+    strip_parenthetical: true
+    exclude_index_pages: true
+
+  # Slayer talents, ninja tricks, unchained rogue talents
+  - pattern: https://www.d20pfsrd.com/classes/hybrid-classes/slayer/slayer-talents/paizo-slayer-talents/*
+    mode: template
+    category: Slayer Talents
+    name_prefix: Slayer Talent
+    exclude_index_pages: true
+  - pattern: https://www.d20pfsrd.com/classes/hybrid-classes/slayer/slayer-talents/paizo-slayer-talents-advanced/*
+    mode: template
+    category: Slayer Talents
+    name_prefix: Advanced Slayer Talent
+    exclude_index_pages: true
+  - pattern: https://www.d20pfsrd.com/classes/alternate-classes/ninja/ninja-tricks/paizo-ninja-tricks/*
+    mode: template
+    category: Ninja Tricks
+    name_prefix: Ninja Trick
+    exclude_index_pages: true
+  - pattern: https://www.d20pfsrd.com/classes/alternate-classes/ninja/ninja-tricks/paizo-ninja-master-tricks/*
+    mode: template
+    category: Ninja Tricks
+    name_prefix: Ninja Master Trick
+    exclude_index_pages: true
+  - pattern: https://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo-rogue-talents/*
+    mode: template
+    category: Rogue Talents
+    name_prefix: Unchained Rogue Talent
+    exclude_index_pages: true
+  - pattern: https://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents-advanced/paizo-rogue-talents-advanced/*
+    mode: template
+    category: Rogue Talents
+    name_prefix: Advanced Unchained Rogue Talent
+    exclude_index_pages: true
+
+  # Shaman spirits ("Battle" -> "Battle Spirit")
+  - pattern: https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/*
+    mode: template
+    category: Shaman Spirits
+    name_prefix: Shaman Spirit
+    title_suffix: Spirit
+    alias_templates: ["{name} Shaman Spirit"]
+    exclude_index_pages: true
+
+  # Warpriest blessings: every blessing is on the overview page
+  - url: https://www.d20pfsrd.com/classes/hybrid-classes/warpriest/blessings/
+    mode: full
+    category: Classes
+    name: Warpriest Blessings
+  - url: https://www.d20pfsrd.com/classes/hybrid-classes/warpriest/blessings/warpriest-blessings-paizo/focused-blessing/
+    mode: full
+    category: Classes
+    name: Warpriest Focused Blessings
+  - url: https://www.d20pfsrd.com/classes/hybrid-classes/warpriest/blessings/warpriest-blessings-paizo/disaster-blessings-warpriest-blessings/
+    mode: full
+    category: Classes
+    name: Warpriest Disaster Blessings
+
+  # Animal companion archetypes ("Bodyguard (Companion Archetype)")
+  - pattern: https://www.d20pfsrd.com/classes/core-classes/druid/animal-companions/animal-companion-archetypes/*
+    mode: template
+    category: Archetypes
+    name_prefix: Animal Companion Archetype
+    strip_parenthetical: true
+    title_suffix: Companion Archetype
+    alias_templates: ["{name} Animal Companion Archetype"]
+    first_party_only: true
+    exclude_index_pages: true
+    exclude:
+      - "*/animal-companion-archetypes-legendary-games/"
+      - "*/animal-companion-archetypes-by-other-publishers/"
+
+  # Single option pages that list every choice in one place
+  - url: https://www.d20pfsrd.com/classes/base-classes/witch/witch-patrons/
+    mode: full
+    category: Classes
+    name: Witch Patrons
+  - url: https://www.d20pfsrd.com/classes/base-classes/witch/witch-s-familiar/
+    mode: full
+    category: Classes
+    name: Witch's Familiar
+  - url: https://www.d20pfsrd.com/classes/core-classes/ranger/ranger-combat-styles/
+    mode: full
+    category: Classes
+    name: Ranger Combat Styles
+  - url: https://www.d20pfsrd.com/classes/core-classes/cleric/variant-channeling/
+    mode: full
+    category: Classes
+    name: Variant Channeling
+  - url: https://www.d20pfsrd.com/classes/base-classes/vampire-hunter/vampiric-foci-paizo-inc/
+    mode: full
+    category: Classes
+    name: Vampiric Foci
+  - url: https://www.d20pfsrd.com/classes/unchained-classes/summoner-unchained/eidolons-unchained/
+    mode: full
+    category: Core Rules
+    name: Unchained Eidolons
+
+  # ---------------------------------------------------------------------
+  # Occult Adventures. Lives under /alternative-rule-systems/, which the URL
+  # filter otherwise drops; scraper/filter_urls.py allow-lists this subtree.
+  # ---------------------------------------------------------------------
+  - urls:
+      - https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/kineticist/
+      - https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/medium/
+      - https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/mesmerist/
+      - https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/occultist/
+      - https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/psychic/
+      - https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/spiritualist/
+    mode: class
+    category: Classes
+    name_prefix: Class
+
+  # Paizo archetypes for the six occult classes ("paizo-llc-kineticist-archetypes")
+  - pattern: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/*/archetypes/paizo-llc-*/*
+    mode: template
+    category: Archetypes
+    name_prefix: Archetype
+    strip_parenthetical: true
+    exclude:
+      - "*/paizo-llc-*-archetypes/"
+
+  # Class options with one page per choice
+  - pattern: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/psychic/psychic-disciplines/psychic-disciplines-paizo-inc/*
+    mode: template
+    category: Psychic Disciplines
+    name_prefix: Psychic Discipline
+    title_suffix: Discipline
+    alias_templates: ["{name} Psychic Discipline"]
+    exclude_index_pages: true
+  - pattern: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/spiritualist/emotional-foci/emotional-foci-paizo-inc/*
+    mode: template
+    category: Emotional Foci
+    name_prefix: Phantom Emotional Focus
+    title_suffix: Emotional Focus
+    alias_templates: ["{name} Phantom", "{name} Focus"]
+    exclude_index_pages: true
+
+  # Class options listed on one page each
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/kineticist/infusion-wild-talents/
+    mode: full
+    category: Classes
+    name: Kineticist Infusion Wild Talents
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/kineticist/utility-wild-talents/
+    mode: full
+    category: Classes
+    name: Kineticist Utility Wild Talents
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/kineticist/kineticist-elements/kineticist-elements-paizo-inc/
+    mode: full
+    category: Classes
+    name: Kineticist Elements
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/medium/spirits/spirits-paizo-inc/
+    mode: full
+    category: Classes
+    name: Medium Legendary Spirits
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/occultist/occultist-implements/
+    mode: full
+    category: Classes
+    name: Occultist Implements
+
+  # Psychic magic and the occult rules chapters
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/psychic-magic/
+    mode: full
+    category: Core Rules
+    name: Psychic Magic
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/aura/
+    mode: full
+    category: Core Rules
+    name: Auras
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/chakras/
+    mode: full
+    category: Core Rules
+    name: Chakras
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/esoteric-planes/
+    mode: full
+    category: Core Rules
+    name: Esoteric Planes
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/ley-lines/
+    mode: full
+    category: Core Rules
+    name: Ley Lines
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/magical-possession/
+    mode: full
+    category: Core Rules
+    name: Magical Possession
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/mindscapes/
+    mode: full
+    category: Core Rules
+    name: Mindscapes
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/occult-locations/
+    mode: full
+    category: Core Rules
+    name: Occult Locations
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/occult-rewards/
+    mode: full
+    category: Core Rules
+    name: Occult Rewards
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/occult-rituals/
+    mode: full
+    category: Core Rules
+    name: Occult Rituals
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/occult-skill-unlocks/
+    mode: full
+    category: Core Rules
+    name: Occult Skill Unlocks
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/psychic-duels/
+    mode: full
+    category: Core Rules
+    name: Psychic Duels

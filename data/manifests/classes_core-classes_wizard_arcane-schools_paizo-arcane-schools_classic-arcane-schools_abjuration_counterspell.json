@@ -1,0 +1,16 @@
+{
+  "file": "counterspell.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/abjuration/counterspell/",
+  "source_name": "Focused Arcane School: Counterspell",
+  "sections": [
+    {
+      "id": "counterspell",
+      "title": "Counterspell School",
+      "anchor_heading": "# Counterspell",
+      "description": "The wizard Counterspell School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

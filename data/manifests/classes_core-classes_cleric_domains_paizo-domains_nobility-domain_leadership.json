@@ -1,0 +1,16 @@
+{
+  "file": "leadership.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/nobility-domain/leadership/",
+  "source_name": "Cleric Subdomain: Leadership",
+  "sections": [
+    {
+      "id": "leadership",
+      "title": "Leadership Subdomain",
+      "anchor_heading": "# Leadership",
+      "description": "The Leadership Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

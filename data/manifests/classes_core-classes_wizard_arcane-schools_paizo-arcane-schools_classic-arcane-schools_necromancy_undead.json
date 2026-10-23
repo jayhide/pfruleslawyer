@@ -1,0 +1,16 @@
+{
+  "file": "undead.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/necromancy/undead/",
+  "source_name": "Focused Arcane School: Undead",
+  "sections": [
+    {
+      "id": "undead",
+      "title": "Undead School",
+      "anchor_heading": "# Undead",
+      "description": "The wizard Undead School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

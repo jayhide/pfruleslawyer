@@ -1,0 +1,16 @@
+{
+  "file": "thievery.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/trickery-domain/thievery/",
+  "source_name": "Cleric Subdomain: Thievery",
+  "sections": [
+    {
+      "id": "thievery",
+      "title": "Thievery Subdomain",
+      "anchor_heading": "# Thievery",
+      "description": "The Thievery Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

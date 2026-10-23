@@ -1,0 +1,16 @@
+{
+  "file": "stars.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/void-domain/stars/",
+  "source_name": "Cleric Subdomain: Stars",
+  "sections": [
+    {
+      "id": "stars",
+      "title": "Stars Subdomain",
+      "anchor_heading": "# Stars",
+      "description": "The Stars Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

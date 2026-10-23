@@ -1,0 +1,15 @@
+{
+  "file": "evil-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/evil-domain/",
+  "source_name": "Cleric Domain: Evil Domain",
+  "sections": [
+    {
+      "id": "evil_domain",
+      "title": "Evil Domain",
+      "anchor_heading": "# Evil Domain",
+      "description": "The Evil Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "resolve.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/strength-domain/resolve/",
+  "source_name": "Cleric Subdomain: Resolve",
+  "sections": [
+    {
+      "id": "resolve",
+      "title": "Resolve Subdomain",
+      "anchor_heading": "# Resolve",
+      "description": "The Resolve Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

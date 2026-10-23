@@ -6,6 +6,7 @@ Fast unit tests that don't require external resources (database, vector store, A
 
 - `test_disambiguation.py` - Tests for title disambiguation in vector store
 - `test_preprocess_sections.py` - Tests for source name generation and suffix stripping
+- `test_config_entries.py` - Tests for the `depth` entry option, `template_options()`, and template-mode title shaping (suffix, parenthetical, footnote, aliases)
 - `test_lemmatizer.py` - Tests for lemmatizer normalization (markdown escapes, known-word lemmas, stemmer fallback)
 - `test_passages.py` - Tests for `split_into_passages()` (heading boundaries, forward merging, size limits)
 - `test_splitter.py` - Tests for deterministic manifest splitting and extractor end-heading/id matching
@@ -19,8 +20,8 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_snippets.py` - Tests for lookup-mode snippet selection (`search.snippets`)
 - `test_lookup.py` - Tests for `rag.lookup` with a fake store and a stub passage scorer
 - `test_extractive.py` - Tests for the Haiku quote tier (`search.extractive`, `snippets.apply_quotes`, `lookup_rules(extractive=True)`) with a fake Anthropic client
-
 - `test_cite.py` - Tests for cite mode (`rag.cite`): citations JSON parsing, quote verification against section text, grouping and deep links, follow-ups, with a fake Anthropic client
+
 ## Test Coverage
 
 ### test_snippets.py
@@ -45,7 +46,6 @@ Tests for `pfruleslawyer.search.extractive` and the extractive path in `rag.look
 - `TestApplyQuotes` - Quotes replace the snippet text with truncation flags; two quotes join with an ellipsis; key phrases become `answer` highlights mapped across the joined text (including a stripped leading space); a quote without a key falls back to term highlights
 - `TestLookupExtractive` - Only primary results are sent and quoted, the key phrase reaches the record as an `answer` highlight, a failed call keeps heuristic snippets, a section that fits is sent whole and loses its sub-heading
 
-### test_lookup.py
 ### test_cite.py
 
 Tests for `pfruleslawyer.rag.cite` (reuses the fake client and response helpers from `test_conversation.py`):
@@ -56,6 +56,7 @@ Tests for `pfruleslawyer.rag.cite` (reuses the fake client and response helpers 
 - `TestCiteRules` - Cite prompts are sent; non-verbatim and never-delivered sources are dropped and counted; quotes grouped by source with per-quote and per-record deep links; sections found by `search_rules` can be quoted; a follow-up fetches text for restored sections from the store; a final message without JSON is reported, not raised
 - `TestFormatCite` - CLI rendering of labels, quotes, links, not-found notes and the dropped count
 
+### test_lookup.py
 
 Tests for `pfruleslawyer.rag.lookup`:
 
@@ -84,6 +85,16 @@ Tests for `pfruleslawyer.search.vector_store` exact matching:
 
 - `TestLongestNameWins` - A title or subheading occurring only inside a longer matched name gets no credit; separate occurrences and keywords still count
 - `TestPreferMatchedSubheadingPassage` - `_prefer_matched_subheading_passages()` swaps a result's best passage to the one under a subheading the query matched, with a mocked ChromaDB collection
+
+### test_config_entries.py
+
+Tests for `pfruleslawyer.preprocessing.from_db` entry resolution and `processor.process_markdown_template`:
+
+- `TestDepth` - `url_depth_below()` counts segments below the pattern base; `depth: 1` takes the domains and `depth: 2` the subdomains; without `depth` a glob matches every level
+- `TestTemplateOptions` - Only the template title keys are picked out of an entry
+- `TestTitleHelpers` - Qualified ability tags "(Ex; Samsaran)", trailing parentheticals, footnote asterisks, suffix added once
+- `TestTemplateManifest` - Bare names get the suffix and aliases, the parenthetical goes before the suffix, an alias equal to or extending the title is dropped, default behaviour unchanged
+- `TestUnmatchedEntryUrls` - Exact `url`/`urls` that differ from the cached URL in case or trailing slash are reported
 
 ### test_preprocess_sections.py
 
@@ -138,6 +149,7 @@ Tests for `pfruleslawyer.search.reranker`:
 - `TestRerankerModelRegistry` - Model registry validation
 - `TestRerankWithJev` - Jev reranking with a mocked TypeSafe client (max of the two question nouls as score, neutral on failure, identity normalization, ms-marco fallback without an API key)
 - `TestBuildJevState` - The state object sent to Jev (question, search_query, candidate fields, passage truncation)
+- An autouse fixture drops the mocked `Reranker` singletons after each test; without it the lookup integration tests inherited a MagicMock ms-marco model when the suites ran together
 
 ## Running
 
@@ -149,6 +161,5 @@ poetry run pytest tests/unit/ -v
 
 Place tests here when:
 - Testing pure functions with no external dependencies
-- An autouse fixture drops the mocked `Reranker` singletons after each test; without it the lookup integration tests inherited a MagicMock ms-marco model when the suites ran together
 - Testing data transformations or parsing logic
 - Tests can run without database or vector index

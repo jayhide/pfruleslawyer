@@ -1,0 +1,19 @@
+{
+  "file": "dark-tapestry.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/mysteries/paizo-oracle-mysteries/dark-tapestry/",
+  "source_name": "Oracle Mystery: Dark Tapestry",
+  "sections": [
+    {
+      "id": "dark_tapestry",
+      "title": "Dark Tapestry Mystery",
+      "anchor_heading": "# Dark Tapestry",
+      "description": "The oracle Dark Tapestry Mystery: class skills, bonus spells, revelations and final revelation.",
+      "keywords": [],
+      "aliases": [
+        "Dark Tapestry Oracle"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Mysteries"
+}

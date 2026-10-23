@@ -26,6 +26,7 @@ from .from_db import (
     resolve_urls_for_entry,
     process_url,
     get_urls_to_process,
+    unmatched_entry_urls,
 )
 
 __all__ = [
@@ -53,4 +54,5 @@ __all__ = [
     "resolve_urls_for_entry",
     "process_url",
     "get_urls_to_process",
+    "unmatched_entry_urls",
 ]

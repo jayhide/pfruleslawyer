@@ -1,0 +1,19 @@
+{
+  "file": "lore.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/mysteries/paizo-oracle-mysteries/lore/",
+  "source_name": "Oracle Mystery: Lore",
+  "sections": [
+    {
+      "id": "lore",
+      "title": "Lore Mystery",
+      "anchor_heading": "# Lore",
+      "description": "The oracle Lore Mystery: class skills, bonus spells, revelations and final revelation.",
+      "keywords": [],
+      "aliases": [
+        "Lore Oracle"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Mysteries"
+}

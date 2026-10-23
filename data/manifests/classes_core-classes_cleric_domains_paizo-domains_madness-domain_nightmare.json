@@ -1,0 +1,16 @@
+{
+  "file": "nightmare.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/madness-domain/nightmare/",
+  "source_name": "Cleric Subdomain: Nightmare",
+  "sections": [
+    {
+      "id": "nightmare",
+      "title": "Nightmare Subdomain",
+      "anchor_heading": "# Nightmare",
+      "description": "The Nightmare Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

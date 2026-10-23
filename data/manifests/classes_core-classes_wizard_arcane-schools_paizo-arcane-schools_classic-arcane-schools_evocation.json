@@ -1,0 +1,19 @@
+{
+  "file": "evocation.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/evocation/",
+  "source_name": "Arcane School: Evocation",
+  "sections": [
+    {
+      "id": "evocation",
+      "title": "Evocation School",
+      "anchor_heading": "# Evocation",
+      "description": "The wizard Evocation School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Evocation Specialist"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

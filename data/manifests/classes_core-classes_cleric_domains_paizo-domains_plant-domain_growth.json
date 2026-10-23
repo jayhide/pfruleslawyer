@@ -1,0 +1,16 @@
+{
+  "file": "growth.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/plant-domain/growth/",
+  "source_name": "Cleric Subdomain: Growth",
+  "sections": [
+    {
+      "id": "growth",
+      "title": "Growth Subdomain",
+      "anchor_heading": "# Growth",
+      "description": "The Growth Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

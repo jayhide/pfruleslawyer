@@ -1,0 +1,458 @@
+{
+  "file": "blessings.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/warpriest/blessings/",
+  "sections": [
+    {
+      "id": "blessings_overview",
+      "title": "Warpriest Blessings Overview",
+      "anchor_heading": "# Blessings",
+      "description": "Explains how a warpriest chooses blessings: any two granted by his deity (or by GM approval if he has none), usually used as a standard action. Blessings that duplicate spells use warpriest level as caster level, and blessings affecting weapons and armor benefit anyone who wields or wears them. Also lists the available blessings and points to focused and disaster blessings.",
+      "keywords": [
+        "warpriest blessings",
+        "blessings overview",
+        "blessing selection",
+        "deity blessings",
+        "domain blessings",
+        "blessing standard action",
+        "blessing caster level",
+        "warpriest without a deity",
+        "blessings on weapons and armor",
+        "focused blessings",
+        "disaster blessings"
+      ],
+      "end_at_heading": "#### Air {#air}"
+    },
+    {
+      "id": "blessing_air",
+      "title": "Air Blessing",
+      "anchor_heading": "#### Air {#air}",
+      "description": "Zephyr's Gift (minor) removes range penalties and attacks of opportunity for a ranged weapon. Soaring Assault (major) grants flight and electricity damage on charges.",
+      "keywords": [
+        "air blessing",
+        "zephyr's gift",
+        "soaring assault"
+      ]
+    },
+    {
+      "id": "blessing_animal",
+      "title": "Animal Blessing",
+      "anchor_heading": "#### Animal {#animal}",
+      "description": "Animal Fury (minor) grants an ally claw or bite natural attacks. Battle Companion (major) summons an animal as summon nature's ally.",
+      "keywords": [
+        "animal blessing",
+        "animal fury",
+        "battle companion",
+        "summon nature's ally"
+      ]
+    },
+    {
+      "id": "blessing_artifice",
+      "title": "Artifice Blessing",
+      "anchor_heading": "#### Artifice {#artifice}",
+      "description": "Crafter's Wrath (minor) lets a weapon bypass hardness and DR against constructs and objects. Transfer Magic (major) moves weapon or armor special abilities and enhancement bonuses.",
+      "keywords": [
+        "artifice blessing",
+        "crafter's wrath",
+        "transfer magic"
+      ]
+    },
+    {
+      "id": "blessing_chaos",
+      "title": "Chaos Blessing",
+      "anchor_heading": "#### Chaos {#chaos}",
+      "description": "Anarchic Strike (minor) adds damage against lawful creatures and counts as chaotic. Battle Companion (major) summons a chaotic outsider or entropic animal.",
+      "keywords": [
+        "chaos blessing",
+        "anarchic strike",
+        "battle companion",
+        "entropic creature"
+      ]
+    },
+    {
+      "id": "blessing_charm",
+      "title": "Charm Blessing",
+      "anchor_heading": "#### Charm {#charm}",
+      "description": "Charming Presence (minor) gives an ally a sanctuary-like effect. Dominance Aura (major) lets you issue command effects as a swift action.",
+      "keywords": [
+        "charm blessing",
+        "charming presence",
+        "dominance aura"
+      ]
+    },
+    {
+      "id": "blessing_community",
+      "title": "Community Blessing",
+      "anchor_heading": "#### Community {#community}",
+      "description": "Communal Aid (minor) increases aid another bonus to +4. Fight as One (major) gives allies an insight bonus on attacks.",
+      "keywords": [
+        "community blessing",
+        "communal aid",
+        "fight as one",
+        "aid another"
+      ]
+    },
+    {
+      "id": "blessing_curse",
+      "title": "Curse Blessing",
+      "anchor_heading": "#### Curse {#curse}",
+      "description": "Hexing Attack (minor) curses the next target struck by a weapon. Retributive Curse (major) curses creatures that crit or use precision damage against you.",
+      "keywords": [
+        "curse blessing",
+        "hexing attack",
+        "retributive curse",
+        "bestow curse"
+      ]
+    },
+    {
+      "id": "blessing_darkness",
+      "title": "Darkness Blessing",
+      "anchor_heading": "#### Darkness {#darkness}",
+      "description": "Enshrouding Darkness (minor) grants 20% concealment to an ally. Darkened Vision (major) blinds a foe.",
+      "keywords": [
+        "darkness blessing",
+        "enshrouding darkness",
+        "darkened vision"
+      ]
+    },
+    {
+      "id": "blessing_death",
+      "title": "Death Blessing",
+      "anchor_heading": "#### Death {#death}",
+      "description": "From the Grave (minor) gives a corpse-like visage with Disguise, Intimidate, and save bonuses. Death's Touch (major) inflicts temporary negative levels.",
+      "keywords": [
+        "death blessing",
+        "from the grave",
+        "death's touch",
+        "negative level"
+      ]
+    },
+    {
+      "id": "blessing_destruction",
+      "title": "Destruction Blessing",
+      "anchor_heading": "#### Destruction {#destruction}",
+      "description": "Destructive Attacks (minor) gives an ally a morale bonus on damage. Heart of Carnage (major) improves crit confirmation and gives a chance to negate crits and sneak attacks.",
+      "keywords": [
+        "destruction blessing",
+        "destructive attacks",
+        "heart of carnage"
+      ]
+    },
+    {
+      "id": "blessing_earth",
+      "title": "Earth Blessing",
+      "anchor_heading": "#### Earth {#earth}",
+      "description": "Acid Strike (minor) adds acid damage to a weapon. Armor of Earth (major) grants DR to an ally.",
+      "keywords": [
+        "earth blessing",
+        "acid strike",
+        "armor of earth"
+      ]
+    },
+    {
+      "id": "blessing_evil",
+      "title": "Evil Blessing",
+      "anchor_heading": "#### Evil {#evil}",
+      "description": "Unholy Strike (minor) adds damage against good creatures and counts as evil. Battle Companion (major) summons an evil outsider or fiendish animal.",
+      "keywords": [
+        "evil blessing",
+        "unholy strike",
+        "battle companion",
+        "fiendish creature"
+      ]
+    },
+    {
+      "id": "blessing_fire",
+      "title": "Fire Blessing",
+      "anchor_heading": "#### Fire {#fire}",
+      "description": "Fire Strike (minor) adds fire damage to a weapon. Armor of Flame (major) grants a fire shield.",
+      "keywords": [
+        "fire blessing",
+        "fire strike",
+        "armor of flame",
+        "fire shield"
+      ]
+    },
+    {
+      "id": "blessing_glory",
+      "title": "Glory Blessing",
+      "anchor_heading": "#### Glory {#glory}",
+      "description": "Glorious Presence (minor) grants a sanctuary-like effect. Demoralizing Glory (major) lets you demoralize an opponent as a swift action after damaging it.",
+      "keywords": [
+        "glory blessing",
+        "glorious presence",
+        "demoralizing glory"
+      ]
+    },
+    {
+      "id": "blessing_godfist",
+      "title": "Godfist Blessing",
+      "anchor_heading": "#### Godfist {#godfist}",
+      "description": "Command Obedience (minor) grants a new save against enchantment effects. Tactical Readiness (major) lets allies take free actions such as a 5-foot step or drawing a weapon.",
+      "keywords": [
+        "godfist blessing",
+        "command obedience",
+        "tactical readiness"
+      ]
+    },
+    {
+      "id": "blessing_good",
+      "title": "Good Blessing",
+      "anchor_heading": "#### Good {#good}",
+      "description": "Holy Strike (minor) adds damage against evil creatures and counts as good. Battle Companion (major) summons a good outsider or celestial animal.",
+      "keywords": [
+        "good blessing",
+        "holy strike",
+        "battle companion",
+        "celestial creature"
+      ]
+    },
+    {
+      "id": "blessing_healing",
+      "title": "Healing Blessing",
+      "anchor_heading": "#### Healing {#healing}",
+      "description": "Powerful Healer (minor) empowers cure spells as a swift action. Fast Healing (major) grants fast healing 3.",
+      "keywords": [
+        "healing blessing",
+        "powerful healer",
+        "fast healing",
+        "empower cure spell"
+      ]
+    },
+    {
+      "id": "blessing_knowledge",
+      "title": "Knowledge Blessing",
+      "anchor_heading": "#### Knowledge {#knowledge}",
+      "description": "Lore Keeper (minor) gives a Knowledge result by touch. Monster Lore (major) gives an insight bonus against a creature you have learned about.",
+      "keywords": [
+        "knowledge blessing",
+        "lore keeper",
+        "monster lore"
+      ]
+    },
+    {
+      "id": "blessing_law",
+      "title": "Law Blessing",
+      "anchor_heading": "#### Law {#law}",
+      "description": "Axiomatic Strike (minor) adds damage against chaotic creatures and counts as lawful. Battle Companion (major) summons a lawful outsider or resolute animal.",
+      "keywords": [
+        "law blessing",
+        "axiomatic strike",
+        "battle companion",
+        "resolute creature"
+      ]
+    },
+    {
+      "id": "blessing_liberation",
+      "title": "Liberation Blessing",
+      "anchor_heading": "#### Liberation {#liberation}",
+      "description": "Liberation (minor) gives freedom of movement for 1 round as a swift action. Freedom's Shout (major) extends it to allies with a 30-foot aura.",
+      "keywords": [
+        "liberation blessing",
+        "freedom's shout",
+        "freedom of movement"
+      ]
+    },
+    {
+      "id": "blessing_luck",
+      "title": "Luck Blessing",
+      "anchor_heading": "#### Luck {#luck}",
+      "description": "Lucky Presence (minor) lets an ally reroll one roll. Unlucky Enemy (major) forces an adjacent opponent to reroll and take the lower result.",
+      "keywords": [
+        "luck blessing",
+        "lucky presence",
+        "unlucky enemy",
+        "reroll"
+      ]
+    },
+    {
+      "id": "blessing_madness",
+      "title": "Madness Blessing",
+      "anchor_heading": "#### Madness {#madness}",
+      "description": "Madness Supremacy (minor) swaps a fear or paralysis condition for confusion. Control Madness (major) chooses behavior for confused creatures.",
+      "keywords": [
+        "madness blessing",
+        "madness supremacy",
+        "control madness",
+        "confused"
+      ]
+    },
+    {
+      "id": "blessing_magic",
+      "title": "Magic Blessing",
+      "anchor_heading": "#### Magic {#magic}",
+      "description": "Hand of the Acolyte (minor) makes a thrown melee attack at 30 feet using Wisdom. Blessed Magic (major) casts a prepared low-level damaging spell without using a slot.",
+      "keywords": [
+        "magic blessing",
+        "hand of the acolyte",
+        "blessed magic"
+      ]
+    },
+    {
+      "id": "blessing_nobility",
+      "title": "Nobility Blessing",
+      "anchor_heading": "#### Nobility {#nobility}",
+      "description": "Inspiring Word (minor) grants a morale bonus to a creature. Lead by Example (major) grants allies a morale bonus on matching actions.",
+      "keywords": [
+        "nobility blessing",
+        "inspiring word",
+        "lead by example"
+      ]
+    },
+    {
+      "id": "blessing_plant",
+      "title": "Plant Blessing",
+      "anchor_heading": "#### Plant {#plant}",
+      "description": "Creeping Vines (minor) entangles a creature you hit. Battle Companion (major) summons an animal with the plant type.",
+      "keywords": [
+        "plant blessing",
+        "creeping vines",
+        "battle companion",
+        "entangled"
+      ]
+    },
+    {
+      "id": "blessing_protection",
+      "title": "Protection Blessing",
+      "anchor_heading": "#### Protection {#protection}",
+      "description": "Increased Defense (minor) gives sacred bonuses to saves and AC. Aura of Protection (major) gives energy resistance in a 30-foot aura.",
+      "keywords": [
+        "protection blessing",
+        "increased defense",
+        "aura of protection",
+        "energy resistance"
+      ]
+    },
+    {
+      "id": "blessing_repose",
+      "title": "Repose Blessing",
+      "anchor_heading": "#### Repose {#repose}",
+      "description": "Gentle Rest (minor) staggers or sleeps a touched creature. Back to the Grave (major) damages undead alongside healing channel energy.",
+      "keywords": [
+        "repose blessing",
+        "gentle rest",
+        "back to the grave",
+        "channel energy"
+      ]
+    },
+    {
+      "id": "blessing_rune",
+      "title": "Rune Blessing",
+      "anchor_heading": "#### Rune {#rune}",
+      "description": "Blast Rune (minor) creates an invisible damaging rune in an adjacent square. Spell-Storing Weapon (major) stores a spell in a weapon.",
+      "keywords": [
+        "rune blessing",
+        "blast rune",
+        "spell-storing weapon",
+        "spell storing"
+      ]
+    },
+    {
+      "id": "blessing_scalykind",
+      "title": "Scalykind Blessing",
+      "anchor_heading": "#### Scalykind {#scalykind}",
+      "description": "Scaly Touch (minor) grants a natural armor enhancement bonus. Serpent Fang (major) grants a venomous bite with Serpent Venom.",
+      "keywords": [
+        "scalykind blessing",
+        "scaly touch",
+        "serpent fang",
+        "serpent venom"
+      ]
+    },
+    {
+      "id": "blessing_strength",
+      "title": "Strength Blessing",
+      "anchor_heading": "#### Strength {#strength}",
+      "description": "Strength Surge (minor) gives an enhancement bonus to Strength-based rolls. Strength of Will (major) ignores armor and load movement penalties.",
+      "keywords": [
+        "strength blessing",
+        "strength surge",
+        "strength of will"
+      ]
+    },
+    {
+      "id": "blessing_sun",
+      "title": "Sun Blessing",
+      "anchor_heading": "#### Sun {#sun}",
+      "description": "Blinding Strike (minor) blinds or dazzles an opponent. Cleansing Fire (major) grants flaming or undead bane to a weapon.",
+      "keywords": [
+        "sun blessing",
+        "blinding strike",
+        "cleansing fire"
+      ]
+    },
+    {
+      "id": "blessing_travel",
+      "title": "Travel Blessing",
+      "anchor_heading": "#### Travel {#travel}",
+      "description": "Agile Feet (minor) ignores difficult terrain for 1 round. Dimensional Hop (major) teleports short distances, with extra uses for distance or passengers.",
+      "keywords": [
+        "travel blessing",
+        "agile feet",
+        "dimensional hop",
+        "teleport"
+      ]
+    },
+    {
+      "id": "blessing_trickery",
+      "title": "Trickery Blessing",
+      "anchor_heading": "#### Trickery {#trickery}",
+      "description": "Double (minor) creates an illusory double like mirror image. Greater Invisibility (major) grants invisibility for 1 round.",
+      "keywords": [
+        "trickery blessing",
+        "double",
+        "greater invisibility",
+        "mirror image"
+      ]
+    },
+    {
+      "id": "blessing_void",
+      "title": "Void Blessing",
+      "anchor_heading": "#### Void {#void}",
+      "description": "Airless Touch (minor) steals an opponent's breath. Deny Gravity (major) grants flight and environmental protection to an ally.",
+      "keywords": [
+        "void blessing",
+        "airless touch",
+        "deny gravity",
+        "life bubble"
+      ]
+    },
+    {
+      "id": "blessing_war",
+      "title": "War Blessing",
+      "anchor_heading": "#### War {#war}",
+      "description": "War Mind (minor) gives an ally a selectable tactical bonus each round. Battle Lust (major) grants vicious melee attacks and a crit confirmation bonus.",
+      "keywords": [
+        "war blessing",
+        "war mind",
+        "battle lust",
+        "vicious"
+      ]
+    },
+    {
+      "id": "blessing_water",
+      "title": "Water Blessing",
+      "anchor_heading": "#### Water {#water}",
+      "description": "Ice Strike (minor) adds cold damage to a weapon. Armor of Ice (major) grants a chill fire shield.",
+      "keywords": [
+        "water blessing",
+        "ice strike",
+        "armor of ice",
+        "chill shield"
+      ]
+    },
+    {
+      "id": "blessing_weather",
+      "title": "Weather Blessing",
+      "anchor_heading": "#### Weather {#weather}",
+      "description": "Storm Strike (minor) adds electricity damage to a weapon. Wind Barrier (major) creates a wind wall and feather fall effect around you.",
+      "keywords": [
+        "weather blessing",
+        "storm strike",
+        "wind barrier",
+        "wind wall"
+      ]
+    }
+  ],
+  "source_name": "Warpriest Blessings",
+  "category": "Classes"
+}

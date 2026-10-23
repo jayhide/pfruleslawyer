@@ -1,0 +1,16 @@
+{
+  "file": "martyr.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/nobility-domain/martyr/",
+  "source_name": "Cleric Subdomain: Martyr",
+  "sections": [
+    {
+      "id": "martyr",
+      "title": "Martyr Subdomain",
+      "anchor_heading": "# Martyr",
+      "description": "The Martyr Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

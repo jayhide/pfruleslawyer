@@ -1,0 +1,15 @@
+{
+  "file": "fate-inquisition.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/inquisitor/inquisitions/inquistions-paizo/fate-inquisition/",
+  "source_name": "Inquisition: Fate Inquisition",
+  "sections": [
+    {
+      "id": "fate_inquisition",
+      "title": "Fate Inquisition",
+      "anchor_heading": "# Fate Inquisition",
+      "description": "The inquisitor Fate Inquisition: its granted powers, as an alternative to a domain.",
+      "keywords": []
+    }
+  ],
+  "category": "Inquisitions"
+}

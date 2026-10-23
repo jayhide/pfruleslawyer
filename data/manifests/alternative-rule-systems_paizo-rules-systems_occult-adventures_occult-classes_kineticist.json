@@ -1,0 +1,328 @@
+{
+  "file": "kineticist.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/kineticist/",
+  "source_name": "Class: Kineticist",
+  "category": "Classes",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Elemental Focus (Su)](#elemental_focus_su)\n  - [Wild Talents](#wild_talents)\n  - [Burn (Ex)](#burn_ex)\n  - [Kinetic Blast (Sp)](#kinetic_blast_sp)\n  - [Gather Power (Su)](#gather_power_su)\n  - [Infusion (Su)](#infusion_su)\n  - [Elemental Defense (Su)](#elemental_defense_su)\n  - [Elemental Overflow (Ex)](#elemental_overflow_ex)\n  - [Infusion Specialization (Ex)](#infusion_specialization_ex)\n  - [Metakinesis (Su)](#metakinesis_su)\n  - [Internal Buffer (Su)](#internal_buffer_su)\n  - [Expanded Element (Su)](#expanded_element_su)\n  - [Supercharge (Su)](#supercharge_su)\n  - [Composite Specialization (Su)](#composite_specialization_su)\n  - [Metakinetic Master (Su)](#metakinetic_master_su)\n  - [Omnikinesis (Su)](#omnikinesis_su)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
+  "sections": [
+    {
+      "id": "kineticist_overview",
+      "title": "Kineticist (Class Overview)",
+      "anchor_heading": "# Kineticist",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Overview of the Kineticist class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "kineticist",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "kineticist_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Kineticist)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Kineticists are proficient with all simple weapons and light armor, but not with shields.",
+      "keywords": [
+        "kineticist proficiencies",
+        "simple weapons",
+        "light armor",
+        "no shields",
+        "shield proficiency",
+        "armor proficiency",
+        "starting proficiencies"
+      ]
+    },
+    {
+      "id": "kineticist_elemental_focus_su",
+      "title": "Elemental Focus (Su) (Kineticist)",
+      "anchor_heading": "#### Elemental Focus (Su) {#elemental_focus_su}",
+      "description": "At 1st level the kineticist picks a primary element (aether, air, earth, fire, water). It grants access to that element's wild talents and class skills, plus the element's basic utility wild talent as a bonus talent.",
+      "keywords": [
+        "elemental focus",
+        "primary element",
+        "kineticist element choice",
+        "basic telekinesis",
+        "basic aerokinesis",
+        "basic geokinesis",
+        "basic pyrokinesis",
+        "basic hydrokinesis",
+        "element class skills",
+        "aether",
+        "Ethereal Plane",
+        "bonus wild talent"
+      ]
+    },
+    {
+      "id": "kineticist_wild_talents",
+      "title": "Wild Talents (Kineticist)",
+      "anchor_heading": "#### Wild Talents {#wild_talents}",
+      "description": "Wild talents are at-will spell-like or supernatural abilities that take a standard action unless noted. They have effective spell levels, save DCs of 10 + effective spell level + Con modifier, and the kineticist gains a new utility talent every 2 levels and can swap some at 6th, 10th and 16th.",
+      "keywords": [
+        "wild talent",
+        "utility wild talent",
+        "effective spell level",
+        "wild talent save DC",
+        "Constitution concentration check",
+        "elemental descriptor",
+        "universal wild talents",
+        "retrain wild talent",
+        "replace wild talent",
+        "kinetic blast effective spell level",
+        "wild talent prerequisites",
+        "double spell level"
+      ]
+    },
+    {
+      "id": "kineticist_burn_ex",
+      "title": "Burn (Ex) (Kineticist)",
+      "anchor_heading": "#### Burn (Ex) {#burn_ex}",
+      "description": "The kineticist can accept burn, taking 1 nonlethal damage per character level per point, to power stronger wild talents. Burn per round is capped (1, rising to 2 at 6th and +1 every 3 levels), total burn is capped at 3 + Con modifier, and it is removed by a full night's rest.",
+      "keywords": [
+        "burn",
+        "accept burn",
+        "nonlethal damage from burn",
+        "burn limit per round",
+        "maximum burn 3 + Con",
+        "burn cost",
+        "full night's rest",
+        "remove burn",
+        "healing burn damage",
+        "forced burn",
+        "kineticist nonlethal damage"
+      ]
+    },
+    {
+      "id": "kineticist_kinetic_blast_sp",
+      "title": "Kinetic Blast (Sp) (Kineticist)",
+      "anchor_heading": "#### Kinetic Blast (Sp) {#kinetic_blast_sp}",
+      "description": "A standard-action ranged blast (30 ft.) chosen from simple blasts of her element, either physical or energy, with damage scaling by level and Con modifier. Includes rules for composite blasts, spell resistance, swarms, counterspelling, and interaction with feats like Weapon Focus and Vital Strike.",
+      "keywords": [
+        "kinetic blast",
+        "simple blast",
+        "composite blast",
+        "physical blast",
+        "energy blast",
+        "blast damage",
+        "ranged touch attack",
+        "30 feet range",
+        "Weapon Focus kinetic blast",
+        "Vital Strike",
+        "spell resistance blast",
+        "swarm damage",
+        "counterspell kinetic blast",
+        "damage reduction magic",
+        "free hand",
+        "1d6+1",
+        "force damage"
+      ]
+    },
+    {
+      "id": "kineticist_gather_power_su",
+      "title": "Gather Power (Su) (Kineticist)",
+      "anchor_heading": "#### Gather Power (Su) {#gather_power_su}",
+      "description": "With both hands free, a kineticist gathers power as a move action (or for a full round) to reduce the burn cost of a blast wild talent by 1 (or 2 / 3 with the full-round option). Taking damage while gathering requires a concentration check or she suffers burn.",
+      "keywords": [
+        "gather power",
+        "reduce burn cost",
+        "move action",
+        "full round gather",
+        "loud visible display",
+        "20-foot radius",
+        "concentration check gather power",
+        "wild surge",
+        "reduce infusion cost",
+        "reduce metakinesis cost",
+        "omnikinesis gather power",
+        "both hands free",
+        "gather power FAQ"
+      ]
+    },
+    {
+      "id": "kineticist_infusion_su",
+      "title": "Infusion (Su) (Kineticist)",
+      "anchor_heading": "#### Infusion (Su) {#infusion_su}",
+      "description": "The kineticist learns infusions (substance and form) that modify her kinetic blasts, adding burn cost. She can apply one form and one substance infusion per blast, with save DCs based on the blast's effective spell level, and form infusions use Dexterity.",
+      "keywords": [
+        "infusion",
+        "form infusion",
+        "substance infusion",
+        "associated blasts",
+        "infusion burn cost",
+        "infusion save DC",
+        "Dexterity DC form infusion",
+        "replace infusion",
+        "multiple infusions",
+        "infusion saving throw order",
+        "kinetic blast modification",
+        "infusion wild talent"
+      ]
+    },
+    {
+      "id": "kineticist_elemental_defense_su",
+      "title": "Elemental Defense (Su) (Kineticist)",
+      "anchor_heading": "#### Elemental Defense (Su) {#elemental_defense_su}",
+      "description": "At 2nd level the kineticist gains her element's defensive wild talent. Defensive talents of expanded elements require the expanded defense utility wild talent.",
+      "keywords": [
+        "elemental defense",
+        "defensive wild talent",
+        "defense wild talent",
+        "expanded defense",
+        "kineticist defense",
+        "element defense",
+        "2nd level kineticist"
+      ]
+    },
+    {
+      "id": "kineticist_elemental_overflow_ex",
+      "title": "Elemental Overflow (Ex) (Kineticist)",
+      "anchor_heading": "#### Elemental Overflow (Ex) {#elemental_overflow_ex}",
+      "description": "While she has burn, the kineticist gains attack bonus equal to her burn (max +1 per 3 levels) and double that to blast damage. At 6th, 11th and 16th level, higher burn thresholds grant escalating size bonuses to physical ability scores and a chance to ignore critical hits and sneak attacks.",
+      "keywords": [
+        "elemental overflow",
+        "burn attack bonus",
+        "burn damage bonus",
+        "size bonus physical ability scores",
+        "ignore critical hit",
+        "ignore sneak attack",
+        "5% per burn",
+        "suppress overflow",
+        "3 points of burn",
+        "5 points of burn",
+        "7 points of burn",
+        "Strength Dexterity Constitution bonus",
+        "visual effects of burn"
+      ]
+    },
+    {
+      "id": "kineticist_infusion_specialization_ex",
+      "title": "Infusion Specialization (Ex) (Kineticist)",
+      "anchor_heading": "#### Infusion Specialization (Ex) {#infusion_specialization_ex}",
+      "description": "Reduces the combined burn cost of infusions used with a blast by 1 at 5th level, increasing by 1 more at 8th, 11th, 14th, 17th and 20th level, to a minimum of 0.",
+      "keywords": [
+        "infusion specialization",
+        "reduce infusion burn cost",
+        "infusion burn reduction",
+        "combined burn cost of infusions",
+        "5th level kineticist",
+        "8th 11th 14th 17th 20th"
+      ]
+    },
+    {
+      "id": "kineticist_metakinesis_su",
+      "title": "Metakinesis (Su) (Kineticist)",
+      "anchor_heading": "#### Metakinesis (Su) {#metakinesis_su}",
+      "description": "Lets the kineticist apply metamagic to kinetic blasts by accepting burn: empower (1 burn, 5th), maximize (2, 9th), quicken (3, 13th), and a double blast with one action (4, 17th).",
+      "keywords": [
+        "metakinesis",
+        "empower kinetic blast",
+        "maximize kinetic blast",
+        "quicken kinetic blast",
+        "double kinetic blast",
+        "metamagic burn",
+        "Empower Spell",
+        "Maximize Spell",
+        "Quicken Spell",
+        "two blasts one action",
+        "swift action blast",
+        "metakinesis burn cost"
+      ]
+    },
+    {
+      "id": "kineticist_internal_buffer_su",
+      "title": "Internal Buffer (Su) (Kineticist)",
+      "anchor_heading": "#### Internal Buffer (Su) {#internal_buffer_su}",
+      "description": "At 6th level the kineticist can store burn points in an internal buffer (max 1, then 2 at 11th, 3 at 16th) by accepting burn as a full-round action, and later spend them to avoid accepting burn, bypassing the per-turn burn limit and not triggering elemental overflow.",
+      "keywords": [
+        "internal buffer",
+        "store burn",
+        "buffer points",
+        "avoid accepting burn",
+        "full-round action buffer",
+        "exceed burn limit per turn",
+        "buffer elemental overflow",
+        "utility talent burn buffer",
+        "6th level kineticist"
+      ]
+    },
+    {
+      "id": "kineticist_expanded_element_su",
+      "title": "Expanded Element (Su) (Kineticist)",
+      "anchor_heading": "#### Expanded Element (Su) {#expanded_element_su}",
+      "description": "At 7th and 15th level the kineticist gains a new element or deepens her existing one, gaining a simple blast, composite blasts, and the basic talent, with her level treated as 4 lower for the new element's talents. Taking her primary element twice grants +1 to attack, damage, caster level, and DCs.",
+      "keywords": [
+        "expanded element",
+        "second element",
+        "new element",
+        "composite blasts access",
+        "expanded element primary element",
+        "+1 attack damage caster level DC",
+        "7th level kineticist",
+        "15th level kineticist",
+        "expanded defense",
+        "Elemental Knowledge feat",
+        "level 4 lower expanded element",
+        "extra infusion or utility talent"
+      ]
+    },
+    {
+      "id": "kineticist_supercharge_su",
+      "title": "Supercharge (Su) (Kineticist)",
+      "anchor_heading": "#### Supercharge (Su) {#supercharge_su}",
+      "description": "At 11th level, gather power reduces burn by 2 as a move action or by 3 when gathered for a full round.",
+      "keywords": [
+        "supercharge",
+        "gather power improvement",
+        "reduce burn by 2",
+        "reduce burn by 3",
+        "11th level kineticist",
+        "move action gather power",
+        "full round gather power"
+      ]
+    },
+    {
+      "id": "kineticist_composite_specialization_su",
+      "title": "Composite Specialization (Su) (Kineticist)",
+      "anchor_heading": "#### Composite Specialization (Su) {#composite_specialization_su}",
+      "description": "At 16th level the kineticist reduces the burn cost of all composite blasts by 1, to a minimum of 0.",
+      "keywords": [
+        "composite specialization",
+        "composite blast burn cost",
+        "reduce composite burn",
+        "16th level kineticist",
+        "composite blast cost reduction"
+      ]
+    },
+    {
+      "id": "kineticist_metakinetic_master_su",
+      "title": "Metakinetic Master (Su) (Kineticist)",
+      "anchor_heading": "#### Metakinetic Master (Su) {#metakinetic_master_su}",
+      "description": "At 19th level the kineticist chooses one type of metakinesis (e.g. empower or quicken) and reduces its burn cost by 1, to a minimum of 0.",
+      "keywords": [
+        "metakinetic master",
+        "reduce metakinesis burn",
+        "metakinesis cost reduction",
+        "choose empower quicken maximize double",
+        "19th level kineticist"
+      ]
+    },
+    {
+      "id": "kineticist_omnikinesis_su",
+      "title": "Omnikinesis (Su) (Kineticist)",
+      "anchor_heading": "#### Omnikinesis (Su) {#omnikinesis_su}",
+      "description": "At 20th level the kineticist can use any blast wild talent she doesn't know for 1 extra burn, or spend 1 burn as a standard action to swap any wild talent for another of the same category for 24 hours, ignoring elemental restrictions.",
+      "keywords": [
+        "omnikinesis",
+        "use any blast",
+        "swap wild talents",
+        "change wild talent for 24 hours",
+        "unknown blast extra burn",
+        "ignore elemental requirements",
+        "20th level kineticist",
+        "capstone",
+        "standard action swap talent"
+      ]
+    }
+  ]
+}

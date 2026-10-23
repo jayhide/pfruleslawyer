@@ -109,7 +109,7 @@ Turning thinking off was measured and made no latency difference on Haiku 5.5, s
 
 Sections from categories with `semantic_weight: 0` (spells, feats, archetypes, monsters) are in `sections.json` only and are reached through title matching.
 
-A section's `title_index` keys are its title, its anchor heading when that differs, and any `aliases` listed in its manifest (monster pages: "Nalfeshnee Demon", "Barbazu"; see `src/pfruleslawyer/preprocessing/CLAUDE.md`). Aliases are index keys only; results still carry the section's title.
+A section's `title_index` keys are its title, its anchor heading when that differs, and any `aliases` listed in its manifest (monster pages: "Nalfeshnee Demon", "Barbazu"; class option pages: "Battle Oracle" for the Battle mystery; see `src/pfruleslawyer/preprocessing/CLAUDE.md`). Aliases are index keys only; results still carry the section's title. A section with `index_anchor: false` in its manifest skips the anchor key: template sections whose title qualifies a bare page name ("Battle Spirit", "Cloud Subdomain", "Air Elemental School") set it, since indexing the H1 "Battle" would make that word a title key again.
 
 ## Precomputed Lemmatized Indices
 

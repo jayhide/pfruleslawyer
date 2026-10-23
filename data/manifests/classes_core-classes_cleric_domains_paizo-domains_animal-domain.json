@@ -1,0 +1,15 @@
+{
+  "file": "animal-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/animal-domain/",
+  "source_name": "Cleric Domain: Animal Domain",
+  "sections": [
+    {
+      "id": "animal_domain",
+      "title": "Animal Domain",
+      "anchor_heading": "# Animal Domain",
+      "description": "The Animal Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

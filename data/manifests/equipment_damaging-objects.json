@@ -1,0 +1,121 @@
+{
+  "file": "damaging-objects.md",
+  "source_path": "https://www.d20pfsrd.com/equipment/damaging-objects/",
+  "sections": [
+    {
+      "id": "object_hardness_and_hit_points_tables",
+      "title": "Object Hardness and Hit Points Tables",
+      "anchor_heading": "# Damaging Objects",
+      "description": "Opening of the Damaging Objects rules with the reference tables: common armor, weapon and shield hardness and hit points (light blade 10/2, armor hardness special with hp = armor bonus x 5, +2 hardness and +10 hp per +1 enhancement bonus); size and Armor Class of objects; substance hardness and hit points per inch of thickness (glass, paper, rope, ice, leather, wood 5/10, stone 8/15, iron or steel 10/30, mithral 15/30, adamantine 20/40); object hardness, hit points and Break DC for ropes, doors, chests, walls, chains, manacles and iron doors; DCs to break or burst items including hold portal and arcane lock adjustments; and the order in which items are affected by magical attacks.",
+      "keywords": [
+        "hardness",
+        "object hit points",
+        "hardness table",
+        "substance hardness",
+        "wooden door hardness",
+        "iron door",
+        "break DC",
+        "burst rope bonds",
+        "bend iron bars",
+        "manacles",
+        "adamantine hardness",
+        "mithral hardness",
+        "items affected by magical attacks",
+        "size and AC of objects",
+        "hold portal",
+        "arcane lock"
+      ],
+      "end_at_heading": "## Breaking and Entering {#breaking_and_entering}"
+    },
+    {
+      "id": "smashing_an_object_ac_hardness",
+      "title": "Smashing an Object: Armor Class, Hardness, and Hit Points",
+      "anchor_heading": "### Smashing an Object {#smashing_an_object}",
+      "description": "How to smash an object with a slashing or bludgeoning weapon using sunder. Covers object AC (size modifier, Dex 0, extra -2 penalty, full-round aim), hardness, hit points, the broken condition at half hp. The hardness and hit point tables themselves are in the Object Hardness and Hit Points Tables section.",
+      "keywords": [
+        "smash object",
+        "sunder object",
+        "object AC",
+        "hardness",
+        "object hit points",
+        "broken condition",
+        "size and AC of objects",
+        "substance hardness",
+        "object hardness table",
+        "weapon hardness"
+      ]
+    },
+    {
+      "id": "damage_modifiers_for_objects",
+      "title": "Damage Types and Special Modifiers Against Objects",
+      "anchor_heading": "#### Energy Attacks {#energy_attacks}",
+      "description": "How different attacks affect objects: energy attacks and ranged weapons deal half damage before hardness, ineffective weapons, immunity to nonlethal damage and critical hits, magic item enhancement bonus raising hardness and hp, vulnerability to certain attacks.",
+      "keywords": [
+        "energy damage objects",
+        "half damage",
+        "ranged weapon damage objects",
+        "ineffective weapons",
+        "nonlethal immunity",
+        "critical hit immunity",
+        "enchanted item hardness",
+        "object vulnerability"
+      ]
+    },
+    {
+      "id": "damaged_objects_and_repair",
+      "title": "Damaged Objects and Repair",
+      "anchor_heading": "#### Damaged Objects {#damaged_objects}",
+      "description": "A damaged object remains functional but broken until hp reach 0 and it is destroyed; repair with Craft, make whole or mending.",
+      "keywords": [
+        "damaged object",
+        "repair object",
+        "destroyed object",
+        "make whole",
+        "mending"
+      ]
+    },
+    {
+      "id": "object_saving_throws",
+      "title": "Saving Throws for Objects",
+      "anchor_heading": "#### Saving Throws {#saving_throws}",
+      "description": "Saving throws for magic items, unattended non-magical items, and attended items. Includes which carried items are harmed on a natural 1, and the Items Affected by Magical Attacks table.",
+      "keywords": [
+        "item saving throw",
+        "magic item save",
+        "unattended item",
+        "attended item",
+        "natural 1 item damaged",
+        "items affected by magical attacks"
+      ]
+    },
+    {
+      "id": "animated_objects_ac",
+      "title": "Animated Objects",
+      "anchor_heading": "#### Animated Objects {#animated_objects}",
+      "description": "Animated objects count as creatures for determining Armor Class rather than inanimate objects.",
+      "keywords": [
+        "animated object",
+        "animated object AC"
+      ]
+    },
+    {
+      "id": "breaking_items",
+      "title": "Breaking Items (Strength Checks)",
+      "anchor_heading": "### Breaking Items {#breaking_items}",
+      "description": "Breaking or bursting objects with a Strength check against a Break DC instead of dealing damage. Includes the DC table, hold portal and arcane lock adjustments, broken item DC reduction, size modifiers to checks, and crowbars/rams.",
+      "keywords": [
+        "break DC",
+        "burst bonds",
+        "Strength check to break",
+        "break down door",
+        "bend iron bars",
+        "crowbar",
+        "portable ram",
+        "arcane lock",
+        "hold portal"
+      ]
+    }
+  ],
+  "source_name": "Damaging Objects",
+  "category": "Core Rules"
+}

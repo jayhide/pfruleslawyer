@@ -1,0 +1,16 @@
+{
+  "file": "arson.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/fire-domain/arson/",
+  "source_name": "Cleric Subdomain: Arson",
+  "sections": [
+    {
+      "id": "arson",
+      "title": "Arson Subdomain",
+      "anchor_heading": "# Arson",
+      "description": "The Arson Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

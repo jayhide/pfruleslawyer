@@ -1,0 +1,16 @@
+{
+  "file": "legend-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/glory-domain/legend-subdomain/",
+  "source_name": "Cleric Subdomain: Legend",
+  "sections": [
+    {
+      "id": "legend_subdomain",
+      "title": "Legend Subdomain",
+      "anchor_heading": "# Legend",
+      "description": "The Legend Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

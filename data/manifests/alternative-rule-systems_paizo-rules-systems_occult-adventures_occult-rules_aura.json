@@ -1,0 +1,94 @@
+{
+  "file": "aura.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/aura/",
+  "sections": [
+    {
+      "id": "auras_overview",
+      "title": "Auras Overview",
+      "anchor_heading": "# Auras",
+      "description": "Introduction to auras: the vital force (ki), chakras, and how a creature's aura is composed of health, alignment, emotion, and magic auras. Mentions analyze aura and read aura as ways to assess an aura.",
+      "keywords": [
+        "aura",
+        "ki",
+        "chakras",
+        "analyze aura",
+        "read aura",
+        "vital force"
+      ]
+    },
+    {
+      "id": "alignment_aura",
+      "title": "Alignment Aura",
+      "anchor_heading": "### Alignment Aura {#alignment_aura}",
+      "description": "How an alignment aura reflects a creature's beliefs, appears on objects and locations attuned to an alignment, and how its strength depends on Hit Dice or caster level.",
+      "keywords": [
+        "alignment aura",
+        "aura strength",
+        "Hit Dice",
+        "caster level",
+        "detect alignment"
+      ]
+    },
+    {
+      "id": "emotion_aura",
+      "title": "Emotion Aura",
+      "anchor_heading": "### Emotion Aura {#emotion_aura}",
+      "description": "How an emotion aura reveals a creature's disposition through the emotional spectrum, and its presence or absence on objects, intelligent items, and undead.",
+      "keywords": [
+        "emotion aura",
+        "emotional spectrum",
+        "undead aura",
+        "intelligent magic items"
+      ]
+    },
+    {
+      "id": "health_aura",
+      "title": "Health Aura",
+      "anchor_heading": "### Health Aura {#health_aura}",
+      "description": "The health aura as a representation of vital force, and what it reveals about wounds, poison, disease, and conditions such as confused, dying, or unconscious.",
+      "keywords": [
+        "health aura",
+        "vital force",
+        "chakras",
+        "wounded",
+        "poisoned",
+        "diseased"
+      ]
+    },
+    {
+      "id": "magic_aura",
+      "title": "Magic Aura",
+      "anchor_heading": "### Magic Aura {#magic_aura}",
+      "description": "Magic auras from external effects or inherent supernatural abilities, targeting individual effects within an aura, and auras that force saving throws such as frightful presence.",
+      "keywords": [
+        "magic aura",
+        "supernatural ability",
+        "frightful presence",
+        "detect magic",
+        "dispel"
+      ]
+    },
+    {
+      "id": "the_emotional_spectrum",
+      "title": "The Emotional Spectrum",
+      "anchor_heading": "### The Emotional Spectrum {#the_emotional_spectrum}",
+      "description": "List of aura colors and the emotions they signify: anger, deceit, faith, fear, flexibility, greed, hatred, intellect, love, melancholy, passion, and pride.",
+      "keywords": [
+        "emotional spectrum",
+        "aura colors",
+        "anger",
+        "deceit",
+        "faith",
+        "fear",
+        "greed",
+        "hatred",
+        "love",
+        "melancholy",
+        "passion",
+        "pride"
+      ]
+    }
+  ],
+  "source_name": "Auras",
+  "category": "Core Rules"
+}

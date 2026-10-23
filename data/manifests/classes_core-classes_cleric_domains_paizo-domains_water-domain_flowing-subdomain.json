@@ -1,0 +1,16 @@
+{
+  "file": "flowing-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/water-domain/flowing-subdomain/",
+  "source_name": "Cleric Subdomain: Flowing",
+  "sections": [
+    {
+      "id": "flowing_subdomain",
+      "title": "Flowing Subdomain",
+      "anchor_heading": "# Flowing",
+      "description": "The Flowing Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

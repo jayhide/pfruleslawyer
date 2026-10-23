@@ -1,0 +1,175 @@
+{
+  "file": "magic-items.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/",
+  "sections": [
+    {
+      "id": "magic_items_and_detect_magic",
+      "title": "Magic Items and Detect Magic",
+      "anchor_heading": "## Magic Items and Detect Magic {#magic_items_and_detect_magic}",
+      "description": "How detect magic determines a magic item's school of magic, default schools by item nature, and the random magic item generation table (minor/medium/major).",
+      "keywords": [
+        "detect magic",
+        "aura school",
+        "item school",
+        "random magic item generation",
+        "minor medium major items",
+        "default school"
+      ]
+    },
+    {
+      "id": "using_items",
+      "title": "Using Items (Activation Methods)",
+      "anchor_heading": "## Using Items {#using_items}",
+      "description": "How magic items are activated: spell completion, spell trigger, command word, and use activated; action types, attacks of opportunity, and identifying command words.",
+      "keywords": [
+        "activate magic item",
+        "spell completion",
+        "spell trigger",
+        "command word",
+        "use activated",
+        "standard action",
+        "attacks of opportunity",
+        "continuous items"
+      ]
+    },
+    {
+      "id": "size_and_magic_items",
+      "title": "Size and Magic Items",
+      "anchor_heading": "## Size and Magic Items {#size_and_magic_items}",
+      "description": "Magic clothing and jewelry adjust to wearers; random size chances for armor and weapons.",
+      "keywords": [
+        "magic item size",
+        "armor and weapon sizes",
+        "adjustable items",
+        "race-specific items"
+      ]
+    },
+    {
+      "id": "magic_items_slots",
+      "title": "Magic Item Slots",
+      "anchor_heading": "## Magic Items Slots {#magic_items_slots}",
+      "description": "Explains the body slots (armor, belts, body, chest, eyes, feet, hands, head, headband, neck, rings, shield, shoulders, wrists) where a humanoid can wear magic items, and which kinds of items fit each. Only one item per slot works (two rings), extra items have no effect, and slotless items can be carried or possessed without using a slot.",
+      "keywords": [
+        "Magic Item Slots",
+        "body slots",
+        "slotless items",
+        "armor slot",
+        "belt slot",
+        "body slot",
+        "chest slot",
+        "eyes slot",
+        "feet slot",
+        "hands slot",
+        "head slot",
+        "headband slot",
+        "neck slot",
+        "ring slot",
+        "two rings",
+        "shield slot",
+        "shoulders slot",
+        "wrists slot",
+        "worn magic items",
+        "additional items have no effect"
+      ],
+      "end_at_heading": "### Magic Item Slots for Animals {#magic_item_slots_for_animals}"
+    },
+    {
+      "id": "magic_item_slots_for_animals",
+      "title": "Magic Item Slots for Animals",
+      "anchor_heading": "### Magic Item Slots for Animals {#magic_item_slots_for_animals}",
+      "description": "Which magic item slots animal companions, familiars, and non-humanoid creatures can use by body type, plus grasp/carry ability, with table of body types.",
+      "keywords": [
+        "animal companion magic items",
+        "familiar magic items",
+        "body type",
+        "grasp carry",
+        "saddle",
+        "horseshoes",
+        "avian",
+        "quadruped",
+        "serpentine",
+        "piscine"
+      ]
+    },
+    {
+      "id": "saving_throws_against_magic_item_powers",
+      "title": "Saving Throws Against Magic Item Powers",
+      "anchor_heading": "## Saving Throws Against Magic Item Powers {#saving_throws_against_magic_item_powers}",
+      "description": "Save DC for spells and spell-like effects from magic items, with staves as exception.",
+      "keywords": [
+        "magic item save DC",
+        "saving throw DC",
+        "staff save DC",
+        "spell level DC",
+        "minimum ability score"
+      ]
+    },
+    {
+      "id": "damaging_magic_items",
+      "title": "Damaging and Repairing Magic Items",
+      "anchor_heading": "## Damaging Magic Items {#damaging_magic_items}",
+      "description": "When magic items make saving throws, their save bonus, how they take damage, broken condition, and repairing magic items (cost, time, make whole).",
+      "keywords": [
+        "magic item saving throw",
+        "item save bonus",
+        "broken condition",
+        "destroyed magic item",
+        "intelligent items",
+        "repairing magic items",
+        "make whole",
+        "damage to magic items"
+      ]
+    },
+    {
+      "id": "charges_doses_and_multiple_uses",
+      "title": "Charges, Doses, and Multiple Uses; Recharging",
+      "anchor_heading": "## Charges, Doses, and Multiple Uses {#charges_doses_and_multiple_uses}",
+      "description": "Charged items like wands and staves: maximum charges, random charges found, pricing for partially used items, and why/how wand recharging is not allowed by default.",
+      "keywords": [
+        "charges",
+        "wand charges",
+        "staff charges",
+        "recharging",
+        "recharge wand",
+        "partially used item",
+        "doses",
+        "item creation feats"
+      ]
+    },
+    {
+      "id": "purchasing_magic_items",
+      "title": "Purchasing Magic Items",
+      "anchor_heading": "## Purchasing Magic Items {#purchasing_magic_items}",
+      "description": "Guidelines for determining magic items available for sale by community size, base value, low/high magic campaigns, and the Available Magic Items table.",
+      "keywords": [
+        "purchasing magic items",
+        "available magic items",
+        "community size",
+        "base value",
+        "settlement magic items",
+        "low magic campaign",
+        "buy magic items"
+      ]
+    },
+    {
+      "id": "magic_item_descriptions",
+      "title": "Magic Item Descriptions (Stat Block Entries)",
+      "anchor_heading": "## Magic Item Descriptions {#magic_item_descriptions}",
+      "description": "Explanation of magic item entry format: aura, caster level, slot, price, weight, description, construction, requirements, cost, and cooperative item creation; AC/hardness/hp for items.",
+      "keywords": [
+        "aura",
+        "caster level",
+        "slot",
+        "price",
+        "weight",
+        "construction",
+        "requirements",
+        "cost",
+        "item creation prerequisites",
+        "magic item AC hardness"
+      ]
+    }
+  ],
+  "source_name": "Magic Items (Overview and Rules)",
+  "category": "Core Rules"
+}

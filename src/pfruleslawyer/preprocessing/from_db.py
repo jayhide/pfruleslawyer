@@ -19,6 +19,7 @@ from .processor import (
     process_markdown_faq,
     process_markdown_class,
     process_markdown_race,
+    strip_markdown_footnote,
 )
 
 # Default paths relative to project root
@@ -100,6 +101,22 @@ def is_index_page(url: str, pattern: str) -> bool:
     return False
 
 
+def url_depth_below(url: str, pattern: str) -> int:
+    """Number of path segments in url beyond the pattern's base (before its first *).
+
+    ``.../paizo-domains/air-domain/`` is depth 1 under ``.../paizo-domains/*``
+    and ``.../paizo-domains/air-domain/cloud/`` is depth 2. A glob ``*``
+    matches across slashes, so an entry uses ``depth`` to take only one level
+    of a folder (the domains, not the subdomains nested under them).
+    """
+    base = pattern.split("*")[0].rstrip("/")
+    rest = url.rstrip("/")
+    if not rest.startswith(base):
+        return -1
+    rest = rest[len(base):].strip("/")
+    return len(rest.split("/")) if rest else 0
+
+
 def matches_relative_exclude(url: str, exclude_pattern: str) -> bool:
     """Check if URL matches a relative exclude pattern.
 
@@ -152,6 +169,7 @@ def resolve_urls_for_entry(entry: dict, all_urls: list[str]) -> list[tuple[str, 
         pattern = entry["pattern"]
         exclude_list = entry.get("exclude", [])
         exclude_index = entry.get("exclude_index_pages", False)
+        depth = entry.get("depth")
 
         # Separate full URL excludes from relative pattern excludes
         full_url_excludes = set()
@@ -174,6 +192,10 @@ def resolve_urls_for_entry(entry: dict, all_urls: list[str]) -> list[tuple[str, 
             if exclude_index and is_index_page(url, pattern):
                 continue
 
+            # Depth: exactly this many path segments beyond the pattern base
+            if depth is not None and url_depth_below(url, pattern) != depth:
+                continue
+
             # Check relative excludes
             excluded = False
             for rel_exc in relative_excludes:
@@ -189,6 +211,14 @@ def resolve_urls_for_entry(entry: dict, all_urls: list[str]) -> list[tuple[str, 
 
 # Entry options that look inside the cached page rather than at its URL
 CONTENT_FILTER_KEYS = ("first_party_only", "require_statblock")
+
+# Entry options that shape the title of a template-mode section
+TEMPLATE_OPTION_KEYS = ("title_suffix", "strip_parenthetical", "alias_templates")
+
+
+def template_options(entry: dict) -> dict:
+    """The template-mode title options an entry sets (see process_markdown_template)."""
+    return {k: entry[k] for k in TEMPLATE_OPTION_KEYS if k in entry}
 
 
 def passes_content_filters(entry: dict, html: str | None, markdown: str | None) -> bool:
@@ -242,7 +272,8 @@ def process_url(
     timeout: float = 300.0,
     verbose: bool = False,
     dry_run: bool = False,
-    modifier: MarkdownModifier | None = None
+    modifier: MarkdownModifier | None = None,
+    options: dict | None = None,
 ) -> bool:
     """Process a single URL and save its manifest.
 
@@ -260,6 +291,8 @@ def process_url(
         verbose: Print detailed progress
         dry_run: Preview without making API calls
         modifier: MarkdownModifier instance for applying transformations
+        options: Template-mode title options from the entry
+            (title_suffix, strip_parenthetical, alias_templates)
 
     Returns:
         True if successful, False otherwise
@@ -290,7 +323,7 @@ def process_url(
             manifest = process_markdown_full(client, markdown, url, model, timeout)
         elif mode == "template":
             # No LLM call - pure template-based processing
-            manifest = process_markdown_template(markdown, url, category)
+            manifest = process_markdown_template(markdown, url, category, **(options or {}))
         elif mode == "faq":
             # No LLM call - pure Python parsing for FAQ Q&A pairs
             manifest = process_markdown_faq(markdown, url, source_name or "Paizo FAQ")
@@ -311,7 +344,7 @@ def process_url(
             manifest["source_name"] = source_name
         elif name_prefix:
             # Generate name from prefix + page title
-            title = extract_title_from_markdown(markdown)
+            title = strip_markdown_footnote(extract_title_from_markdown(markdown))
             manifest["source_name"] = f"{name_prefix}: {title}"
 
         # Store category for search weight customization
@@ -349,12 +382,29 @@ def process_url(
         return False
 
 
+def unmatched_entry_urls(config: dict, all_urls: list[str]) -> list[str]:
+    """Exact ``url``/``urls`` in the config that name no cached page.
+
+    A cached URL has a lowercase path and a trailing slash; an entry written
+    as ``.../CLASSES/ALTERNATE-CLASSES/ninja/`` or ``.../barbarian-unchained``
+    silently matches nothing, and the page is never processed. Five class
+    pages were missing from the index this way until October 2026.
+    """
+    cached = set(all_urls)
+    missing = []
+    for entry in config.get("entries", []):
+        for url in entry.get("urls") or ([entry["url"]] if "url" in entry else []):
+            if url not in cached:
+                missing.append(url)
+    return missing
+
+
 def get_urls_to_process(
     config: dict,
     db: HtmlCacheDB,
     category_filter: str | None = None,
     no_llm: bool = False
-) -> dict[str, tuple[str, str, str | None, str | None]]:
+) -> dict[str, tuple[str, str, str | None, str | None, dict]]:
     """Get mapping of URLs to their processing parameters.
 
     Args:
@@ -364,7 +414,8 @@ def get_urls_to_process(
         no_llm: Only include entries that don't require LLM calls
 
     Returns:
-        Dict mapping url -> (mode, category, source_name, name_prefix)
+        Dict mapping url -> (mode, category, source_name, name_prefix, options);
+        options are the entry's template title options (see template_options)
     """
     entries = config.get("entries", [])
 
@@ -381,16 +432,17 @@ def get_urls_to_process(
     all_urls = db.get_all_urls_with_markdown()
 
     # Resolve URLs for each entry
-    url_mode_map: dict[str, tuple[str, str, str | None, str | None]] = {}
+    url_mode_map: dict[str, tuple[str, str, str | None, str | None, dict]] = {}
 
     for entry in entries:
         mode = entry.get("mode", "simple")
         category = entry.get("category", "Uncategorized")
+        options = template_options(entry)
         matched = resolve_urls_for_entry(entry, all_urls)
         matched = filter_matched_by_content(entry, matched, db)
 
         for url, source_name, name_prefix in matched:
             # Later entries can override earlier ones
-            url_mode_map[url] = (mode, category, source_name, name_prefix)
+            url_mode_map[url] = (mode, category, source_name, name_prefix, options)
 
     return url_mode_map

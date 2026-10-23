@@ -1,0 +1,19 @@
+{
+  "file": "battle.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/battle/",
+  "source_name": "Shaman Spirit: Battle",
+  "sections": [
+    {
+      "id": "battle",
+      "title": "Battle Spirit",
+      "anchor_heading": "# Battle",
+      "description": "The shaman Battle Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Battle Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

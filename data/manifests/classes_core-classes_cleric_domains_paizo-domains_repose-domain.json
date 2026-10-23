@@ -1,0 +1,15 @@
+{
+  "file": "repose-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/repose-domain/",
+  "source_name": "Cleric Domain: Repose Domain",
+  "sections": [
+    {
+      "id": "repose_domain",
+      "title": "Repose Domain",
+      "anchor_heading": "# Repose Domain",
+      "description": "The Repose Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

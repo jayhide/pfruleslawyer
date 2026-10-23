@@ -1,0 +1,1334 @@
+{
+  "file": "utility-wild-talents.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/kineticist/utility-wild-talents/",
+  "sections": [
+    {
+      "id": "absentia",
+      "title": "Absentia",
+      "anchor_heading": "#### Absentia {#absentia}",
+      "description": "Void utility talent granting constant nondetection, with burn to share it by touch.",
+      "keywords": [
+        "absentia",
+        "nondetection",
+        "void",
+        "emptiness"
+      ]
+    },
+    {
+      "id": "aerial_adaptation",
+      "title": "Aerial Adaptation",
+      "anchor_heading": "#### Aerial Adaptation {#aerial_adaptation}",
+      "description": "Air utility talent: immunity to altitude sickness and electricity resistance equal to twice current burn.",
+      "keywords": [
+        "aerial adaptation",
+        "altitude sickness",
+        "electricity resistance"
+      ]
+    },
+    {
+      "id": "aerial_evasion",
+      "title": "Aerial Evasion",
+      "anchor_heading": "#### Aerial Evasion {#aerial_evasion}",
+      "description": "Air utility talent granting evasion until burn is removed; requires enveloping winds.",
+      "keywords": [
+        "aerial evasion",
+        "evasion",
+        "enveloping winds"
+      ]
+    },
+    {
+      "id": "aether_architect",
+      "title": "Aether Architect",
+      "anchor_heading": "#### Aether Architect {#aether_architect}",
+      "description": "Aether talent to create edifices, buildings or bridges of force by concentrating 10 minutes; burn makes them permanent.",
+      "keywords": [
+        "aether architect",
+        "edifice",
+        "wall of force",
+        "tether"
+      ]
+    },
+    {
+      "id": "aether_puppet",
+      "title": "Aether Puppet",
+      "anchor_heading": "#### Aether Puppet {#aether_puppet}",
+      "description": "Animate objects as animated objects, with size scaling by level and burn to persist.",
+      "keywords": [
+        "aether puppet",
+        "animated object",
+        "animate object"
+      ]
+    },
+    {
+      "id": "air_cushion",
+      "title": "Air Cushion",
+      "anchor_heading": "#### Air Cushion {#air_cushion}",
+      "description": "Air talent giving constant feather fall and being treated as one size larger for wind effects.",
+      "keywords": [
+        "air cushion",
+        "feather fall",
+        "wind size"
+      ]
+    },
+    {
+      "id": "air_shroud",
+      "title": "Air Shroud and Greater Air Shroud",
+      "anchor_heading": "#### Air Shroud {#air_shroud}",
+      "description": "Constant air bubble, extendable to others with burn; greater version grants life bubble and longer duration.",
+      "keywords": [
+        "air shroud",
+        "air bubble",
+        "life bubble",
+        "greater air shroud"
+      ]
+    },
+    {
+      "id": "airs_leap",
+      "title": "Air's Leap",
+      "anchor_heading": "#### Air\u2019s Leap {#air8217s_leap}",
+      "description": "Air talent: running start on jumps, Acrobatics bonus, doubled or quadrupled jump distance.",
+      "keywords": [
+        "air's leap",
+        "jump",
+        "Acrobatics",
+        "running start"
+      ]
+    },
+    {
+      "id": "airs_reach",
+      "title": "Air's Reach",
+      "anchor_heading": "#### Air\u2019s Reach {#air8217s_reach}",
+      "description": "Doubles effective range of air blasts, air talents and composite blasts including air.",
+      "keywords": [
+        "air's reach",
+        "double range",
+        "air blast",
+        "extended range"
+      ]
+    },
+    {
+      "id": "angelic_protection",
+      "title": "Angelic Protection",
+      "anchor_heading": "#### Angelic Protection {#angelic_protection}",
+      "description": "Kinetic healer targets gain protection from evil for 1 round; aasimar or planar infusion prerequisite.",
+      "keywords": [
+        "angelic protection",
+        "protection from evil",
+        "kinetic healer",
+        "aasimar"
+      ]
+    },
+    {
+      "id": "body_of_air",
+      "title": "Body of Air",
+      "anchor_heading": "#### Body of Air {#body_of_air}",
+      "description": "Transform into gaseous form; no kinetic blasts while in this form.",
+      "keywords": [
+        "body of air",
+        "gaseous form"
+      ]
+    },
+    {
+      "id": "brachiation",
+      "title": "Brachiation",
+      "anchor_heading": "#### Brachiation {#brachiation}",
+      "description": "Wood talent giving a climb speed in forested terrain.",
+      "keywords": [
+        "brachiation",
+        "climb speed",
+        "forest"
+      ]
+    },
+    {
+      "id": "celerity",
+      "title": "Celerity",
+      "anchor_heading": "#### Celerity {#celerity}",
+      "description": "Air talent acting as haste for 1 round, extendable with burn.",
+      "keywords": [
+        "celerity",
+        "haste"
+      ]
+    },
+    {
+      "id": "clockwork_heart",
+      "title": "Clockwork Heart",
+      "anchor_heading": "#### Clockwork Heart {#clockwork_heart}",
+      "description": "Earth/metal talent granting Improved Initiative and Lightning Reflexes while clockwork components are wound.",
+      "keywords": [
+        "clockwork heart",
+        "metal blast",
+        "Improved Initiative",
+        "Lightning Reflexes"
+      ]
+    },
+    {
+      "id": "clockwork_puppet",
+      "title": "Clockwork Puppet",
+      "anchor_heading": "#### Clockwork Puppet {#clockwork_puppet}",
+      "description": "Aether puppet variant creating clockwork constructs from metal.",
+      "keywords": [
+        "clockwork puppet",
+        "clockwork construct",
+        "metal blast"
+      ]
+    },
+    {
+      "id": "cold_adaptation",
+      "title": "Cold Adaptation",
+      "anchor_heading": "#### Cold Adaptation {#cold_adaptation}",
+      "description": "Endure elements against cold and cold resistance equal to twice burn.",
+      "keywords": [
+        "cold adaptation",
+        "cold resistance",
+        "endure elements"
+      ]
+    },
+    {
+      "id": "cold_snap",
+      "title": "Cold Snap",
+      "anchor_heading": "#### Cold Snap {#cold_snap}",
+      "description": "Water talent creating a cold aura that lowers temperature and imposes Dexterity penalty.",
+      "keywords": [
+        "cold snap",
+        "cold aura",
+        "shroud of water",
+        "temperature"
+      ]
+    },
+    {
+      "id": "corpse_puppet",
+      "title": "Corpse Puppet",
+      "anchor_heading": "#### Corpse Puppet {#corpse_puppet}",
+      "description": "Void talent animating a corpse as a zombie or fast zombie, with Hit Dice limits scaling by level.",
+      "keywords": [
+        "corpse puppet",
+        "zombie",
+        "fast zombie",
+        "void"
+      ]
+    },
+    {
+      "id": "cryokinetic_stasis",
+      "title": "Cryokinetic Stasis",
+      "anchor_heading": "#### Cryokinetic Stasis {#cryokinetic_stasis}",
+      "description": "Water talent placing a target in suspended animation as temporal stasis.",
+      "keywords": [
+        "cryokinetic stasis",
+        "temporal stasis",
+        "suspended animation"
+      ]
+    },
+    {
+      "id": "curse_breaker",
+      "title": "Curse Breaker",
+      "anchor_heading": "#### Curse Breaker {#curse_breaker}",
+      "description": "Void talent: bonus vs curses and hexes, remove or suppress curses with burn.",
+      "keywords": [
+        "curse breaker",
+        "remove curse",
+        "suppress curse",
+        "hex"
+      ]
+    },
+    {
+      "id": "earth_climb",
+      "title": "Earth Climb",
+      "anchor_heading": "#### Earth Climb {#earth_climb}",
+      "description": "Climb speed on stone and earthen surfaces.",
+      "keywords": [
+        "earth climb",
+        "climb speed"
+      ]
+    },
+    {
+      "id": "earth_glide",
+      "title": "Earth Glide",
+      "anchor_heading": "#### Earth Glide {#earth_glide}",
+      "description": "Burrow through earth like an earth elemental at base land speed.",
+      "keywords": [
+        "earth glide",
+        "burrow"
+      ]
+    },
+    {
+      "id": "earth_tongue",
+      "title": "Earth Tongue",
+      "anchor_heading": "#### Earth Tongue {#earth_tongue}",
+      "description": "Constant stone tell; speak to rocks and stones.",
+      "keywords": [
+        "earth tongue",
+        "stone tell"
+      ]
+    },
+    {
+      "id": "earth_walk",
+      "title": "Earth Walk",
+      "anchor_heading": "#### Earth Walk {#earth_walk}",
+      "description": "Ignore earthen difficult terrain and add elemental overflow to CMD vs move/trip and Acrobatics balance on earth.",
+      "keywords": [
+        "earth walk",
+        "difficult terrain",
+        "CMD",
+        "elemental overflow"
+      ]
+    },
+    {
+      "id": "earthmeld",
+      "title": "Earthmeld",
+      "anchor_heading": "#### Earthmeld {#earthmeld}",
+      "description": "Meld a willing creature into stone as meld into stone; burn extends duration.",
+      "keywords": [
+        "earthmeld",
+        "meld into stone"
+      ]
+    },
+    {
+      "id": "elemental_grip",
+      "title": "Elemental Grip",
+      "anchor_heading": "#### Elemental Grip {#elemental_grip}",
+      "description": "Hold monster against creatures with an element-matching subtype; burn removes concentration.",
+      "keywords": [
+        "elemental grip",
+        "hold monster",
+        "subtype"
+      ]
+    },
+    {
+      "id": "elemental_exile",
+      "title": "Elemental Exile",
+      "anchor_heading": "#### Elemental Exile {#elemental_exile}",
+      "description": "Send a touched creature to the plane associated with your element.",
+      "keywords": [
+        "elemental exile",
+        "plane shift",
+        "elemental plane"
+      ]
+    },
+    {
+      "id": "elemental_transmission",
+      "title": "Elemental Transmission",
+      "anchor_heading": "#### Elemental Transmission {#elemental_transmission}",
+      "description": "Create an elemental conduit to communicate with a familiar creature.",
+      "keywords": [
+        "elemental transmission",
+        "conduit",
+        "communication"
+      ]
+    },
+    {
+      "id": "elemental_whispers",
+      "title": "Elemental Whispers and Greater",
+      "anchor_heading": "#### Elemental Whispers {#elemental_whispers}",
+      "description": "Elemental familiar-like companion, and greater version giving an improved familiar (wysp or Small elemental).",
+      "keywords": [
+        "elemental whispers",
+        "familiar",
+        "improved familiar",
+        "Alertness",
+        "wysp"
+      ]
+    },
+    {
+      "id": "enduring_earth",
+      "title": "Enduring Earth",
+      "anchor_heading": "#### Enduring Earth {#enduring_earth}",
+      "description": "Doubles duration of earth blasts and talents longer than 1 round.",
+      "keywords": [
+        "enduring earth",
+        "double duration"
+      ]
+    },
+    {
+      "id": "engulfing_winds",
+      "title": "Engulfing Winds",
+      "anchor_heading": "#### Engulfing Winds {#engulfing_winds}",
+      "description": "Create a wind wall in place of enveloping winds.",
+      "keywords": [
+        "engulfing winds",
+        "wind wall",
+        "enveloping winds"
+      ]
+    },
+    {
+      "id": "expanded_defense",
+      "title": "Expanded Defense",
+      "anchor_heading": "#### Expanded Defense {#expanded_defense}",
+      "description": "Gain the defense wild talent of an element chosen with expanded element.",
+      "keywords": [
+        "expanded defense",
+        "expanded element",
+        "elemental defense"
+      ]
+    },
+    {
+      "id": "eyes_of_the_void",
+      "title": "Eyes of the Void and Greater",
+      "anchor_heading": "#### Eyes of the Void {#eyes_of_the_void}",
+      "description": "Void talents granting darkvision and see in darkness.",
+      "keywords": [
+        "eyes of the void",
+        "darkvision",
+        "see in darkness"
+      ]
+    },
+    {
+      "id": "fire_corridor",
+      "title": "Fire Corridor",
+      "anchor_heading": "#### Fire Corridor {#fire_corridor}",
+      "description": "Create a safe passage through fire or lava.",
+      "keywords": [
+        "fire corridor",
+        "lava",
+        "passage"
+      ]
+    },
+    {
+      "id": "fire_sculptor",
+      "title": "Fire Sculptor",
+      "anchor_heading": "#### Fire Sculptor {#fire_sculptor}",
+      "description": "Move squares of ongoing fire to shape or redirect its spread.",
+      "keywords": [
+        "fire sculptor",
+        "fire spread"
+      ]
+    },
+    {
+      "id": "fires_fury",
+      "title": "Fire's Fury",
+      "anchor_heading": "#### Fire\u2019s Fury {#fire8217s_fury}",
+      "description": "Add elemental overflow bonus to fire blast damage.",
+      "keywords": [
+        "fire's fury",
+        "elemental overflow",
+        "fire blast damage"
+      ]
+    },
+    {
+      "id": "firesight",
+      "title": "Firesight",
+      "anchor_heading": "#### Firesight {#firesight}",
+      "description": "See through flames and smoke; fire creatures get no concealment.",
+      "keywords": [
+        "firesight",
+        "concealment",
+        "smoke"
+      ]
+    },
+    {
+      "id": "fire_steed",
+      "title": "Fire Steed",
+      "anchor_heading": "#### Fire Steed {#fire_steed}",
+      "description": "Imbue a mount with flames, fire resistance 10, speed increase and fire damage to attackers.",
+      "keywords": [
+        "fire steed",
+        "mount",
+        "fire resistance"
+      ]
+    },
+    {
+      "id": "flame_jet",
+      "title": "Flame Jet and Greater Flame Jet",
+      "anchor_heading": "#### Flame Jet {#flame_jet}",
+      "description": "Fire-propelled movement up to 60 feet, and greater version as move action with hovering.",
+      "keywords": [
+        "flame jet",
+        "flight",
+        "hover",
+        "greater flame jet"
+      ]
+    },
+    {
+      "id": "flame_shield",
+      "title": "Flame Shield",
+      "anchor_heading": "#### Flame Shield {#flame_shield}",
+      "description": "Flames damage melee attackers while searing flesh is active and give protection from cold like fire shield.",
+      "keywords": [
+        "flame shield",
+        "searing flesh",
+        "fire shield"
+      ]
+    },
+    {
+      "id": "flame_trap",
+      "title": "Flame Trap",
+      "anchor_heading": "#### Flame Trap {#flame_trap}",
+      "description": "Trap a container with fire blast damage; DCs and burn for multiple traps.",
+      "keywords": [
+        "flame trap",
+        "trap",
+        "container",
+        "fire blast"
+      ]
+    },
+    {
+      "id": "force_barrier",
+      "title": "Force Barrier",
+      "anchor_heading": "#### Force Barrier {#force_barrier}",
+      "description": "Immobile sphere of force like wall of force around you; burn extends and destroyed barrier causes burn.",
+      "keywords": [
+        "force barrier",
+        "wall of force",
+        "force ward"
+      ]
+    },
+    {
+      "id": "forest_siege",
+      "title": "Forest Siege",
+      "anchor_heading": "#### Forest Siege {#forest_siege}",
+      "description": "Wood talent functioning as greater siege of trees with concentration or burn.",
+      "keywords": [
+        "forest siege",
+        "siege of trees"
+      ]
+    },
+    {
+      "id": "from_the_ashes",
+      "title": "From the Ashes",
+      "anchor_heading": "#### From the Ashes {#from_the_ashes}",
+      "description": "Immediate action to turn to ash when downed, then rise and heal.",
+      "keywords": [
+        "from the ashes",
+        "ash",
+        "revive",
+        "unconscious"
+      ]
+    },
+    {
+      "id": "foxfire",
+      "title": "Foxfire",
+      "anchor_heading": "#### Foxfire {#foxfire}",
+      "description": "Faerie fire effect using fire or positive energy; fire version causes heat effects.",
+      "keywords": [
+        "foxfire",
+        "faerie fire",
+        "severe heat"
+      ]
+    },
+    {
+      "id": "gravity_control",
+      "title": "Gravity Control and Greater",
+      "anchor_heading": "#### Gravity Control {#gravity_control}",
+      "description": "Void talents for self-movement as flame jet and greater flame jet.",
+      "keywords": [
+        "gravity control",
+        "void",
+        "flame jet"
+      ]
+    },
+    {
+      "id": "gravity_master",
+      "title": "Gravity Master",
+      "anchor_heading": "#### Gravity Master {#gravity_master}",
+      "description": "Create altered gravity areas as reverse gravity in any direction.",
+      "keywords": [
+        "gravity master",
+        "reverse gravity"
+      ]
+    },
+    {
+      "id": "greater_fire_steed",
+      "title": "Greater Fire Steed",
+      "anchor_heading": "#### Greater Fire Steed {#greater_fire_steed}",
+      "description": "Fire steed gains fire immunity, more speed and steep-slope running.",
+      "keywords": [
+        "greater fire steed",
+        "fire immunity",
+        "mount"
+      ]
+    },
+    {
+      "id": "green_tongue",
+      "title": "Green Tongue and Greater",
+      "anchor_heading": "#### Green Tongue {#green_tongue}",
+      "description": "Constant speak with plants, and greater version for commune with nature.",
+      "keywords": [
+        "green tongue",
+        "speak with plants",
+        "commune with nature"
+      ]
+    },
+    {
+      "id": "greensight",
+      "title": "Greensight",
+      "anchor_heading": "#### Greensight {#greensight}",
+      "description": "See through plant material with 60-foot greensight.",
+      "keywords": [
+        "greensight",
+        "plants"
+      ]
+    },
+    {
+      "id": "healing_burst",
+      "title": "Healing Burst",
+      "anchor_heading": "#### Healing Burst {#healing_burst}",
+      "description": "Use a healer talent to heal all creatures within 30 feet for half amount.",
+      "keywords": [
+        "healing burst",
+        "kinetic healer",
+        "metahealer",
+        "kinetic chirurgeon"
+      ]
+    },
+    {
+      "id": "heat_adaptation",
+      "title": "Heat Adaptation",
+      "anchor_heading": "#### Heat Adaptation {#heat_adaptation}",
+      "description": "Endure elements against heat and fire resistance equal to twice burn.",
+      "keywords": [
+        "heat adaptation",
+        "fire resistance",
+        "endure elements"
+      ]
+    },
+    {
+      "id": "heat_wave",
+      "title": "Heat Wave",
+      "anchor_heading": "#### Heat Wave {#heat_wave}",
+      "description": "Heat aura raising temperature and giving 20% miss chance to attacks near you.",
+      "keywords": [
+        "heat wave",
+        "heat aura",
+        "miss chance",
+        "searing flesh"
+      ]
+    },
+    {
+      "id": "herbal_antivenom",
+      "title": "Herbal Antivenom",
+      "anchor_heading": "#### Herbal Antivenom {#herbal_antivenom}",
+      "description": "Bonus vs poison, touch treat poison, and neutralize poison with burn.",
+      "keywords": [
+        "herbal antivenom",
+        "poison",
+        "treat poison",
+        "antitoxin"
+      ]
+    },
+    {
+      "id": "ice_path",
+      "title": "Ice Path",
+      "anchor_heading": "#### Ice Path {#ice_path}",
+      "description": "Walk on air as air walk, leaving a temporary path of ice.",
+      "keywords": [
+        "ice path",
+        "air walk",
+        "icewalker"
+      ]
+    },
+    {
+      "id": "ice_sculptor",
+      "title": "Ice Sculptor",
+      "anchor_heading": "#### Ice Sculptor {#ice_sculptor}",
+      "description": "Stone shape applied to ice and snow.",
+      "keywords": [
+        "ice sculptor",
+        "stone shape",
+        "ice"
+      ]
+    },
+    {
+      "id": "icewalker",
+      "title": "Icewalker",
+      "anchor_heading": "#### Icewalker {#icewalker}",
+      "description": "Move over wet and icy surfaces without Acrobatics checks; immune to seasickness.",
+      "keywords": [
+        "icewalker",
+        "slippery",
+        "seasickness"
+      ]
+    },
+    {
+      "id": "improved_fire_steed",
+      "title": "Improved Fire Steed",
+      "anchor_heading": "#### Improved Fire Steed {#improved_fire_steed}",
+      "description": "Fire steed resistance 20, extra speed, and lava movement.",
+      "keywords": [
+        "improved fire steed",
+        "lava",
+        "fire resistance 20"
+      ]
+    },
+    {
+      "id": "infernal_bargain",
+      "title": "Infernal Bargain",
+      "anchor_heading": "#### Infernal Bargain {#infernal_bargain}",
+      "description": "Tiefling/Hell talent adding conditional favor to utility talents on willing targets.",
+      "keywords": [
+        "infernal bargain",
+        "conditional favor",
+        "tiefling",
+        "planar infusion"
+      ]
+    },
+    {
+      "id": "jagged_flesh",
+      "title": "Jagged Flesh",
+      "anchor_heading": "#### Jagged Flesh {#jagged_flesh}",
+      "description": "Piercing damage to creatures striking or grappling you while flesh of stone is active.",
+      "keywords": [
+        "jagged flesh",
+        "flesh of stone",
+        "piercing damage"
+      ]
+    },
+    {
+      "id": "kinetic_cover",
+      "title": "Kinetic Cover",
+      "anchor_heading": "#### Kinetic Cover {#kinetic_cover}",
+      "description": "Create elemental cover on a square face with hardness 0, AC 5 and limited hit points.",
+      "keywords": [
+        "kinetic cover",
+        "total cover",
+        "hit points"
+      ]
+    },
+    {
+      "id": "kinetic_dissolution",
+      "title": "Kinetic Dissolution",
+      "anchor_heading": "#### Kinetic Dissolution {#kinetic_dissolution}",
+      "description": "Wayang talent to use racial traits via burn.",
+      "keywords": [
+        "kinetic dissolution",
+        "wayang"
+      ]
+    },
+    {
+      "id": "kinetic_form",
+      "title": "Kinetic Form",
+      "anchor_heading": "#### Kinetic Form {#kinetic_form}",
+      "description": "Increase size to Large or Huge by suspending body in elemental matter.",
+      "keywords": [
+        "kinetic form",
+        "size increase",
+        "Large",
+        "Huge"
+      ]
+    },
+    {
+      "id": "kinetic_healer",
+      "title": "Kinetic Healer, Restoration and Revivification",
+      "anchor_heading": "#### Kinetic Healer {#kinetic_healer}",
+      "description": "Healing by touch with burn transfer, ability damage and fatigue recovery, and raising recently dead allies.",
+      "keywords": [
+        "kinetic healer",
+        "kinetic restoration",
+        "kinetic revivification",
+        "breath of life",
+        "burn"
+      ]
+    },
+    {
+      "id": "living_capacitor",
+      "title": "Living Capacitor",
+      "anchor_heading": "#### Living Capacitor {#living_capacitor}",
+      "description": "Store electricity damage like body capacitance and discharge by touch.",
+      "keywords": [
+        "living capacitor",
+        "body capacitance",
+        "electricity"
+      ]
+    },
+    {
+      "id": "merciful_foliage",
+      "title": "Merciful Foliage",
+      "anchor_heading": "#### Merciful Foliage {#merciful_foliage}",
+      "description": "Deal nonlethal damage with wood blasts without attack penalty.",
+      "keywords": [
+        "merciful foliage",
+        "nonlethal damage",
+        "wood blast"
+      ]
+    },
+    {
+      "id": "mesmerizing_elementalist",
+      "title": "Mesmerizing Elementalist",
+      "anchor_heading": "#### Mesmerizing Elementalist {#mesmerizing_elementalist}",
+      "description": "Nagaji talent granting hypnotic gaze usable with burn.",
+      "keywords": [
+        "mesmerizing elementalist",
+        "nagaji",
+        "hypnotic gaze"
+      ]
+    },
+    {
+      "id": "nine_tailed_kineticist",
+      "title": "Nine-Tailed Kineticist",
+      "anchor_heading": "#### Nine-Tailed Kineticist {#nine-tailed_kineticist}",
+      "description": "Kitsune talent to cast Magical Tail spell-like abilities with burn.",
+      "keywords": [
+        "nine-tailed kineticist",
+        "kitsune",
+        "Magical Tail"
+      ]
+    },
+    {
+      "id": "no_breath",
+      "title": "No Breath",
+      "anchor_heading": "#### No Breath {#no_breath}",
+      "description": "Void talent: no breath and survive in vacuum.",
+      "keywords": [
+        "no breath",
+        "vacuum"
+      ]
+    },
+    {
+      "id": "past_life_evoker",
+      "title": "Past Life Evoker",
+      "anchor_heading": "#### Past Life Evoker {#past_life_evoker}",
+      "description": "Samsaran talent to temporarily gain a simple blast of any element.",
+      "keywords": [
+        "past life evoker",
+        "samsaran",
+        "simple blast"
+      ]
+    },
+    {
+      "id": "plant_disguise",
+      "title": "Plant Disguise",
+      "anchor_heading": "#### Plant Disguise {#plant_disguise}",
+      "description": "Tree shape into a Small or Medium plant.",
+      "keywords": [
+        "plant disguise",
+        "tree shape"
+      ]
+    },
+    {
+      "id": "plant_puppet",
+      "title": "Plant Puppet",
+      "anchor_heading": "#### Plant Puppet {#plant_puppet}",
+      "description": "Aether puppet variant controlling plants.",
+      "keywords": [
+        "plant puppet",
+        "animated plants",
+        "aether puppet"
+      ]
+    },
+    {
+      "id": "purifying_flames",
+      "title": "Purifying Flames",
+      "anchor_heading": "#### Purifying Flames {#purifying_flames}",
+      "description": "Burn poison with caster level check as neutralize poison.",
+      "keywords": [
+        "purifying flames",
+        "neutralize poison",
+        "caster level check"
+      ]
+    },
+    {
+      "id": "reverse_shift",
+      "title": "Reverse Shift",
+      "anchor_heading": "#### Reverse Shift {#reverse_shift}",
+      "description": "Ethereal jaunt with burn per interval and cooldown.",
+      "keywords": [
+        "reverse shift",
+        "ethereal jaunt",
+        "Ethereal Plane"
+      ]
+    },
+    {
+      "id": "ride_the_blast",
+      "title": "Ride the Blast",
+      "anchor_heading": "#### Ride the Blast {#ride_the_blast}",
+      "description": "Teleport along with a kinetic blast to its end; incompatible forms.",
+      "keywords": [
+        "ride the blast",
+        "kinetic blast",
+        "form infusion"
+      ]
+    },
+    {
+      "id": "roots",
+      "title": "Roots",
+      "anchor_heading": "#### Roots {#roots}",
+      "description": "Earth walk-like effect on soft surfaces; stacks with earth walk.",
+      "keywords": [
+        "roots",
+        "earth walk",
+        "soft surface"
+      ]
+    },
+    {
+      "id": "searing_flame",
+      "title": "Searing Flame",
+      "anchor_heading": "#### Searing Flame {#searing_flame}",
+      "description": "Burning infusion reduces target's fire resistance.",
+      "keywords": [
+        "searing flame",
+        "burning infusion",
+        "fire resistance"
+      ]
+    },
+    {
+      "id": "seismic_master",
+      "title": "Seismic Master",
+      "anchor_heading": "#### Seismic Master {#seismic_master}",
+      "description": "Create a localized tremor as earthquake.",
+      "keywords": [
+        "seismic master",
+        "earthquake"
+      ]
+    },
+    {
+      "id": "self_telekinesis",
+      "title": "Self Telekinesis and Greater",
+      "anchor_heading": "#### Self Telekinesis {#self_telekinesis}",
+      "description": "Aether versions of flame jet and greater flame jet for self-movement.",
+      "keywords": [
+        "self telekinesis",
+        "flame jet",
+        "aether flight"
+      ]
+    },
+    {
+      "id": "shape_wood",
+      "title": "Shape Wood",
+      "anchor_heading": "#### Shape Wood {#shape_wood}",
+      "description": "Wood shape effect.",
+      "keywords": [
+        "shape wood",
+        "wood shape"
+      ]
+    },
+    {
+      "id": "shift_earth",
+      "title": "Shift Earth and Greater",
+      "anchor_heading": "#### Shift Earth {#shift_earth}",
+      "description": "Move 5-foot cubes of earth, and greater version as move earth.",
+      "keywords": [
+        "shift earth",
+        "move earth",
+        "kinetic cover"
+      ]
+    },
+    {
+      "id": "shimmering_mirage",
+      "title": "Shimmering Mirage",
+      "anchor_heading": "#### Shimmering Mirage {#shimmering_mirage}",
+      "description": "20% concealment miss chance while shroud of water is active.",
+      "keywords": [
+        "shimmering mirage",
+        "shroud of water",
+        "concealment"
+      ]
+    },
+    {
+      "id": "skilled_kineticist",
+      "title": "Skilled Kineticist and Greater",
+      "anchor_heading": "#### Skilled Kineticist {#skilled_kineticist}",
+      "description": "Bonus on element class skills, Knowledge identification of elementals, and Knowledge (planes).",
+      "keywords": [
+        "skilled kineticist",
+        "class skills",
+        "Knowledge planes"
+      ]
+    },
+    {
+      "id": "slick",
+      "title": "Slick",
+      "anchor_heading": "#### Slick {#slick}",
+      "description": "Grease effect from slippery water or ice.",
+      "keywords": [
+        "slick",
+        "grease"
+      ]
+    },
+    {
+      "id": "smoke_storm",
+      "title": "Smoke Storm",
+      "anchor_heading": "#### Smoke Storm {#smoke_storm}",
+      "description": "Turn open flame into choking smoke cloud that sickens creatures.",
+      "keywords": [
+        "smoke storm",
+        "smokestick",
+        "sickened"
+      ]
+    },
+    {
+      "id": "spark_of_innovation",
+      "title": "Spark of Innovation",
+      "anchor_heading": "#### Spark of Innovation {#spark_of_innovation}",
+      "description": "Summon a clockwork earth elemental construct via spark of life.",
+      "keywords": [
+        "spark of innovation",
+        "clockwork",
+        "earth elemental"
+      ]
+    },
+    {
+      "id": "spark_of_life",
+      "title": "Spark of Life",
+      "anchor_heading": "#### Spark of Life {#spark_of_life}",
+      "description": "Summon a mindless elemental as summon monster, scaling with level.",
+      "keywords": [
+        "spark of life",
+        "summon monster",
+        "elemental",
+        "mindless"
+      ]
+    },
+    {
+      "id": "spell_deflection",
+      "title": "Spell Deflection",
+      "anchor_heading": "#### Spell Deflection {#spell_deflection}",
+      "description": "Aether spell turning effect with random spell levels.",
+      "keywords": [
+        "spell deflection",
+        "spell turning"
+      ]
+    },
+    {
+      "id": "splash_of_the_styx",
+      "title": "Splash of the Styx",
+      "anchor_heading": "#### Splash of the Styx {#splash_of_the_styx}",
+      "description": "Erase memories as modify memory.",
+      "keywords": [
+        "splash of the Styx",
+        "modify memory"
+      ]
+    },
+    {
+      "id": "stone_sculptor",
+      "title": "Stone Sculptor",
+      "anchor_heading": "#### Stone Sculptor {#stone_sculptor}",
+      "description": "Stone shape on earth.",
+      "keywords": [
+        "stone sculptor",
+        "stone shape"
+      ]
+    },
+    {
+      "id": "suffocate",
+      "title": "Suffocate",
+      "anchor_heading": "#### Suffocate {#suffocate}",
+      "description": "Choke a creature, forcing it to hold its breath; burn can disable or knock out.",
+      "keywords": [
+        "suffocate",
+        "hold breath",
+        "Fortitude",
+        "disabled"
+      ]
+    },
+    {
+      "id": "telekinetic_deflection",
+      "title": "Telekinetic Deflection",
+      "anchor_heading": "#### Telekinetic Deflection {#telekinetic_deflection}",
+      "description": "Deflection spell effect.",
+      "keywords": [
+        "telekinetic deflection",
+        "deflection"
+      ]
+    },
+    {
+      "id": "telekinetic_finesse",
+      "title": "Telekinetic Finesse",
+      "anchor_heading": "#### Telekinetic Finesse {#telekinetic_finesse}",
+      "description": "Fine manipulation, Sleight of Hand and Disable Device at close range.",
+      "keywords": [
+        "telekinetic finesse",
+        "Sleight of Hand",
+        "Disable Device"
+      ]
+    },
+    {
+      "id": "telekinetic_globe",
+      "title": "Telekinetic Globe",
+      "anchor_heading": "#### Telekinetic Globe {#telekinetic_globe}",
+      "description": "Telekinetic sphere with concentration or burn.",
+      "keywords": [
+        "telekinetic globe",
+        "telekinetic sphere"
+      ]
+    },
+    {
+      "id": "telekinetic_haul",
+      "title": "Telekinetic Haul",
+      "anchor_heading": "#### Telekinetic Haul {#telekinetic_haul}",
+      "description": "Increase weight limits for basic telekinesis and telekinetic blast.",
+      "keywords": [
+        "telekinetic haul",
+        "basic telekinesis",
+        "weight"
+      ]
+    },
+    {
+      "id": "telekinetic_invisibility",
+      "title": "Telekinetic Invisibility",
+      "anchor_heading": "#### Telekinetic Invisibility {#telekinetic_invisibility}",
+      "description": "Personal invisibility with halved Stealth bonus and sound dampening; FAQ says self only.",
+      "keywords": [
+        "telekinetic invisibility",
+        "invisibility",
+        "Stealth",
+        "blindsense"
+      ]
+    },
+    {
+      "id": "telekinetic_maneuvers",
+      "title": "Telekinetic Maneuvers",
+      "anchor_heading": "#### Telekinetic Maneuvers {#telekinetic_maneuvers}",
+      "description": "Combat maneuvers via telekinesis using Constitution or Dexterity for CMB.",
+      "keywords": [
+        "telekinetic maneuvers",
+        "combat maneuver",
+        "CMB",
+        "dirty trick",
+        "steal"
+      ]
+    },
+    {
+      "id": "tengu_blade_lore",
+      "title": "Tengu Blade Lore",
+      "anchor_heading": "#### Tengu Blade Lore {#tengu_blade_lore}",
+      "description": "Tengu talent adding weapon features to kinetic blade.",
+      "keywords": [
+        "tengu blade lore",
+        "kinetic blade",
+        "weapon special feature"
+      ]
+    },
+    {
+      "id": "thorn_flesh",
+      "title": "Thorn Flesh",
+      "anchor_heading": "#### Thorn Flesh {#thorn_flesh}",
+      "description": "Wood version of jagged flesh.",
+      "keywords": [
+        "thorn flesh",
+        "flesh of wood",
+        "jagged flesh"
+      ]
+    },
+    {
+      "id": "tidal_wave",
+      "title": "Tidal Wave",
+      "anchor_heading": "#### Tidal Wave {#tidal_wave}",
+      "description": "Tsunami effect.",
+      "keywords": [
+        "tidal wave",
+        "tsunami"
+      ]
+    },
+    {
+      "id": "touchsight",
+      "title": "Touchsite, Reactive Touchsite and Spying Touchsight",
+      "anchor_heading": "#### Touchsite {#touchsite}",
+      "description": "Aether touchsight family: blindsight on damaged targets, immunity to flat-footed within 30 feet, and spying via strands.",
+      "keywords": [
+        "touchsight",
+        "touchsite",
+        "blindsight",
+        "spying",
+        "flat-footed",
+        "surprise"
+      ]
+    },
+    {
+      "id": "trail_of_flames",
+      "title": "Trail of Flames",
+      "anchor_heading": "#### Trail of Flames {#trail_of_flames}",
+      "description": "Leave wall of fire when withdrawing or running.",
+      "keywords": [
+        "trail of flames",
+        "wall of fire",
+        "withdraw",
+        "run"
+      ]
+    },
+    {
+      "id": "tree_step",
+      "title": "Tree Step",
+      "anchor_heading": "#### Tree Step {#tree_step}",
+      "description": "Tree stride teleportation between trees, with burn mechanics.",
+      "keywords": [
+        "tree step",
+        "tree stride",
+        "woodland step"
+      ]
+    },
+    {
+      "id": "tremorsense",
+      "title": "Tremorsense and Greater",
+      "anchor_heading": "#### Tremorsense {#tremorsense}",
+      "description": "Earth tremorsense that negates concealment for earth blasts, and greater version for commune with nature facts.",
+      "keywords": [
+        "tremorsense",
+        "earth blast",
+        "concealment",
+        "commune with nature"
+      ]
+    },
+    {
+      "id": "undead_grip",
+      "title": "Undead Grip",
+      "anchor_heading": "#### Undead Grip {#undead_grip}",
+      "description": "Elemental grip variant as halt undead.",
+      "keywords": [
+        "undead grip",
+        "halt undead"
+      ]
+    },
+    {
+      "id": "veil_of_mists",
+      "title": "Veil of Mists",
+      "anchor_heading": "#### Veil of Mists {#veil_of_mists}",
+      "description": "Disguise self from mist, duration by Constitution modifier.",
+      "keywords": [
+        "veil of mists",
+        "disguise self"
+      ]
+    },
+    {
+      "id": "voice_of_the_wind",
+      "title": "Voice of the Wind and Greater",
+      "anchor_heading": "#### Voice of the Wind {#voice_of_the_wind}",
+      "description": "Message and whispering wind effects, plus ghost sound, ventriloquism and vocal alteration.",
+      "keywords": [
+        "voice of the wind",
+        "message",
+        "whispering wind",
+        "ventriloquism"
+      ]
+    },
+    {
+      "id": "void_healer",
+      "title": "Void Healer",
+      "anchor_heading": "#### Void Healer {#void_healer}",
+      "description": "Kinetic healer variant that heals undead.",
+      "keywords": [
+        "void healer",
+        "kinetic healer",
+        "undead healing"
+      ]
+    },
+    {
+      "id": "warp_wood",
+      "title": "Warp Wood",
+      "anchor_heading": "#### Warp Wood {#warp_wood}",
+      "description": "Warp wood effect.",
+      "keywords": [
+        "warp wood"
+      ]
+    },
+    {
+      "id": "water_manipulator",
+      "title": "Water Manipulator",
+      "anchor_heading": "#### Water Manipulator {#water_manipulator}",
+      "description": "Control water effect at reduced scale; slows water creatures.",
+      "keywords": [
+        "water manipulator",
+        "control water"
+      ]
+    },
+    {
+      "id": "waterdancer",
+      "title": "Waterdancer and Greater",
+      "anchor_heading": "#### Waterdancer {#waterdancer}",
+      "description": "Slipstream swimming speed, and greater version with water walk and water breathing.",
+      "keywords": [
+        "waterdancer",
+        "slipstream",
+        "water walk",
+        "swim"
+      ]
+    },
+    {
+      "id": "watersense",
+      "title": "Watersense and Greater",
+      "anchor_heading": "#### Watersense {#watersense}",
+      "description": "Water tremorsense, and greater version scrying through water.",
+      "keywords": [
+        "watersense",
+        "tremorsense",
+        "scrying",
+        "water"
+      ]
+    },
+    {
+      "id": "weather_master",
+      "title": "Weather Master",
+      "anchor_heading": "#### Weather Master {#weather_master}",
+      "description": "Control weather depending on elements.",
+      "keywords": [
+        "weather master",
+        "control weather"
+      ]
+    },
+    {
+      "id": "wild_growth",
+      "title": "Wild Growth",
+      "anchor_heading": "#### Wild Growth {#wild_growth}",
+      "description": "Plant growth effect.",
+      "keywords": [
+        "wild growth",
+        "plant growth"
+      ]
+    },
+    {
+      "id": "wind_manipulator",
+      "title": "Wind Manipulator",
+      "anchor_heading": "#### Wind Manipulator {#wind_manipulator}",
+      "description": "Control winds with concentration or burn.",
+      "keywords": [
+        "wind manipulator",
+        "control winds"
+      ]
+    },
+    {
+      "id": "windsight",
+      "title": "Windsight and Greater",
+      "anchor_heading": "#### Windsight {#windsight}",
+      "description": "See through mist and fog and sense via wind, plus greater remote viewing breeze.",
+      "keywords": [
+        "windsight",
+        "fog",
+        "wind",
+        "remote viewing"
+      ]
+    },
+    {
+      "id": "wings_of_air",
+      "title": "Wings of Air",
+      "anchor_heading": "#### Wings of Air {#wings_of_air}",
+      "description": "Constant fly effect.",
+      "keywords": [
+        "wings of air",
+        "fly"
+      ]
+    },
+    {
+      "id": "wood_healer",
+      "title": "Wood Healer",
+      "anchor_heading": "#### Wood Healer {#wood_healer}",
+      "description": "Kinetic healer variant based on positive blast; counts as kinetic healer for prerequisites.",
+      "keywords": [
+        "wood healer",
+        "positive blast",
+        "kinetic healer",
+        "kinetic chirurgeon"
+      ]
+    },
+    {
+      "id": "wood_soldiers",
+      "title": "Wood Soldiers",
+      "anchor_heading": "#### Wood Soldiers {#wood_soldiers}",
+      "description": "Animate four wooden golems as wooden phalanx with seasonal blast modifications.",
+      "keywords": [
+        "wood soldiers",
+        "wooden phalanx",
+        "golem"
+      ]
+    },
+    {
+      "id": "woodland_step",
+      "title": "Woodland Step and Greater",
+      "anchor_heading": "#### Woodland Step {#woodland_step}",
+      "description": "Woodland stride, ignoring magical plants, and greater version with forest friend.",
+      "keywords": [
+        "woodland step",
+        "woodland stride",
+        "forest friend"
+      ]
+    }
+  ],
+  "source_name": "Kineticist Utility Wild Talents",
+  "category": "Classes"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "dream.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/psychic/psychic-disciplines/psychic-disciplines-paizo-inc/dream/",
+  "source_name": "Psychic Discipline: Dream",
+  "sections": [
+    {
+      "id": "dream",
+      "title": "Dream Discipline",
+      "anchor_heading": "# Dream",
+      "description": "The psychic Dream Discipline: its phrenic pool ability, discipline spells and discipline powers.",
+      "keywords": [],
+      "aliases": [
+        "Dream Psychic Discipline"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Psychic Disciplines"
+}

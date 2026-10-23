@@ -1,0 +1,261 @@
+{
+  "file": "magic-item-creation.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/magic-item-creation/",
+  "sections": [
+    {
+      "id": "magic_item_creation_overview",
+      "title": "Magic Item Creation Overview (General Rules)",
+      "anchor_heading": "# Magic Item Creation",
+      "description": "Opening of the Magic Item Creation chapter. It gives the table of contents covering cooperative crafting, item gold values, altering items, creating each item type, and dynamic magic item creation. It also includes an FAQ on whether a creator needs a caster level equal to or higher than the item's listed caster level, using the belt of giant strength and pearl of power as examples.",
+      "keywords": [
+        "Magic Item Creation",
+        "Magic Item Creation Overview",
+        "item creation feats",
+        "caster level requirement",
+        "item caster level",
+        "item creation prerequisites",
+        "Craft Wondrous Item",
+        "pearl of power",
+        "belt of giant strength"
+      ],
+      "end_at_heading": "## Cooperative Crafting {#cooperative_crafting}"
+    },
+    {
+      "id": "cooperative_crafting",
+      "title": "Cooperative Crafting",
+      "anchor_heading": "## Cooperative Crafting {#cooperative_crafting}",
+      "description": "Rules for having another character supply a requirement (such as a spell) when crafting an item, including presence, downtime, spell expenditure, and hired NPC casters.",
+      "keywords": [
+        "cooperative crafting",
+        "hired NPC spellcaster",
+        "item requirement",
+        "supply spell",
+        "downtime"
+      ]
+    },
+    {
+      "id": "magic_item_gold_piece_values",
+      "title": "Magic Item Gold Piece Values",
+      "anchor_heading": "## Magic Item Gold Piece Values {#magic_item_gold_piece_values}",
+      "description": "How to price new magic items by comparison or formula, including the Estimating Magic Item Gold Piece Values table, multiple similar/different abilities, 0-level spells, limitations, and market price versus creation cost.",
+      "keywords": [
+        "magic item price",
+        "estimating gold piece values",
+        "pricing formula",
+        "multiple similar abilities",
+        "multiple different abilities",
+        "command word",
+        "continuous",
+        "market value",
+        "base price",
+        "charges per day"
+      ]
+    },
+    {
+      "id": "adding_new_abilities",
+      "title": "Adding New Abilities",
+      "anchor_heading": "## Adding New Abilities {#adding_new_abilities}",
+      "description": "Rules and examples for enhancing an existing magic item with new abilities, including cost calculation, the 50% increase for slotted items, and special handling for specific weapons, armor, and staves.",
+      "keywords": [
+        "add abilities",
+        "upgrade magic item",
+        "enhance existing item",
+        "50% increase",
+        "price difference",
+        "staff pricing",
+        "body slot item"
+      ]
+    },
+    {
+      "id": "altering_existing_magic_items",
+      "title": "Altering Existing Magic Items",
+      "anchor_heading": "## Altering Existing Magic Items {#altering_existing_magic_items}",
+      "description": "Guidance on why standard rules do not let crafting alter an item's material, size, shape, or slot, and GM warnings about item slots and crafting feat niches.",
+      "keywords": [
+        "alter magic item",
+        "change item slot",
+        "item slots",
+        "crafting feat niche",
+        "transform item",
+        "talismanic component"
+      ]
+    },
+    {
+      "id": "adjusting_character_wealth_by_level",
+      "title": "Adjusting Character Wealth by Level",
+      "anchor_heading": "## Adjusting Character Wealth by Level {#adjusting_character_wealth_by_level}",
+      "description": "How item crafters can exceed the Character Wealth by Level guidelines (about 25%, up to 50% with multiple feats) and how items crafted for others count.",
+      "keywords": [
+        "wealth by level",
+        "character wealth",
+        "crafter bonus wealth",
+        "25%",
+        "craft for party"
+      ]
+    },
+    {
+      "id": "creating_magic_items_for_profit",
+      "title": "Creating Magic Items for Profit",
+      "anchor_heading": "## Creating Magic Items for Profit {#creating_magic_items_for_profit}",
+      "description": "Rules for selling crafted items and running a magic shop, with the downtime system or wealth-by-level adjustment as options.",
+      "keywords": [
+        "sell magic items",
+        "magic shop",
+        "profit",
+        "run a business",
+        "downtime",
+        "half price"
+      ]
+    },
+    {
+      "id": "creating_magic_armor",
+      "title": "Creating Magic Armor",
+      "anchor_heading": "## Creating Magic Armor {#creating_magic_armor}",
+      "description": "Requirements for crafting magic armor and shields: masterwork, caster level of three times the enhancement bonus, spell prerequisites, time, feat, and skills.",
+      "keywords": [
+        "create magic armor",
+        "magic shield",
+        "Craft Magic Arms and Armor",
+        "masterwork armor",
+        "enhancement bonus",
+        "caster level three times"
+      ]
+    },
+    {
+      "id": "spellscribed_armor",
+      "title": "Spellscribed Armor",
+      "anchor_heading": "### Spellscribed Armor {#spellscribed_armor}",
+      "description": "Inscribing spells onto armor as spell-completion items: required feats, number and level of spells, activation, cost, and dispelling.",
+      "keywords": [
+        "spellscribed armor",
+        "inscribed spell",
+        "Scribe Scroll",
+        "armor bonus",
+        "spell-completion",
+        "etching materials"
+      ]
+    },
+    {
+      "id": "creating_magic_weapons",
+      "title": "Creating Magic Weapons",
+      "anchor_heading": "## Creating Magic Weapons {#creating_magic_weapons}",
+      "description": "Requirements for crafting magic weapons: masterwork, caster level of three times the enhancement bonus, glow decision, double weapons, time, feat, and skills.",
+      "keywords": [
+        "create magic weapon",
+        "masterwork weapon",
+        "double-headed weapon",
+        "weapon glows",
+        "Craft Magic Arms and Armor",
+        "enhancement bonus"
+      ]
+    },
+    {
+      "id": "creating_potions",
+      "title": "Creating Potions",
+      "anchor_heading": "## Creating Potions {#creating_potions}",
+      "description": "Rules for brewing potions, including cost, spell restrictions, components, time, feat, skills, and the potion base costs table by class.",
+      "keywords": [
+        "brew potion",
+        "create potion",
+        "potion cost",
+        "Brew Potion",
+        "personal range spells",
+        "potion base costs"
+      ]
+    },
+    {
+      "id": "creating_rings",
+      "title": "Creating Rings",
+      "anchor_heading": "## Creating Rings {#creating_rings}",
+      "description": "Rules for forging magic rings: materials, cost, costly spell components, time, feat, and skills.",
+      "keywords": [
+        "forge ring",
+        "create ring",
+        "Forge Ring",
+        "ring cost",
+        "Craft jewelry"
+      ]
+    },
+    {
+      "id": "creating_rods",
+      "title": "Creating Rods",
+      "anchor_heading": "## Creating Rods {#creating_rods}",
+      "description": "Rules for crafting magic rods: materials, cost, spell prerequisites, time, feat, and skills.",
+      "keywords": [
+        "craft rod",
+        "create rod",
+        "Craft Rod",
+        "rod cost"
+      ]
+    },
+    {
+      "id": "creating_scrolls",
+      "title": "Creating Scrolls",
+      "anchor_heading": "## Creating Scrolls {#creating_scrolls}",
+      "description": "Rules for scribing scrolls: cost, components, one spell per day, time, feat, skills, and the scroll base costs table by class.",
+      "keywords": [
+        "scribe scroll",
+        "create scroll",
+        "Scribe Scroll",
+        "scroll cost",
+        "scroll base costs",
+        "spell completion"
+      ]
+    },
+    {
+      "id": "creating_staves",
+      "title": "Creating Staves",
+      "anchor_heading": "## Creating Staves {#creating_staves}",
+      "description": "Rules for crafting staves: pricing multiple spells, charges, minimum caster level 8th, components, time, feat, and skills.",
+      "keywords": [
+        "craft staff",
+        "create staff",
+        "Craft Staff",
+        "staff charges",
+        "staff cost",
+        "caster level 8th"
+      ]
+    },
+    {
+      "id": "creating_runes",
+      "title": "Creating Runes",
+      "anchor_heading": "## Creating Runes {#creating_runes}",
+      "description": "Rules for inscribing runes (sin runes): materials, cost, spell prerequisites, time, feat, and skills.",
+      "keywords": [
+        "inscribe rune",
+        "create rune",
+        "Inscribe Rune",
+        "sin rune",
+        "rune cost"
+      ]
+    },
+    {
+      "id": "creating_wands",
+      "title": "Creating Wands",
+      "anchor_heading": "## Creating Wands {#creating_wands}",
+      "description": "Rules for crafting wands: cost formula, 50 charges, components, time, feat, skills, and the wand base costs table by class.",
+      "keywords": [
+        "craft wand",
+        "create wand",
+        "Craft Wand",
+        "wand charges",
+        "wand base costs",
+        "50 charges"
+      ]
+    },
+    {
+      "id": "creating_wondrous_items",
+      "title": "Creating Wondrous Items",
+      "anchor_heading": "## Creating Wondrous Items {#creating_wondrous_items}",
+      "description": "Rules for crafting wondrous items: materials, cost at half market value, spell prerequisites, time, feat, and skills.",
+      "keywords": [
+        "craft wondrous item",
+        "create wondrous item",
+        "Craft Wondrous Item",
+        "wondrous item cost"
+      ]
+    }
+  ],
+  "source_name": "Magic Item Creation",
+  "category": "Core Rules"
+}

@@ -573,11 +573,14 @@ class RulesVectorStore:
                     self._title_index[title_lemma] = []
                 self._title_index[title_lemma].append(unique_id)
 
-                # Index anchor_heading (extract text without # symbols, then lemmatize)
+                # Index anchor_heading (extract text without # symbols, then lemmatize).
+                # A template section whose title qualifies a bare page name
+                # ("Battle Spirit" for the H1 "Battle") opts out with
+                # index_anchor: false, or the bare word would be a title key anyway.
                 anchor = section["anchor_heading"]
                 anchor_text = re.sub(r'^[#\s*]+', '', anchor).strip('* ')
                 anchor_lemma = _lemmatize_phrase(anchor_text)
-                if anchor_lemma != title_lemma:  # Avoid duplicates
+                if anchor_lemma != title_lemma and section.get("index_anchor", True):
                     if anchor_lemma not in self._title_index:
                         self._title_index[anchor_lemma] = []
                     self._title_index[anchor_lemma].append(unique_id)
@@ -742,13 +745,13 @@ class RulesVectorStore:
             "available_sections": [self._section_metadata[sid]["title"] for sid in section_ids[:5]]
         }
 
-    def _get_section_result(self, unique_id: str) -> dict:
-        """Get full section data for a unique_id.
-
     def section_content(self, unique_id: str) -> str | None:
         """The markdown text of a section by unique id, or None if unknown."""
         record = self._load_sections().get(unique_id)
         return record.get("content") if record else None
+
+    def _get_section_result(self, unique_id: str) -> dict:
+        """Get full section data for a unique_id.
 
         Args:
             unique_id: Section unique ID (source_path::section_id)

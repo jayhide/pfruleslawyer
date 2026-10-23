@@ -1,0 +1,248 @@
+{
+  "file": "psychic-magic.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/psychic-magic/",
+  "sections": [
+    {
+      "id": "psychic_magic_overview",
+      "title": "Psychic Magic Overview",
+      "anchor_heading": "# Psychic Magic",
+      "description": "Introduces psychic magic as a third type of magic alongside arcane and divine. Psychic spells largely work like other spells and can be used with metamagic feats, but psychic casters are not affected by effects, scrolls, or items limited to arcane or divine casters. Also lists the contents of the Psychic Magic page, including components, undercasting, and class spell lists.",
+      "keywords": [
+        "psychic magic",
+        "psychic spell",
+        "psychic spellcaster",
+        "Psychic Magic Overview",
+        "arcane vs divine vs psychic",
+        "metamagic feats with psychic spells",
+        "arcane or divine scrolls",
+        "psychic spell lists"
+      ],
+      "end_at_heading": "### Components {#components}"
+    },
+    {
+      "id": "psychic_components",
+      "title": "Psychic Spell Components",
+      "anchor_heading": "### Components {#components}",
+      "description": "Rules for psychic spell components: no verbal or somatic components, emotion and thought components, expensive material component substitution, casting while pinned or paralyzed, thought component concentration DC increase, and interaction with Silent Spell, Intuitive Spell and Logical Spell.",
+      "keywords": [
+        "emotion component",
+        "thought component",
+        "psychic components",
+        "concentration DC",
+        "expensive material component",
+        "Intuitive Spell",
+        "Logical Spell",
+        "Silent Spell",
+        "pinned",
+        "paralyzed"
+      ]
+    },
+    {
+      "id": "undercasting_spells",
+      "title": "Undercasting Spells",
+      "anchor_heading": "### Undercasting Spells {#undercasting_spells}",
+      "description": "How psychic spells can be undercast at a lower-level version using the appropriate spell slot, and how spontaneous casters replace lower-level versions already known.",
+      "keywords": [
+        "undercast",
+        "undercasting",
+        "lower-level version",
+        "spells known",
+        "spontaneous caster",
+        "ego whip"
+      ]
+    },
+    {
+      "id": "spell_lists_conventions",
+      "title": "Spell Lists Conventions",
+      "anchor_heading": "### Spell Lists {#spell_lists}",
+      "description": "Explains how the spell lists are presented: psychic spells on existing class lists are cast as arcane or divine, focus/material superscripts, alphabetical order, and Hit Dice, caster level and creature/character terminology.",
+      "keywords": [
+        "spell lists",
+        "order of presentation",
+        "caster level",
+        "Hit Dice",
+        "focus component",
+        "material component"
+      ]
+    },
+    {
+      "id": "alchemist_spells",
+      "title": "Alchemist Spells",
+      "anchor_heading": "### Alchemist Spells {#alchemist_spells}",
+      "description": "Occult Adventures spells added to the alchemist spell list, by level.",
+      "keywords": [
+        "alchemist spells",
+        "alchemist spell list"
+      ]
+    },
+    {
+      "id": "antipaladin_spells",
+      "title": "Antipaladin Spells",
+      "anchor_heading": "### Antipaladin Spells {#antipaladin_spells}",
+      "description": "Occult Adventures spells added to the antipaladin spell list, by level.",
+      "keywords": [
+        "antipaladin spells",
+        "antipaladin spell list"
+      ]
+    },
+    {
+      "id": "bard_spells",
+      "title": "Bard Spells",
+      "anchor_heading": "### Bard Spells {#bard_spells}",
+      "description": "Occult Adventures spells added to the bard spell list, levels 1 through 6.",
+      "keywords": [
+        "bard spells",
+        "bard spell list"
+      ]
+    },
+    {
+      "id": "cleric_spells",
+      "title": "Cleric Spells",
+      "anchor_heading": "### Cleric Spells {#cleric_spells}",
+      "description": "Occult Adventures spells added to the cleric spell list, by level.",
+      "keywords": [
+        "cleric spells",
+        "cleric spell list"
+      ]
+    },
+    {
+      "id": "druid_spells",
+      "title": "Druid Spells",
+      "anchor_heading": "### Druid Spells {#druid_spells}",
+      "description": "Occult Adventures spells added to the druid spell list, by level.",
+      "keywords": [
+        "druid spells",
+        "druid spell list"
+      ]
+    },
+    {
+      "id": "inquisitor_spells",
+      "title": "Inquisitor Spells",
+      "anchor_heading": "### Inquisitor Spells {#inquisitor_spells}",
+      "description": "Occult Adventures spells added to the inquisitor spell list, levels 2 through 6.",
+      "keywords": [
+        "inquisitor spells",
+        "inquisitor spell list"
+      ]
+    },
+    {
+      "id": "magus_spells",
+      "title": "Magus Spells",
+      "anchor_heading": "### Magus Spells {#magus_spells}",
+      "description": "Occult Adventures spells added to the magus spell list, levels 2 through 6.",
+      "keywords": [
+        "magus spells",
+        "magus spell list"
+      ]
+    },
+    {
+      "id": "medium_spells",
+      "title": "Medium Spells",
+      "anchor_heading": "### Medium Spells {#medium_spells}",
+      "description": "Full medium spell list, levels 0 through 4.",
+      "keywords": [
+        "medium spells",
+        "medium spell list"
+      ]
+    },
+    {
+      "id": "mesmerist_spells",
+      "title": "Mesmerist Spells",
+      "anchor_heading": "### Mesmerist Spells {#mesmerist_spells}",
+      "description": "Full mesmerist spell list, levels 0 through 6.",
+      "keywords": [
+        "mesmerist spells",
+        "mesmerist spell list"
+      ]
+    },
+    {
+      "id": "occultist_spells",
+      "title": "Occultist Spells",
+      "anchor_heading": "### Occultist Spells {#occultist_spells}",
+      "description": "Full occultist spell list, levels 0 through 6.",
+      "keywords": [
+        "occultist spells",
+        "occultist spell list"
+      ]
+    },
+    {
+      "id": "psychic_spells",
+      "title": "Psychic Class Spells",
+      "anchor_heading": "### Psychic Spells {#psychic_spells}",
+      "description": "Full psychic class spell list, levels 0 through 9, including mind thrust, ego whip, psychic crush, mental barrier, thought shield, tower of iron will, and intellect fortress.",
+      "keywords": [
+        "psychic spells",
+        "psychic spell list",
+        "psychic class",
+        "mind thrust",
+        "psychic crush",
+        "ego whip",
+        "mental barrier",
+        "thought shield"
+      ]
+    },
+    {
+      "id": "ranger_spells",
+      "title": "Ranger Spells",
+      "anchor_heading": "### Ranger Spells {#ranger_spells}",
+      "description": "Occult Adventures spells added to the ranger spell list.",
+      "keywords": [
+        "ranger spells",
+        "ranger spell list"
+      ]
+    },
+    {
+      "id": "shaman_spells",
+      "title": "Shaman Spells",
+      "anchor_heading": "### Shaman Spells {#shaman_spells}",
+      "description": "Occult Adventures spells added to the shaman spell list, levels 1 through 6.",
+      "keywords": [
+        "shaman spells",
+        "shaman spell list"
+      ]
+    },
+    {
+      "id": "sorcerer_wizard_spells",
+      "title": "Sorcerer/Wizard Spells",
+      "anchor_heading": "### Sorcerer/Wizard Spells {#sorcererwizard_spells}",
+      "description": "Occult Adventures spells added to the sorcerer/wizard spell list, levels 1 through 9.",
+      "keywords": [
+        "sorcerer spells",
+        "wizard spells",
+        "sorcerer/wizard spell list"
+      ]
+    },
+    {
+      "id": "spiritualist_spells",
+      "title": "Spiritualist Spells",
+      "anchor_heading": "### Spiritualist Spells {#spiritualist_spells}",
+      "description": "Full spiritualist spell list, levels 0 through 6.",
+      "keywords": [
+        "spiritualist spells",
+        "spiritualist spell list"
+      ]
+    },
+    {
+      "id": "summoner_spells",
+      "title": "Summoner Spells",
+      "anchor_heading": "### Summoner Spells {#summoner_spells}",
+      "description": "Occult Adventures spells added to the summoner spell list, levels 3 through 5.",
+      "keywords": [
+        "summoner spells",
+        "summoner spell list"
+      ]
+    },
+    {
+      "id": "witch_spells",
+      "title": "Witch Spells",
+      "anchor_heading": "### Witch Spells {#witch_spells}",
+      "description": "Occult Adventures spells added to the witch spell list, levels 2 through 8.",
+      "keywords": [
+        "witch spells",
+        "witch spell list"
+      ]
+    }
+  ],
+  "source_name": "Psychic Magic",
+  "category": "Core Rules"
+}

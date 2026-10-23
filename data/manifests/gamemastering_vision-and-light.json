@@ -1,0 +1,47 @@
+{
+  "file": "vision-and-light.md",
+  "source_path": "https://www.d20pfsrd.com/gamemastering/vision-and-light/",
+  "sections": [
+    {
+      "id": "vision_and_light_levels",
+      "title": "Vision and Light: Light Sources, Light Levels, Low-Light Vision and Darkvision",
+      "anchor_heading": "# Vision and Light",
+      "description": "Table of light sources and spells with illumination radius, increased radius, and duration. Defines bright light, normal light, dim light, and darkness, including Stealth, concealment, and blindness effects of each. Explains how low-light vision and darkvision work with light.",
+      "keywords": [
+        "light sources",
+        "illumination",
+        "bright light",
+        "normal light",
+        "dim light",
+        "darkness",
+        "low-light vision",
+        "darkvision",
+        "torch",
+        "sunrod",
+        "light sensitivity",
+        "concealment",
+        "increased illumination"
+      ]
+    },
+    {
+      "id": "illuminating_darkness_guidelines",
+      "title": "Illuminating Darkness: Light and Darkness Magic, Ambient Light, Countering",
+      "anchor_heading": "## Illuminating Darkness",
+      "description": "Sidebar on running light and darkness spells. Covers light levels from magic, darkness spells and ambient light, supernatural darkness, how light and darkness descriptor spells interact by spell level, counter and dispel rules, and overlapping areas of light and darkness.",
+      "keywords": [
+        "ambient light",
+        "supernatural darkness",
+        "darkness spell",
+        "light descriptor",
+        "counter light",
+        "dispel darkness",
+        "overlapping light and darkness",
+        "spell level vs caster level",
+        "magical darkness",
+        "negate nonmagical light"
+      ]
+    }
+  ],
+  "source_name": "Vision and Light",
+  "category": "Core Rules"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "earth-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/earth-domain/",
+  "source_name": "Cleric Domain: Earth Domain",
+  "sections": [
+    {
+      "id": "earth_domain",
+      "title": "Earth Domain",
+      "anchor_heading": "# Earth Domain",
+      "description": "The Earth Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

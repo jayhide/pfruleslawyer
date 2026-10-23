@@ -1,0 +1,19 @@
+{
+  "file": "void-elemental-school.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/elemental-arcane-schools/void-elemental-school/",
+  "source_name": "Elemental Arcane School: Void",
+  "sections": [
+    {
+      "id": "void_elemental_school",
+      "title": "Void Elemental School",
+      "anchor_heading": "# Void",
+      "description": "The wizard Void Elemental School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Void School"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

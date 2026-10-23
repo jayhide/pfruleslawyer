@@ -1,0 +1,16 @@
+{
+  "file": "phantasm.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/illusion/phantasm/",
+  "source_name": "Focused Arcane School: Phantasm",
+  "sections": [
+    {
+      "id": "phantasm",
+      "title": "Phantasm School",
+      "anchor_heading": "# Phantasm",
+      "description": "The wizard Phantasm School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "ancestor.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/mysteries/paizo-oracle-mysteries/ancestor/",
+  "source_name": "Oracle Mystery: Ancestor",
+  "sections": [
+    {
+      "id": "ancestor",
+      "title": "Ancestor Mystery",
+      "anchor_heading": "# Ancestor",
+      "description": "The oracle Ancestor Mystery: class skills, bonus spells, revelations and final revelation.",
+      "keywords": [],
+      "aliases": [
+        "Ancestor Oracle"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Mysteries"
+}

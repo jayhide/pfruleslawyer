@@ -1,0 +1,19 @@
+{
+  "file": "wind.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/mysteries/paizo-oracle-mysteries/wind/",
+  "source_name": "Oracle Mystery: Wind",
+  "sections": [
+    {
+      "id": "wind",
+      "title": "Wind Mystery",
+      "anchor_heading": "# Wind",
+      "description": "The oracle Wind Mystery: class skills, bonus spells, revelations and final revelation.",
+      "keywords": [],
+      "aliases": [
+        "Wind Oracle"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Mysteries"
+}

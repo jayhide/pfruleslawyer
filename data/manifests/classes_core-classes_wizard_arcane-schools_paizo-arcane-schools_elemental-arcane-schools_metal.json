@@ -1,0 +1,19 @@
+{
+  "file": "metal.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/elemental-arcane-schools/metal/",
+  "source_name": "Elemental Arcane School: Metal",
+  "sections": [
+    {
+      "id": "metal",
+      "title": "Metal Elemental School",
+      "anchor_heading": "# Metal",
+      "description": "The wizard Metal Elemental School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Metal School"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

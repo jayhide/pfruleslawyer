@@ -1,0 +1,16 @@
+{
+  "file": "souls.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/repose-domain/souls/",
+  "source_name": "Cleric Subdomain: Souls",
+  "sections": [
+    {
+      "id": "souls",
+      "title": "Souls Subdomain",
+      "anchor_heading": "# Souls",
+      "description": "The Souls Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

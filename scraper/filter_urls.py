@@ -25,6 +25,24 @@ EXCLUDE_PATTERNS = [
     "/traps-3rd-party/",
 ]
 
+# First-party subtrees inside an excluded area. /alternative-rule-systems/ is
+# mostly third-party systems, but Paizo's Occult Adventures hardcover lives
+# there too (six classes, their archetypes, psychic magic, occult rules).
+ALLOW_PREFIXES = [
+    "/alternative-rule-systems/paizo-rules-systems/occult-adventures/",
+]
+
+# Publisher folders inside an allowed subtree that are not Paizo. Third-party
+# archetypes are already caught by is_third_party_archetype(); these are the
+# option and ritual folders that sit beside the Paizo ones.
+ALLOWED_SUBTREE_EXCLUDES = [
+    "/rituals-from-other-publishers/",
+    "legendary-games",
+    "necromancers-of-the-northwest",
+    "shm-publishing",
+    "paizo-fans-united",
+]
+
 # Paths where we want the index page but not individual entries
 # Format: (base_path, keep_base_page)
 INDEX_ONLY_PATHS = [
@@ -89,12 +107,22 @@ def is_index_only_child(url: str) -> bool:
     return False
 
 
+def is_allowed_subtree(url: str) -> bool:
+    """Whether the URL sits in a first-party subtree of an otherwise excluded area."""
+    path = url.lower().replace("https://www.d20pfsrd.com", "")
+    return any(path.startswith(prefix) for prefix in ALLOW_PREFIXES)
+
+
 def should_exclude(url: str) -> bool:
     """Check if URL matches any exclusion pattern."""
     url_lower = url.lower()
-    for pattern in EXCLUDE_PATTERNS:
-        if pattern.lower() in url_lower:
+    if is_allowed_subtree(url):
+        if any(pattern in url_lower for pattern in ALLOWED_SUBTREE_EXCLUDES):
             return True
+    else:
+        for pattern in EXCLUDE_PATTERNS:
+            if pattern.lower() in url_lower:
+                return True
 
     # Check for third-party archetypes
     if is_third_party_archetype(url):
@@ -124,14 +152,20 @@ def get_pattern_stats(excluded: list[str]) -> dict[str, int]:
     stats = {p: 0 for p in EXCLUDE_PATTERNS}
     stats["3rd-party archetypes"] = 0
     stats["index-only children"] = 0
+    stats["allowed-subtree 3rd party"] = 0
     for url in excluded:
         url_lower = url.lower()
         matched = False
-        for pattern in EXCLUDE_PATTERNS:
-            if pattern.lower() in url_lower:
-                stats[pattern] += 1
+        if is_allowed_subtree(url):
+            if any(p in url_lower for p in ALLOWED_SUBTREE_EXCLUDES):
+                stats["allowed-subtree 3rd party"] += 1
                 matched = True
-                break  # Count each URL only once
+        else:
+            for pattern in EXCLUDE_PATTERNS:
+                if pattern.lower() in url_lower:
+                    stats[pattern] += 1
+                    matched = True
+                    break  # Count each URL only once
         if not matched and is_third_party_archetype(url):
             stats["3rd-party archetypes"] += 1
             matched = True

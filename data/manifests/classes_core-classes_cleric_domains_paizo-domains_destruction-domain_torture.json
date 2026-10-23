@@ -1,0 +1,16 @@
+{
+  "file": "torture.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/destruction-domain/torture/",
+  "source_name": "Cleric Subdomain: Torture",
+  "sections": [
+    {
+      "id": "torture",
+      "title": "Torture Subdomain",
+      "anchor_heading": "# Torture",
+      "description": "The Torture Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

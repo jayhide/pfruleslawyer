@@ -1,0 +1,253 @@
+{
+  "file": "ninja.md",
+  "source_path": "https://www.d20pfsrd.com/classes/alternate-classes/ninja/",
+  "source_name": "Class: Ninja",
+  "category": "Classes",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Poison Use](#poison_use)\n  - [Sneak Attack](#sneak_attack)\n  - [Ki Pool (Su)](#ki_pool_su)\n  - [Ninja Tricks](#ninja_tricks)\n  - [No Trace (Ex)](#no_trace_ex)\n  - [Uncanny Dodge (Ex)](#uncanny_dodge_ex)\n  - [Light Steps (Ex)](#light_steps_ex)\n  - [Improved Uncanny Dodge (Ex)](#improved_uncanny_dodge_ex)\n  - [Master Tricks](#master_tricks)\n  - [Hidden Master (Su)](#hidden_master_su)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Slicing Wind (Su)](#slicing_wind_su)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
+  "sections": [
+    {
+      "id": "ninja_overview",
+      "title": "Ninja (Class Overview)",
+      "anchor_heading": "# Ninja",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Overview of the Ninja class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "ninja",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "ninja_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Ninja)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Ninja are proficient with all simple weapons plus kama, katana, kusarigama, nunchaku, sai, shortbow, short sword, shuriken, siangham, and wakizashi. They are proficient with light armor but not with shields.",
+      "keywords": [
+        "ninja weapon proficiency",
+        "ninja armor proficiency",
+        "light armor",
+        "no shields",
+        "shield proficiency",
+        "kama",
+        "katana",
+        "kusarigama",
+        "nunchaku",
+        "sai",
+        "shortbow",
+        "short sword",
+        "shuriken",
+        "siangham",
+        "wakizashi",
+        "simple weapons",
+        "starting proficiencies"
+      ]
+    },
+    {
+      "id": "ninja_poison_use",
+      "title": "Poison Use (Ninja)",
+      "anchor_heading": "#### Poison Use {#poison_use}",
+      "description": "A ninja is trained in using poison and never risks accidentally poisoning herself when applying poison to a weapon.",
+      "keywords": [
+        "poison use",
+        "apply poison to weapon",
+        "accidental poisoning",
+        "poisoning self",
+        "ninja poison",
+        "1st level ninja",
+        "poison application"
+      ]
+    },
+    {
+      "id": "ninja_sneak_attack",
+      "title": "Sneak Attack (Ninja)",
+      "anchor_heading": "#### Sneak Attack {#sneak_attack}",
+      "description": "A ninja deals extra precision damage (1d6 at 1st level, +1d6 every two levels) when the target is denied its Dexterity bonus to AC or is flanked. Ranged sneak attacks only work within 30 feet, damage isn't multiplied on a critical hit, and concealed targets can't be sneak attacked.",
+      "keywords": [
+        "sneak attack",
+        "precision damage",
+        "extra damage dice",
+        "flanking",
+        "denied Dexterity bonus to AC",
+        "flat-footed",
+        "30 feet ranged sneak attack",
+        "nonlethal sneak attack",
+        "sap",
+        "concealment",
+        "critical hit not multiplied",
+        "immune to sneak attack",
+        "immune to precision damage",
+        "oozes",
+        "elementals",
+        "incorporeal",
+        "ghost touch",
+        "protean amorphous anatomy",
+        "swarm",
+        "constructs and undead sneak attack"
+      ]
+    },
+    {
+      "id": "ninja_ki_pool_su",
+      "title": "*Ki* Pool (Su) (Ninja)",
+      "anchor_heading": "#### *Ki* Pool (Su) {#ki_pool_su}",
+      "description": "At 2nd level the ninja gains a ki pool equal to 1/2 her ninja level + Charisma modifier. Spending ki as a swift action grants an extra attack on a full attack, +20 ft. speed for 1 round, or +4 insight bonus on Stealth for 1 round. She also treats Acrobatics jumps as having a running start, and the pool refreshes daily.",
+      "keywords": [
+        "ki pool",
+        "ki points",
+        "ninja ki",
+        "Charisma modifier",
+        "extra attack full attack",
+        "+20 feet speed",
+        "+4 insight bonus Stealth",
+        "swift action",
+        "Acrobatics jump running start",
+        "reduce jump DC",
+        "ki pool stacking",
+        "multiclass ki pool",
+        "monk ki",
+        "ninja tricks ki cost",
+        "ki replenish 8 hours rest"
+      ]
+    },
+    {
+      "id": "ninja_ninja_tricks",
+      "title": "Ninja Tricks (Ninja)",
+      "anchor_heading": "#### Ninja Tricks {#ninja_tricks}",
+      "description": "Starting at 2nd level and every two levels after, a ninja chooses a ninja trick granting supernatural or other abilities. Tricks marked with an asterisk modify sneak attack, and only one such trick can apply to a single attack, chosen before the attack is made.",
+      "keywords": [
+        "ninja tricks",
+        "ninja trick list",
+        "rogue talents equivalent",
+        "asterisk sneak attack trick",
+        "one sneak attack trick per attack",
+        "2nd level ninja trick",
+        "extra ninja trick every 2 levels",
+        "trick selection",
+        "ki-powered tricks"
+      ]
+    },
+    {
+      "id": "ninja_no_trace_ex",
+      "title": "No Trace (Ex) (Ninja)",
+      "anchor_heading": "#### No Trace (Ex) {#no_trace_ex}",
+      "description": "At 3rd level, the DC to track the ninja with Survival rises by 1, and she gains a +1 insight bonus on Disguise and on opposed Stealth checks when stationary and taking no action for at least 1 round. These bonuses increase by 1 every three levels thereafter.",
+      "keywords": [
+        "no trace",
+        "Survival track DC",
+        "tracking DC increase",
+        "insight bonus Disguise",
+        "opposed Stealth stationary",
+        "cover tracks",
+        "hide while motionless",
+        "3rd level ninja",
+        "scaling every three levels"
+      ]
+    },
+    {
+      "id": "ninja_uncanny_dodge_ex",
+      "title": "Uncanny Dodge (Ex) (Ninja)",
+      "anchor_heading": "#### Uncanny Dodge (Ex) {#uncanny_dodge_ex}",
+      "description": "At 4th level, the ninja cannot be caught flat-footed and keeps her Dexterity bonus to AC against invisible attackers, though she still loses it if immobilized or successfully feinted. If she already has uncanny dodge from another class, she gains improved uncanny dodge instead.",
+      "keywords": [
+        "uncanny dodge",
+        "flat-footed",
+        "Dexterity bonus to AC",
+        "invisible attacker",
+        "feint",
+        "immobilized",
+        "4th level ninja",
+        "uncanny dodge stacking other class",
+        "can't be caught flat-footed"
+      ]
+    },
+    {
+      "id": "ninja_light_steps_ex",
+      "title": "Light Steps (Ex) (Ninja)",
+      "anchor_heading": "#### Light Steps (Ex) {#light_steps_ex}",
+      "description": "At 6th level, as a full-round action the ninja can move up to twice her speed, ignoring difficult terrain and being supported by any surface, including water, lava, and thin branches. She takes no damage from touch-reactive hazards like lava or caltrops, needs no Acrobatics checks on slippery surfaces, and ignores location-triggered mechanical traps.",
+      "keywords": [
+        "light steps",
+        "walk on water",
+        "walk on lava",
+        "thin branches",
+        "ignore difficult terrain",
+        "full-round action move twice speed",
+        "caltrops",
+        "location-based trigger traps",
+        "pressure plate traps",
+        "slippery surface",
+        "6th level ninja",
+        "cannot walk up walls"
+      ]
+    },
+    {
+      "id": "ninja_improved_uncanny_dodge_ex",
+      "title": "Improved Uncanny Dodge (Ex) (Ninja)",
+      "anchor_heading": "#### Improved Uncanny Dodge (Ex) {#improved_uncanny_dodge_ex}",
+      "description": "At 8th level, the ninja can't be flanked, so other ninjas or rogues can't sneak attack her by flanking unless they have at least four more ninja/rogue levels than she does. Levels from other classes with uncanny dodge stack for this threshold.",
+      "keywords": [
+        "improved uncanny dodge",
+        "cannot be flanked",
+        "flanking immunity",
+        "rogue flank sneak attack",
+        "four more levels",
+        "uncanny dodge level stacking",
+        "8th level ninja",
+        "flanking sneak attack defense"
+      ]
+    },
+    {
+      "id": "ninja_master_tricks",
+      "title": "Master Tricks (Ninja)",
+      "anchor_heading": "#### Master Tricks {#master_tricks}",
+      "description": "At 10th level and every two levels after, a ninja can select a master trick in place of a regular ninja trick. Master tricks marked with an asterisk modify sneak attack, and only one such trick can apply to a single attack, chosen before the attack.",
+      "keywords": [
+        "master tricks",
+        "ninja master trick list",
+        "10th level ninja",
+        "advanced ninja trick",
+        "replace ninja trick",
+        "asterisk sneak attack trick",
+        "rogue advanced talent equivalent"
+      ]
+    },
+    {
+      "id": "ninja_hidden_master_su",
+      "title": "Hidden Master (Su) (Ninja)",
+      "anchor_heading": "#### Hidden Master (Su) {#hidden_master_su}",
+      "description": "At 20th level, the ninja can cast greater invisibility on herself as a standard action for 3 ki points, and while so invisible she cannot be detected by any means, including true seeing, see invisibility, or invisibility purge. She can also sacrifice sneak attack dice to impose an ability score penalty equal to dice sacrificed for 1 minute.",
+      "keywords": [
+        "hidden master",
+        "greater invisibility",
+        "undetectable invisibility",
+        "true seeing",
+        "see invisibility",
+        "invisibility purge",
+        "3 ki points",
+        "standard action",
+        "caster level ninja level",
+        "sacrifice sneak attack dice",
+        "ability score penalty",
+        "20th level ninja",
+        "capstone"
+      ]
+    },
+    {
+      "id": "ninja_slicing_wind_su",
+      "title": "Slicing Wind (Su) (Ninja)",
+      "anchor_heading": "#### Slicing Wind (Su) {#slicing_wind_su}",
+      "description": "At 20th level, when using light steps the ninja can move up to four times her speed and make a single attack at her highest base attack bonus at any point during the movement.",
+      "keywords": [
+        "slicing wind",
+        "light steps four times speed",
+        "move and attack",
+        "single attack during movement",
+        "highest base attack bonus",
+        "20th level ninja",
+        "capstone",
+        "mobile attack"
+      ]
+    }
+  ]
+}

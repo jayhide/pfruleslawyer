@@ -1,0 +1,16 @@
+{
+  "file": "catastrophe.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/destruction-domain/catastrophe/",
+  "source_name": "Cleric Subdomain: Catastrophe",
+  "sections": [
+    {
+      "id": "catastrophe",
+      "title": "Catastrophe Subdomain",
+      "anchor_heading": "# Catastrophe",
+      "description": "The Catastrophe Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

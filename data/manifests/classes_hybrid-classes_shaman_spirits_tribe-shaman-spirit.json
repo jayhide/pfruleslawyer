@@ -1,0 +1,19 @@
+{
+  "file": "tribe-shaman-spirit.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/tribe-shaman-spirit/",
+  "source_name": "Shaman Spirit: Tribe",
+  "sections": [
+    {
+      "id": "tribe_shaman_spirit",
+      "title": "Tribe Spirit",
+      "anchor_heading": "# Tribe",
+      "description": "The shaman Tribe Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Tribe Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

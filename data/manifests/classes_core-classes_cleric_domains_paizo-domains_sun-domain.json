@@ -1,0 +1,15 @@
+{
+  "file": "sun-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/sun-domain/",
+  "source_name": "Cleric Domain: Sun Domain",
+  "sections": [
+    {
+      "id": "sun_domain",
+      "title": "Sun Domain",
+      "anchor_heading": "# Sun Domain",
+      "description": "The Sun Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

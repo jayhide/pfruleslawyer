@@ -1,0 +1,19 @@
+{
+  "file": "lunar-mystery.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/mysteries/paizo-oracle-mysteries/lunar-mystery/",
+  "source_name": "Oracle Mystery: Lunar",
+  "sections": [
+    {
+      "id": "lunar_mystery",
+      "title": "Lunar Mystery",
+      "anchor_heading": "# Lunar",
+      "description": "The oracle Lunar Mystery: class skills, bonus spells, revelations and final revelation.",
+      "keywords": [],
+      "aliases": [
+        "Lunar Oracle"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Mysteries"
+}

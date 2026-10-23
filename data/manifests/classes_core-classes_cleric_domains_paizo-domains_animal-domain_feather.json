@@ -1,0 +1,16 @@
+{
+  "file": "feather.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/animal-domain/feather/",
+  "source_name": "Cleric Subdomain: Feather",
+  "sections": [
+    {
+      "id": "feather",
+      "title": "Feather Subdomain",
+      "anchor_heading": "# Feather",
+      "description": "The Feather Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "language.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/rune-domain/language/",
+  "source_name": "Cleric Subdomain: Language",
+  "sections": [
+    {
+      "id": "language",
+      "title": "Language Subdomain",
+      "anchor_heading": "# Language",
+      "description": "The Language Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

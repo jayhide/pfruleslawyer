@@ -1,0 +1,16 @@
+{
+  "file": "family.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/community-domain/family/",
+  "source_name": "Cleric Subdomain: Family",
+  "sections": [
+    {
+      "id": "family",
+      "title": "Family Subdomain",
+      "anchor_heading": "# Family",
+      "description": "The Family Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

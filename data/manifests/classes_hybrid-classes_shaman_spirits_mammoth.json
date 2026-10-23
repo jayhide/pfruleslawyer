@@ -1,0 +1,19 @@
+{
+  "file": "mammoth.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/mammoth/",
+  "source_name": "Shaman Spirit: Mammoth",
+  "sections": [
+    {
+      "id": "mammoth",
+      "title": "Mammoth Spirit",
+      "anchor_heading": "# Mammoth",
+      "description": "The shaman Mammoth Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Mammoth Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

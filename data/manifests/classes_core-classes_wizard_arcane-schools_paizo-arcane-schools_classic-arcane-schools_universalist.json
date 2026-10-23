@@ -1,0 +1,19 @@
+{
+  "file": "universalist.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/universalist/",
+  "source_name": "Arcane School: Universalist",
+  "sections": [
+    {
+      "id": "universalist",
+      "title": "Universalist School",
+      "anchor_heading": "# Universalist",
+      "description": "The wizard Universalist School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Universalist Specialist"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

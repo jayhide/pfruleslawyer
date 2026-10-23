@@ -1,0 +1,16 @@
+{
+  "file": "smoke.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/fire-domain/smoke/",
+  "source_name": "Cleric Subdomain: Smoke",
+  "sections": [
+    {
+      "id": "smoke",
+      "title": "Smoke Subdomain",
+      "anchor_heading": "# Smoke",
+      "description": "The Smoke Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

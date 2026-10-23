@@ -1,0 +1,16 @@
+{
+  "file": "fortifications-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/protection-domain/fortifications-subdomain/",
+  "source_name": "Cleric Subdomain: Fortifications",
+  "sections": [
+    {
+      "id": "fortifications_subdomain",
+      "title": "Fortifications Subdomain",
+      "anchor_heading": "# Fortifications",
+      "description": "The Fortifications Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "scalykind-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/scalykind-domain/",
+  "source_name": "Cleric Domain: Scalykind Domain",
+  "sections": [
+    {
+      "id": "scalykind_domain",
+      "title": "Scalykind Domain",
+      "anchor_heading": "# Scalykind Domain",
+      "description": "The Scalykind Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,71 @@
+{
+  "file": "space-reach-threatened-area-templates.md",
+  "source_path": "https://www.d20pfsrd.com/gamemastering/combat/space-reach-threatened-area-templates/",
+  "sections": [
+    {
+      "id": "area_of_effect_templates",
+      "title": "Area of Effect Templates (Circle, Reach & Diagonals, 3D Areas)",
+      "anchor_heading": "### Area of Effect Templates {#area_of_effect_templates}",
+      "description": "How spell areas are measured: point of origin on a grid intersection, counting squares and diagonals, which squares are affected, circle template notes, the FAQ on a 10-foot reach threatening the second diagonal, and the ruling that areas are three-dimensional (spheres, cones, lines).",
+      "keywords": [
+        "area of effect",
+        "point of origin",
+        "grid intersection",
+        "circle template",
+        "radius",
+        "burst",
+        "diagonal",
+        "reach diagonal",
+        "10-foot reach",
+        "threatened area",
+        "sphere",
+        "3d area",
+        "spell area"
+      ]
+    },
+    {
+      "id": "areas_of_effect_and_larger_creatures",
+      "title": "Areas of Effect and Larger Creatures (Cone and Line Templates)",
+      "anchor_heading": "### Areas of Effect and Larger Creatures {#areas_of_effect_and_larger_creatures}",
+      "description": "Optional rule for Large or larger casters of emanation or burst spells 'centered on you': measure from the edge of the creature's space. Also covers how to read cone templates and the rules for line-shaped spell areas.",
+      "keywords": [
+        "larger creatures",
+        "centered on you",
+        "emanation",
+        "burst",
+        "antimagic field",
+        "optional rule",
+        "cone template",
+        "line template",
+        "line-shaped spell",
+        "line of effect",
+        "creature's space"
+      ]
+    },
+    {
+      "id": "creature_sizes",
+      "title": "Creature Sizes Table and Natural Attack Damage by Size",
+      "anchor_heading": "### Creature Sizes {#creature_sizes}",
+      "description": "Table of size categories with size modifier, special size modifier (CMB/CMD), Fly and Stealth modifiers, space, natural reach (tall vs. long), height, and weight. Also includes base natural attack damage by size for bite, claw, gore, slam, sting, etc.",
+      "keywords": [
+        "creature size",
+        "size modifier",
+        "special size modifier",
+        "space",
+        "natural reach",
+        "tall",
+        "long",
+        "natural attacks damage",
+        "bite",
+        "claw",
+        "slam",
+        "Fine",
+        "Colossal",
+        "Fly size modifier",
+        "Stealth size modifier"
+      ]
+    }
+  ],
+  "source_name": "Space, Reach, and Threatened Area Templates",
+  "category": "Core Rules"
+}

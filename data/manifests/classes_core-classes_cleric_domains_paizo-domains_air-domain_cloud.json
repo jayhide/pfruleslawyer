@@ -1,0 +1,16 @@
+{
+  "file": "cloud.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/air-domain/cloud/",
+  "source_name": "Cleric Subdomain: Cloud",
+  "sections": [
+    {
+      "id": "cloud",
+      "title": "Cloud Subdomain",
+      "anchor_heading": "# Cloud",
+      "description": "The Cloud Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

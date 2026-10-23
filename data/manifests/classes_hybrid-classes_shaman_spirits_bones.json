@@ -1,0 +1,19 @@
+{
+  "file": "bones.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/spirits/bones/",
+  "source_name": "Shaman Spirit: Bones",
+  "sections": [
+    {
+      "id": "bones",
+      "title": "Bones Spirit",
+      "anchor_heading": "# Bones",
+      "description": "The shaman Bones Spirit: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+      "keywords": [],
+      "aliases": [
+        "Bones Shaman Spirit"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Shaman Spirits"
+}

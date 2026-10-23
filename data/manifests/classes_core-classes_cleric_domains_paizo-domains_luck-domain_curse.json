@@ -1,0 +1,16 @@
+{
+  "file": "curse.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/luck-domain/curse/",
+  "source_name": "Cleric Subdomain: Curse",
+  "sections": [
+    {
+      "id": "curse",
+      "title": "Curse Subdomain",
+      "anchor_heading": "# Curse",
+      "description": "The Curse Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

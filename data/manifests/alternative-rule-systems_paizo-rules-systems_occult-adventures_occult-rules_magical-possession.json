@@ -1,0 +1,461 @@
+{
+  "file": "magical-possession.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/magical-possession/",
+  "sections": [
+    {
+      "id": "what_is_possession",
+      "title": "What Is Possession?",
+      "anchor_heading": "### What Is Possession?",
+      "description": "Defines true possession and distinguishes it from domination. Covers spell possession (magic jar, marionette possession, the possession spell) and incorporeal possession, including the risks and ejection rules for each.",
+      "keywords": [
+        "possession",
+        "true possession",
+        "domination",
+        "magic jar",
+        "marionette possession",
+        "incorporeal possession",
+        "ejected",
+        "host",
+        "possessor"
+      ]
+    },
+    {
+      "id": "possession_core_mechanic",
+      "title": "Core Mechanic and Clarification (Mental Abilities)",
+      "anchor_heading": "#### Core Mechanic and Clarification",
+      "description": "Defines which mental abilities a possessor keeps in a host body: skill ranks, feats, spells, spell-like abilities, class abilities. Explains why supernatural abilities are not kept.",
+      "keywords": [
+        "mental abilities",
+        "possessor skill ranks",
+        "supernatural abilities",
+        "spell-like abilities while possessing",
+        "host body bonuses",
+        "breath weapon"
+      ]
+    },
+    {
+      "id": "possession_rule_interactions",
+      "title": "Possession Rule Interactions",
+      "anchor_heading": "#### Rule Interactions",
+      "description": "How possession interacts with charm and compulsion effects, divination spells (detect evil, scrying, discern location), and other possession attempts on an already possessed creature.",
+      "keywords": [
+        "possession versus compulsion",
+        "possession versus charm",
+        "possession versus divination",
+        "possession versus possession",
+        "Hidden Presence",
+        "discern location",
+        "mind blank",
+        "dominated possessor"
+      ]
+    },
+    {
+      "id": "primer_on_possession",
+      "title": "A Primer On Possession",
+      "anchor_heading": "### A Primer On Possession",
+      "description": "Occult Adventures overview of possession: possessor and host, spell versus incorporeal possession, what abilities are retained, and interactions with charms, compulsions, divinations and competing possessions.",
+      "keywords": [
+        "primer on possession",
+        "haunted heroes",
+        "possessor",
+        "host",
+        "spell possession",
+        "incorporeal possession",
+        "Hidden Presence",
+        "ejected"
+      ]
+    },
+    {
+      "id": "possession_feats",
+      "title": "Possession Feats (Council of Thieves)",
+      "anchor_heading": "### Possession Feats",
+      "description": "Fiend possession feats Possess Creature, Possess Location and Possess Object, with prerequisites. Notes that possession is not mind-affecting and that outsiders and incorporeal undead are immune.",
+      "keywords": [
+        "Possess Creature",
+        "Possess Location",
+        "Possess Object",
+        "fiend possession feats",
+        "immune to possession",
+        "possession points"
+      ]
+    },
+    {
+      "id": "possession_actions",
+      "title": "Possession Actions Format",
+      "anchor_heading": "### Possession Actions",
+      "description": "Explains the format of fiend possession actions: possession point (PP) cost, expression (physical or spiritual) and notice DCs, duration, and saving throw DC.",
+      "keywords": [
+        "possession actions",
+        "possession points",
+        "PP",
+        "expression",
+        "physical",
+        "spiritual",
+        "saving throw DC",
+        "notice possession"
+      ]
+    },
+    {
+      "id": "bodily_possession",
+      "title": "Bodily Possession Overview",
+      "anchor_heading": "### Bodily Possession",
+      "description": "Introduction to fiends possessing a creature's body, including motives and invited possession. Introduces the list of bodily possession actions.",
+      "keywords": [
+        "bodily possession",
+        "fiend possesses creature",
+        "host body",
+        "invited fiend"
+      ]
+    },
+    {
+      "id": "defile_body",
+      "title": "Defile Body (3 PP)",
+      "anchor_heading": "#### Defile Body (3 PP)",
+      "description": "Possession action that harms the host. Deals 1d6 per 2 HD, bypasses damage reduction, and Fortitude partial leaves the host sickened.",
+      "keywords": [
+        "defile body",
+        "possession action",
+        "Fortitude partial",
+        "sickened"
+      ]
+    },
+    {
+      "id": "elusive_presence",
+      "title": "Elusive Presence (3 or 1 PP)",
+      "anchor_heading": "#### Elusive Presence (3 or 1 PP)",
+      "description": "Hides the fiend from detect spells, magic circle against evil and forbiddance. Can also make another possession action elusive, raising its notice DC by 10.",
+      "keywords": [
+        "elusive presence",
+        "hide from detect",
+        "magic circle against evil",
+        "forbiddance",
+        "elusive action"
+      ]
+    },
+    {
+      "id": "fiendish_manifestation",
+      "title": "Fiendish Manifestation (3 PP)",
+      "anchor_heading": "#### Fiendish Manifestation (3 PP)",
+      "description": "Host shows visible signs of the fiend and takes a -2 penalty on Charisma-based checks unless the Will save succeeds.",
+      "keywords": [
+        "fiendish manifestation",
+        "alter appearance",
+        "Charisma penalty",
+        "possession action"
+      ]
+    },
+    {
+      "id": "subversive",
+      "title": "Subversive (3 PP)",
+      "anchor_heading": "#### Subversive (3 PP)",
+      "description": "Fiend hides from its host using opposed Wisdom checks, can telepathically suggest ideas, and can erase the host's memory of an action. Mind-affecting.",
+      "keywords": [
+        "subversive",
+        "opposed Wisdom check",
+        "suggestion",
+        "mind-affecting",
+        "hidden fiend"
+      ]
+    },
+    {
+      "id": "alter_mood",
+      "title": "Alter Mood (5 PP)",
+      "anchor_heading": "#### Alter Mood (5 PP)",
+      "description": "Fiend forces a Will save or the host becomes sickened by despondent emotions. Mind-affecting.",
+      "keywords": [
+        "alter mood",
+        "sickened",
+        "mind-affecting",
+        "possession action"
+      ]
+    },
+    {
+      "id": "fiendish_force",
+      "title": "Fiendish Force (5 PP)",
+      "anchor_heading": "#### **Fiendish Force** (5 PP)",
+      "description": "Fiend levitates its host as per levitate, with the fiend in control. Will negates.",
+      "keywords": [
+        "fiendish force",
+        "levitate host",
+        "possession action"
+      ]
+    },
+    {
+      "id": "read_thoughts",
+      "title": "Read Thoughts (5 PP)",
+      "anchor_heading": "#### Read Thoughts (5 PP)",
+      "description": "Fiend reads the host's surface thoughts like detect thoughts, skipping the first two rounds if the host fails its Will save.",
+      "keywords": [
+        "read thoughts",
+        "detect thoughts",
+        "possession action",
+        "host thoughts"
+      ]
+    },
+    {
+      "id": "vile_gout",
+      "title": "Vile Gout (5 PP)",
+      "anchor_heading": "#### Vile Gout (5 PP)",
+      "description": "Fiend blasts a 15-foot cone of energy from the host's body, dealing 1d6 per 2 HD. Will negates, Reflex half for those in the area.",
+      "keywords": [
+        "vile gout",
+        "15-foot cone",
+        "energy blast",
+        "possession action"
+      ]
+    },
+    {
+      "id": "read_memories",
+      "title": "Read Memories (7 PP)",
+      "anchor_heading": "#### Read Memories (7 PP)",
+      "description": "Fiend asks a question of the host's memories. On a failed save, the host is staggered for 1 round per HD.",
+      "keywords": [
+        "read memories",
+        "host memories",
+        "staggered",
+        "possession action"
+      ]
+    },
+    {
+      "id": "drain_host",
+      "title": "Drain Host (7 PP)",
+      "anchor_heading": "#### Drain Host (7 PP)",
+      "description": "Fiend deals 1d4 ability damage to a chosen ability score of the host. Fortitude negates, and it cannot reduce a score below 1.",
+      "keywords": [
+        "drain host",
+        "ability damage",
+        "possession action"
+      ]
+    },
+    {
+      "id": "empower_host",
+      "title": "Empower Host (7 PP)",
+      "anchor_heading": "#### Empower Host (7 PP)",
+      "description": "Fiend grants the host a +2 profane bonus to an ability score. Bonuses stack and the host may resist with a Will save.",
+      "keywords": [
+        "empower host",
+        "profane bonus",
+        "ability score bonus",
+        "possession action"
+      ]
+    },
+    {
+      "id": "dominate_body",
+      "title": "Dominate Body (9 PP)",
+      "anchor_heading": "#### Dominate Body (9 PP)",
+      "description": "Fiend takes control of the host's body. The host gets a new Will save each round, and the fiend cannot dominate a creature more than 4 HD above itself. Mind-affecting.",
+      "keywords": [
+        "dominate body",
+        "control host",
+        "mind-affecting",
+        "possession action"
+      ]
+    },
+    {
+      "id": "erase_memories",
+      "title": "Erase Memories (9 PP)",
+      "anchor_heading": "#### Erase Memories (9 PP)",
+      "description": "Fiend alters the host's memories as per modify memory. Will negates. Mind-affecting.",
+      "keywords": [
+        "erase memories",
+        "modify memory",
+        "possession action"
+      ]
+    },
+    {
+      "id": "make_pact",
+      "title": "Make Pact (9 PP)",
+      "anchor_heading": "#### Make Pact (9 PP)",
+      "description": "Voluntary agreement between fiend and host, taking the form of two geas/quest effects that are not removable as spells. It ends when both goals are completed.",
+      "keywords": [
+        "make pact",
+        "geas",
+        "quest",
+        "fiend pact",
+        "possession action"
+      ]
+    },
+    {
+      "id": "transfer_spell_like_ability",
+      "title": "Transfer Spell-Like Ability (9 PP)",
+      "anchor_heading": "#### Transfer Spell-Like Ability (9 PP)",
+      "description": "Fiend lets the host use one of its spell-like abilities, using the fiend's caster level and save DCs.",
+      "keywords": [
+        "transfer spell-like ability",
+        "host spell-like ability",
+        "possession action"
+      ]
+    },
+    {
+      "id": "object_possession",
+      "title": "Object Possession Overview",
+      "anchor_heading": "### Object Possession",
+      "description": "Introduction to fiends possessing objects: full-round actions, senses while possessing, and detecting a possessed item.",
+      "keywords": [
+        "object possession",
+        "possessed item",
+        "possess object",
+        "full-round action"
+      ]
+    },
+    {
+      "id": "object_seed",
+      "title": "Seed (3 PP)",
+      "anchor_heading": "#### Seed (3 PP)",
+      "description": "Possessed object weakens the will of a creature touching it, giving a -4 penalty on Will saves against the fiend's possession for 24 hours. No save.",
+      "keywords": [
+        "seed",
+        "possessed object",
+        "Will save penalty",
+        "possession action"
+      ]
+    },
+    {
+      "id": "read_user",
+      "title": "Read User (5 PP)",
+      "anchor_heading": "#### Read User (5 PP)",
+      "description": "Fiend reads the surface thoughts of a creature touching the possessed object, like detect thoughts.",
+      "keywords": [
+        "read user",
+        "detect thoughts",
+        "possessed object"
+      ]
+    },
+    {
+      "id": "animation_minor",
+      "title": "Animation, Minor (7 PP)",
+      "anchor_heading": "#### Animation, Minor (7 PP)",
+      "description": "Fiend animates a possessed object of Large size or smaller as an animated object, or levitates it.",
+      "keywords": [
+        "minor animation",
+        "animated object",
+        "levitate",
+        "possessed object"
+      ]
+    },
+    {
+      "id": "corrupt_user",
+      "title": "Corrupt User (7 PP)",
+      "anchor_heading": "#### Corrupt User (7 PP)",
+      "description": "Fiend implants a suggestion in the user of the possessed object, who detects as the fiend's alignment while acting on it. Mind-affecting.",
+      "keywords": [
+        "corrupt user",
+        "suggestion",
+        "alignment detection",
+        "mind-affecting"
+      ]
+    },
+    {
+      "id": "dispel_enhancement",
+      "title": "Dispel Enhancement (7 PP)",
+      "anchor_heading": "#### Dispel Enhancement (7 PP)",
+      "description": "Fiend suppresses a possessed magic item's properties with a dispel check of 1d20 + HD (max +10) against the item's caster level.",
+      "keywords": [
+        "dispel enhancement",
+        "suppress magic item",
+        "dispel check",
+        "possessed magic item"
+      ]
+    },
+    {
+      "id": "reinvigoration",
+      "title": "Reinvigoration (7 PP)",
+      "anchor_heading": "#### Reinvigoration (7 PP)",
+      "description": "Possessing fiend raises temporary skeletons and zombies from corpses near the object, as animate dead.",
+      "keywords": [
+        "reinvigoration",
+        "animate dead",
+        "temporary undead",
+        "possessed object"
+      ]
+    },
+    {
+      "id": "enhance",
+      "title": "Enhance (9 PP)",
+      "anchor_heading": "#### Enhance (9 PP)",
+      "description": "Fiend imbues a possessed item with magical properties worth 1,000 gp per HD for 24 hours. The fiend controls the properties, and they must be typical to the item's shape.",
+      "keywords": [
+        "enhance",
+        "magical properties",
+        "1,000 gp per HD",
+        "possessed weapon",
+        "possessed armor"
+      ]
+    },
+    {
+      "id": "animation_major",
+      "title": "Animation, Major (13 PP)",
+      "anchor_heading": "#### Animation, Major (13 PP)",
+      "description": "As animate objects, but including the possessed object. Animated objects gain a fly speed with perfect maneuverability.",
+      "keywords": [
+        "major animation",
+        "animate objects",
+        "possessed object",
+        "fly speed"
+      ]
+    },
+    {
+      "id": "possessed_locations",
+      "title": "Possessed Locations Overview",
+      "anchor_heading": "### Possessed Locations",
+      "description": "Fiends possessing a roughly spherical area based on HD. Covers senses, full-round actions, and detecting a possessed location.",
+      "keywords": [
+        "possessed location",
+        "possess location",
+        "fiend possessing area",
+        "spherical area"
+      ]
+    },
+    {
+      "id": "seed_area",
+      "title": "Seed Area (5 PP)",
+      "anchor_heading": "#### Seed Area (5 pp)",
+      "description": "Fiend weakens creatures in a possessed area, giving a -2 penalty on Will saves against its possession for 24 hours. No save.",
+      "keywords": [
+        "seed area",
+        "Will save penalty",
+        "possessed location"
+      ]
+    },
+    {
+      "id": "read_inhabitants",
+      "title": "Read Inhabitants (7 PP)",
+      "anchor_heading": "#### Read Inhabitants (7 PP)",
+      "description": "Fiend reads thoughts of creatures in the possessed area like detect thoughts, using its HD as caster level.",
+      "keywords": [
+        "read inhabitants",
+        "detect thoughts",
+        "possessed location"
+      ]
+    },
+    {
+      "id": "dominion",
+      "title": "Dominion (variable PP)",
+      "anchor_heading": "#### Dominion (variable PP)",
+      "description": "Fiend uses spell-like abilities within a possessed location at a cost of 1 + spell level PP. Lists the available spells by level.",
+      "keywords": [
+        "dominion",
+        "spell-like abilities",
+        "possessed location",
+        "possession point cost"
+      ]
+    },
+    {
+      "id": "exorcism",
+      "title": "Exorcism",
+      "anchor_heading": "### Exorcism",
+      "description": "Detecting possession and ending fiendish possession. Banishment, dismissal and dispel evil expel the fiend. An exorcist can also lure the fiend into their own body with an Intimidate check.",
+      "keywords": [
+        "exorcism",
+        "detecting possession",
+        "ending possession",
+        "banishment",
+        "dispel evil",
+        "Intimidate",
+        "exorcist"
+      ]
+    }
+  ],
+  "source_name": "Magical Possession",
+  "category": "Core Rules"
+}

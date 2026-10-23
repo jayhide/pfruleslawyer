@@ -1,0 +1,19 @@
+{
+  "file": "auspice-companion-archetype.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/druid/animal-companions/animal-companion-archetypes/auspice-companion-archetype/",
+  "source_name": "Animal Companion Archetype: Auspice (Companion Archetype)",
+  "sections": [
+    {
+      "id": "auspice_companion_archetype",
+      "title": "Auspice Companion Archetype",
+      "anchor_heading": "# Auspice (Companion Archetype)",
+      "description": "Complete description of the Auspice Companion Archetype archetype, including altered or replaced class features.",
+      "keywords": [],
+      "aliases": [
+        "Auspice Animal Companion Archetype"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Archetypes"
+}

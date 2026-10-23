@@ -1,0 +1,16 @@
+{
+  "file": "venom.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/scalykind-domain/venom/",
+  "source_name": "Cleric Subdomain: Venom",
+  "sections": [
+    {
+      "id": "venom",
+      "title": "Venom Subdomain",
+      "anchor_heading": "# Venom",
+      "description": "The Venom Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

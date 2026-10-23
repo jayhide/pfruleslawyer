@@ -1,0 +1,16 @@
+{
+  "file": "flotsam.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/water-domain/flotsam/",
+  "source_name": "Cleric Subdomain: Flotsam",
+  "sections": [
+    {
+      "id": "flotsam",
+      "title": "Flotsam Subdomain",
+      "anchor_heading": "# Flotsam",
+      "description": "The Flotsam Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

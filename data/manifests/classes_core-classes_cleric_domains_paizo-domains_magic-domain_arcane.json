@@ -1,0 +1,16 @@
+{
+  "file": "arcane.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/magic-domain/arcane/",
+  "source_name": "Cleric Subdomain: Arcane",
+  "sections": [
+    {
+      "id": "arcane",
+      "title": "Arcane Subdomain",
+      "anchor_heading": "# Arcane",
+      "description": "The Arcane Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "memory.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/knowledge-domain/memory/",
+  "source_name": "Cleric Subdomain: Memory",
+  "sections": [
+    {
+      "id": "memory",
+      "title": "Memory Subdomain",
+      "anchor_heading": "# Memory",
+      "description": "The Memory Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

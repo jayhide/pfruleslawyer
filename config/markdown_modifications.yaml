@@ -12,6 +12,55 @@ modifications:
         start_heading: "### All Paizo Rods"
 
   # ---------------------------------------------------------------------------
+  # Core rules chapter pages: drop third-party and optional-subsystem sections
+  # and navigation blocks before the LLM extracts sections.
+  # ---------------------------------------------------------------------------
+  # Hot Terrain Challenges (Ash Plain...) are Frog God Games, not Paizo.
+  - url: https://www.d20pfsrd.com/gamemastering/environment/environmental-rules/
+    operations:
+      - type: remove_section
+        start_heading: "### Hot Terrain Challenges"
+        end_heading: "## Water"
+
+  # The chapter root opens with a block of "##### [Subpage](url)" links to
+  # every item type (including 3rd-party items), and ends with GM advice on
+  # dressing up treasure that is not a rule.
+  - url: https://www.d20pfsrd.com/magic-items/
+    operations:
+      - type: remove_lines
+        pattern: "^##### \\[.*\\]\\(https://www\\.d20pfsrd\\.com/magic-items/.*\\)\\s*$"
+      - type: remove_lines
+        pattern: "^\\[[^\\]]+\\]\\(https://www\\.d20pfsrd\\.com/magic-items/[^)]+\\)\\s*$"
+      - type: remove_section
+        start_heading: "## Making Ordinary Treasures Special"
+
+  # Dynamic Magic Item Creation is the Pathfinder Unchained optional system
+  # (challenges, perks, quirks, flaws): two thirds of the page, not core rules.
+  - url: https://www.d20pfsrd.com/magic-items/magic-item-creation/
+    operations:
+      - type: remove_section
+        start_heading: "## Dynamic Magic Item Creation"
+
+  # The template diagrams are images; only the text survives conversion.
+  - url: https://www.d20pfsrd.com/gamemastering/combat/space-reach-threatened-area-templates/
+    operations:
+      - type: remove_lines
+        pattern: "^!\\[.*\\]\\(.*\\)\\s*$"
+
+  # Occult Rewards (Occult Adventures gear and magic items). The page reuses
+  # the chapter headings "Magic Items", "Rings", "Rods", "Staves", "Wondrous
+  # Items", "Cursed Items", "Artifacts"... for its own short lists, and those
+  # bare names were title keys that outranked the real chapter pages on generic
+  # magic-item questions. The headings are qualified here (the {#id} anchors
+  # stay, so deep links are unchanged); the manifest anchors match the
+  # qualified text.
+  - url: https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/occult-rewards/
+    operations:
+      - type: replace
+        pattern: "(?m)^(#{1,3}) (Adventuring Gear|Alchemical Items|Magic Items|Rings|Rods|Scrolls|Staves|Wondrous Items|Cursed Items|Artifacts|Minor Artifacts) (\\{#)"
+        replacement: "\\1 Occult Adventures \\2 \\3"
+
+  # ---------------------------------------------------------------------------
   # Races - Transform alternate trait bullets to headings for extraction
   # ---------------------------------------------------------------------------
   # Core Races

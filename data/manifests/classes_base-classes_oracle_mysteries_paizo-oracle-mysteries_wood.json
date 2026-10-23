@@ -1,0 +1,19 @@
+{
+  "file": "wood.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/mysteries/paizo-oracle-mysteries/wood/",
+  "source_name": "Oracle Mystery: Wood",
+  "sections": [
+    {
+      "id": "wood",
+      "title": "Wood Mystery",
+      "anchor_heading": "# Wood",
+      "description": "The oracle Wood Mystery: class skills, bonus spells, revelations and final revelation.",
+      "keywords": [],
+      "aliases": [
+        "Wood Oracle"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Mysteries"
+}

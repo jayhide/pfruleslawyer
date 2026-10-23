@@ -1,0 +1,16 @@
+{
+  "file": "lust.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/charm-domain/lust/",
+  "source_name": "Cleric Subdomain: Lust",
+  "sections": [
+    {
+      "id": "lust",
+      "title": "Lust Subdomain",
+      "anchor_heading": "# Lust",
+      "description": "The Lust Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

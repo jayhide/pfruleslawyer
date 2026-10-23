@@ -44,12 +44,32 @@ CATEGORY_TEMPLATES = {
 
 # Description templates by category for template mode (no LLM needed)
 # Used when mode="template" in preprocess_config.json
+# Output budget for full-mode chunking (thinking tokens count against it)
+FULL_MODE_MAX_TOKENS = 32768
+
 CATEGORY_DESCRIPTION_TEMPLATES = {
     "Spells": "Full description of the spell {title}, including casting time, components, range, and effects.",
     "Feats": "Complete rules for the feat {title}, including prerequisites and benefits.",
     "Archetypes": "Complete description of the {title} archetype, including altered or replaced class features.",
     "Wondrous Items": "Full description of the wondrous item {title}, including aura, caster level, slot, price, and effects.",
     "Weapons": "Statistics and description of the weapon {title}, including cost, damage, critical, range, weight, type, and special qualities.",
+    "Weapon Special Abilities": "The magic weapon special ability {title}: its price as a bonus equivalent, aura, caster level, effect, and construction requirements.",
+    "Armor Special Abilities": "The magic armor or shield special ability {title}: its price as a bonus equivalent, aura, caster level, effect, and construction requirements.",
+    "Cleric Domains": "The {title}: its granted powers by cleric level and its domain spells.",
+    "Arcane Schools": "The wizard {title}: its school powers by level and, for a focused school, the power it replaces.",
+    "Arcane Discoveries": "The wizard arcane discovery {title}: prerequisites and benefit.",
+    "Oracle Mysteries": "The oracle {title}: class skills, bonus spells, revelations and final revelation.",
+    "Oracle Curses": "The oracle {title}: its penalty and the benefits gained at 5th, 10th and 15th level.",
+    "Cavalier Orders": "The cavalier {title}: its edicts, challenge benefit, skills and order abilities.",
+    "Samurai Orders": "The samurai {title}: its edicts, challenge benefit, skills and order abilities.",
+    "Inquisitions": "The inquisitor {title}: its granted powers, as an alternative to a domain.",
+    "Bardic Masterpieces": "The bardic masterpiece {title}: prerequisites, cost, effect and use.",
+    "Skald Sagas": "The skald saga {title}: prerequisites, cost, effect and use.",
+    "Slayer Talents": "The slayer talent {title}: its benefit and any prerequisites.",
+    "Ninja Tricks": "The ninja trick {title}: its benefit and any prerequisites.",
+    "Shaman Spirits": "The shaman {title}: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
+    "Psychic Disciplines": "The psychic {title}: its phrenic pool ability, discipline spells and discipline powers.",
+    "Emotional Foci": "The spiritualist phantom emotional focus {title}: skills, saves and the phantom's abilities by level.",
 }
 
 
@@ -161,13 +181,19 @@ def process_markdown_full(
     prompt = format_prompt(content, filename, source_path)
     messages = [{"role": "user", "content": prompt}]
 
-    # Call Claude API
+    # Call Claude API. The budget covers thinking as well as the JSON; the
+    # 566k-character Animal Companions page needed more than 16k tokens.
     message = client.messages.create(
         model=model,
-        max_tokens=16384,
+        max_tokens=FULL_MODE_MAX_TOKENS,
         timeout=timeout,
         messages=messages,
     )
+    if message.stop_reason == "max_tokens":
+        raise ValueError(
+            f"Response truncated at {FULL_MODE_MAX_TOKENS} output tokens; "
+            "raise FULL_MODE_MAX_TOKENS or trim the page with a markdown modification"
+        )
     response_text = response_text_of(message)
 
     # Extract and parse JSON
@@ -270,7 +296,41 @@ def strip_ability_type_suffix(title: str) -> str:
         "Arcane Accuracy (Su)" -> "Arcane Accuracy"
         "Some Ability (Sp)" -> "Some Ability"
     """
-    return re.sub(r'\s*\((Ex|Sp|Su)\)\s*$', '', title)
+    return re.sub(r'\s*\((Ex|Sp|Su)(?:\s*[;,/]\s*[^)]*)?\)\s*$', '', title)
+
+
+def strip_trailing_parenthetical(title: str) -> str:
+    """Strip a trailing parenthetical qualifier from a title.
+
+    For option pages whose H1 carries a type or source tag that a question
+    never includes: "Ancients' Flight (Oratory)", "Juju (PZO9436)",
+    "Bodyguard (Companion Archetype)".
+    """
+    return re.sub(r'\s*\([^)]*\)\s*$', '', title).strip()
+
+
+def strip_markdown_footnote(title: str) -> str:
+    """Strip footnote asterisks ("Bleeding Attack\\* (Ex)", "Bleeding Attack*").
+
+    d20pfsrd marks talents shared between classes with an asterisk, which the
+    markdown conversion escapes; it is not part of the name.
+    """
+    title = re.sub(r'(\\\*)+', '', title)
+    return re.sub(r'\*+\s*$', '', title).strip()
+
+
+def apply_title_suffix(name: str, suffix: str | None) -> str:
+    """Append suffix to a bare option name unless the name already ends with it.
+
+    "Battle" + "Mystery" -> "Battle Mystery"; "Doubt Oracle Curse" + "Curse"
+    is unchanged. Single-word option names ("Battle", "Cloud", "Air") would
+    otherwise match that word anywhere in a question.
+    """
+    if not suffix:
+        return name
+    if name.lower().endswith(suffix.lower()):
+        return name
+    return f"{name} {suffix}"
 
 
 def process_markdown_simple(
@@ -348,7 +408,10 @@ def process_markdown_simple(
 def process_markdown_template(
     content: str,
     source_path: str,
-    category: str = "Uncategorized"
+    category: str = "Uncategorized",
+    title_suffix: str | None = None,
+    strip_parenthetical: bool = False,
+    alias_templates: list[str] | tuple[str, ...] = (),
 ) -> dict:
     """Process markdown without LLM - uses template description.
 
@@ -361,6 +424,13 @@ def process_markdown_template(
         content: Markdown content to process
         source_path: Source identifier (e.g., URL or file path)
         category: Category name for selecting description template
+        title_suffix: Appended to the page name when it does not already end
+            with it ("Battle" -> "Battle Mystery"), so a bare common word is
+            not indexed as a title on its own
+        strip_parenthetical: Drop a trailing "(...)" qualifier from the H1
+            ("Ancients' Flight (Oratory)" -> "Ancients' Flight")
+        alias_templates: Extra title-index keys built from the bare name,
+            e.g. "{name} Oracle" -> "Battle Oracle"
 
     Returns:
         Manifest dictionary with a single section
@@ -373,12 +443,29 @@ def process_markdown_template(
     # Extract title from the markdown
     title, anchor_heading = extract_title_from_markdown(content)
 
-    # Strip ability type suffixes (Ex), (Sp), (Su) for search
+    # Strip footnote asterisks ("Crippling Strike (Ex\\*)"), then ability type
+    # suffixes (Ex), (Sp), (Su) for search
+    title = strip_markdown_footnote(title)
     title = strip_ability_type_suffix(title)
 
     # Strip feat type suffix for search (but keep anchor_heading for navigation)
     if category == "Feats":
         title = strip_feat_suffix(title)
+    if strip_parenthetical:
+        title = strip_trailing_parenthetical(title)
+
+    # Option pages named by a bare word get a qualifying suffix; the bare
+    # name also seeds any aliases ("{name} Oracle")
+    name = title
+    title = apply_title_suffix(name, title_suffix)
+    aliases = []
+    for alias_template in alias_templates:
+        alias = alias_template.format(name=name).strip()
+        # An alias that merely extends the title ("Doubt Oracle Curse Oracle
+        # Curse") is a name nobody uses
+        if not alias or alias.lower().startswith(title.lower()) or alias in aliases:
+            continue
+        aliases.append(alias)
 
     # Generate section ID from source path
     section_id = filename.replace(".md", "").replace("-", "_")
@@ -391,17 +478,23 @@ def process_markdown_template(
     description = template.format(title=title)
 
     # Build manifest - no keywords needed for template mode
+    section = {
+        "id": section_id,
+        "title": title,
+        "anchor_heading": anchor_heading,
+        "description": description,
+        "keywords": []
+    }
+    if aliases:
+        section["aliases"] = aliases
+    if title != name:
+        # The H1 is the bare name; indexing it as a title would undo the suffix
+        section["index_anchor"] = False
     return {
         "file": filename,
         "source_path": source_path,
         "source_name": get_source_name(source_path),
-        "sections": [{
-            "id": section_id,
-            "title": title,
-            "anchor_heading": anchor_heading,
-            "description": description,
-            "keywords": []
-        }]
+        "sections": [section]
     }
 
 

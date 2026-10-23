@@ -1,0 +1,19 @@
+{
+  "file": "conjuration.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/conjuration/",
+  "source_name": "Arcane School: Conjuration",
+  "sections": [
+    {
+      "id": "conjuration",
+      "title": "Conjuration School",
+      "anchor_heading": "# Conjuration",
+      "description": "The wizard Conjuration School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Conjuration Specialist"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

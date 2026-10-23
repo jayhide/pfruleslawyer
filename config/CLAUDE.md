@@ -104,10 +104,13 @@ category_weights:
   Archetypes: *title_only
   Wondrous Items: *title_only   # 1,668 item pages, template mode
   Weapons: *title_only          # 371 weapon description pages, template mode
+  Weapon Special Abilities: *title_only   # 178 pages (keen, flaming...), template mode
+  Armor Special Abilities: *title_only    # 116 pages (fortification, slick...), template mode
   Monsters: *title_only         # 3,086 statblock pages, monster mode
+  Cleric Domains: *title_only   # class feature options: one page per choice
 ```
 
-Title-only categories are not embedded and are reached by exact title match. They are the right choice for large sets of short, individually named pages (spells, feats, items, weapons, monsters) whose names are what a question would contain. The wondrous item and weapon pages exist so the chapter-scale link tables on the overview pages can be delivered without URLs (see `src/pfruleslawyer/rag/CLAUDE.md`).
+Title-only categories are not embedded and are reached by exact title match. They are the right choice for large sets of short, individually named pages (spells, feats, items, weapons, monsters) whose names are what a question would contain. The magic weapon and armor/shield special abilities ("keen", "fortification") are title-only too: bare names, with `strip_parenthetical` so the two Paizo versions of Sniping both index as "Sniping", and `first_party_only` for the handful of third-party pages in the same folder. A name shared by both lists (Ghost Touch, Spell Storing) or by a spell (Bane) is two exact matches, and the reranker chooses between them. The class feature options (cleric domains and subdomains, arcane schools and discoveries, oracle mysteries and curses, cavalier and samurai orders, inquisitions, bardic masterpieces, skald sagas, slayer talents, ninja tricks, shaman spirits, psychic disciplines, emotional foci) are all title-only; options that d20pfsrd lists on one page (warpriest blessings, oracle curses, witch patrons, ranger combat styles, kineticist wild talents, occultist implements, medium spirits) are `full` mode under `Classes` instead. `docs/content-coverage-audit.md` records what is covered and what is still missing. The wondrous item and weapon pages exist so the chapter-scale link tables on the overview pages can be delivered without URLs (see `src/pfruleslawyer/rag/CLAUDE.md`).
 
 Setting `semantic_weight: 0` makes sections metadata-only (faster indexing, title-based retrieval).
 
@@ -142,8 +145,8 @@ entries:
 
 | Field | Description |
 |-------|-------------|
-| `url` | Single exact URL to match |
-| `urls` | List of exact URLs to match |
+| `url` | Single exact URL to match (must equal the cached URL: lowercase path, trailing slash; `pfrules-preprocess --stats` warns about ones that match nothing) |
+| `urls` | List of exact URLs to match (same rule) |
 | `pattern` | Glob pattern with `*` wildcard |
 | `mode` | Processing mode (see below) |
 | `category` | Category for search weight customization |
@@ -153,6 +156,10 @@ entries:
 | `exclude_index_pages` | Auto-exclude single-char index pages (e.g., /a/, /b/) |
 | `first_party_only` | Drop pages whose Section 15 copyright names no Paizo product, or whose title/breadcrumbs say "3pp" (content filter) |
 | `require_statblock` | Drop pages without a DEFENSE/OFFENSE/STATISTICS statblock (content filter) |
+| `depth` | Keep only URLs exactly this many path segments below the pattern base (`*` matches across slashes; see below) |
+| `title_suffix` | Template mode: append to the page name unless it already ends with it ("Battle" -> "Battle Mystery") |
+| `strip_parenthetical` | Template mode: drop a trailing "(...)" from the H1 ("Ancients' Flight (Oratory)", "Juju (PZO9436)") |
+| `alias_templates` | Template mode: extra title-index keys built from the bare name, e.g. `["{name} Oracle"]` |
 
 #### Processing Modes
 
@@ -165,6 +172,14 @@ entries:
 | `class` | Class feature extraction with TOC | Yes |
 | `race` | Race page extraction (traits, favored class) | No |
 | `monster` | Bestiary statblock page, titled by the creature's name | No |
+
+#### Depth
+
+A glob `*` matches across slashes, so `paizo-domains/*` matches both `paizo-domains/air-domain/` and `paizo-domains/air-domain/cloud/`. `depth: 1` keeps only the first, `depth: 2` only the second. The cleric domain entry uses this twice: one entry for the domains and one, with `title_suffix: Subdomain`, for the subdomains nested under them. The pattern base page itself is depth 0, so an entry with `depth` never matches it.
+
+#### Template title options
+
+Template mode indexes a page by its H1 alone, and the class option pages are often named by a bare word: a shaman spirit is "Battle", a subdomain is "Cloud", an elemental school is "Air". Indexed as is, each would match that word anywhere in a question. `title_suffix` turns the name into "Battle Spirit", "Cloud Subdomain", "Air Elemental School" (not added when the name already ends with it, so "Doubt Oracle Curse" stays). `alias_templates` adds the other phrasings a question uses as further title-index keys: `"{name} Oracle"` gives "Battle Oracle" for the Battle mystery, `"{name} Phantom"` gives "Anger Phantom" for the Anger emotional focus. An alias that merely extends the title is dropped. `strip_parenthetical` removes a trailing qualifier first, so "Juju (PZO9436)" becomes "Juju Mystery". A suffixed section also sets `index_anchor: false` so the bare H1 is not indexed as a second title key. A suffixed section also sets `index_anchor: false` so the bare H1 is not indexed as a second title key. Ability tags like "(Ex)" or "(Ex; Samsaran)" and footnote asterisks ("Bleeding Attack\*") are always removed. The anchor heading keeps the original H1 for navigation; `source_name` is `name_prefix` plus the H1.
 
 #### Content Filters
 

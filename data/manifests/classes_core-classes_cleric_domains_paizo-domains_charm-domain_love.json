@@ -1,0 +1,16 @@
+{
+  "file": "love.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/charm-domain/love/",
+  "source_name": "Cleric Subdomain: Love",
+  "sections": [
+    {
+      "id": "love",
+      "title": "Love Subdomain",
+      "anchor_heading": "# Love",
+      "description": "The Love Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

@@ -1,0 +1,16 @@
+{
+  "file": "undead.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/death-domain/undead/",
+  "source_name": "Cleric Subdomain: Undead",
+  "sections": [
+    {
+      "id": "undead",
+      "title": "Undead Subdomain",
+      "anchor_heading": "# Undead",
+      "description": "The Undead Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

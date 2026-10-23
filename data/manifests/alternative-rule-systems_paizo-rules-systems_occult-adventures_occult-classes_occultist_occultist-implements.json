@@ -1,0 +1,336 @@
+{
+  "file": "occultist-implements.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/occultist/occultist-implements/",
+  "sections": [
+    {
+      "id": "abjuration_implements",
+      "title": "Abjuration Implements",
+      "anchor_heading": "### Abjuration Implements {#abjuration_implements}",
+      "description": "Abjuration implements for protection and wards: Warding Talisman resonant power, Mind Barrier base focus power, and the Aegis, Energy Shield, Globe of Negation, Loci Sentry, Planar Ward and Unraveling focus powers.",
+      "keywords": [
+        "abjuration implement",
+        "warding talisman",
+        "mind barrier",
+        "aegis",
+        "energy shield",
+        "globe of negation",
+        "loci sentry",
+        "planar ward",
+        "unraveling"
+      ]
+    },
+    {
+      "id": "conjuration_implements",
+      "title": "Conjuration Implements",
+      "anchor_heading": "### Conjuration Implements {#conjuration_implements}",
+      "description": "Conjuration implements: Casting Focus resonant power, Servitor base focus power, and the Conjure Implement, Flesh Mend, Mind Steed, Psychic Fog, Purge Corruption and Side Step focus powers.",
+      "keywords": [
+        "conjuration implement",
+        "casting focus",
+        "servitor",
+        "conjure implement",
+        "flesh mend",
+        "mind steed",
+        "psychic fog",
+        "purge corruption",
+        "side step"
+      ]
+    },
+    {
+      "id": "divination_implements",
+      "title": "Divination Implements",
+      "anchor_heading": "### Divination Implements {#divination_implements}",
+      "description": "Divination implements for foresight and remote viewing: Third Eye resonant power, Sudden Insight base focus power, and the Danger Sight, Future Gaze, Mind Eye, Object Seer, Powerful Connection and Watchful Eye focus powers.",
+      "keywords": [
+        "divination implement",
+        "third eye",
+        "sudden insight",
+        "danger sight",
+        "future gaze",
+        "mind eye",
+        "object seer",
+        "powerful connection",
+        "watchful eye"
+      ]
+    },
+    {
+      "id": "draconic_implements",
+      "title": "Draconic Implements",
+      "anchor_heading": "### Draconic Implements {#draconic_implements}",
+      "description": "Draconic implements: Defensive Talisman resonant power, Frightening Presence base focus power, focus powers (Breath Weapon, Draconic Form, Draconic Might, Draconic Senses, Teeth of Terror, Wings of the Dragon), and the bonus occultist spell list.",
+      "keywords": [
+        "draconic implement",
+        "defensive talisman",
+        "frightening presence",
+        "breath weapon",
+        "draconic form",
+        "draconic might",
+        "draconic senses",
+        "teeth of terror",
+        "wings of the dragon",
+        "draconic spell list"
+      ]
+    },
+    {
+      "id": "enchantment_implements",
+      "title": "Enchantment Implements",
+      "anchor_heading": "### Enchantment Implements {#enchantment_implements}",
+      "description": "Enchantment implements: Glorious Presence resonant power, Cloud Mind base focus power, and the Binding Pattern, Forced Alliance, Inspired Assault, Mental Discord, Mind Slumber and Obey focus powers.",
+      "keywords": [
+        "enchantment implement",
+        "glorious presence",
+        "cloud mind",
+        "binding pattern",
+        "forced alliance",
+        "inspired assault",
+        "mental discord",
+        "mind slumber",
+        "obey"
+      ]
+    },
+    {
+      "id": "evocation_implements",
+      "title": "Evocation Implements",
+      "anchor_heading": "### Evocation Implements {#evocation_implements}",
+      "description": "Evocation implements: Intense Focus resonant power, Energy Ray base focus power, and the Energy Blast, Energy Ward, Light Matrix, Radiance, Shape Mastery and Wall of Power focus powers.",
+      "keywords": [
+        "evocation implement",
+        "intense focus",
+        "energy ray",
+        "energy blast",
+        "energy ward",
+        "light matrix",
+        "radiance",
+        "shape mastery",
+        "wall of power"
+      ]
+    },
+    {
+      "id": "illusion_implements",
+      "title": "Illusion Implements",
+      "anchor_heading": "### Illusion Implements {#illusion_implements}",
+      "description": "Illusion implements: Distortion resonant power, Minor Figment base focus power, and the Cloak Image, Color Beam, Masquerade, Mirage, Shadow Beast and Unseen focus powers.",
+      "keywords": [
+        "illusion implement",
+        "distortion",
+        "minor figment",
+        "cloak image",
+        "color beam",
+        "masquerade",
+        "mirage",
+        "shadow beast",
+        "unseen"
+      ]
+    },
+    {
+      "id": "necromancy_implements",
+      "title": "Necromancy Implements",
+      "anchor_heading": "### Necromancy Implements {#necromancy_implements}",
+      "description": "Necromancy implements: Necromantic Focus resonant power, Mind Fear base focus power, and the Flesh Rot, Necromantic Servant, Pain Wave, Psychic Curse, Soulbound Puppet and Spirit Shroud focus powers.",
+      "keywords": [
+        "necromancy implement",
+        "necromantic focus",
+        "mind fear",
+        "flesh rot",
+        "necromantic servant",
+        "pain wave",
+        "psychic curse",
+        "soulbound puppet",
+        "spirit shroud"
+      ]
+    },
+    {
+      "id": "transmutation_implements",
+      "title": "Transmutation Implements",
+      "anchor_heading": "### Transmutation Implements {#transmutation_implements}",
+      "description": "Transmutation implements: Physical Enhancement resonant power, Legacy Weapon base focus power, and the Mind Over Gravity, Philosopher's Touch, Quickness, Size Alteration, Sudden Speed and Telekinetic Mastery focus powers.",
+      "keywords": [
+        "transmutation implement",
+        "physical enhancement",
+        "legacy weapon",
+        "mind over gravity",
+        "philosopher's touch",
+        "quickness",
+        "size alteration",
+        "sudden speed",
+        "telekinetic mastery"
+      ]
+    },
+    {
+      "id": "panoplies_overview",
+      "title": "Panoplies Overview",
+      "anchor_heading": "## Panoplies {#panoplies}",
+      "description": "Explains how an occultist can learn a panoply, a group of implement schools that work together. It covers the prerequisite of already knowing each constituent implement school, the resonant power and focus powers gained, the bonus spells added to the spell list, and the requirement that a single bearer hold all associated implements. It also covers how mental focus is totaled and expended across the implements, and that a panoply can't be selected more than once.",
+      "keywords": [
+        "panoply",
+        "panoplies",
+        "Panoplies Overview",
+        "occultist",
+        "implement school",
+        "resonant power",
+        "base focus power",
+        "focus powers",
+        "mental focus",
+        "associated implements",
+        "occultist spell list"
+      ],
+      "end_at_heading": "### Mage\u2019s Paraphernalia {#mage8217s_paraphernalia}"
+    },
+    {
+      "id": "mages_paraphernalia",
+      "title": "Mage's Paraphernalia Panoply",
+      "anchor_heading": "### Mage\u2019s Paraphernalia {#mage8217s_paraphernalia}",
+      "description": "Panoply of divination (crystal ball), necromancy (robe) and evocation (wand): Scholarly Knowledge, Arcane Inspiration, Metamagic Knowledge, Metamagic Master, Spell Power.",
+      "keywords": [
+        "Mage's Paraphernalia",
+        "scholarly knowledge",
+        "arcane inspiration",
+        "metamagic knowledge",
+        "metamagic master",
+        "spell power"
+      ]
+    },
+    {
+      "id": "performers_accoutrements",
+      "title": "Performer's Accoutrements Panoply",
+      "anchor_heading": "### Performer\u2019s Accoutrements {#performer8217s_accoutrements}",
+      "description": "Panoply of illusion (mask) and enchantment (musical instrument): Actor's Skill, False Persona, False Confidence, Hypnotic Gaze, Puppet Master.",
+      "keywords": [
+        "Performer's Accoutrements",
+        "actor's skill",
+        "false persona",
+        "false confidence",
+        "hypnotic gaze",
+        "puppet master"
+      ]
+    },
+    {
+      "id": "saints_holy_regalia",
+      "title": "Saint's Holy Regalia Panoply",
+      "anchor_heading": "### Saint\u2019s Holy Regalia {#saint8217s_holy_regalia}",
+      "description": "Panoply of conjuration (censer) and abjuration (holy symbol): Font of Healing, Restoring Touch, Guardian Aura, Hypnotic Gaze, Rebuke Anathema.",
+      "keywords": [
+        "Saint's Holy Regalia",
+        "font of healing",
+        "restoring touch",
+        "guardian aura",
+        "rebuke anathema"
+      ]
+    },
+    {
+      "id": "trappings_of_the_warrior",
+      "title": "Trappings of the Warrior Panoply",
+      "anchor_heading": "### Trappings of the Warrior {#trappings_of_the_warrior}",
+      "description": "Panoply of abjuration (shield) and transmutation (weapon): Martial Skill, Combat Trick, Counterstrike, Shield Ally, Warrior's Resilience.",
+      "keywords": [
+        "Trappings of the Warrior",
+        "martial skill",
+        "combat trick",
+        "counterstrike",
+        "shield ally",
+        "warrior's resilience"
+      ]
+    },
+    {
+      "id": "sacred_implements_overview",
+      "title": "Sacred Implements Overview",
+      "anchor_heading": "## Sacred Implements {#sacred_implements}",
+      "description": "General rules for sacred implements: adopted when gaining an implement school, permanent, grant a bonus focus power, impose a -1 caster level penalty with the opposed school; linked to the Reliquarian archetype.",
+      "keywords": [
+        "sacred implement",
+        "bonus focus power",
+        "opposition school",
+        "Reliquarian",
+        "caster level penalty"
+      ]
+    },
+    {
+      "id": "grandmothers_clasp",
+      "title": "Grandmother's Clasp Sacred Implement",
+      "anchor_heading": "### Grandmother\u2019s Clasp Sacred Implement {#grandmother8217s_clasp_sacred_implement}",
+      "description": "Abjuration brooch (opposition necromancy) granting Grandmother's Ward, a ward that burns undead.",
+      "keywords": [
+        "Grandmother's Clasp",
+        "Grandmother's Ward",
+        "brooch",
+        "sacred implement abjuration"
+      ]
+    },
+    {
+      "id": "bailiffs_chalice",
+      "title": "Bailiff's Chalice Sacred Implement",
+      "anchor_heading": "### Bailiff\u2019s Chalice Sacred Implement {#bailiff8217s_chalice_sacred_implement}",
+      "description": "Conjuration bowl (opposition transmutation) granting Amber Prison, which entombs a creature.",
+      "keywords": [
+        "Bailiff's Chalice",
+        "Amber Prison",
+        "bowl",
+        "sacred implement conjuration"
+      ]
+    },
+    {
+      "id": "mournful_eye",
+      "title": "Mournful Eye Sacred Implement",
+      "anchor_heading": "### Mournful Eye Sacred Implement {#mournful_eye_sacred_implement}",
+      "description": "Enchantment necklace (opposition illusion) granting Forgotten, a modify memory effect.",
+      "keywords": [
+        "Mournful Eye",
+        "Forgotten",
+        "necklace",
+        "sacred implement enchantment"
+      ]
+    },
+    {
+      "id": "laughing_beast_icon",
+      "title": "Laughing Beast Icon Sacred Implement",
+      "anchor_heading": "### Laughing Beast Icon Sacred Implement {#laughing_beast_icon_sacred_implement}",
+      "description": "Evocation figurine (opposition abjuration) granting Footsteps of the Rough Beast, which creates difficult terrain.",
+      "keywords": [
+        "Laughing Beast Icon",
+        "Footsteps of the Rough Beast",
+        "figurine",
+        "difficult terrain",
+        "sacred implement evocation"
+      ]
+    },
+    {
+      "id": "mask_of_the_secret_eater",
+      "title": "Mask of the Secret-Eater Sacred Implement",
+      "anchor_heading": "### Mask of the Secret-Eater Sacred Implement {#mask_of_the_secret-eater_sacred_implement}",
+      "description": "Illusion mask (opposition conjuration) granting Psychic Mirage, single-target invisibility and surface thought reading.",
+      "keywords": [
+        "Mask of the Secret-Eater",
+        "Psychic Mirage",
+        "mask",
+        "sacred implement illusion"
+      ]
+    },
+    {
+      "id": "ferrymans_slug",
+      "title": "Ferryman's Slug Sacred Implement",
+      "anchor_heading": "### Ferryman\u2019s Slug Sacred Implement {#ferryman8217s_slug_sacred_implement}",
+      "description": "Necromancy coin (opposition evocation) granting Wake, which induces grief for social bonuses or dazzles in combat.",
+      "keywords": [
+        "Ferryman's Slug",
+        "Wake",
+        "coin",
+        "sacred implement necromancy"
+      ]
+    },
+    {
+      "id": "cinder_stained_banyan",
+      "title": "Cinder-Stained Banyan Sacred Implement",
+      "anchor_heading": "### Cinder-Stained Banyan Sacred Implement {#cinder-stained_banyan_sacred_implement}",
+      "description": "Transmutation vest (opposition divination) granting Parity, dividing an enhancement bonus between corresponding ability scores.",
+      "keywords": [
+        "Cinder-Stained Banyan",
+        "Parity",
+        "vest",
+        "sacred implement transmutation",
+        "enhancement bonus ability score"
+      ]
+    }
+  ],
+  "source_name": "Occultist Implements",
+  "category": "Classes"
+}

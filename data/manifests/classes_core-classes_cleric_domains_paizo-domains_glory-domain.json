@@ -1,0 +1,15 @@
+{
+  "file": "glory-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/glory-domain/",
+  "source_name": "Cleric Domain: Glory Domain",
+  "sections": [
+    {
+      "id": "glory_domain",
+      "title": "Glory Domain",
+      "anchor_heading": "# Glory Domain",
+      "description": "The Glory Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

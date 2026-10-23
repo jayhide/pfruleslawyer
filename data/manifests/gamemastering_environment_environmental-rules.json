@@ -1,0 +1,293 @@
+{
+  "file": "environmental-rules.md",
+  "source_path": "https://www.d20pfsrd.com/gamemastering/environment/environmental-rules/",
+  "sections": [
+    {
+      "id": "acid",
+      "title": "Acid",
+      "anchor_heading": "## Acid {#acid}",
+      "description": "Damage from acid exposure and total immersion, acid fumes as an inhaled poison, and immunity to acid versus drowning.",
+      "keywords": [
+        "acid",
+        "acid damage",
+        "acid immersion",
+        "acid fumes",
+        "vat of acid"
+      ]
+    },
+    {
+      "id": "cold",
+      "title": "Cold and Ice",
+      "anchor_heading": "## Cold {#cold}",
+      "description": "Cold weather, severe cold, and extreme cold: nonlethal damage, Fortitude saves, frostbite/hypothermia fatigue, cold weather outfits, plus movement and Acrobatics penalties on ice.",
+      "keywords": [
+        "cold",
+        "exposure",
+        "hypothermia",
+        "frostbite",
+        "cold weather outfit",
+        "extreme cold",
+        "ice",
+        "walking on ice"
+      ]
+    },
+    {
+      "id": "darkness",
+      "title": "Darkness",
+      "anchor_heading": "## Darkness {#darkness}",
+      "description": "Effects of being blinded by darkness: concealment, miss chance, movement limits, AC and skill penalties, pinpointing unseen foes, groping, and scent.",
+      "keywords": [
+        "darkness",
+        "blinded by darkness",
+        "pinpoint",
+        "total concealment",
+        "grope",
+        "darkvision",
+        "low-light vision",
+        "unseen creature"
+      ]
+    },
+    {
+      "id": "falling",
+      "title": "Falling Damage",
+      "anchor_heading": "## Falling {#falling}",
+      "description": "Falling damage per 10 feet, deliberate jumps, Acrobatics to reduce damage, yielding surfaces, casting while falling, and falling or diving into water.",
+      "keywords": [
+        "falling",
+        "fall damage",
+        "1d6 per 10 feet",
+        "deliberate jump",
+        "yielding surface",
+        "feather fall",
+        "diving into water",
+        "casting while falling"
+      ]
+    },
+    {
+      "id": "falling_objects",
+      "title": "Falling Objects",
+      "anchor_heading": "### Falling Objects {#falling_objects}",
+      "description": "Damage dealt by falling objects by size, modifiers for material and distance, ranged touch attacks, and Reflex saves.",
+      "keywords": [
+        "falling objects",
+        "damage from falling objects",
+        "dropping an object",
+        "object size damage",
+        "boulder"
+      ]
+    },
+    {
+      "id": "gravity",
+      "title": "Gravity Overview and High/Low Gravity",
+      "anchor_heading": "## Gravity {#gravity}",
+      "description": "Overview of gravity variations proportional effects, with high gravity (reduced speed, jumping, lifting, ranges) and low gravity (increased jumping, lifting, ranges).",
+      "keywords": [
+        "gravity",
+        "high gravity",
+        "low gravity",
+        "graviton",
+        "jump distance",
+        "projectile range",
+        "standard gravity"
+      ]
+    },
+    {
+      "id": "no_gravity",
+      "title": "No Gravity",
+      "anchor_heading": "### No Gravity {#no_gravity}",
+      "description": "Weightless environments: movement rules, pushing off, climbing, flying creatures, carrying capacity, and projectile ranges.",
+      "keywords": [
+        "no gravity",
+        "zero gravity",
+        "weightless",
+        "null-gravity",
+        "vacuum",
+        "floating"
+      ]
+    },
+    {
+      "id": "inverted_gravity",
+      "title": "Inverted Gravity",
+      "anchor_heading": "### Inverted Gravity {#inverted_gravity}",
+      "description": "Creatures falling upward from gravity fluctuations: distances, Fly check penalties, frequency, and region size.",
+      "keywords": [
+        "inverted gravity",
+        "reversed gravity",
+        "fall upward",
+        "gravity fluctuation",
+        "Fly check"
+      ]
+    },
+    {
+      "id": "heat",
+      "title": "Heat",
+      "anchor_heading": "## Heat {#heat}",
+      "description": "Hot, severe, and extreme heat: nonlethal and lethal damage, Fortitude saves, armor penalties, heatstroke fatigue, and boiling water.",
+      "keywords": [
+        "heat",
+        "very hot",
+        "severe heat",
+        "extreme heat",
+        "heatstroke",
+        "boiling water",
+        "scalding",
+        "endure elements"
+      ]
+    },
+    {
+      "id": "catching_on_fire",
+      "title": "Catching on Fire",
+      "anchor_heading": "### Catching on Fire {#catching_on_fire}",
+      "description": "Reflex saves to avoid catching fire, burning damage each round, extinguishing flames, and items catching fire.",
+      "keywords": [
+        "catching on fire",
+        "on fire",
+        "burning",
+        "Reflex save fire",
+        "extinguish flames",
+        "burning oil"
+      ]
+    },
+    {
+      "id": "the_spread_of_fire",
+      "title": "The Spread of Fire",
+      "anchor_heading": "### The Spread of Fire {#the_spread_of_fire}",
+      "description": "Rules and d20 table for how a fire spreads each round across 5-foot squares.",
+      "keywords": [
+        "spread of fire",
+        "spreading fire",
+        "fire growth",
+        "progress of spreading fire",
+        "flammable squares"
+      ]
+    },
+    {
+      "id": "burning_buildings",
+      "title": "Burning Buildings",
+      "anchor_heading": "### Burning Buildings {#burning_buildings}",
+      "description": "Time for buildings to be consumed by fire depending on size and materials.",
+      "keywords": [
+        "burning buildings",
+        "building fire",
+        "consumed by fire",
+        "collapse",
+        "flammable materials"
+      ]
+    },
+    {
+      "id": "dense_smoke_inhalation",
+      "title": "Dense Smoke Inhalation",
+      "anchor_heading": "### Dense Smoke Inhalation {#dense_smoke_inhalation}",
+      "description": "Additional Fortitude saves in dense smoke, with unconsciousness and suffocation after failures equal to Constitution modifier.",
+      "keywords": [
+        "dense smoke",
+        "smoke inhalation",
+        "burning building smoke",
+        "unconscious",
+        "Constitution modifier"
+      ]
+    },
+    {
+      "id": "dousing_a_fire",
+      "title": "Dousing a Fire",
+      "anchor_heading": "### Dousing a Fire {#dousing_a_fire}",
+      "description": "How to extinguish fire squares with water or non-flammable material using various containers.",
+      "keywords": [
+        "dousing a fire",
+        "extinguish fire",
+        "waterskin",
+        "bucket",
+        "cauldron",
+        "portable hole",
+        "bag of holding"
+      ]
+    },
+    {
+      "id": "lava",
+      "title": "Lava",
+      "anchor_heading": "### Lava {#lava}",
+      "description": "Lava and magma damage, immersion, lingering damage, and fire immunity or resistance.",
+      "keywords": [
+        "lava",
+        "magma",
+        "volcano",
+        "lava immersion",
+        "fire immunity"
+      ]
+    },
+    {
+      "id": "smoke",
+      "title": "Smoke",
+      "anchor_heading": "### Smoke {#smoke}",
+      "description": "Fortitude saves against choking on heavy smoke, nonlethal damage, and concealment from smoke.",
+      "keywords": [
+        "smoke",
+        "heavy smoke",
+        "choking",
+        "coughing",
+        "smoke concealment"
+      ]
+    },
+    {
+      "id": "starvation_and_thirst",
+      "title": "Starvation and Thirst",
+      "anchor_heading": "## Starvation and Thirst {#starvation_and_thirst}",
+      "description": "Food and water requirements, Constitution checks after going without, nonlethal damage, fatigue, and recovery.",
+      "keywords": [
+        "starvation",
+        "thirst",
+        "dehydration",
+        "food and water",
+        "going without food",
+        "going without water"
+      ]
+    },
+    {
+      "id": "suffocation",
+      "title": "Suffocation",
+      "anchor_heading": "## Suffocation {#suffocation}",
+      "description": "Holding breath, Constitution checks, stages of suffocation, and slow suffocation in sealed chambers.",
+      "keywords": [
+        "suffocation",
+        "suffocate",
+        "hold breath",
+        "slow suffocation",
+        "sealed chamber",
+        "no air"
+      ]
+    },
+    {
+      "id": "water",
+      "title": "Water Hazards",
+      "anchor_heading": "## Water {#water}",
+      "description": "Swimming in calm and fast water, deep water pressure, cold water, falling into water, and catching a floating creature.",
+      "keywords": [
+        "water",
+        "swimming",
+        "fast-moving water",
+        "water pressure",
+        "deep water",
+        "falling into water",
+        "catching a floating creature",
+        "rescue from water",
+        "wade"
+      ]
+    },
+    {
+      "id": "drowning",
+      "title": "Drowning",
+      "anchor_heading": "### Drowning {#drowning}",
+      "description": "Holding breath underwater, Constitution checks, stages of drowning, unconscious characters, and drowning in other substances.",
+      "keywords": [
+        "drowning",
+        "drown",
+        "hold breath",
+        "submerged",
+        "quicksand",
+        "unconscious drowning"
+      ]
+    }
+  ],
+  "source_name": "Environmental Rules",
+  "category": "Core Rules"
+}

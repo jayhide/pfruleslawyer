@@ -1,0 +1,15 @@
+{
+  "file": "void-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/void-domain/",
+  "source_name": "Cleric Domain: Void Domain",
+  "sections": [
+    {
+      "id": "void_domain",
+      "title": "Void Domain",
+      "anchor_heading": "# Void Domain",
+      "description": "The Void Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

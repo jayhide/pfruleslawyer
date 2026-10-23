@@ -1,0 +1,15 @@
+{
+  "file": "charm-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/charm-domain/",
+  "source_name": "Cleric Domain: Charm Domain",
+  "sections": [
+    {
+      "id": "charm_domain",
+      "title": "Charm Domain",
+      "anchor_heading": "# Charm Domain",
+      "description": "The Charm Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

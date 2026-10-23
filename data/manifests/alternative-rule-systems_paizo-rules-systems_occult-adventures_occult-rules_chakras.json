@@ -1,0 +1,43 @@
+{
+  "file": "chakras.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/chakras/",
+  "sections": [
+    {
+      "id": "chakras_overview",
+      "title": "Chakras Overview",
+      "anchor_heading": "# Chakras",
+      "description": "Background and flavor of chakras, ki, and kundalini (serpent-fire): seven vortices of ki in the body that, when awakened in sequence, grant supernatural abilities.",
+      "keywords": [
+        "chakras",
+        "kundalini",
+        "serpent-fire",
+        "ki",
+        "root chakra",
+        "crown chakra"
+      ]
+    },
+    {
+      "id": "activating_chakras",
+      "title": "Activating Chakras and Kundalini Risks",
+      "anchor_heading": "### Activating Chakras",
+      "description": "Requirements and mechanics for awakening chakras: ki pool and Psychic Sensitivity prerequisites, swift action costing 1 ki point per round, opening in sequence, maintaining, level requirements, and the per-round Fortitude and Will saves (DC 10 + sum of chakra ranks) with damage, dazed, and closing chakras on failure. Also covers all seven chakras and their effects: root (DR), sacral (fly), navel (breath attack), heart (healing), throat (staggering), brow (true seeing), crown (two chakras, roll twice).",
+      "keywords": [
+        "awaken chakras",
+        "ki pool",
+        "Psychic Sensitivity",
+        "kundalini save DC",
+        "root chakra DR",
+        "sacral chakra fly",
+        "navel chakra breath attack",
+        "heart chakra healing",
+        "throat chakra staggered",
+        "brow chakra true seeing",
+        "crown chakra",
+        "swift action ki point",
+        "dazed chakras close"
+      ]
+    }
+  ],
+  "source_name": "Chakras",
+  "category": "Core Rules"
+}

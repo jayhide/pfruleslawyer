@@ -1,0 +1,1182 @@
+{
+  "file": "occult-rewards.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/occult-rewards/",
+  "sections": [
+    {
+      "id": "adventuring_gear_overview",
+      "title": "Occult Adventures Adventuring Gear (Table and Kits)",
+      "anchor_heading": "## Occult Adventures Adventuring Gear {#adventuring_gear}",
+      "description": "Introduces the occult adventuring gear list, with prices and weights for each item and the class kits. Explains that kit prices include a group discount, but used-up, destroyed, or lost items in a kit cost full price to replace.",
+      "keywords": [
+        "adventuring gear table",
+        "class kits",
+        "kit discount",
+        "replacing kit items",
+        "Occult Adventures gear",
+        "gear prices and weights",
+        "Occult Adventures adventuring gear"
+      ],
+      "end_at_heading": "#### Artist’s Poster {#artist8217s_poster}"
+    },
+    {
+      "id": "aura_goggles",
+      "title": "Aura Goggles",
+      "anchor_heading": "#### Aura Goggles {#aura_goggles}",
+      "description": "Aura goggles must be worn for 1 hour, during which sight-based Perception checks take a –2 penalty. After removal, the user gets a +2 circumstance bonus on Perception checks for the read aura occult skill unlock for 1 hour.",
+      "keywords": [
+        "aura goggles",
+        "read aura",
+        "occult skill unlock",
+        "Perception",
+        "circumstance bonus"
+      ]
+    },
+    {
+      "id": "automatic_writing_planchette",
+      "title": "Automatic Writing Planchette",
+      "anchor_heading": "#### Automatic Writing Planchette {#automatic_writing_planchette}",
+      "description": "A planchette gives +2 circumstance bonus on Linguistics checks for the automatic writing occult skill unlock. When used to channel communicative haunts, it doubles communication speed and gives +4 on Linguistics checks to decipher messages. It does not stack with similar items such as a talking board.",
+      "keywords": [
+        "automatic writing planchette",
+        "automatic writing",
+        "occult skill unlock",
+        "Linguistics",
+        "haunt communication",
+        "circumstance bonus",
+        "talking board"
+      ]
+    },
+    {
+      "id": "dowsing_rod",
+      "title": "Dowsing Rod",
+      "anchor_heading": "#### Dowsing Rod {#dowsing_rod}",
+      "description": "A dowsing rod gives a +2 circumstance bonus on Survival checks for the dowsing occult skill unlock, used to locate water, graves, or minerals.",
+      "keywords": [
+        "dowsing rod",
+        "dowsing",
+        "occult skill unlock",
+        "Survival",
+        "circumstance bonus"
+      ]
+    },
+    {
+      "id": "fraudulent_mediums_kit",
+      "title": "Fraudulent Medium’s Kit",
+      "anchor_heading": "#### Fraudulent Medium’s Kit {#fraudulent_medium8217s_kit}",
+      "description": "A suitcase of stage-trick props for faking seances. Using its materials gives +2 circumstance bonus on Bluff, Escape Artist, and Sleight of Hand checks to imitate seances, spirit writing, or other occult practices.",
+      "keywords": [
+        "fraudulent medium's kit",
+        "fake seance",
+        "spirit writing",
+        "Bluff",
+        "Escape Artist",
+        "Sleight of Hand",
+        "circumstance bonus",
+        "class kit"
+      ]
+    },
+    {
+      "id": "hoodwink_cowl",
+      "title": "Hoodwink Cowl",
+      "anchor_heading": "#### Hoodwink Cowl {#hoodwink_cowl}",
+      "description": "A hood with earmuffs and shuttered goggles that leaves the wearer blinded and deafened. The wearer also takes a –10 penalty on all other Perception checks.",
+      "keywords": [
+        "hoodwink cowl",
+        "blinded",
+        "deafened",
+        "Perception penalty",
+        "sensory deprivation"
+      ]
+    },
+    {
+      "id": "hypnotists_locket",
+      "title": "Hypnotist’s Locket, Incense",
+      "anchor_heading": "#### Hypnotist’s Locket {#hypnotist8217s_locket}",
+      "description": "A hypnotist's locket, in locket or pocket watch form, gives a +2 circumstance bonus on Diplomacy checks for the hypnotism occult skill unlock. The pocket watch also works as a timepiece. Also covers incense, which burns for 1 hour per piece.",
+      "keywords": [
+        "hypnotist's locket",
+        "pocket watch",
+        "hypnotism",
+        "occult skill unlock",
+        "Diplomacy",
+        "circumstance bonus",
+        "incense",
+        "incense burn time"
+      ],
+      "end_at_heading": "#### Kineticist’s Kit {#kineticist8217s_kit}"
+    },
+    {
+      "id": "mediums_kit",
+      "title": "Medium’s Kit",
+      "anchor_heading": "#### Medium’s Kit {#medium8217s_kit}",
+      "description": "Class kit for mediums, with tools for contacting supernatural beings. Contents: automatic writing planchette, candles, candlesticks, holly and mistletoe, incense, scholar's outfit, spell component pouch, and wooden holy symbol.",
+      "keywords": [
+        "medium's kit",
+        "class kit",
+        "medium",
+        "kit contents",
+        "automatic writing planchette",
+        "incense"
+      ]
+    },
+    {
+      "id": "mesmerists_kit",
+      "title": "Mesmerist’s Kit",
+      "anchor_heading": "#### Mesmerist’s Kit {#mesmerist8217s_kit}",
+      "description": "Class kit for mesmerists. Contains a backpack, bedroll, belt pouch, entertainer's outfit, flint and steel, hypnotist's locket, ink and inkpen, iron pot, stationery, torches, trail rations, and waterskin.",
+      "keywords": [
+        "mesmerist's kit",
+        "class kit",
+        "mesmerist",
+        "kit contents",
+        "hypnotist's locket"
+      ]
+    },
+    {
+      "id": "occult_reference_material",
+      "title": "Occult Reference Material",
+      "anchor_heading": "#### Occult Reference Material {#occult_reference_material}",
+      "description": "Occult reference books grant a +2 circumstance bonus on Knowledge checks about their specific occult topic. Using one takes 1d4 minutes of searching. General-subject volumes give an overview but no bonus.",
+      "keywords": [
+        "occult reference material",
+        "Knowledge checks",
+        "circumstance bonus",
+        "reference book",
+        "occult topics",
+        "1d4 minutes"
+      ]
+    },
+    {
+      "id": "occultists_implement",
+      "title": "Occultist’s Implement",
+      "anchor_heading": "#### Occultist’s Implement {#occultist8217s_implement}",
+      "description": "A non-magical bauble or relic that an occultist can use as an implement. Implements with a mundane version costing more than 10 gp, such as armor, shields, weapons, and harrow decks, use their normal item entries instead.",
+      "keywords": [
+        "occultist's implement",
+        "implement",
+        "occultist",
+        "non-magical implement",
+        "harrow deck"
+      ]
+    },
+    {
+      "id": "occultists_kit",
+      "title": "Occultist’s Kit",
+      "anchor_heading": "#### Occultist’s Kit {#occultist8217s_kit}",
+      "description": "Class kit for occultists. Contains a backpack, bedroll, belt pouch, chalk, flint and steel, ink and inkpen, iron pot, journal, two occultist's implements, torches, trail rations, and waterskin.",
+      "keywords": [
+        "occultist's kit",
+        "class kit",
+        "occultist",
+        "kit contents",
+        "occultist's implement"
+      ]
+    },
+    {
+      "id": "phrenologists_kit",
+      "title": "Phrenologist’s Kit",
+      "anchor_heading": "#### Phrenologist’s Kit {#phrenologist8217s_kit}",
+      "description": "A doctor's bag with skull calipers, a chalkware bust, and skull charts. It gives a +2 circumstance bonus on Knowledge (arcana) checks for the phrenology occult skill unlock.",
+      "keywords": [
+        "phrenologist's kit",
+        "phrenology",
+        "occult skill unlock",
+        "Knowledge (arcana)",
+        "circumstance bonus",
+        "skull calipers",
+        "class kit"
+      ]
+    },
+    {
+      "id": "portable_solarium",
+      "title": "Portable Solarium",
+      "anchor_heading": "#### Portable Solarium {#portable_solarium}",
+      "description": "A portable solarium is usable only on bright, sunny days and holds one Medium or two Small creatures. Combined with long-term care under the Heal skill, an 8-hour rest recovers 1 additional hit point per level or 1 additional ability score point if the Heal check succeeds.",
+      "keywords": [
+        "portable solarium",
+        "long-term care",
+        "Heal",
+        "extra healing",
+        "hit points per level",
+        "ability score recovery",
+        "sunny days"
+      ]
+    },
+    {
+      "id": "portable_sweat_lodge",
+      "title": "Portable Sweat Lodge",
+      "anchor_heading": "#### Portable Sweat Lodge {#portable_sweat_lodge}",
+      "description": "A foldable hut that serves as a tent for two Medium or four Small humanoids. When heated stones are doused with water, it gives a +2 circumstance bonus on Heal checks for the faith healing occult skill unlock.",
+      "keywords": [
+        "portable sweat lodge",
+        "faith healing",
+        "occult skill unlock",
+        "Heal",
+        "circumstance bonus",
+        "tent shelter"
+      ]
+    },
+    {
+      "id": "prismatic_crystal",
+      "title": "Prismatic Crystal",
+      "anchor_heading": "#### Prismatic Crystal {#prismatic_crystal}",
+      "description": "A prismatic crystal serves as a focus for the read aura occult skill unlock, cutting reading time from 10 minutes to 5. Held by a psychic creature, it raises the light level in a 10-foot radius by one step, never above normal light.",
+      "keywords": [
+        "prismatic crystal",
+        "read aura",
+        "focus",
+        "occult skill unlock",
+        "light level",
+        "psychic",
+        "10-foot radius"
+      ]
+    },
+    {
+      "id": "psychics_kit",
+      "title": "Psychic’s Kit",
+      "anchor_heading": "#### Psychic’s Kit {#psychic8217s_kit}",
+      "description": "Class kit for psychics. Contains a backpack, bedroll, belt pouch, flint and steel, prismatic crystal, torches, trail rations, and waterskin.",
+      "keywords": [
+        "psychic's kit",
+        "class kit",
+        "psychic",
+        "kit contents",
+        "prismatic crystal"
+      ]
+    },
+    {
+      "id": "psychometrists_gloves",
+      "title": "Psychometrist’s Gloves",
+      "anchor_heading": "#### Psychometrist’s Gloves {#psychometrist8217s_gloves}",
+      "description": "Gloves worn for 8 uninterrupted hours, during which hand-based Dexterity skill checks take a –2 penalty. After removal, they give +2 circumstance bonus on Appraise checks for the psychometry occult skill unlock for 1 hour.",
+      "keywords": [
+        "psychometrist's gloves",
+        "psychometry",
+        "occult skill unlock",
+        "Appraise",
+        "Dexterity skill check penalty",
+        "circumstance bonus"
+      ]
+    },
+    {
+      "id": "ritual_bell",
+      "title": "Ritual Bell",
+      "anchor_heading": "#### Ritual Bell {#ritual_bell}",
+      "description": "A handheld silver ceremonial bell with a wooden handle, used to get an audience's attention. It is engraved with the mark of a cult or sect and gives no mechanical benefit.",
+      "keywords": [
+        "ritual bell",
+        "ceremonial bell",
+        "cult or sect engraving"
+      ]
+    },
+    {
+      "id": "spiritualists_kit",
+      "title": "Spiritualist’s Kit",
+      "anchor_heading": "#### Spiritualist’s Kit {#spiritualist8217s_kit}",
+      "description": "Class kit for spiritualists. Contains a backpack, bedroll, belt pouch, censer, flask of ectoplasmic residue, flint and steel, incense, iron pot, magnetized paper, torches, trail rations, and waterskin.",
+      "keywords": [
+        "spiritualist's kit",
+        "class kit",
+        "spiritualist",
+        "kit contents",
+        "censer",
+        "ectoplasmic residue"
+      ]
+    },
+    {
+      "id": "straitjacket",
+      "title": "Straitjacket",
+      "anchor_heading": "#### Straitjacket {#straitjacket}",
+      "description": "A straitjacket restrains the wearer's arms. Binding takes 1 minute (5 rounds with a –5 to the escape DC) and requires a willing or helpless target. The wearer is grappled but can move. Escape needs DC 28 Escape Artist (DC 30 masterwork).",
+      "keywords": [
+        "straitjacket",
+        "masterwork straitjacket",
+        "restraint",
+        "grappled",
+        "Escape Artist",
+        "DC 28",
+        "helpless",
+        "binding time"
+      ]
+    },
+    {
+      "id": "ventriloquists_dummy",
+      "title": "Ventriloquist’s Dummy, Wind Chime",
+      "anchor_heading": "#### Ventriloquist’s Dummy {#ventriloquist8217s_dummy}",
+      "description": "A ventriloquist's dummy gives +2 circumstance bonus on Perform (comedy) checks when used in a routine. A wind chime is a cheap item hung to deter spirits that can also serve as a makeshift alarm.",
+      "keywords": [
+        "ventriloquist's dummy",
+        "Perform (comedy)",
+        "circumstance bonus",
+        "wind chime",
+        "makeshift alarm",
+        "deter spirits"
+      ],
+      "end_at_heading": "## Occult Adventures Alchemical Items {#alchemical_items}"
+    },
+    {
+      "id": "poster_goggles_planchette",
+      "title": "Artist's Poster, Aura Goggles, Automatic Writing Planchette",
+      "anchor_heading": "#### Artist’s Poster {#artist8217s_poster}",
+      "description": "Gear giving circumstance bonuses: posters for gathering information, aura goggles for read aura, and the planchette for automatic writing and haunt communication.",
+      "keywords": [
+        "artist's poster",
+        "aura goggles",
+        "read aura",
+        "automatic writing planchette",
+        "automatic writing",
+        "haunt communication"
+      ]
+    },
+    {
+      "id": "censer_dowsing_fraudulent_kit_cowl_locket_incense",
+      "title": "Censer, Dowsing Rod, Fraudulent Medium's Kit, Hoodwink Cowl, Hypnotist's Locket, Incense",
+      "anchor_heading": "#### Censer {#censer}",
+      "description": "Mundane occult gear: censer and incense burning, dowsing rod bonus, fraudulent medium's kit, hoodwink cowl (blinded/deafened), and hypnotist's locket.",
+      "keywords": [
+        "censer",
+        "incense",
+        "dowsing rod",
+        "dowsing",
+        "fraudulent medium's kit",
+        "hoodwink cowl",
+        "hypnotist's locket",
+        "hypnotism"
+      ]
+    },
+    {
+      "id": "class_kits_and_occult_references",
+      "title": "Kineticist, Medium, Mesmerist, Occultist Kits; Occult Reference Material; Occultist's Implement",
+      "anchor_heading": "#### Kineticist’s Kit {#kineticist8217s_kit}",
+      "description": "Contents of the kineticist's, medium's, mesmerist's and occultist's kits, plus occult reference material for Knowledge bonuses and the occultist's implement.",
+      "keywords": [
+        "kineticist's kit",
+        "medium's kit",
+        "mesmerist's kit",
+        "occultist's kit",
+        "occult reference material",
+        "occultist's implement"
+      ]
+    },
+    {
+      "id": "token_phrenology_solarium_sweat_lodge_crystal",
+      "title": "Performer's Token, Phrenologist's Kit, Portable Solarium, Portable Sweat Lodge, Prismatic Crystal",
+      "anchor_heading": "#### Performer’s Token {#performer8217s_token}",
+      "description": "Performer's token, phrenologist's kit (phrenology bonus), portable solarium and sweat lodge (healing aids), and prismatic crystal (read aura focus, light).",
+      "keywords": [
+        "performer's token",
+        "phrenologist's kit",
+        "phrenology",
+        "portable solarium",
+        "portable sweat lodge",
+        "faith healing",
+        "prismatic crystal"
+      ]
+    },
+    {
+      "id": "prognostication_psychic_kit_gloves_bell",
+      "title": "Prognostication Manual, Psychic's Kit, Psychometrist's Gloves, Ritual Bell",
+      "anchor_heading": "#### Prognostication Manual {#prognostication_manual}",
+      "description": "Prognostication manual for fortune reading, psychic's kit contents, psychometrist's gloves for psychometry, and ritual bell.",
+      "keywords": [
+        "prognostication manual",
+        "prognostication",
+        "psychic's kit",
+        "psychometrist's gloves",
+        "psychometry",
+        "ritual bell"
+      ]
+    },
+    {
+      "id": "spirit_trumpet_spiritualist_kit_straitjacket",
+      "title": "Spirit Trumpet, Spiritualist's Kit, Straitjacket",
+      "anchor_heading": "#### Spirit Trumpet {#spirit_trumpet}",
+      "description": "Spirit trumpet (haunt communication, illusion DCs), spiritualist's kit contents, and straitjacket binding and escape DCs.",
+      "keywords": [
+        "spirit trumpet",
+        "spiritualist's kit",
+        "straitjacket",
+        "escape artist",
+        "ghost sound",
+        "ventriloquism"
+      ]
+    },
+    {
+      "id": "talking_board_dummy_wind_chime",
+      "title": "Talking Board, Ventriloquist's Dummy, Wind Chime",
+      "anchor_heading": "#### Talking Board {#talking_board}",
+      "description": "Mundane talking board (automatic writing, recall memory, haunt communication, non-stacking), ventriloquist's dummy Perform bonus, and wind chime.",
+      "keywords": [
+        "talking board",
+        "recall memory",
+        "automatic writing",
+        "ventriloquist's dummy",
+        "wind chime"
+      ]
+    },
+    {
+      "id": "alchemical_items",
+      "title": "Occult Adventures Alchemical Items",
+      "anchor_heading": "## Occult Adventures Alchemical Items {#alchemical_items}",
+      "description": "Alchemical items table with Craft DCs: ectoplasmic residue (splash fear weapon), magnetized paper (automatic writing bonus), snake oil (poison/heal).",
+      "keywords": [
+        "ectoplasmic residue",
+        "magnetized paper",
+        "snake oil",
+        "Craft (alchemy)",
+        "Occult Adventures alchemical items"
+      ]
+    },
+    {
+      "id": "magic_items_rings",
+      "title": "Occult Adventures Magic Items (Introduction)",
+      "anchor_heading": "# Occult Adventures Magic Items {#magic_items}",
+      "description": "Introduction to the Occult Adventures magic items, which are categorized for use with treasure generators. GMs should consider using these items for NPCs or PCs with levels in the new classes before rolling randomly.",
+      "keywords": [
+        "treasure generator",
+        "Occult Adventures classes",
+        "treasure for psychic classes",
+        "Occult Adventures magic items"
+      ],
+      "end_at_heading": "## Occult Adventures Rings {#rings}"
+    },
+    {
+      "id": "rings",
+      "title": "Occult Adventures Rings",
+      "anchor_heading": "## Occult Adventures Rings {#rings}",
+      "description": "Rings bestow magical powers, and a character can gain the benefits of only two magic rings at a time. Includes the ring of psychic mastery, which grants extra psychic spells per day, and the ring of the hidden psyche, which stores the wearer's soul on death and can attempt greater possession.",
+      "keywords": [
+        "ring of psychic mastery",
+        "ring of the hidden psyche",
+        "two rings limit",
+        "extra psychic spells per day",
+        "greater possession",
+        "object possession",
+        "soul in ring",
+        "Forge Ring",
+        "Occult Adventures rings"
+      ]
+    },
+    {
+      "id": "rods_overview",
+      "title": "Occult Adventures Rods (Table)",
+      "anchor_heading": "## Occult Adventures Rods {#rods}",
+      "description": "General rules for rods and metamagic rods (lesser, normal, greater spell level limits) and the rod price table.",
+      "keywords": [
+        "metamagic rod",
+        "lesser rod",
+        "greater rod",
+        "rod prices",
+        "Occult Adventures rods table"
+      ]
+    },
+    {
+      "id": "caduceus_rod",
+      "title": "Caduceus Rod",
+      "anchor_heading": "#### Caduceus Rod {#caduceus_rod}",
+      "description": "Greater major rod giving alchemy bonuses and five daily boons: awaken, exchange, mercy, revive, slumber.",
+      "keywords": [
+        "caduceus rod",
+        "alchemy",
+        "awaken",
+        "mercy",
+        "revive",
+        "slumber"
+      ]
+    },
+    {
+      "id": "fearsome_furious_metamagic_rods",
+      "title": "Fearsome and Furious Metamagic Rods",
+      "anchor_heading": "#### Fearsome Metamagic Rod {#fearsome_metamagic_rod}",
+      "description": "Metamagic rods applying Fearsome Spell and Furious Spell, with prices and construction costs by grade.",
+      "keywords": [
+        "fearsome metamagic rod",
+        "furious metamagic rod",
+        "Fearsome Spell",
+        "Furious Spell"
+      ]
+    },
+    {
+      "id": "hollow_rod",
+      "title": "Hollow Rod",
+      "anchor_heading": "#### Hollow Rod {#hollow_rod}",
+      "description": "Rod letting a kineticist maximize a blast or kinetic healer wild talent three times per day.",
+      "keywords": [
+        "hollow rod",
+        "kineticist",
+        "maximized",
+        "blast",
+        "metakinesis"
+      ]
+    },
+    {
+      "id": "logical_metamagic_rod",
+      "title": "Logical Metamagic Rod",
+      "anchor_heading": "#### Logical Metamagic Rod {#logical_metamagic_rod}",
+      "description": "Metamagic rod applying Logical Spell to remove emotion components.",
+      "keywords": [
+        "logical metamagic rod",
+        "Logical Spell",
+        "emotion components"
+      ]
+    },
+    {
+      "id": "overflowing_refocusing_rods",
+      "title": "Overflowing Rod and Refocusing Rod",
+      "anchor_heading": "#### Overflowing Rod {#overflowing_rod}",
+      "description": "Overflowing rod boosts kineticist elemental overflow; refocusing rod lets occultists transfer mental focus between implements without loss.",
+      "keywords": [
+        "overflowing rod",
+        "elemental overflow",
+        "refocusing rod",
+        "shift focus",
+        "mental focus",
+        "occultist implements"
+      ]
+    },
+    {
+      "id": "scarring_traumatic_metamagic_rods",
+      "title": "Scarring and Traumatic Metamagic Rods",
+      "anchor_heading": "#### Scarring Metamagic Rod {#scarring_metamagic_rod}",
+      "description": "Metamagic rods applying Scarring Spell and Traumatic Spell, with grade pricing.",
+      "keywords": [
+        "scarring metamagic rod",
+        "traumatic metamagic rod",
+        "Scarring Spell",
+        "Traumatic Spell"
+      ]
+    },
+    {
+      "id": "witching_rod",
+      "title": "Witching Rod",
+      "anchor_heading": "#### Witching Rod {#witching_rod}",
+      "description": "Powerful dowsing rod with +5 bonus to dowsing and control water, speak with dead, stone shape effects.",
+      "keywords": [
+        "witching rod",
+        "dowsing",
+        "control water",
+        "speak with dead",
+        "stone shape"
+      ]
+    },
+    {
+      "id": "scrolls",
+      "title": "Psychic Scrolls",
+      "anchor_heading": "## Occult Adventures Scrolls {#scrolls}",
+      "description": "Psychic scrolls follow normal scroll rules, requiring thought and emotion components; random scroll type table including psychic.",
+      "keywords": [
+        "psychic scroll",
+        "spell completion",
+        "random scrolls",
+        "thought component",
+        "emotion component"
+      ]
+    },
+    {
+      "id": "staves_vril_staff",
+      "title": "Occult Adventures Staves and Vril Staff",
+      "anchor_heading": "## Occult Adventures Staves {#staves}",
+      "description": "Staff overview and the vril staff: spells, vril ray for spellcasters, vril blast for kineticists, recharging with burn.",
+      "keywords": [
+        "vril staff",
+        "vril blast",
+        "kineticist",
+        "burn",
+        "recharge",
+        "Occult Adventures staves"
+      ]
+    },
+    {
+      "id": "wondrous_items_overview",
+      "title": "Occult Adventures Wondrous Items (Table)",
+      "anchor_heading": "## Occult Adventures Wondrous Items {#wondrous_items}",
+      "description": "Explains wondrous items as the catchall magic item category, divided into slotted and slotless items, with some requiring a psychic connection to function. Includes the price table of Occult Adventures wondrous items by minor, medium, and major tiers.",
+      "keywords": [
+        "wondrous item table",
+        "slotted items",
+        "slotless items",
+        "psychic connection",
+        "talisman",
+        "kineticist's diadem",
+        "Occult Adventures wondrous items table"
+      ],
+      "end_at_heading": "#### Animal Divining Pot {#animal_divining_pot}"
+    },
+    {
+      "id": "candle_of_spirit_protection",
+      "title": "Candle of Spirit Protection",
+      "anchor_heading": "#### Candle of Spirit Protection {#candle_of_spirit_protection}",
+      "description": "A one-use wondrous item that, when lit, creates a 10-foot-radius ward against astrally projected, ethereal, and incorporeal creatures, haunts, channeling mediums, and phantoms. They are barred as though by an antilife shell. The candle burns for 1 hour and ends if moved.",
+      "keywords": [
+        "candle of spirit protection",
+        "antilife shell",
+        "incorporeal creatures",
+        "ethereal creatures",
+        "haunts",
+        "phantoms",
+        "medium channeling",
+        "astral projection",
+        "ectoplasm"
+      ]
+    },
+    {
+      "id": "dreamcatcher",
+      "title": "Dreamcatcher",
+      "anchor_heading": "#### Dreamcatcher {#dreamcatcher}",
+      "description": "A protective wondrous item that gives its sleeping owner a +2 sacred bonus on saving throws. It also reduces ability damage and ability drain taken during sleep by 1 point.",
+      "keywords": [
+        "dreamcatcher",
+        "sacred bonus",
+        "saving throws while asleep",
+        "ability damage reduction",
+        "ability drain reduction"
+      ]
+    },
+    {
+      "id": "flying_sled",
+      "title": "Flying Sled",
+      "anchor_heading": "#### Flying Sled {#flying_sled}",
+      "description": "A one-occupant vehicle that acts as a rowboat unless a psychic creature wears its control helmet. A psychic pilot makes it fly (speed 100 ft.) and gives it fast healing 2 below half hit points. Once per day the pilot can use a full-round action to plane shift between the Astral and Material Planes.",
+      "keywords": [
+        "flying sled",
+        "control helmet",
+        "psychic pilot",
+        "Psychic Sensitivity",
+        "fly speed",
+        "fast healing",
+        "plane shift",
+        "Astral Plane",
+        "Material Plane",
+        "rowboat"
+      ]
+    },
+    {
+      "id": "ganji_doll_greater",
+      "title": "Ganji Doll, Greater",
+      "anchor_heading": "#### Ganji Doll, Greater {#ganji_doll_greater}",
+      "description": "An improved ganji doll usable 5 times per day that imposes a –4 penalty on the target's saves. It adds a damage effect (6d6, Fort DC 16 half, ignoring resistances and immunities), locate creature, and a suggestion effect (Will DC 16) that needs no shared language.",
+      "keywords": [
+        "greater ganji doll",
+        "ganji doll",
+        "locate creature",
+        "suggestion",
+        "voodoo doll",
+        "bound target",
+        "ignores resistances and immunities",
+        "saving throw penalty"
+      ]
+    },
+    {
+      "id": "incense_of_corporeality",
+      "title": "Incense of Corporeality",
+      "anchor_heading": "#### Incense of Corporeality {#incense_of_corporeality}",
+      "description": "Burning incense that fills a 40-ft. by 40-ft. area for 1 hour and gives incorporeal creatures substance. They take full damage from all attacks, their touch attacks become melee attacks using Charisma, and they can manipulate objects as though their Strength equaled their Charisma. Moderate wind halves the area and strong wind disperses it.",
+      "keywords": [
+        "incense of corporeality",
+        "incorporeal creatures",
+        "incorporeal touch attack",
+        "Charisma bonus to attack",
+        "full damage from non-magical attacks",
+        "incense smoke area",
+        "wind disperses incense",
+        "dimensional anchor"
+      ]
+    },
+    {
+      "id": "incense_of_open_thoughts",
+      "title": "Incense of Open Thoughts",
+      "anchor_heading": "#### Incense of Open Thoughts {#incense_of_open_thoughts}",
+      "description": "Burning incense that fills a 40-ft. by 40-ft. area and allows telepathic communication among creatures inside, regardless of language, if their Intelligence is 3 or higher. It gives a +5 insight bonus on Diplomacy and Sense Motive, –5 on Bluff and Intimidate, and –2 on saves against mind-affecting effects. It burns for 1 hour, and relighting costs at least 10 minutes of duration.",
+      "keywords": [
+        "incense of open thoughts",
+        "telepathic communication",
+        "insight bonus",
+        "Diplomacy",
+        "Sense Motive",
+        "Bluff",
+        "Intimidate",
+        "mind-affecting save penalty",
+        "telepathic bond",
+        "incense smoke area"
+      ]
+    },
+    {
+      "id": "lucky_horseshoe_communal",
+      "title": "Lucky Horseshoe, Communal",
+      "anchor_heading": "#### Lucky Horseshoe, Communal {#lucky_horseshoe_communal}",
+      "description": "A lucky horseshoe that, when placed over a building's entrance for 8 hours, gives good luck to all who spend 8 consecutive hours inside, lasting 24 hours. Any number of creatures can benefit, but each creature can benefit from only one lucky horseshoe at a time.",
+      "keywords": [
+        "communal lucky horseshoe",
+        "lucky horseshoe",
+        "good luck benefit",
+        "8 consecutive hours",
+        "building entrance",
+        "one horseshoe at a time"
+      ]
+    },
+    {
+      "id": "spirit_slate",
+      "title": "Spirit Slate",
+      "anchor_heading": "#### Spirit Slate {#spirit_slate}",
+      "description": "A chalkboard that, when a bone fragment from a dead creature is placed on it, writes answers to four questions about the deceased: who they were, what they were, how they died, and when they died. Answers appear in a language the user can read, and it can be used 3 times per day.",
+      "keywords": [
+        "spirit slate",
+        "bone fragment",
+        "dead creature",
+        "automatic writing",
+        "blood biography",
+        "questions to the dead",
+        "medium",
+        "3 times per day"
+      ]
+    },
+    {
+      "id": "talisman_lesser",
+      "title": "Talisman, Lesser",
+      "anchor_heading": "#### Talisman, Lesser {#talisman_lesser}",
+      "description": "Single-use neck-slot amulets that trigger automatically when a specific condition occurs, such as being hit by multiple ranged attacks, falling, rolling initiative, or being grappled, entangled, or paralyzed. Up to three can be worn on one cord, but only one effect applies at a time. Each lesser talisman crumbles to dust after protecting the wearer once.",
+      "keywords": [
+        "lesser talisman",
+        "talisman",
+        "talisman of arrow protection",
+        "talisman of beneficial winds",
+        "talisman of danger sense",
+        "talisman of freedom",
+        "talisman of good fortune",
+        "neck slot",
+        "single use",
+        "protection from arrows",
+        "feather fall",
+        "anticipate peril",
+        "freedom of movement"
+      ]
+    },
+    {
+      "id": "tin_cap",
+      "title": "Tin Cap",
+      "anchor_heading": "#### Tin Cap {#tin_cap}",
+      "description": "A head-slot item, a lesser replica of the stannum crown, that gives a +4 insight bonus on saves against mind-affecting effects and divinations that gather information about the wearer. It imposes a –2 penalty to Intelligence, Wisdom, and Charisma and forces the wearer to attempt saves even against harmless effects. The benefits and drawbacks end when it is removed.",
+      "keywords": [
+        "tin cap",
+        "stannum crown",
+        "insight bonus",
+        "mind-affecting saves",
+        "divination protection",
+        "ability score penalty",
+        "paranoia",
+        "head slot",
+        "mind blank"
+      ]
+    },
+    {
+      "id": "divining_pot_candle_dreamcatcher",
+      "title": "Animal Divining Pot, Candle of Spirit Protection, Dreamcatcher",
+      "anchor_heading": "#### Animal Divining Pot {#animal_divining_pot}",
+      "description": "Speak with animals pot, candle warding against incorporeal/spirit creatures, and dreamcatcher protecting sleep.",
+      "keywords": [
+        "animal divining pot",
+        "candle of spirit protection",
+        "dreamcatcher",
+        "antilife shell",
+        "sacred bonus"
+      ]
+    },
+    {
+      "id": "false_coin",
+      "title": "False Coin",
+      "anchor_heading": "#### False Coin {#false_coin}",
+      "description": "Coin creating an empathic link with its activator, granting insight bonuses against its possessor.",
+      "keywords": [
+        "false coin",
+        "empathic link",
+        "psychic sensitivity",
+        "insight bonus"
+      ]
+    },
+    {
+      "id": "flying_skiff_and_sled",
+      "title": "Flying Skiff and Flying Sled",
+      "anchor_heading": "#### Flying Skiff {#flying_skiff}",
+      "description": "Psychic-piloted flying vehicles with control helmets, fly speed, fast healing, and plane shift abilities.",
+      "keywords": [
+        "flying skiff",
+        "flying sled",
+        "control helmet",
+        "psychic pilot",
+        "plane shift",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "four_leaf_clover",
+      "title": "Four-leaf Clover",
+      "anchor_heading": "#### Four-leaf Clover {#four-leaf_clover}",
+      "description": "Preserved clover granting a +2 luck bonus on a check three times per day.",
+      "keywords": [
+        "four-leaf clover",
+        "luck bonus"
+      ]
+    },
+    {
+      "id": "ganji_dolls",
+      "title": "Ganji Doll and Greater Ganji Doll",
+      "anchor_heading": "#### Ganji Doll {#ganji_doll}",
+      "description": "Fetish dolls bound to a humanoid target: blind, damage, touch spell; greater adds locate creature and suggestion.",
+      "keywords": [
+        "ganji doll",
+        "greater ganji doll",
+        "bound target",
+        "fetish",
+        "touch spell"
+      ]
+    },
+    {
+      "id": "ghost_powder_and_incenses",
+      "title": "Ghost Powder, Incense of Corporeality, Incense of Open Thoughts",
+      "anchor_heading": "#### Ghost Powder {#ghost_powder}",
+      "description": "Ghost powder barrier against incorporeal creatures, incense making incorporeal creatures solid, and incense enabling telepathy.",
+      "keywords": [
+        "ghost powder",
+        "incense of corporeality",
+        "incense of open thoughts",
+        "incorporeal",
+        "telepathy"
+      ]
+    },
+    {
+      "id": "indomitable_jewel",
+      "title": "Indomitable Jewel",
+      "anchor_heading": "#### Indomitable Jewel {#indomitable_jewel}",
+      "description": "Neck item letting wearer take ability damage to act through mind-affecting conditions; immune to mind-affecting sleep.",
+      "keywords": [
+        "indomitable jewel",
+        "mind-affecting",
+        "ability damage",
+        "dazed",
+        "stunned"
+      ]
+    },
+    {
+      "id": "kineticist_diadem",
+      "title": "Kineticist's Diadem",
+      "anchor_heading": "#### Kineticist’s Diadem {#kineticist8217s_diadem}",
+      "description": "Headband adding elemental damage dice to a kineticist's blasts, in lesser, standard, and greater versions.",
+      "keywords": [
+        "kineticist's diadem",
+        "kinetic blast",
+        "extra damage dice",
+        "elemental gem"
+      ]
+    },
+    {
+      "id": "lithomancy_stones",
+      "title": "Lithomancy Stones",
+      "anchor_heading": "#### Lithomancy Stones {#lithomancy_stones}",
+      "description": "Stones for divination readings via Knowledge (planes) checks, and as a focus for augury/divination.",
+      "keywords": [
+        "lithomancy stones",
+        "Knowledge (planes)",
+        "augury",
+        "divination reading"
+      ]
+    },
+    {
+      "id": "lucky_horseshoes",
+      "title": "Lucky Horseshoe and Communal Lucky Horseshoe",
+      "anchor_heading": "#### Lucky Horseshoe {#lucky_horseshoe}",
+      "description": "Horseshoes granting luck bonuses on saving throws; communal version extends luck to a building's occupants.",
+      "keywords": [
+        "lucky horseshoe",
+        "communal lucky horseshoe",
+        "luck bonus",
+        "saving throws"
+      ]
+    },
+    {
+      "id": "magic_talking_board",
+      "title": "Magic Talking Board",
+      "anchor_heading": "#### Magic Talking Board {#magic_talking_board}",
+      "description": "Magical talking board with +5 Linguistics bonus and daily call spirit effect.",
+      "keywords": [
+        "magic talking board",
+        "call spirit",
+        "automatic writing",
+        "Linguistics"
+      ]
+    },
+    {
+      "id": "mask_of_the_mesmerist",
+      "title": "Mask of the Mesmerist",
+      "anchor_heading": "#### Mask of The Mesmerist {#mask_of_the_mesmerist}",
+      "description": "Mask extending hypnotic stare range and granting a free daily mesmerist trick.",
+      "keywords": [
+        "mask of the mesmerist",
+        "hypnotic stare",
+        "mesmerist trick"
+      ]
+    },
+    {
+      "id": "orgone_accumulator",
+      "title": "Orgone Accumulator",
+      "anchor_heading": "#### Orgone Accumulator {#orgone_accumulator}",
+      "description": "Cabinet for meditating to gain saving throw bonuses, faith healing bonus, restorative spells via Wisdom checks, and ki recovery.",
+      "keywords": [
+        "orgone accumulator",
+        "restoration",
+        "faith healing",
+        "ki points",
+        "Wisdom check"
+      ]
+    },
+    {
+      "id": "sensory_deprivation_hood",
+      "title": "Sensory Deprivation Hood",
+      "anchor_heading": "#### Sensory Deprivation Hood {#sensory_deprivation_hood}",
+      "description": "Hood that suppresses senses to enable and boost automatic writing, dowsing, psychometry, and daily contact other plane variant.",
+      "keywords": [
+        "sensory deprivation hood",
+        "contact other plane",
+        "blinded",
+        "deafened",
+        "skill unlocks"
+      ]
+    },
+    {
+      "id": "shrunken_head",
+      "title": "Shrunken Head",
+      "anchor_heading": "#### Shrunken Head {#shrunken_head}",
+      "description": "Absorbs a mind-affecting spell and releases it as enervation; boosts fear spell DCs.",
+      "keywords": [
+        "shrunken head",
+        "absorb spell",
+        "enervation",
+        "negative level",
+        "fear"
+      ]
+    },
+    {
+      "id": "soultheft_glass",
+      "title": "Soultheft Glass",
+      "anchor_heading": "#### Soultheft Glass {#soultheft_glass}",
+      "description": "Mirror capturing soul portions via reflection, imposing temporary negative levels and allowing questioning.",
+      "keywords": [
+        "soultheft glass",
+        "soul portion",
+        "temporary negative level",
+        "call spirit"
+      ]
+    },
+    {
+      "id": "spirit_mirror",
+      "title": "Spirit Mirror",
+      "anchor_heading": "#### Spirit Mirror {#spirit_mirror}",
+      "description": "Hand mirror contacting recently deceased spirits with failure chance and risk of malevolent undead.",
+      "keywords": [
+        "spirit mirror",
+        "deceased spirit",
+        "call spirit",
+        "incorporeal undead"
+      ]
+    },
+    {
+      "id": "revivification_incense_and_spirit_slate",
+      "title": "Spirit Revivification Incense and Spirit Slate",
+      "anchor_heading": "#### Spirit Revivification Incense {#spirit_revivification_incense}",
+      "description": "Incense restoring a spiritualist's phantom to full hit points, and a slate answering questions about a dead creature from a bone fragment.",
+      "keywords": [
+        "spirit revivification incense",
+        "phantom",
+        "spiritualist",
+        "spirit slate",
+        "bone fragment"
+      ]
+    },
+    {
+      "id": "talismans",
+      "title": "Talismans (Greater and Lesser)",
+      "anchor_heading": "#### Talisman, Greater {#talisman_greater}",
+      "description": "Neck-slot talismans triggering protective effects automatically: arrow protection, beneficial winds, danger sense, freedom, good fortune, healing power, life's breath, protection from flames, sealed summons, warrior's courage. Lesser is single use; greater is once per day.",
+      "keywords": [
+        "talisman",
+        "lesser talisman",
+        "greater talisman",
+        "talisman of life's breath",
+        "talisman of good fortune",
+        "talisman of danger sense",
+        "talisman of freedom"
+      ]
+    },
+    {
+      "id": "thaumaturgic_powder_and_tin_cap",
+      "title": "Thaumaturgic Powder and Tin Cap",
+      "anchor_heading": "#### Thaumaturgic Powder {#thaumaturgic_powder}",
+      "description": "Powder creating a magic circle with dimensional anchor, and a tin cap giving mind-affecting save bonus with mental penalties.",
+      "keywords": [
+        "thaumaturgic powder",
+        "magic circle",
+        "dimensional anchor",
+        "tin cap",
+        "paranoia"
+      ]
+    },
+    {
+      "id": "tome_of_origami_animals",
+      "title": "Tome of Origami Animals",
+      "anchor_heading": "#### Tome of Origami Animals {#tome_of_origami_animals}",
+      "description": "Tome of copper pages folded into animated construct animals by size, using construction points.",
+      "keywords": [
+        "tome of origami animals",
+        "origami",
+        "animated construct",
+        "construction points"
+      ]
+    },
+    {
+      "id": "waxen_image",
+      "title": "Waxen Image",
+      "anchor_heading": "#### Waxen Image {#waxen_image}",
+      "description": "Single-use wax figure bound to a humanoid, working like a ganji doll within 100 feet.",
+      "keywords": [
+        "waxen image",
+        "bound humanoid",
+        "single use"
+      ]
+    },
+    {
+      "id": "cursed_items_haunted_doll",
+      "title": "Occult Adventures Cursed Items and Haunted Doll",
+      "anchor_heading": "## Occult Adventures Cursed Items {#cursed_items}",
+      "description": "Intro to cursed items and the haunted doll, which can awaken a poltergeist and disrupt rest.",
+      "keywords": [
+        "haunted doll",
+        "poltergeist",
+        "intended magic item",
+        "Occult Adventures cursed items"
+      ]
+    },
+    {
+      "id": "maniac_hand",
+      "title": "Maniac Hand",
+      "anchor_heading": "#### Maniac Hand {#maniac_hand}",
+      "description": "Cursed replacement hand granting combat bonuses while it usurps control, with Ego rules, murderous urges, and resistance to removal.",
+      "keywords": [
+        "maniac hand",
+        "ego",
+        "usurp control",
+        "remove curse",
+        "amputation"
+      ]
+    },
+    {
+      "id": "mirror_of_soul_snaring",
+      "title": "Mirror of Soul Snaring",
+      "anchor_heading": "#### Mirror of Soul Snaring {#mirror_of_soul_snaring}",
+      "description": "Cursed mirror trapping souls in compartments while a malignant spirit possesses the body.",
+      "keywords": [
+        "mirror of soul snaring",
+        "soul trapped",
+        "Will save",
+        "reversed alignment"
+      ]
+    },
+    {
+      "id": "monkeys_paw",
+      "title": "Monkey's Paw",
+      "anchor_heading": "#### Monkey’s Paw {#monkey8217s_paw}",
+      "description": "Unique cursed item granting three twisted wishes.",
+      "keywords": [
+        "monkey's paw",
+        "wish",
+        "cursed wish"
+      ]
+    },
+    {
+      "id": "artifacts_overview",
+      "title": "Occult Adventures Artifacts",
+      "anchor_heading": "## Occult Adventures Artifacts {#artifacts}",
+      "description": "Explains that artifacts are hard to destroy and impossible for PCs to create, and that each lists a destruction method in place of construction information. Advises GMs not to include artifacts in purchases or random treasure hoards and to consider their impact on the game.",
+      "keywords": [
+        "artifact destruction",
+        "artifact creation",
+        "random treasure hoard",
+        "Occult Adventures artifacts",
+        "Occult Adventures minor artifacts"
+      ],
+      "end_at_heading": "### Occult Adventures Minor Artifacts {#minor_artifacts}"
+    },
+    {
+      "id": "primordial_symbol",
+      "title": "Primordial Symbol",
+      "anchor_heading": "#### Primordial Symbol {#primordial_symbol}",
+      "description": "A minor artifact that a psychic-capable bearer can invoke to release a 100-ft.-radius burst. The burst banishes extraplanar creatures of 40 HD or fewer, drives out possessing entities, dismisses eidolons, medium spirits, and phantoms, and dispels psychic spells, abjurations, and magic circles. It also blinds creatures (Reflex DC 22 negates) and deals Int, Wis, and Cha damage to its wielder. It then vanishes and reappears elsewhere, and can be destroyed only in a realm of pure chaos at the edge of the Outer Planes.",
+      "keywords": [
+        "primordial symbol",
+        "minor artifact",
+        "banishment",
+        "extraplanar subtype",
+        "possession",
+        "eidolon dismissed",
+        "medium spirits",
+        "phantoms",
+        "psychic spells dispelled",
+        "greater dispel magic",
+        "blinded",
+        "Intelligence Wisdom Charisma damage",
+        "artifact destruction",
+        "Psychic Sensitivity"
+      ]
+    },
+    {
+      "id": "portal_network_primordial_symbol",
+      "title": "Portal Network and Primordial Symbol",
+      "anchor_heading": "#### Portal Network {#portal_network}",
+      "description": "Portal network gates with focal objects, and the primordial symbol's banishing burst; both with destruction methods.",
+      "keywords": [
+        "portal network",
+        "focal object",
+        "primordial symbol",
+        "banishment",
+        "sphere of annihilation"
+      ]
+    },
+    {
+      "id": "soul_portrait",
+      "title": "Soul Portrait",
+      "anchor_heading": "#### Soul Portrait {#soul_portrait}",
+      "description": "Artifact painting halting its owner's aging, deflecting divinations and absorbing ability damage/drain/negative levels.",
+      "keywords": [
+        "soul portrait",
+        "aging",
+        "misdirection",
+        "ability damage",
+        "ownership"
+      ]
+    },
+    {
+      "id": "stannum_crown",
+      "title": "Stannum Crown",
+      "anchor_heading": "#### Stannum Crown {#stannum_crown}",
+      "description": "Crown granting immunity to mind-affecting effects at the cost of Int/Wis/Cha penalties and growing paranoia.",
+      "keywords": [
+        "stannum crown",
+        "paranoia",
+        "immunity mind-affecting",
+        "Will save to remove"
+      ]
+    },
+    {
+      "id": "thought_record",
+      "title": "Thought Record",
+      "anchor_heading": "#### Thought Record {#thought_record}",
+      "description": "Artifact recording and replaying memories, usable with miracle or wish to bring back the dead.",
+      "keywords": [
+        "thought record",
+        "memories",
+        "Akashic Record",
+        "replay memories"
+      ]
+    }
+  ],
+  "source_name": "Occult Rewards",
+  "category": "Core Rules"
+}

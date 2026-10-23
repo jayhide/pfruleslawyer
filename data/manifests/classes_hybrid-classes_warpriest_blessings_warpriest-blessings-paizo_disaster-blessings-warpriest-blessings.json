@@ -1,0 +1,68 @@
+{
+  "file": "disaster-blessings-warpriest-blessings.md",
+  "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/warpriest/blessings/warpriest-blessings-paizo/disaster-blessings-warpriest-blessings/",
+  "sections": [
+    {
+      "id": "earthquake_blessing",
+      "title": "Earthquake Blessing",
+      "anchor_heading": "#### Earthquake Blessing {#earthquake_blessing}",
+      "description": "Warpriest Earthquake blessing: Stone's Base (minor) gives an ally a +4 CMD bonus against maneuvers that move or knock prone; Earth Hammer (major) blesses a weapon to knock targets prone on a failed Reflex save.",
+      "keywords": [
+        "Earthquake Blessing",
+        "Stone's Base",
+        "Earth Hammer",
+        "warpriest blessing",
+        "prone",
+        "CMD bonus",
+        "disaster blessings"
+      ]
+    },
+    {
+      "id": "flood_blessing",
+      "title": "Flood Blessing",
+      "anchor_heading": "#### Flood Blessing {#flood_blessing}",
+      "description": "Warpriest Flood blessing: Lasting Breath (minor) extends an ally's ability to hold breath; Tsunami Burst (major) is an immediate-action bull rush against a melee attacker using Wisdom instead of Strength.",
+      "keywords": [
+        "Flood Blessing",
+        "Lasting Breath",
+        "Tsunami Burst",
+        "warpriest blessing",
+        "hold breath",
+        "bull rush",
+        "disaster blessings"
+      ]
+    },
+    {
+      "id": "tornado_blessing",
+      "title": "Tornado Blessing",
+      "anchor_heading": "#### Tornado Blessing {#tornado_blessing}",
+      "description": "Warpriest Tornado blessing: Dust Devil (minor) dazzles a target hit by a weapon attack; Howling Gale (major) creates a windstorm that makes it costlier for Large or smaller creatures to move adjacent to you.",
+      "keywords": [
+        "Tornado Blessing",
+        "Dust Devil",
+        "Howling Gale",
+        "warpriest blessing",
+        "dazzled",
+        "5-foot step",
+        "disaster blessings"
+      ]
+    },
+    {
+      "id": "wildfire_blessing",
+      "title": "Wildfire Blessing",
+      "anchor_heading": "#### Wildfire Blessing {#wildfire_blessing}",
+      "description": "Warpriest Wildfire blessing: Leaping Flames (minor) grants an ally +10 ft. speed and +1 dodge bonus to AC against attacks of opportunity; Fiery Wake (major) leaves a wall of fire behind your movement.",
+      "keywords": [
+        "Wildfire Blessing",
+        "Leaping Flames",
+        "Fiery Wake",
+        "warpriest blessing",
+        "wall of fire",
+        "enhancement bonus to speed",
+        "disaster blessings"
+      ]
+    }
+  ],
+  "source_name": "Warpriest Disaster Blessings",
+  "category": "Classes"
+}

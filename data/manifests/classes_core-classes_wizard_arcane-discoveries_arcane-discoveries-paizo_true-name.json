@@ -1,0 +1,15 @@
+{
+  "file": "true-name.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-discoveries/arcane-discoveries-paizo/true-name/",
+  "source_name": "Arcane Discovery: True Name",
+  "sections": [
+    {
+      "id": "true_name",
+      "title": "True Name",
+      "anchor_heading": "# True Name",
+      "description": "The wizard arcane discovery True Name: prerequisites and benefit.",
+      "keywords": []
+    }
+  ],
+  "category": "Arcane Discoveries"
+}

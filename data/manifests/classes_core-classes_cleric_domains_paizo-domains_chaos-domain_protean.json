@@ -1,0 +1,16 @@
+{
+  "file": "protean.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/chaos-domain/protean/",
+  "source_name": "Cleric Subdomain: Protean",
+  "sections": [
+    {
+      "id": "protean",
+      "title": "Protean Subdomain",
+      "anchor_heading": "# Protean",
+      "description": "The Protean Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

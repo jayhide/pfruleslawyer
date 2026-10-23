@@ -1,0 +1,19 @@
+{
+  "file": "song-bound-oracle-curse.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/oracle-curses/song-bound-oracle-curse/",
+  "source_name": "Oracle Curse: Song-Bound",
+  "sections": [
+    {
+      "id": "song_bound_oracle_curse",
+      "title": "Song-Bound Curse",
+      "anchor_heading": "# Song-Bound",
+      "description": "The oracle Song-Bound Curse: its penalty and the benefits gained at 5th, 10th and 15th level.",
+      "keywords": [],
+      "aliases": [
+        "Song-Bound Oracle Curse"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Curses"
+}

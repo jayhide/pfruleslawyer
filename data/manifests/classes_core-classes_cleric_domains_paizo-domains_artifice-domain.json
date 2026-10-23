@@ -1,0 +1,15 @@
+{
+  "file": "artifice-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/artifice-domain/",
+  "source_name": "Cleric Domain: Artifice Domain",
+  "sections": [
+    {
+      "id": "artifice_domain",
+      "title": "Artifice Domain",
+      "anchor_heading": "# Artifice Domain",
+      "description": "The Artifice Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

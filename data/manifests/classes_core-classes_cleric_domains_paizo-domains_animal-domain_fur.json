@@ -1,0 +1,16 @@
+{
+  "file": "fur.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/animal-domain/fur/",
+  "source_name": "Cleric Subdomain: Fur",
+  "sections": [
+    {
+      "id": "fur",
+      "title": "Fur Subdomain",
+      "anchor_heading": "# Fur",
+      "description": "The Fur Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

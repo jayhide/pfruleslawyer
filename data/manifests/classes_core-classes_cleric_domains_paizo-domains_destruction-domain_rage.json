@@ -1,0 +1,16 @@
+{
+  "file": "rage.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/destruction-domain/rage/",
+  "source_name": "Cleric Subdomain: Rage",
+  "sections": [
+    {
+      "id": "rage",
+      "title": "Rage Subdomain",
+      "anchor_heading": "# Rage",
+      "description": "The Rage Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

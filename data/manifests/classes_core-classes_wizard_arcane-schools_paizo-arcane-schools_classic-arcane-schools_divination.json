@@ -1,0 +1,19 @@
+{
+  "file": "divination.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo-arcane-schools/classic-arcane-schools/divination/",
+  "source_name": "Arcane School: Divination",
+  "sections": [
+    {
+      "id": "divination",
+      "title": "Divination School",
+      "anchor_heading": "# Divination",
+      "description": "The wizard Divination School: its school powers by level and, for a focused school, the power it replaces.",
+      "keywords": [],
+      "aliases": [
+        "Divination Specialist"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Arcane Schools"
+}

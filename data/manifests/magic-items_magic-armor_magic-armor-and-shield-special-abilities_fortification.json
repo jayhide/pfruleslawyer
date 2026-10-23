@@ -1,0 +1,15 @@
+{
+  "file": "fortification.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/magic-armor/magic-armor-and-shield-special-abilities/fortification/",
+  "source_name": "Armor Special Ability: Fortification",
+  "sections": [
+    {
+      "id": "fortification",
+      "title": "Fortification",
+      "anchor_heading": "# Fortification",
+      "description": "The magic armor or shield special ability Fortification: its price as a bonus equivalent, aura, caster level, effect, and construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Armor Special Abilities"
+}

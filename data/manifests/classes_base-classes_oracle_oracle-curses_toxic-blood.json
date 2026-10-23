@@ -1,0 +1,19 @@
+{
+  "file": "toxic-blood.md",
+  "source_path": "https://www.d20pfsrd.com/classes/base-classes/oracle/oracle-curses/toxic-blood/",
+  "source_name": "Oracle Curse: Toxic Blood",
+  "sections": [
+    {
+      "id": "toxic_blood",
+      "title": "Toxic Blood Curse",
+      "anchor_heading": "# Toxic Blood",
+      "description": "The oracle Toxic Blood Curse: its penalty and the benefits gained at 5th, 10th and 15th level.",
+      "keywords": [],
+      "aliases": [
+        "Toxic Blood Oracle Curse"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Oracle Curses"
+}

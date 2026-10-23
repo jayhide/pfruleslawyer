@@ -1,0 +1,16 @@
+{
+  "file": "dark-tapestry.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/void-domain/dark-tapestry/",
+  "source_name": "Cleric Subdomain: Dark Tapestry",
+  "sections": [
+    {
+      "id": "dark_tapestry",
+      "title": "Dark Tapestry Subdomain",
+      "anchor_heading": "# Dark Tapestry",
+      "description": "The Dark Tapestry Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

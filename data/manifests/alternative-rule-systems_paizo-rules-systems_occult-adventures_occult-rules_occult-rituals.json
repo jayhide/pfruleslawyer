@@ -1,0 +1,833 @@
+{
+  "file": "occult-rituals.md",
+  "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-rules/occult-rituals/",
+  "sections": [
+    {
+      "id": "occult_rituals_overview",
+      "title": "Occult Rituals Overview",
+      "anchor_heading": "# Occult Rituals",
+      "description": "Introduces occult rituals as a form of spellcasting anyone can attempt, though it is perilous. Failure can weaken casters or unleash horrors, and every ritual carries a backlash. Includes the table of contents for casting, ley lines, discovering, creating, failures, benchmarks, and the sample rituals.",
+      "keywords": [
+        "occult rituals",
+        "Occult Rituals Overview",
+        "ritual backlash",
+        "ritual failure",
+        "ritual magic",
+        "Occult Adventures"
+      ],
+      "end_at_heading": "### Casting Occult Rituals {#casting_occult_rituals}"
+    },
+    {
+      "id": "activate_elf_hub_gate",
+      "title": "Activate Elf Hub Gate",
+      "anchor_heading": "#### Activate Elf Hub Gate {#activate_elf_hub_gate}",
+      "description": "Variant of the Activate Elf Gate occult ritual that reconnects an elf hub gate to all its affiliated gates. It is a 7th-level conjuration (calling) ritual with a 70-minute casting time, a gem focus worth at least 5,000 gp, and one extra Knowledge (history) success. On failure the hostile creature comes from the summon monster VII list.",
+      "keywords": [
+        "Activate Elf Hub Gate",
+        "Activate Elf Gate",
+        "hub gate",
+        "elf gate",
+        "conjuration (calling) ritual",
+        "7th-level ritual",
+        "Knowledge (history) skill check",
+        "summon monster VII",
+        "ritual failure"
+      ]
+    },
+    {
+      "id": "casting_occult_rituals",
+      "title": "Casting Occult Rituals",
+      "anchor_heading": "### Casting Occult Rituals {#casting_occult_rituals}",
+      "description": "How to perform a ritual: primary and secondary casters, skill checks, casting time, bonuses, disruption, success and failure, save DC.",
+      "keywords": [
+        "primary caster",
+        "secondary casters",
+        "SC",
+        "ritual skill checks",
+        "backlash",
+        "ritual failure",
+        "disrupting a ritual",
+        "ritual save DC",
+        "casting time"
+      ]
+    },
+    {
+      "id": "ley_lines",
+      "title": "Ley Lines",
+      "anchor_heading": "### Ley Lines {#ley_lines}",
+      "description": "Attuning to a ley line with a Spellcraft check for bonuses on occult ritual skill checks.",
+      "keywords": [
+        "ley line",
+        "attunement",
+        "Spellcraft",
+        "ritual bonus"
+      ]
+    },
+    {
+      "id": "discovering_occult_rituals",
+      "title": "Discovering Occult Rituals",
+      "anchor_heading": "### Discovering Occult Rituals {#discovering_occult_rituals}",
+      "description": "How characters learn a ritual: study time, Intelligence check DCs, teachers versus clues.",
+      "keywords": [
+        "learn ritual",
+        "discover ritual",
+        "Intelligence check",
+        "ritual study time"
+      ]
+    },
+    {
+      "id": "creating_occult_rituals",
+      "title": "Creating Occult Rituals",
+      "anchor_heading": "### Creating Occult Rituals {#creating_occult_rituals}",
+      "description": "Five-step process for designing new rituals, with the table of DC modifiers for casting time, components, range, area, target, duration, and backlash.",
+      "keywords": [
+        "create ritual",
+        "ritual level",
+        "ritual DC",
+        "Modifying Occult Rituals",
+        "ritual design",
+        "backlash design",
+        "failure effects"
+      ]
+    },
+    {
+      "id": "horror_and_ritual_failures",
+      "title": "Horror and Ritual Failures",
+      "anchor_heading": "### Horror and Ritual Failures {#horror_and_ritual_failures}",
+      "description": "Optional GM rule making rituals harsher by penalizing each failed skill check.",
+      "keywords": [
+        "horror",
+        "ritual failure variant",
+        "single failure"
+      ]
+    },
+    {
+      "id": "occult_ritual_benchmarks_by_school",
+      "title": "Occult Ritual Benchmarks by School",
+      "anchor_heading": "### Occult Ritual Benchmarks by School {#occult_ritual_benchmarks_by_school}",
+      "description": "Default range, target, duration, save and spell resistance for rituals of each school of magic.",
+      "keywords": [
+        "ritual benchmarks",
+        "school",
+        "range",
+        "duration",
+        "saving throw",
+        "spell resistance"
+      ]
+    },
+    {
+      "id": "activate_elf_gate",
+      "title": "Activate Elf Gate (and Hub Gate)",
+      "anchor_heading": "#### Activate Elf Gate {#activate_elf_gate}",
+      "description": "Level 6 conjuration ritual reactivating a dormant elf gate, plus the level 7 hub gate variant.",
+      "keywords": [
+        "activate elf gate",
+        "elf gate",
+        "hub gate",
+        "gate",
+        "password"
+      ]
+    },
+    {
+      "id": "analytical_congress",
+      "title": "Analytical Congress",
+      "anchor_heading": "#### Analytical Congress {#analytical_congress}",
+      "description": "Level 4 ritual granting casters Knowledge research bonuses for a day.",
+      "keywords": [
+        "analytical congress",
+        "Knowledge checks",
+        "research",
+        "insight bonus"
+      ]
+    },
+    {
+      "id": "avoidance_ward",
+      "title": "Avoidance Ward",
+      "anchor_heading": "#### Avoidance Ward {#avoidance_ward}",
+      "description": "Level 4 ritual preventing a chosen creature type from opening or touching a dungeon door.",
+      "keywords": [
+        "avoidance ward",
+        "dungeon door",
+        "favored enemy"
+      ]
+    },
+    {
+      "id": "breach_the_veil_of_dreams",
+      "title": "Breach the Veil of Dreams",
+      "anchor_heading": "#### Breach the Veil of Dreams {#breach_the_veil_of_dreams}",
+      "description": "Level 6 ritual opening a portal to the Dimension of Dreams and returning with concentration checks.",
+      "keywords": [
+        "breach the veil of dreams",
+        "Dimension of Dreams",
+        "animate dream",
+        "portal"
+      ]
+    },
+    {
+      "id": "breath_of_forgotten_life",
+      "title": "Breath of Forgotten Life",
+      "anchor_heading": "#### Breath of Forgotten Life {#breath_of_forgotten_life}",
+      "description": "Level 6 divination ritual channeling past lives for insight bonuses and legend lore.",
+      "keywords": [
+        "breath of forgotten life",
+        "past lives",
+        "legend lore",
+        "animus shade"
+      ]
+    },
+    {
+      "id": "call_beyond_the_veil",
+      "title": "Call Beyond the Veil",
+      "anchor_heading": "#### Call Beyond the Veil {#call_beyond_the_veil}",
+      "description": "Level 6 ritual summoning a spirit or psychic entity into the primary caster to answer questions.",
+      "keywords": [
+        "call beyond the veil",
+        "spirit",
+        "psychic entity",
+        "questions"
+      ]
+    },
+    {
+      "id": "call_the_darkness",
+      "title": "Call the Darkness",
+      "anchor_heading": "#### Call the Darkness {#call_the_darkness}",
+      "description": "Level 9 ritual blending the Material and Shadow Planes in an area.",
+      "keywords": [
+        "call the darkness",
+        "Shadow Plane",
+        "planar blend",
+        "magical darkness"
+      ]
+    },
+    {
+      "id": "dance_of_the_dervish",
+      "title": "Dance of the Dervish",
+      "anchor_heading": "#### Dance of the Dervish {#dance_of_the_dervish}",
+      "description": "Level 8 ritual granting casters combat bonuses, keen scimitars, and a whirling dance at the cost of spellcasting.",
+      "keywords": [
+        "dance of the dervish",
+        "scimitar",
+        "keen",
+        "whirlwind attack",
+        "spring attack"
+      ]
+    },
+    {
+      "id": "divert_soul",
+      "title": "Divert Soul",
+      "anchor_heading": "#### Divert Soul {#divert_soul}",
+      "description": "Level 9 necromancy ritual sending a soul to a chosen plane, angering psychopomps.",
+      "keywords": [
+        "divert soul",
+        "psychopomp",
+        "soul",
+        "petitioner",
+        "plane shift"
+      ]
+    },
+    {
+      "id": "earthbound_ward",
+      "title": "Earthbound Ward",
+      "anchor_heading": "#### Earthbound Ward {#earthbound_ward}",
+      "description": "Level 5 abjuration ritual creating a warded area that bars outsiders and undead using anathema materials.",
+      "keywords": [
+        "earthbound ward",
+        "cold iron",
+        "salt",
+        "warded area",
+        "anathema material"
+      ]
+    },
+    {
+      "id": "egoists_militia",
+      "title": "Egoist\u2019s Militia",
+      "anchor_heading": "#### Egoist\u2019s Militia {#egoists_militia}",
+      "description": "Level 8 ritual creating flying egoist weapons that fight using the caster's stats.",
+      "keywords": [
+        "egoist's militia",
+        "egoist weapons",
+        "flying weapons"
+      ]
+    },
+    {
+      "id": "ensnaring_circle",
+      "title": "Ensnaring Circle",
+      "anchor_heading": "#### Ensnaring Circle {#ensnaring_circle}",
+      "description": "Level 4 ritual creating an alignment-attuned magic circle that traps outsiders.",
+      "keywords": [
+        "ensnaring circle",
+        "magic circle",
+        "trap outsider",
+        "alignment"
+      ]
+    },
+    {
+      "id": "enter_the_umbral_court",
+      "title": "Enter the Umbral Court",
+      "anchor_heading": "#### Enter the Umbral Court {#enter_the_umbral_court}",
+      "description": "Level 8 ritual that tortures a target into a shadow-aligned lawful evil servant with regeneration and DR.",
+      "keywords": [
+        "enter the umbral court",
+        "Shadow Plane",
+        "kyton",
+        "regeneration"
+      ]
+    },
+    {
+      "id": "eternal_apotheosis",
+      "title": "Eternal Apotheosis",
+      "anchor_heading": "#### Eternal Apotheosis {#eternal_apotheosis}",
+      "description": "Level 9 evil ritual to become a lich, with secondary casters as fodder.",
+      "keywords": [
+        "eternal apotheosis",
+        "lich",
+        "phylactery",
+        "lichdom"
+      ]
+    },
+    {
+      "id": "ethereal_rip",
+      "title": "Ethereal Rip",
+      "anchor_heading": "#### Ethereal Rip {#ethereal_rip}",
+      "description": "Level 5 ritual imbuing a dagger to cut a rift between the Material and Ethereal Planes.",
+      "keywords": [
+        "ethereal rip",
+        "Ethereal Plane",
+        "rift",
+        "ghost touch dagger"
+      ]
+    },
+    {
+      "id": "exorcise_haunt",
+      "title": "Exorcise Haunt",
+      "anchor_heading": "#### Exorcise Haunt {#exorcise_haunt}",
+      "description": "Level 4 ritual starting a psychic duel with a persistent haunt.",
+      "keywords": [
+        "exorcise haunt",
+        "haunt",
+        "psychic duel",
+        "mindscape"
+      ]
+    },
+    {
+      "id": "fiendish_apotheosis",
+      "title": "Fiendish Apotheosis",
+      "anchor_heading": "#### Fiendish Apotheosis {#fiendish_apotheosis}",
+      "description": "Four-stage ritual series for transforming into a fiend, including first through fourth apotheosis.",
+      "keywords": [
+        "fiendish apotheosis",
+        "first apotheosis",
+        "second apotheosis",
+        "third apotheosis",
+        "fourth apotheosis",
+        "half-fiend",
+        "fiendish patron"
+      ]
+    },
+    {
+      "id": "fiendish_conjuration",
+      "title": "Fiendish Conjuration",
+      "anchor_heading": "#### Fiendish Conjuration {#fiendish_conjuration}",
+      "description": "Level 9 ritual calling an evil outsider into a conjuration circle for service.",
+      "keywords": [
+        "fiendish conjuration",
+        "conjuration circle",
+        "true name",
+        "evil outsider",
+        "offering"
+      ]
+    },
+    {
+      "id": "fiendish_transformation",
+      "title": "Fiendish Transformation",
+      "anchor_heading": "#### Fiendish Transformation {#fiendish_transformation}",
+      "description": "Level 6 ritual giving the half-fiend template for one week at the cost of the caster's soul.",
+      "keywords": [
+        "fiendish transformation",
+        "half-fiend",
+        "Abaddon",
+        "Abyss",
+        "Hell"
+      ]
+    },
+    {
+      "id": "five_generations_curse",
+      "title": "Five-Generations Curse",
+      "anchor_heading": "#### Five-Generations Curse {#five-generations_curse}",
+      "description": "Level 7 ritual cursing a target's family line like bestow curse.",
+      "keywords": [
+        "five-generations curse",
+        "bestow curse",
+        "family curse",
+        "ruby focus"
+      ]
+    },
+    {
+      "id": "form_blight",
+      "title": "Form Blight",
+      "anchor_heading": "#### Form Blight {#form_blight}",
+      "description": "Level 9 ritual summoning a terrain-associated blight and corrupting the area.",
+      "keywords": [
+        "form blight",
+        "blight",
+        "terrain",
+        "bone altar"
+      ]
+    },
+    {
+      "id": "freeing_the_beast",
+      "title": "Freeing the Beast",
+      "anchor_heading": "#### Freeing the Beast {#freeing_the_beast}",
+      "description": "Level 9 ritual sacrificing a target to free an imprisoned monster.",
+      "keywords": [
+        "freeing the beast",
+        "imprisoned monster",
+        "sacrifice",
+        "miracle"
+      ]
+    },
+    {
+      "id": "fugue_of_oblivion",
+      "title": "Fugue of Oblivion",
+      "anchor_heading": "#### Fugue of Oblivion {#fugue_of_oblivion}",
+      "description": "Level 6 ritual stripping a target's class levels and memories into an urn.",
+      "keywords": [
+        "fugue of oblivion",
+        "amnesia",
+        "lost levels",
+        "receptacle urn"
+      ]
+    },
+    {
+      "id": "grand_coven",
+      "title": "Grand Coven",
+      "anchor_heading": "#### Grand Coven {#grand_coven}",
+      "description": "Level 5 ritual inducting new coven members and granting larger coven spells.",
+      "keywords": [
+        "grand coven",
+        "coven",
+        "hag",
+        "coven spells"
+      ]
+    },
+    {
+      "id": "hags_eye_brew",
+      "title": "Hag\u2019s Eye Brew",
+      "anchor_heading": "#### Hag\u2019s Eye Brew {#hag8217s_eye_brew}",
+      "description": "Level 4 ritual creating a hag eye ooze servant for a coven.",
+      "keywords": [
+        "hag's eye brew",
+        "hag eye ooze",
+        "cauldron",
+        "coven"
+      ]
+    },
+    {
+      "id": "harvest_the_defiled_soul",
+      "title": "Harvest the Defiled Soul",
+      "anchor_heading": "#### Harvest the Defiled Soul {#harvest_the_defiled_soul}",
+      "description": "Level 5 evil ritual harvesting ectoplasmic components from a haunt or incorporeal undead.",
+      "keywords": [
+        "harvest the defiled soul",
+        "Haunt Scavenger",
+        "ectoplasm",
+        "incorporeal"
+      ]
+    },
+    {
+      "id": "haunted_communion",
+      "title": "Haunted Communion",
+      "anchor_heading": "#### Haunted Communion {#haunted_communion}",
+      "description": "Level 7 ritual binding a haunt's spirit in a pastry to answer ten questions.",
+      "keywords": [
+        "haunted communion",
+        "haunt",
+        "pastry",
+        "questions"
+      ]
+    },
+    {
+      "id": "hungering_of_shadows",
+      "title": "Hungering of Shadows",
+      "anchor_heading": "#### Hungering of Shadows {#hungering_of_shadows}",
+      "description": "Level 9 ritual draping a huge area in eternal dim light.",
+      "keywords": [
+        "hungering of shadows",
+        "darkness",
+        "dim light",
+        "ioun stone",
+        "onyx throne"
+      ]
+    },
+    {
+      "id": "imperial_augury",
+      "title": "Imperial Augury",
+      "anchor_heading": "#### Imperial Augury {#imperial_augury}",
+      "description": "Level 5 ritual summoning an ancient emperor's spirit for military and political benefits.",
+      "keywords": [
+        "imperial augury",
+        "emperor",
+        "relic",
+        "mass combat"
+      ]
+    },
+    {
+      "id": "invisible_aegis",
+      "title": "Invisible Aegis",
+      "anchor_heading": "#### Invisible Aegis {#invisible_aegis}",
+      "description": "Level 4 ritual protecting a small object with an invisible force barrier.",
+      "keywords": [
+        "invisible aegis",
+        "force barrier",
+        "iron key"
+      ]
+    },
+    {
+      "id": "invariability",
+      "title": "Invariability",
+      "anchor_heading": "#### Invariability {#invariability}",
+      "description": "Level 6 ritual forcing a target's first d20 roll each round to count as 11.",
+      "keywords": [
+        "invariability",
+        "natural 11",
+        "Axis",
+        "clockwork"
+      ]
+    },
+    {
+      "id": "invoke_the_nemesis",
+      "title": "Invoke the Nemesis",
+      "anchor_heading": "#### Invoke the Nemesis {#invoke_the_nemesis}",
+      "description": "Level 7 curse ritual calling a nemesis creature to harass a target.",
+      "keywords": [
+        "invoke the nemesis",
+        "nemesis creature",
+        "curse",
+        "harass"
+      ]
+    },
+    {
+      "id": "labyrinthine_wilds",
+      "title": "Labyrinthine Wilds",
+      "anchor_heading": "#### Labyrinthine Wilds {#labyrinthine_wilds}",
+      "description": "Level 5 illusion ritual turning a region into a disorienting maze.",
+      "keywords": [
+        "labyrinthine wilds",
+        "illusion",
+        "navigation",
+        "Survival"
+      ]
+    },
+    {
+      "id": "manifest_manifestation",
+      "title": "Manifest Manifestation",
+      "anchor_heading": "#### Manifest Manifestation {#manifest_manifestation}",
+      "description": "Level 9 divination ritual using the Book of the Damned to learn a fiend's true name.",
+      "keywords": [
+        "manifest manifestation",
+        "Book of the Damned",
+        "true name",
+        "fiend"
+      ]
+    },
+    {
+      "id": "multiversal_knowledge",
+      "title": "Multiversal Knowledge",
+      "anchor_heading": "#### Multiversal Knowledge {#multiversal_knowledge}",
+      "description": "Level 4 ritual granting aeon-like envisaging and Knowledge bonuses.",
+      "keywords": [
+        "multiversal knowledge",
+        "aeon",
+        "envisaging",
+        "Knowledge checks"
+      ]
+    },
+    {
+      "id": "opening_the_third_eye",
+      "title": "Opening the Third Eye",
+      "anchor_heading": "#### Opening the Third Eye {#opening_the_third_eye}",
+      "description": "Level 5 ritual granting psychic knacks and occult skill unlocks.",
+      "keywords": [
+        "opening the third eye",
+        "knacks",
+        "occult skill unlock",
+        "psychic"
+      ]
+    },
+    {
+      "id": "ouroboros_blood_ritual",
+      "title": "Ouroboros Blood Ritual",
+      "anchor_heading": "#### Ouroboros Blood Ritual {#ouroboros_blood_ritual}",
+      "description": "Level 9 ritual restoring a dead creature to life like true resurrection.",
+      "keywords": [
+        "ouroboros blood ritual",
+        "true resurrection",
+        "raise dead"
+      ]
+    },
+    {
+      "id": "paired_suffering",
+      "title": "Paired Suffering",
+      "anchor_heading": "#### Paired Suffering {#paired_suffering}",
+      "description": "Level 6 ritual forcing two close humanoids into combat to create a spiritualist and phantom.",
+      "keywords": [
+        "paired suffering",
+        "spiritualist",
+        "phantom",
+        "twins"
+      ]
+    },
+    {
+      "id": "psychic_shielding",
+      "title": "Psychic Shielding",
+      "anchor_heading": "#### Psychic Shielding {#psychic_shielding}",
+      "description": "Level 6 ritual giving a target bonuses against psychic magic while preventing its own psychic use.",
+      "keywords": [
+        "psychic shielding",
+        "psychic duel",
+        "mithral mirrors"
+      ]
+    },
+    {
+      "id": "quartern_disjunction",
+      "title": "Quartern Disjunction",
+      "anchor_heading": "#### Quartern Disjunction {#quartern_disjunction}",
+      "description": "Level 9 ritual splitting the Book of the Damned into four parts.",
+      "keywords": [
+        "quartern disjunction",
+        "Book of the Damned",
+        "holy water"
+      ]
+    },
+    {
+      "id": "reconsecrate_altar",
+      "title": "Reconsecrate Altar",
+      "anchor_heading": "#### Reconsecrate Altar {#reconsecrate_altar}",
+      "description": "Level 5 ritual restoring a broken divine altar; alignment descriptors follow the deity.",
+      "keywords": [
+        "reconsecrate altar",
+        "altar",
+        "holy symbol",
+        "deity"
+      ]
+    },
+    {
+      "id": "reinforce_campsite",
+      "title": "Reinforce Campsite",
+      "anchor_heading": "#### Reinforce Campsite {#reinforce_campsite}",
+      "description": "Level 4 abjuration ritual giving a campsite alarm, defensive ring, and shelter.",
+      "keywords": [
+        "reinforce campsite",
+        "alarm",
+        "campsite",
+        "warding stones"
+      ]
+    },
+    {
+      "id": "return_to_dormancy",
+      "title": "Return To Dormancy",
+      "anchor_heading": "#### Return To Dormancy {#return_to_dormancy}",
+      "description": "Level 8 ritual forcing a Colossal rampaging creature to retreat.",
+      "keywords": [
+        "return to dormancy",
+        "kaiju",
+        "Colossal creature",
+        "retreat"
+      ]
+    },
+    {
+      "id": "ritual_exorcism",
+      "title": "Ritual Exorcism",
+      "anchor_heading": "#### Ritual Exorcism {#ritual_exorcism}",
+      "description": "Level 4 ritual expelling a possessing creature from a helpless host or object.",
+      "keywords": [
+        "ritual exorcism",
+        "possession",
+        "exorcism",
+        "holy water"
+      ]
+    },
+    {
+      "id": "ritual_of_benediction",
+      "title": "Ritual of Benediction",
+      "anchor_heading": "#### Ritual of Benediction {#ritual_of_benediction}",
+      "description": "Level 4 tea-ceremony ritual granting morale bonus against fear and optional benefits.",
+      "keywords": [
+        "ritual of benediction",
+        "tea ceremony",
+        "morale bonus",
+        "fear"
+      ]
+    },
+    {
+      "id": "scarlet_vigil",
+      "title": "Scarlet Vigil",
+      "anchor_heading": "#### Scarlet Vigil {#scarlet_vigil}",
+      "description": "Level 7 crimson assassin ritual linking novices to a slain target to sense resurrection.",
+      "keywords": [
+        "scarlet vigil",
+        "crimson assassin",
+        "resurrection sense",
+        "corpse"
+      ]
+    },
+    {
+      "id": "second_sight",
+      "title": "Second Sight",
+      "anchor_heading": "#### Second Sight {#second_sight}",
+      "description": "Level 4 divination ritual letting the primary caster see through a target's eyes.",
+      "keywords": [
+        "second sight",
+        "see through eyes",
+        "gaze attacks"
+      ]
+    },
+    {
+      "id": "seeded_doom",
+      "title": "Seeded Doom",
+      "anchor_heading": "#### Seeded Doom {#seeded_doom}",
+      "description": "Level 8 evil ritual corrupting a work of art with a seed that afflicts viewers.",
+      "keywords": [
+        "seeded doom",
+        "corrupted art",
+        "madness",
+        "aberration brain"
+      ]
+    },
+    {
+      "id": "seek_astral_insights",
+      "title": "Seek Astral Insights",
+      "anchor_heading": "#### Seek Astral Insights {#seek_astral_insights}",
+      "description": "Level 6 divination ritual wandering the Astral Plane to ask one question per hour.",
+      "keywords": [
+        "seek astral insights",
+        "Astral Plane",
+        "wandering stars",
+        "feeblemind"
+      ]
+    },
+    {
+      "id": "sever_spirit",
+      "title": "Sever Spirit",
+      "anchor_heading": "#### Sever Spirit {#sever_spirit}",
+      "description": "Level 6 evil ritual severing a kami from its ward or untethering an animal companion, eidolon, or phantom.",
+      "keywords": [
+        "sever spirit",
+        "kami ward",
+        "animal companion",
+        "eidolon",
+        "phantom",
+        "unfettered"
+      ]
+    },
+    {
+      "id": "song_of_the_kamis_gift",
+      "title": "Song of the Kami\u2019s Gift",
+      "anchor_heading": "#### Song of the Kami\u2019s Gift {#song_of_the_kamis_gift}",
+      "description": "Level 5 ritual summoning a kami (kodama) to fight alongside the casters.",
+      "keywords": [
+        "song of the kami's gift",
+        "kami",
+        "kodama",
+        "zuishin"
+      ]
+    },
+    {
+      "id": "soul_trap",
+      "title": "Soul Trap",
+      "anchor_heading": "#### Soul Trap {#soul_trap}",
+      "description": "Level 9 evil ritual turning a creature's soul into a soul gem.",
+      "keywords": [
+        "soul trap",
+        "soul gem",
+        "psychopomp",
+        "trapped soul"
+      ]
+    },
+    {
+      "id": "trial_of_the_sixteenth_step",
+      "title": "Trial of the Sixteenth Step",
+      "anchor_heading": "#### Trial of the Sixteenth Step {#trial_of_the_sixteenth_step}",
+      "description": "Level 6 evil ritual siphoning channel energy uses into a focus item.",
+      "keywords": [
+        "trial of the sixteenth step",
+        "channel energy",
+        "siphon",
+        "amulet"
+      ]
+    },
+    {
+      "id": "unmaking_touch",
+      "title": "Unmaking Touch",
+      "anchor_heading": "#### Unmaking Touch {#unmaking_touch}",
+      "description": "Level 5 ritual giving the primary caster protean warpwave ability.",
+      "keywords": [
+        "unmaking touch",
+        "warpwave",
+        "protean",
+        "chaos emerald"
+      ]
+    },
+    {
+      "id": "untangle_ley_lines",
+      "title": "Untangle Ley Lines",
+      "anchor_heading": "#### Untangle Ley Lines {#untangle_ley_lines}",
+      "description": "Level 9 ritual collapsing a witchgate and attuning casters to untangled ley lines.",
+      "keywords": [
+        "untangle ley lines",
+        "witchgate",
+        "ley line attunement"
+      ]
+    },
+    {
+      "id": "utterings_of_the_wendo",
+      "title": "Utterings of the Wendo",
+      "anchor_heading": "#### Utterings of the Wendo {#utterings_of_the_wendo}",
+      "description": "Level 6 ritual making the primary caster a temporary vessel for a wendo to answer questions.",
+      "keywords": [
+        "utterings of the wendo",
+        "wendo",
+        "possession",
+        "questions"
+      ]
+    },
+    {
+      "id": "veil_structure",
+      "title": "Veil Structure",
+      "anchor_heading": "#### Veil Structure {#veil_structure}",
+      "description": "Level 8 illusion ritual hiding a building or structure from view.",
+      "keywords": [
+        "veil structure",
+        "glamer",
+        "hide building",
+        "invisibility potion"
+      ]
+    },
+    {
+      "id": "voice_of_the_damned",
+      "title": "Voice of the Damned",
+      "anchor_heading": "#### Voice of the Damned {#voice_of_the_damned}",
+      "description": "Level 4 ritual rousing a neutralized haunt to write a clue to destroy it.",
+      "keywords": [
+        "voice of the damned",
+        "neutralized haunt",
+        "destroy haunt",
+        "clue"
+      ]
+    },
+    {
+      "id": "welcome_the_blighted_soul",
+      "title": "Welcome The Blighted Soul",
+      "anchor_heading": "#### Welcome The Blighted Soul {#welcome_the_blighted_soul}",
+      "description": "Level 9 evil ritual sacrificing 18 beings so the caster rises as a siabrae.",
+      "keywords": [
+        "welcome the blighted soul",
+        "siabrae",
+        "sacrifice",
+        "new moon"
+      ]
+    }
+  ],
+  "source_name": "Occult Rituals",
+  "category": "Core Rules"
+}

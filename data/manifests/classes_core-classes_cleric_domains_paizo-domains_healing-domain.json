@@ -1,0 +1,15 @@
+{
+  "file": "healing-domain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/healing-domain/",
+  "source_name": "Cleric Domain: Healing Domain",
+  "sections": [
+    {
+      "id": "healing_domain",
+      "title": "Healing Domain",
+      "anchor_heading": "# Healing Domain",
+      "description": "The Healing Domain: its granted powers by cleric level and its domain spells.",
+      "keywords": []
+    }
+  ],
+  "category": "Cleric Domains"
+}

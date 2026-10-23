@@ -1,0 +1,352 @@
+{
+  "file": "samurai.md",
+  "source_path": "https://www.d20pfsrd.com/classes/alternate-classes/samurai/",
+  "source_name": "Class: Samurai",
+  "category": "Classes",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Challenge (Ex)](#challenge_ex)\n  - [Mount (Ex)](#mount_ex)\n  - [Order (Ex)](#order_ex)\n  - [Samurai Orders](#samurai_orders)\n  - [Cavalier Orders](#cavalier_orders)\n  - [Resolve (Ex)](#resolve_ex)\n  - [Weapon Expertise (Ex)](#weapon_expertise_ex)\n  - [Mounted Archer (Ex)](#mounted_archer_ex)\n  - [Banner (Ex)](#banner_ex)\n  - [Bonus Feat](#bonus_feat)\n  - [Greater Resolve (Ex)](#greater_resolve_ex)\n  - [Honorable Stand (Ex)](#honorable_stand_ex)\n  - [Demanding Challenge (Ex)](#demanding_challenge_ex)\n  - [Greater Banner (Ex)](#greater_banner_ex)\n  - [True Resolve (Ex)](#true_resolve_ex)\n  - [Last Stand (Ex)](#last_stand_ex)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Indomitable Spirit (Ex)](#indomitable_spirit_ex)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
+  "sections": [
+    {
+      "id": "samurai_overview",
+      "title": "Samurai (Class Overview)",
+      "anchor_heading": "# Samurai",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Overview of the Samurai class including role, alignment, hit die, and starting wealth.",
+      "keywords": [
+        "samurai",
+        "class",
+        "hit die",
+        "role",
+        "alignment"
+      ]
+    },
+    {
+      "id": "samurai_weapon_and_armor_proficiency",
+      "title": "Weapon and Armor Proficiency (Samurai)",
+      "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Samurai are proficient with all simple and martial weapons plus the katana, naginata, and wakizashi. They are proficient with all armor and with shields other than tower shields.",
+      "keywords": [
+        "samurai proficiencies",
+        "katana proficiency",
+        "naginata",
+        "wakizashi",
+        "heavy armor",
+        "tower shield",
+        "martial weapons",
+        "samurai armor proficiency",
+        "exotic weapon proficiency"
+      ]
+    },
+    {
+      "id": "samurai_challenge_ex",
+      "title": "Challenge (Ex) (Samurai)",
+      "anchor_heading": "#### Challenge (Ex) {#challenge_ex}",
+      "description": "Swift action to challenge one target in sight, dealing extra melee damage equal to samurai level against it. The samurai takes a -2 AC penalty against everyone except the target, and the order adds a further effect.",
+      "keywords": [
+        "challenge",
+        "samurai challenge",
+        "swift action challenge",
+        "extra damage equal to level",
+        "-2 AC penalty",
+        "challenge uses per day",
+        "challenge ends when target dead or unconscious",
+        "order challenge effect",
+        "challenged foe"
+      ]
+    },
+    {
+      "id": "samurai_mount_ex",
+      "title": "Mount (Ex) (Samurai)",
+      "anchor_heading": "#### Mount (Ex) {#mount_ex}",
+      "description": "The samurai gains a loyal mount that works like a druid's animal companion, with samurai level as effective druid level. He takes no armor check penalty on Ride while mounted, and the mount is combat trained, has Light Armor Proficiency, and lacks share spells.",
+      "keywords": [
+        "samurai mount",
+        "animal companion",
+        "horse",
+        "camel",
+        "pony",
+        "Small samurai mount",
+        "Ride armor check penalty",
+        "mount replacement",
+        "mount dies",
+        "combat trained",
+        "share spells",
+        "effective druid level"
+      ]
+    },
+    {
+      "id": "samurai_order_ex",
+      "title": "Order (Ex) (Samurai)",
+      "anchor_heading": "#### Order (Ex) {#order_ex}",
+      "description": "At 1st level the samurai pledges to an order (typically the order of the warrior) that grants skills, bonuses and abilities, and edicts he must follow. Violating an edict removes his challenge benefits for 24 hours, and changing orders or becoming a ronin follows special rules.",
+      "keywords": [
+        "samurai order",
+        "order of the warrior",
+        "ronin",
+        "order edicts",
+        "violate edicts",
+        "change order",
+        "cavalier orders",
+        "lose challenge 24 hours",
+        "order class skills",
+        "becoming a ronin"
+      ]
+    },
+    {
+      "id": "samurai_samurai_orders",
+      "title": "Samurai Orders (Samurai)",
+      "anchor_heading": "#### Samurai Orders {#samurai_orders}",
+      "description": "Index of samurai orders from Paizo and third-party publishers.",
+      "keywords": [
+        "samurai orders list",
+        "Paizo samurai orders",
+        "third party samurai orders",
+        "order options for samurai",
+        "Order of the Warrior",
+        "Order of the Songbird",
+        "Order of the Black Daimyo",
+        "Order of the Eclipse",
+        "Ronin order"
+      ]
+    },
+    {
+      "id": "samurai_cavalier_orders",
+      "title": "Cavalier Orders (Samurai)",
+      "anchor_heading": "#### Cavalier Orders {#cavalier_orders}",
+      "description": "Index of cavalier orders from many publishers that a samurai may also choose, though this is rare.",
+      "keywords": [
+        "cavalier orders list",
+        "cavalier orders for samurai",
+        "Paizo cavalier orders",
+        "third party cavalier orders",
+        "Order of the Sword",
+        "Order of the Dragon",
+        "Order of the Star",
+        "Order of the Cockatrice",
+        "Order of the Lion"
+      ]
+    },
+    {
+      "id": "samurai_resolve_ex",
+      "title": "Resolve (Ex) (Samurai)",
+      "anchor_heading": "#### Resolve (Ex) {#resolve_ex}",
+      "description": "A pool of daily resolve uses (1 plus 1 per two levels beyond 1st) that is regained when he defeats his challenge target. It can be spent to remove conditions (Determined), reroll Fortitude or Will saves (Resolute), or stay conscious at negative hit points (Unstoppable).",
+      "keywords": [
+        "resolve",
+        "samurai resolve",
+        "determined",
+        "resolute",
+        "unstoppable",
+        "remove fatigued shaken sickened",
+        "remove exhausted frightened nauseated staggered",
+        "reroll Fortitude Will save",
+        "stabilize and stay conscious",
+        "regain resolve by defeating challenge target",
+        "resolve uses per day",
+        "immediate action"
+      ]
+    },
+    {
+      "id": "samurai_weapon_expertise_ex",
+      "title": "Weapon Expertise (Ex) (Samurai)",
+      "anchor_heading": "#### Weapon Expertise (Ex) {#weapon_expertise_ex}",
+      "description": "At 3rd level the samurai picks the katana, longbow, naginata, or wakizashi. He draws it as a free action like Quick Draw and gets +2 on critical confirmation rolls with it. His samurai levels count as fighter levels for feat prerequisites tied to that weapon.",
+      "keywords": [
+        "weapon expertise",
+        "Quick Draw",
+        "free action draw",
+        "+2 critical confirmation",
+        "katana",
+        "longbow",
+        "naginata",
+        "wakizashi",
+        "Weapon Specialization prerequisite",
+        "samurai levels count as fighter levels",
+        "chosen weapon"
+      ]
+    },
+    {
+      "id": "samurai_mounted_archer_ex",
+      "title": "Mounted Archer (Ex) (Samurai)",
+      "anchor_heading": "#### Mounted Archer (Ex) {#mounted_archer_ex}",
+      "description": "At 4th level the samurai takes only a -2 penalty on ranged attacks while his mount double moves, and -4 while it runs.",
+      "keywords": [
+        "mounted archer",
+        "ranged attack penalty mounted",
+        "mount double move",
+        "mount running",
+        "mounted archery",
+        "-2 penalty ranged",
+        "-4 penalty",
+        "ranged attacks while riding"
+      ]
+    },
+    {
+      "id": "samurai_banner_ex",
+      "title": "Banner (Ex) (Samurai)",
+      "anchor_heading": "#### Banner (Ex) {#banner_ex}",
+      "description": "At 5th level a visible banner gives allies within 60 feet +2 morale on saves against fear and +1 morale on charge attack rolls, increasing by 1 at 10th level and every five levels after. Optional battle standards (Fleet, Jinx, Knave, Stalwart) can replace the normal banner benefits.",
+      "keywords": [
+        "banner",
+        "samurai banner",
+        "morale bonus saves against fear",
+        "charge attack bonus",
+        "allies within 60 feet",
+        "battle standard",
+        "Fleet Standard",
+        "Jinx Standard",
+        "Knave Standard",
+        "Stalwart Standard",
+        "alternate banner options",
+        "banner size Small"
+      ]
+    },
+    {
+      "id": "samurai_bonus_feat",
+      "title": "Bonus Feat (Samurai)",
+      "anchor_heading": "#### Bonus Feat {#bonus_feat}",
+      "description": "At 6th level and every six levels thereafter, the samurai gains a bonus combat feat, and he must meet its prerequisites.",
+      "keywords": [
+        "samurai bonus feat",
+        "combat feat",
+        "6th 12th 18th level bonus feat",
+        "bonus combat feats",
+        "feat prerequisites"
+      ]
+    },
+    {
+      "id": "samurai_greater_resolve_ex",
+      "title": "Greater Resolve (Ex) (Samurai)",
+      "anchor_heading": "#### Greater Resolve (Ex) {#greater_resolve_ex}",
+      "description": "At 9th level the samurai can spend one use of resolve as an immediate action to treat a confirmed critical hit against him as a normal hit. Effects that trigger only on a critical hit do not trigger.",
+      "keywords": [
+        "greater resolve",
+        "negate critical hit",
+        "confirmed critical hit",
+        "spend resolve immediate action",
+        "treat critical as normal hit",
+        "critical hit effects",
+        "crit negation"
+      ]
+    },
+    {
+      "id": "samurai_honorable_stand_ex",
+      "title": "Honorable Stand (Ex) (Samurai)",
+      "anchor_heading": "#### Honorable Stand (Ex) {#honorable_stand_ex}",
+      "description": "At 11th level the samurai can declare an honorable stand as a swift action against his challenge target. He is immune to shaken, frightened, and panicked, stays conscious below 0 hit points, and can spend resolve to reroll saves, but retreating costs him his challenge for 24 hours.",
+      "keywords": [
+        "honorable stand",
+        "swift action",
+        "immune to shaken frightened panicked",
+        "conscious below 0 hit points",
+        "reroll saving throw",
+        "spend resolve to reroll",
+        "retreat loses challenge",
+        "honorable stand uses per day"
+      ]
+    },
+    {
+      "id": "samurai_demanding_challenge_ex",
+      "title": "Demanding Challenge (Ex) (Samurai)",
+      "anchor_heading": "#### Demanding Challenge (Ex) {#demanding_challenge_ex}",
+      "description": "At 12th level, a challenged target within the samurai's threatened area takes a -2 AC penalty against attacks from anyone other than the samurai.",
+      "keywords": [
+        "demanding challenge",
+        "-2 AC penalty to challenged target",
+        "attacks by others",
+        "threatened area",
+        "allies attack challenged foe",
+        "challenge AC penalty"
+      ]
+    },
+    {
+      "id": "samurai_greater_banner_ex",
+      "title": "Greater Banner (Ex) (Samurai)",
+      "anchor_heading": "#### Greater Banner (Ex) {#greater_banner_ex}",
+      "description": "At 14th level, allies within 60 feet gain +2 morale on saves against charm and compulsion. The samurai can wave the banner as a standard action to give allies an extra save against one effect targeting them, once per day per ally.",
+      "keywords": [
+        "greater banner",
+        "wave banner",
+        "extra saving throw",
+        "charm and compulsion",
+        "+2 morale bonus saves",
+        "standard action wave banner",
+        "reroll save allies",
+        "original DC",
+        "once per day per ally"
+      ]
+    },
+    {
+      "id": "samurai_true_resolve_ex",
+      "title": "True Resolve (Ex) (Samurai)",
+      "anchor_heading": "#### True Resolve (Ex) {#true_resolve_ex}",
+      "description": "At 17th level, with at least two uses of resolve remaining, the samurai can spend all remaining uses to avoid death from any source. He is left unconscious and stable at -1 hit points or lower.",
+      "keywords": [
+        "true resolve",
+        "avoid death",
+        "spend all resolve",
+        "at least two uses of resolve",
+        "survive killing blow",
+        "unconscious and stable at -1 hit points",
+        "death avoidance",
+        "cheat death"
+      ]
+    },
+    {
+      "id": "samurai_last_stand_ex",
+      "title": "Last Stand (Ex) (Samurai)",
+      "anchor_heading": "#### Last Stand (Ex) {#last_stand_ex}",
+      "description": "At 20th level, once per day when he makes a challenge, the samurai can make a last stand. Weapons deal minimum damage and cannot kill him unless wielded by his challenge target, and he stays conscious below 0 hit points, but spells and non-weapon damage affect him normally.",
+      "keywords": [
+        "last stand",
+        "minimum damage from weapons",
+        "cannot be killed by weapons",
+        "challenge target only",
+        "conscious below 0 hit points",
+        "not staggered",
+        "once per day",
+        "20th level capstone",
+        "spells and supernatural damage still kill"
+      ]
+    },
+    {
+      "id": "samurai_indomitable_spirit_ex",
+      "title": "Indomitable Spirit (Ex) (Samurai)",
+      "anchor_heading": "#### Indomitable Spirit (Ex) {#indomitable_spirit_ex}",
+      "description": "At 20th level the banner's range increases by 90 feet and its bonuses increase by 2. The samurai can wave the banner as a move action instead of a standard action.",
+      "keywords": [
+        "indomitable spirit",
+        "banner range 90 feet",
+        "banner bonuses increase by 2",
+        "wave banner move action",
+        "20th level banner upgrade",
+        "capstone banner"
+      ]
+    },
+    {
+      "id": "samurai_subpages",
+      "title": "Subpages (Samurai)",
+      "anchor_heading": "#### Subpages {#subpages}",
+      "description": "Index of samurai archetypes and orders from Paizo and third-party publishers.",
+      "keywords": [
+        "samurai archetypes",
+        "Brawling Blademaster",
+        "Ironbound Sword",
+        "Warrior Poet",
+        "Ward Speaker",
+        "Sovereign Blade",
+        "Sword Saint",
+        "Yojimbo",
+        "Iaijutsu Master",
+        "Katana Duelist",
+        "Shogun",
+        "Yabusame",
+        "Jito",
+        "Kuge",
+        "Nit\u014djutsu Sensei",
+        "Unearthed Samurai",
+        "Order of the Songbird",
+        "Ronin Knight Errant"
+      ]
+    }
+  ]
+}

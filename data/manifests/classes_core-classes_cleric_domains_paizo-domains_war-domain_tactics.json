@@ -1,0 +1,16 @@
+{
+  "file": "tactics.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/war-domain/tactics/",
+  "source_name": "Cleric Subdomain: Tactics",
+  "sections": [
+    {
+      "id": "tactics",
+      "title": "Tactics Subdomain",
+      "anchor_heading": "# Tactics",
+      "description": "The Tactics Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}

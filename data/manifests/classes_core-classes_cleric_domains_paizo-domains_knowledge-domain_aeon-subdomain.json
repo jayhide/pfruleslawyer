@@ -1,0 +1,16 @@
+{
+  "file": "aeon-subdomain.md",
+  "source_path": "https://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/knowledge-domain/aeon-subdomain/",
+  "source_name": "Cleric Subdomain: Aeon",
+  "sections": [
+    {
+      "id": "aeon_subdomain",
+      "title": "Aeon Subdomain",
+      "anchor_heading": "# Aeon",
+      "description": "The Aeon Subdomain: its granted powers by cleric level and its domain spells.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Cleric Domains"
+}
