@@ -1,0 +1,56 @@
+{
+  "file": "magic-armor.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/magic-armor/",
+  "sections": [
+    {
+      "id": "magic_armor_general_rules",
+      "title": "Magic Armor and Shields: General Rules",
+      "anchor_heading": "# Magic Armor",
+      "description": "General rules for magic armor and magic shields: enhancement bonuses (max +5) stack with normal armor and shield bonuses, armor is masterwork, and the total effective bonus including special abilities is capped at +10 with a minimum +1 enhancement needed for any special ability. Also covers special material chance, caster level determination, shield bash enhancement limits (Shield Master, bashing), activation by command word, and armor for unusual creatures.",
+      "keywords": [
+        "Magic Armor and Shields: General Rules",
+        "magic armor",
+        "magic shield",
+        "armor enhancement bonus",
+        "shield enhancement bonus",
+        "effective bonus cap +10",
+        "armor special abilities",
+        "shield special abilities",
+        "masterwork armor",
+        "armor check penalty",
+        "special material",
+        "interchangeable boots, helm, gauntlets",
+        "caster level of magic armor",
+        "shield bash",
+        "Shield Master",
+        "bashing special ability",
+        "armor activation",
+        "command word",
+        "armor for unusual creatures",
+        "market value"
+      ],
+      "end_at_heading": "### Spellscribed Armor"
+    },
+    {
+      "id": "spellscribed_armor",
+      "title": "Spellscribed Armor",
+      "anchor_heading": "### Spellscribed Armor",
+      "description": "Rules for inscribing spells onto armor and shields: required feats, number of spells by base armor bonus, maximum spell level by armor type, activation as spell-completion items, creation cost, and dispelling. Also contains the magic armor and shield pricing tables, random generation tables (minor, medium, major), special ability tables, and specific armor and shield tables.",
+      "keywords": [
+        "spellscribed armor",
+        "inscribed spell",
+        "spell-completion",
+        "Craft Magic Arms and Armor",
+        "armor and shield pricing",
+        "base price",
+        "armor special abilities table",
+        "shield special abilities table",
+        "specific magic armor",
+        "specific magic shields",
+        "random magic armor"
+      ]
+    }
+  ],
+  "source_name": "Magic Armor",
+  "category": "Core Rules"
+}

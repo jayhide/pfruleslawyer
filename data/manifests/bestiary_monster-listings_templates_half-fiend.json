@@ -1,0 +1,16 @@
+{
+  "file": "half-fiend.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/half-fiend/",
+  "source_name": "Template: Half-Fiend (CR +1 to +3)",
+  "sections": [
+    {
+      "id": "half_fiend",
+      "title": "Half-Fiend Template",
+      "anchor_heading": "# Half-Fiend (CR +1 to +3)",
+      "description": "The Half-Fiend Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

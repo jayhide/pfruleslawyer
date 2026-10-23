@@ -1,0 +1,16 @@
+{
+  "file": "foo-creature-cr-1.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/foo-creature-cr-1/",
+  "source_name": "Template: Foo Creature (CR +1)",
+  "sections": [
+    {
+      "id": "foo_creature_cr_1",
+      "title": "Foo Creature Template",
+      "anchor_heading": "# Foo Creature (CR +1)",
+      "description": "The Foo Creature Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

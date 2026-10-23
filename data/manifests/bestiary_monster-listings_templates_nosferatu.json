@@ -1,0 +1,16 @@
+{
+  "file": "nosferatu.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/nosferatu/",
+  "source_name": "Template: Nosferatu (CR +2)",
+  "sections": [
+    {
+      "id": "nosferatu",
+      "title": "Nosferatu Template",
+      "anchor_heading": "# Nosferatu (CR +2)",
+      "description": "The Nosferatu Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

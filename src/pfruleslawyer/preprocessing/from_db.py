@@ -213,7 +213,7 @@ def resolve_urls_for_entry(entry: dict, all_urls: list[str]) -> list[tuple[str, 
 CONTENT_FILTER_KEYS = ("first_party_only", "require_statblock")
 
 # Entry options that shape the title of a template-mode section
-TEMPLATE_OPTION_KEYS = ("title_suffix", "strip_parenthetical", "alias_templates")
+TEMPLATE_OPTION_KEYS = ("title_suffix", "strip_parenthetical", "alias_templates", "strip_prefixes", "flip_comma")
 
 
 def template_options(entry: dict) -> dict:

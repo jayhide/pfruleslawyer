@@ -34,6 +34,24 @@ modifications:
       - type: remove_section
         start_heading: "## Making Ordinary Treasures Special"
 
+  # The magic armor and weapon rules pages open with "**Subpages**" link lists;
+  # the weapons page ends with a pointer to the 3rd-party magic weapons.
+  - url: https://www.d20pfsrd.com/magic-items/magic-armor/
+    operations:
+      - type: remove_text
+        text: "**Subpages**"
+      - type: remove_lines
+        pattern: "^\\* \\[[^\\]]+\\]\\(https://www\\.d20pfsrd\\.com/magic-items/magic-armor/[^)]+\\)\\s*$"
+
+  - url: https://www.d20pfsrd.com/magic-items/magic-weapons/
+    operations:
+      - type: remove_text
+        text: "**Subpages**"
+      - type: remove_lines
+        pattern: "^\\* \\[[^\\]]+\\]\\(https://www\\.d20pfsrd\\.com/magic-items/magic-weapons/[^)]+\\)\\s*$"
+      - type: remove_section
+        start_heading: "### 3rd Party Publisher Magic Weapons"
+
   # Dynamic Magic Item Creation is the Pathfinder Unchained optional system
   # (challenges, perks, quirks, flaws): two thirds of the page, not core rules.
   - url: https://www.d20pfsrd.com/magic-items/magic-item-creation/

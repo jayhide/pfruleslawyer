@@ -1,0 +1,16 @@
+{
+  "file": "wizard-creature-cr-1-2-or-3.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/simple-class-templates/wizard-creature-cr-1-2-or-3/",
+  "source_name": "Template: Wizard Creature (CR +1, +2, or +3)",
+  "sections": [
+    {
+      "id": "wizard_creature_cr_1_2_or_3",
+      "title": "Wizard Creature Template",
+      "anchor_heading": "# Wizard Creature (CR +1, +2, or +3)",
+      "description": "The Wizard Creature Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

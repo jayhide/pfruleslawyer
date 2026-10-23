@@ -1,0 +1,16 @@
+{
+  "file": "wyrmskull.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/wyrmskull/",
+  "source_name": "Template: Wyrmskull (CR +Varies)",
+  "sections": [
+    {
+      "id": "wyrmskull",
+      "title": "Wyrmskull Template",
+      "anchor_heading": "# Wyrmskull (CR +Varies)",
+      "description": "The Wyrmskull Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

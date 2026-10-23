@@ -56,7 +56,8 @@ pfruleslawyer/
 │   ├── preprocess.py            # preprocessing CLI
 │   ├── vectordb.py              # vector store management CLI
 │   ├── db.py                    # database query CLI
-│   └── benchmark.py             # ranking benchmark CLI
+│   ├── benchmark.py             # ranking benchmark CLI
+│   └── answer_benchmark.py      # answer benchmark CLI (rulings graded against accepted answers)
 │
 ├── scraper/                     # Standalone scraping pipeline
 │   ├── fetch_sitemap_urls.py
@@ -70,6 +71,8 @@ pfruleslawyer/
 ├── config/                      # Configuration files
 │   ├── preprocess_config.yaml   # URL processing config
 │   ├── ranking_benchmark.yaml   # hard-query cases for pfrules-bench
+│   ├── tricky_questions.yaml    # hard table questions, answers unknown
+│   ├── community_questions.yaml # community-sourced hard questions with accepted answers
 │   └── class_secondary_urls.json
 │
 ├── data/                        # Generated/runtime data
@@ -114,6 +117,7 @@ poetry run pfrules-vectordb --build            # Build search index
 poetry run pfrules-preprocess -v               # Process markdown to manifests
 poetry run pfrules-db stats                    # Database statistics
 poetry run pfrules-bench                       # Compare rerankers on hard queries
+poetry run pfrules-answer-bench --limit 5       # Grade the judge's rulings against accepted answers
 poetry run pfrules-server                      # Start web server
 ```
 
@@ -138,7 +142,9 @@ Root `package.json` provides convenience scripts (`build`, `dev`, `type-check`, 
 
 **Scraping Pipeline** - Scripts in `scraper/` discover URLs, fetch HTML, and convert to markdown. See `scraper/CLAUDE.md`.
 
-**Preprocessing** - LLM-powered section extraction from markdown into manifests. Spells, feats, items, magic weapon and armor special abilities, monster statblocks and class feature options (domains, mysteries, talents, schools...) are indexed title-only without an LLM. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
+**Preprocessing** - LLM-powered section extraction from markdown into manifests. Spells, feats, items, magic weapon and armor special abilities, monster statblocks and class feature options (domains, mysteries, talents, schools...) are indexed title-only without an LLM; bestiary templates are indexed whole-page without an LLM but embedded. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
+
+**Benchmarks** - `config/ranking_benchmark.yaml` holds retrieval cases for `pfrules-bench`. `config/community_questions.yaml` holds 77 hard PF1e questions from the Paizo FAQ, rpg.stackexchange and r/Pathfinder_RPG with accepted answers; `pfrules-answer-bench` asks them and grades the rulings with a second model call. `config/tricky_questions.yaml` holds table questions whose answers are not yet known. See `config/CLAUDE.md`.
 
 **Content coverage** - `docs/content-coverage-audit.md` lists which parts of d20pfsrd are indexed, which first-party areas are still missing (specific magic items, rings, rods, staves, afflictions, traits...), and which were left out on purpose (optional subsystems, third-party content). Occult Adventures is included; Mythic is not.
 

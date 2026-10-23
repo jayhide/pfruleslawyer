@@ -1,0 +1,16 @@
+{
+  "file": "devilbound-creature.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/devilbound-creature/",
+  "source_name": "Template: Devilbound Creature (CR +1)",
+  "sections": [
+    {
+      "id": "devilbound_creature",
+      "title": "Devilbound Creature Template",
+      "anchor_heading": "# Devilbound Creature (CR +1)",
+      "description": "The Devilbound Creature Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

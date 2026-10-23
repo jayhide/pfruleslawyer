@@ -1,0 +1,16 @@
+{
+  "file": "zombie-lord.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/zombie-lord/",
+  "source_name": "Template: Zombie Lord (CR +1)",
+  "sections": [
+    {
+      "id": "zombie_lord",
+      "title": "Zombie Lord Template",
+      "anchor_heading": "# Zombie Lord (CR +1)",
+      "description": "The Zombie Lord Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

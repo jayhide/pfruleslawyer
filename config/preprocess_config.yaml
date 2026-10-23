@@ -237,6 +237,19 @@ entries:
     category: Core Rules
     name: Magic Item Creation
 
+  # The magic armor and magic weapon rules (enhancement bonuses, caster level,
+  # activation, magic ammunition, the random-generation and specific-item
+  # tables). The special-ability pages under them are indexed title-only.
+  - url: https://www.d20pfsrd.com/magic-items/magic-armor/
+    mode: full
+    category: Core Rules
+    name: Magic Armor
+
+  - url: https://www.d20pfsrd.com/magic-items/magic-weapons/
+    mode: full
+    category: Core Rules
+    name: Magic Weapons
+
   - url: https://www.d20pfsrd.com/equipment/damaging-objects/
     mode: full
     category: Core Rules
@@ -647,6 +660,23 @@ entries:
     exclude:
       - "*/templates/*"
       - "*/summoned-creature-*/"
+
+  # Bestiary templates (vampire, lich, skeleton, half-dragon, the simple
+  # templates...): rules pages, so they are embedded rather than title-only.
+  # One section per page with the whole page as content; the title is the
+  # template's name plus "Template" ("Vampire Template", "Advanced Template")
+  # so bare common words ("Giant", "Young") are not title keys. 195 of the
+  # 536 pages are Paizo; the index page is excluded by exclude_index_pages.
+  - pattern: https://www.d20pfsrd.com/bestiary/monster-listings/templates/*
+    mode: template
+    category: Templates
+    name_prefix: Template
+    first_party_only: true
+    exclude_index_pages: true
+    strip_parenthetical: true
+    strip_prefixes: ["Simple Template: ", "Simple Corruption Template: "]
+    flip_comma: true   # "Zombie, Juju" -> "Juju Zombie Template"
+    title_suffix: Template
 
   # ---------------------------------------------------------------------
   # Class feature options (title-only). The class manifests describe each

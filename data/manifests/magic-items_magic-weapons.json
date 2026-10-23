@@ -1,0 +1,120 @@
+{
+  "file": "magic-weapons.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/magic-weapons/",
+  "sections": [
+    {
+      "id": "magic_weapon_general_rules",
+      "title": "Magic Weapon General Rules",
+      "anchor_heading": "# Magic Weapons",
+      "description": "General rules for magic weapons: enhancement bonuses (+1 to +5) on attack and damage, the +10 cap on total modified bonus, special ability requirements, caster level, additional damage dice not multiplied on a critical hit, ranged weapon and ammunition bonus interaction, ammunition breakage, light generation, and special materials.",
+      "keywords": [
+        "Magic Weapon General Rules",
+        "magic weapons",
+        "enhancement bonus",
+        "masterwork weapon",
+        "weapon special abilities",
+        "modified bonus maximum +10",
+        "special material",
+        "caster level for weapons",
+        "additional damage dice",
+        "critical hit extra damage dice",
+        "ranged weapon enhancement bonus",
+        "ammunition enhancement bonus",
+        "magic ammunition breakage",
+        "light generation",
+        "hardness and hit points"
+      ],
+      "end_at_heading": "### Magic Weapons {#magic_weapons}"
+    },
+    {
+      "id": "random_magic_weapon_generation",
+      "title": "Random Magic Weapon Generation Tables",
+      "anchor_heading": "### Magic Weapons {#magic_weapons}",
+      "description": "d% tables for randomly determining magic weapons at the lesser/greater minor, medium and major power levels, giving enhancement bonus, special ability combinations, or specific weapon results.",
+      "keywords": [
+        "random magic weapon",
+        "minor magic weapon",
+        "medium magic weapon",
+        "major magic weapon",
+        "weapon treasure table",
+        "random weapon generation"
+      ]
+    },
+    {
+      "id": "melee_weapon_special_abilities",
+      "title": "Melee Weapon Special Abilities Table",
+      "anchor_heading": "### Melee Weapon Special Abilities {#melee_weapon_special_abilities}",
+      "description": "Tables of melee weapon special abilities by bonus equivalent (+1, +2, +3, +4/+5 and flat-price abilities) with base price modifiers and restrictions (bludgeoning only, piercing/slashing only, not light weapons).",
+      "keywords": [
+        "melee weapon special abilities",
+        "flaming",
+        "frost",
+        "shock",
+        "keen",
+        "vorpal",
+        "holy",
+        "speed",
+        "bane",
+        "ghost touch",
+        "brilliant energy",
+        "dancing",
+        "base price modifier"
+      ]
+    },
+    {
+      "id": "ranged_weapon_special_abilities",
+      "title": "Ranged Weapon Special Abilities Table",
+      "anchor_heading": "### Table: Ranged Weapon Special Abilities {#table_ranged_weapon_special_abilities}",
+      "description": "Tables of ranged weapon special abilities (+1, +2, +3/+4) with price modifiers and footnotes on which abilities apply to bows, crossbows, firearms, or thrown weapons, and which are bestowed on ammunition.",
+      "keywords": [
+        "ranged weapon special abilities",
+        "returning",
+        "seeking",
+        "distance",
+        "endless ammunition",
+        "adaptive",
+        "lucky",
+        "reliable",
+        "nimble shot",
+        "second chance",
+        "designating"
+      ]
+    },
+    {
+      "id": "ammunition_special_abilities",
+      "title": "Ammunition Special Abilities Table",
+      "anchor_heading": "### Table: Ammunition Special Abilities {#table_ammunition_special_abilities}",
+      "description": "Tables of special abilities for ammunition (+1, +2, +4) with price modifiers, including dry load for firearm cartridges.",
+      "keywords": [
+        "ammunition special abilities",
+        "dry load",
+        "arrow",
+        "bolt",
+        "bullet",
+        "ammunition enchantment",
+        "designating"
+      ]
+    },
+    {
+      "id": "specific_magic_weapons",
+      "title": "Specific Magic Weapons Tables",
+      "anchor_heading": "### Table: Specific Weapons {#table_specific_weapons}",
+      "description": "Tables of specific magic weapons by power tier (lesser minor to greater major) with d% ranges and prices, including slaying arrows, flame tongue, frost brand, holy avenger, luck blade, sun blade, and others.",
+      "keywords": [
+        "specific magic weapons",
+        "holy avenger",
+        "flame tongue",
+        "frost brand",
+        "luck blade",
+        "sun blade",
+        "oathbow",
+        "slaying arrow",
+        "vorpal",
+        "mace of smiting",
+        "specific weapon price"
+      ]
+    }
+  ],
+  "source_name": "Magic Weapons",
+  "category": "Core Rules"
+}

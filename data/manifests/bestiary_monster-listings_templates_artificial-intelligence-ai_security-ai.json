@@ -1,0 +1,16 @@
+{
+  "file": "security-ai.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/artificial-intelligence-ai/security-ai/",
+  "source_name": "Template: Security AI",
+  "sections": [
+    {
+      "id": "security_ai",
+      "title": "Security AI Template",
+      "anchor_heading": "# Security AI",
+      "description": "The Security AI Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

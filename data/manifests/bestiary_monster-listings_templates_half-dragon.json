@@ -1,0 +1,16 @@
+{
+  "file": "half-dragon.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/half-dragon/",
+  "source_name": "Template: Half-Dragon (CR +2)",
+  "sections": [
+    {
+      "id": "half_dragon",
+      "title": "Half-Dragon Template",
+      "anchor_heading": "# Half-Dragon (CR +2)",
+      "description": "The Half-Dragon Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

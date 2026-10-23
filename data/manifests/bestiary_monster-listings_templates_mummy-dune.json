@@ -1,0 +1,16 @@
+{
+  "file": "mummy-dune.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/mummy-dune/",
+  "source_name": "Template: Mummy, Dune (CR +3)",
+  "sections": [
+    {
+      "id": "mummy_dune",
+      "title": "Dune Mummy Template",
+      "anchor_heading": "# Mummy, Dune (CR +3)",
+      "description": "The Dune Mummy Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

@@ -114,6 +114,8 @@ Title-only categories are not embedded and are reached by exact title match. The
 
 Setting `semantic_weight: 0` makes sections metadata-only (faster indexing, title-based retrieval).
 
+Not every template-mode category is title-only. The bestiary templates (`Templates`, 195 Paizo pages under `/bestiary/monster-listings/templates/`) are rules pages whose body answers the question ("a vampire reduced to 0 hit points assumes gaseous form"), so they keep the default weights and are embedded; template mode is used only to index each page as one whole section without an LLM call. Their titles are the template name plus "Template" (`strip_parenthetical` drops the "(CR +2)", `strip_prefixes` the "Simple Template:" label, `flip_comma` turns "Zombie, Juju" into "Juju Zombie", `title_suffix` adds "Template"), so a simple template named by a common word ("Giant", "Young", "Advanced") is not a bare title key.
+
 ### Entries
 
 URL patterns and their processing configuration:
@@ -160,6 +162,8 @@ entries:
 | `title_suffix` | Template mode: append to the page name unless it already ends with it ("Battle" -> "Battle Mystery") |
 | `strip_parenthetical` | Template mode: drop a trailing "(...)" from the H1 ("Ancients' Flight (Oratory)", "Juju (PZO9436)") |
 | `alias_templates` | Template mode: extra title-index keys built from the bare name, e.g. `["{name} Oracle"]` |
+| `strip_prefixes` | Template mode: leading labels dropped from the H1 before the other title options ("Simple Template: Advanced" -> "Advanced") |
+| `flip_comma` | Template mode: put a comma-inverted name back in speaking order ("Zombie, Juju" -> "Juju Zombie") |
 
 #### Processing Modes
 
@@ -221,6 +225,10 @@ Excludes can be specified as:
 ## tricky_questions.yaml
 
 A running list of rules questions that were hard to adjudicate at the table, each with a note on what makes it hard. It is not run by anything; it is the pool from which `pfrules-bench` cases are drawn once the sections an answer needs are known. Entries carry `question`, `note`, and an optional `benchmark_case` naming the matching case in `ranking_benchmark.yaml`. Add to it whenever a tricky question comes up.
+
+## community_questions.yaml
+
+Hard rules questions gathered from the community (Paizo FAQ pages, rpg.stackexchange.com, r/Pathfinder_RPG) in October 2026, each with its accepted answer. It is the question set for `pfrules-answer-bench` (see `cli/CLAUDE.md`), which asks each `question` and grades the ruling against `answer` with a second model call. Unlike `tricky_questions.yaml` every entry has a known answer. Fields: `id`, `topic` (combat, magic, options, items, monsters, skills), `question`, `answer`, `rules_needed`, `why_hard`, `confidence` (high: FAQ or near-unanimous; medium: strong majority), `faq_backed` (the answer rests on a Paizo FAQ entry; the FAQs are indexed as `Paizo FAQ` sections, so a miss on one is usually a retrieval failure worth a `ranking_benchmark.yaml` case) and `sources`. All entries are PF1e; 2e, 5e, Mythic, organized-play and third-party material were excluded. `rules_needed` is a starting point for turning an entry into a `pfrules-bench` case.
 
 ## ranking_benchmark.yaml
 

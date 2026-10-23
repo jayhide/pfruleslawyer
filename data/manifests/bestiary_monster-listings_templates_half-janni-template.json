@@ -1,0 +1,16 @@
+{
+  "file": "half-janni-template.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/half-janni-template/",
+  "source_name": "Template: Half-Janni (CR +2)",
+  "sections": [
+    {
+      "id": "half_janni_template",
+      "title": "Half-Janni Template",
+      "anchor_heading": "# Half-Janni (CR +2)",
+      "description": "The Half-Janni Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

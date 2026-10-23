@@ -1,0 +1,16 @@
+{
+  "file": "fiendish.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/fiendish/",
+  "source_name": "Template: Simple Template: Fiendish (CR +0 or +1)",
+  "sections": [
+    {
+      "id": "fiendish",
+      "title": "Fiendish Template",
+      "anchor_heading": "# Simple Template: Fiendish (CR +0 or +1)",
+      "description": "The Fiendish Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

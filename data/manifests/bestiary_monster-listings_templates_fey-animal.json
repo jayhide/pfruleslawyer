@@ -1,0 +1,16 @@
+{
+  "file": "fey-animal.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/fey-animal/",
+  "source_name": "Template: Fey Animal (CR +1)",
+  "sections": [
+    {
+      "id": "fey_animal",
+      "title": "Fey Animal Template",
+      "anchor_heading": "# Fey Animal (CR +1)",
+      "description": "The Fey Animal Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

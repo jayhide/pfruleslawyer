@@ -1,0 +1,16 @@
+{
+  "file": "trench-zombie.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/trench-zombie/",
+  "source_name": "Template: Trench Zombie (CR +1)",
+  "sections": [
+    {
+      "id": "trench_zombie",
+      "title": "Trench Zombie Template",
+      "anchor_heading": "# Trench Zombie (CR +1)",
+      "description": "The Trench Zombie Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

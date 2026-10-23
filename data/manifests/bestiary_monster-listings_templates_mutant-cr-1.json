@@ -1,0 +1,16 @@
+{
+  "file": "mutant-cr-1.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/mutant-cr-1/",
+  "source_name": "Template: Mutant (CR +1)",
+  "sections": [
+    {
+      "id": "mutant_cr_1",
+      "title": "Mutant Template",
+      "anchor_heading": "# Mutant (CR +1)",
+      "description": "The Mutant Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

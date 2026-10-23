@@ -1,0 +1,16 @@
+{
+  "file": "sinwarped-creatures.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/sinwarped-creatures/",
+  "source_name": "Template: Sinwarped Creature",
+  "sections": [
+    {
+      "id": "sinwarped_creatures",
+      "title": "Sinwarped Creature Template",
+      "anchor_heading": "# Sinwarped Creature",
+      "description": "The Sinwarped Creature Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

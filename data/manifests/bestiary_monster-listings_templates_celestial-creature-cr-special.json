@@ -1,0 +1,16 @@
+{
+  "file": "celestial-creature-cr-special.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/celestial-creature-cr-special/",
+  "source_name": "Template: Simple Template: Celestial (CR +0 or +1)",
+  "sections": [
+    {
+      "id": "celestial_creature_cr_special",
+      "title": "Celestial Template",
+      "anchor_heading": "# Simple Template: Celestial (CR +0 or +1)",
+      "description": "The Celestial Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

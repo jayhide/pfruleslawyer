@@ -1,0 +1,16 @@
+{
+  "file": "resolute-cr-0-or-1.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/resolute-cr-0-or-1/",
+  "source_name": "Template: Simple Template: Resolute (CR +0 or +1)",
+  "sections": [
+    {
+      "id": "resolute_cr_0_or_1",
+      "title": "Resolute Template",
+      "anchor_heading": "# Simple Template: Resolute (CR +0 or +1)",
+      "description": "The Resolute Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

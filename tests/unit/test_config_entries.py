@@ -12,6 +12,7 @@ from pfruleslawyer.preprocessing.from_db import (
     url_depth_below,
 )
 from pfruleslawyer.preprocessing.processor import (
+    flip_comma_name,
     apply_title_suffix,
     process_markdown_template,
     strip_ability_type_suffix,
@@ -63,12 +64,13 @@ class TestTemplateOptions:
         entry = {
             "pattern": "x/*", "mode": "template", "category": "Oracle Mysteries",
             "title_suffix": "Mystery", "alias_templates": ["{name} Oracle"],
-            "strip_parenthetical": True, "depth": 1,
+            "strip_parenthetical": True, "strip_prefixes": ["Simple Template: "], "depth": 1,
         }
         assert template_options(entry) == {
             "title_suffix": "Mystery",
             "alias_templates": ["{name} Oracle"],
             "strip_parenthetical": True,
+            "strip_prefixes": ["Simple Template: "],
         }
 
     def test_entry_without_options_gives_empty_dict(self):
@@ -141,6 +143,36 @@ class TestTemplateManifest:
         section = manifest["sections"][0]
         assert section["title"] == "Air Elemental School"
         assert section["aliases"] == ["Air School"]
+
+    def test_prefix_is_stripped_before_the_suffix(self):
+        # Bestiary simple templates: "Simple Template: Advanced (CR +1)" -> "Advanced Template"
+        m = process_markdown_template(
+            "# Simple Template: Advanced (CR +1)\n\nCreatures with the advanced template...",
+            "https://example.com/templates/advanced-creature-cr-1/", "Templates",
+            title_suffix="Template", strip_parenthetical=True,
+            strip_prefixes=["Simple Template: ", "Simple Corruption Template: "],
+        )
+        section = m["sections"][0]
+        assert section["title"] == "Advanced Template"
+        assert section["anchor_heading"] == "# Simple Template: Advanced (CR +1)"
+        assert section["index_anchor"] is False
+        assert "Advanced Template" in section["description"]
+        # a name that already ends with the suffix, and one with no prefix, are left alone
+        assert process_markdown_template("# Fungoid Simple Template (CR+1)\n", "x/fungoid/", "Templates",
+                                         title_suffix="Template", strip_parenthetical=True,
+                                         strip_prefixes=["Simple Template: "])["sections"][0]["title"] == "Fungoid Simple Template"
+        assert process_markdown_template("# Vampire (CR +2)\n", "x/vampire/", "Templates",
+                                         title_suffix="Template", strip_parenthetical=True,
+                                         strip_prefixes=["Simple Template: "])["sections"][0]["title"] == "Vampire Template"
+
+    def test_comma_inverted_name_is_flipped(self):
+        m = process_markdown_template("# Zombie, Juju (CR +1)\n", "x/zombie-juju/", "Templates",
+                                      title_suffix="Template", strip_parenthetical=True, flip_comma=True)
+        assert m["sections"][0]["title"] == "Juju Zombie Template"
+        assert m["sections"][0]["anchor_heading"] == "# Zombie, Juju (CR +1)"
+        # no comma, or an unflippable one, is left alone
+        assert flip_comma_name("Vampire") == "Vampire"
+        assert flip_comma_name("A, B, C") == "A, B, C"
 
     def test_alias_that_extends_the_title_is_dropped(self):
         manifest = process_markdown_template(

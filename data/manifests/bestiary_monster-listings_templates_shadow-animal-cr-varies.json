@@ -1,0 +1,16 @@
+{
+  "file": "shadow-animal-cr-varies.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/shadow-animal-cr-varies/",
+  "source_name": "Template: Shadow Animal (CR +varies)",
+  "sections": [
+    {
+      "id": "shadow_animal_cr_varies",
+      "title": "Shadow Animal Template",
+      "anchor_heading": "# Shadow Animal (CR +varies)",
+      "description": "The Shadow Animal Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

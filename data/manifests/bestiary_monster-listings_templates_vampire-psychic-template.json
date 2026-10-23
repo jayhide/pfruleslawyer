@@ -1,0 +1,16 @@
+{
+  "file": "vampire-psychic-template.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/vampire-psychic-template/",
+  "source_name": "Template: Vampire, Psychic (CR +2)",
+  "sections": [
+    {
+      "id": "vampire_psychic_template",
+      "title": "Psychic Vampire Template",
+      "anchor_heading": "# Vampire, Psychic (CR +2)",
+      "description": "The Psychic Vampire Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

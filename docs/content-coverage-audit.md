@@ -16,7 +16,7 @@ Counts below are pages, not sections. The live sitemap (October 2026) has 45,430
 
 ## Covered completely
 
-Spells, feats, Paizo archetypes, wondrous items, magic weapon and armor special abilities, weapon descriptions, skills, every configured class and prestige class, core and ARG featured/uncommon races, Paizo monster statblocks, and the chapter pages for combat, conditions, magic, special abilities, afflictions (overview), glossary, ability scores, universal monster rules, creature types, exploration and movement, special materials, armor, weapons, and the potion/scroll/wand/rod/staff/wondrous overview pages.
+Spells, feats, Paizo archetypes, wondrous items, magic weapon and armor special abilities, weapon descriptions, skills, every configured class and prestige class, core and ARG featured/uncommon races, Paizo monster statblocks and templates, and the chapter pages for combat, conditions, magic, special abilities, afflictions (overview), glossary, ability scores, universal monster rules, creature types, exploration and movement, special materials, armor, weapons, and the potion/scroll/wand/rod/staff/wondrous overview pages.
 
 ## Pages the config named but never processed
 
@@ -79,7 +79,8 @@ Lives under `/alternative-rule-systems/paizo-rules-systems/occult-adventures/`, 
 | Equipment root, goods and services, alchemical weapons, firearms, eastern weapons, armor subpages, accessories | ~95 | wealth, gear, alchemical items, firearm rules | open |
 | Afflictions subpages (curses, diseases, poison, madness, drugs) | 7 | individual poisons and diseases | open |
 | Bestiary monster advancement, creation, cohorts, roles, feats | 6 | adding HD, applying templates | open |
-| Bestiary templates (first-party ones) | ~250 of 537 | skeleton, zombie, lycanthrope, vampire, advanced, giant | open |
+| Bestiary templates (first-party ones) | 195 of 536 | skeleton, zombie, lycanthrope, vampire, advanced, giant | done 2026-10-22 (`Templates` category, template mode, embedded, titled "Vampire Template"; found by the answer benchmark, whose judge had ruled that disintegrate destroys a vampire because the statblock page under `/undead/vampire/` carries the abilities but not the template's "reduced to 0 hp" and slaying rules) |
+| Magic armor and magic weapon rules pages (`magic-items/magic-armor/`, `magic-items/magic-weapons/`) | 2 | an enhancement bonus adds to the armor's armor bonus; magic ammunition and the bow's bonus; activation, caster level and pricing of magic arms | done 2026-10-22 (`full` mode under Core Rules; subpage link lists and the 3rd-party pointer removed via `markdown_modifications.yaml`; found by the answer benchmark, whose judge had stacked a +1 armor enhancement on top of mage armor) |
 | Traps and hazards overviews, haunts overview | 3 | | open |
 | Spell lists by class, spellbooks, construct building, rare cantrips | 24 | | open |
 | Vision and light | 1 | partly covered by exploration-movement; the standalone page adds the Paizo "Illuminating Darkness" blog on light/darkness interactions | done 2026-10-21 |
@@ -104,7 +105,7 @@ Lives under `/alternative-rule-systems/paizo-rules-systems/occult-adventures/`, 
 | NPC statblocks, unique monsters, fan conversions | 1,551 | not rules |
 | Bestiary index pages (alphabetical, CR, terrain) | 44 | navigation |
 | Backgrounds, contacts, relationships, retirement, horror characters | 6 | optional |
-| Chained barbarian, monk, rogue, summoner | 4 | the unchained versions are indexed; their archetypes and talents still come from the chained class folders |
+| Chained barbarian, monk, rogue, summoner | 4 | the unchained versions are indexed; their archetypes and talents still come from the chained class folders. Rules that differ between the two (the chained monk's flurry forbids natural attacks in addition to it; the unchained text does not) are answered from the unchained version |
 | Skills: background, consolidated, grouped, alternate crafting | 6 | optional |
 | Monster classes, 3rd-party anything | | |
 

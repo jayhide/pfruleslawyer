@@ -1,0 +1,16 @@
+{
+  "file": "analyst-ai.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/templates/artificial-intelligence-ai/analyst-ai/",
+  "source_name": "Template: Analyst AI",
+  "sections": [
+    {
+      "id": "analyst_ai",
+      "title": "Analyst AI Template",
+      "anchor_heading": "# Analyst AI",
+      "description": "The Analyst AI Template: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Templates"
+}

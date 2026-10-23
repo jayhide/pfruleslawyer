@@ -70,6 +70,7 @@ CATEGORY_DESCRIPTION_TEMPLATES = {
     "Shaman Spirits": "The shaman {title}: its spirit magic spells, hexes, spirit animal, and spirit abilities.",
     "Psychic Disciplines": "The psychic {title}: its phrenic pool ability, discipline spells and discipline powers.",
     "Emotional Foci": "The spiritualist phantom emotional focus {title}: skills, saves and the phantom's abilities by level.",
+    "Templates": "The {title}: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
 }
 
 
@@ -405,6 +406,26 @@ def process_markdown_simple(
     return manifest
 
 
+def strip_title_prefixes(title: str, prefixes: list[str] | tuple[str, ...]) -> str:
+    """Drop the first of `prefixes` that `title` starts with (case-insensitive).
+
+    Bestiary template pages label their simple templates "Simple Template:
+    Advanced (CR +1)"; the name a question uses is "Advanced".
+    """
+    for prefix in prefixes:
+        if prefix and title.lower().startswith(prefix.lower()):
+            return title[len(prefix):].strip()
+    return title
+
+
+def flip_comma_name(name: str) -> str:
+    """"Zombie, Juju" -> "Juju Zombie". Names with no comma, or more than one, are left alone."""
+    parts = name.split(",")
+    if len(parts) != 2 or not parts[1].strip():
+        return name
+    return f"{parts[1].strip()} {parts[0].strip()}"
+
+
 def process_markdown_template(
     content: str,
     source_path: str,
@@ -412,6 +433,8 @@ def process_markdown_template(
     title_suffix: str | None = None,
     strip_parenthetical: bool = False,
     alias_templates: list[str] | tuple[str, ...] = (),
+    strip_prefixes: list[str] | tuple[str, ...] = (),
+    flip_comma: bool = False,
 ) -> dict:
     """Process markdown without LLM - uses template description.
 
@@ -431,6 +454,10 @@ def process_markdown_template(
             ("Ancients' Flight (Oratory)" -> "Ancients' Flight")
         alias_templates: Extra title-index keys built from the bare name,
             e.g. "{name} Oracle" -> "Battle Oracle"
+        strip_prefixes: Leading labels to drop from the H1 before the other
+            options apply ("Simple Template: Advanced" -> "Advanced")
+        flip_comma: Put a comma-inverted name back in speaking order
+            ("Zombie, Juju" -> "Juju Zombie")
 
     Returns:
         Manifest dictionary with a single section
@@ -453,6 +480,9 @@ def process_markdown_template(
         title = strip_feat_suffix(title)
     if strip_parenthetical:
         title = strip_trailing_parenthetical(title)
+    title = strip_title_prefixes(title, strip_prefixes)
+    if flip_comma:
+        title = flip_comma_name(title)
 
     # Option pages named by a bare word get a qualifying suffix; the bare
     # name also seeds any aliases ("{name} Oracle")
