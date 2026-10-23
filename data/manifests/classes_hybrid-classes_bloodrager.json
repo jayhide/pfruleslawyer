@@ -20,6 +20,56 @@
       ]
     },
     {
+      "id": "bloodrager_class_skills",
+      "title": "Class Skills (Bloodrager)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Bloodrager class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "bloodrager class skills",
+        "bloodrager"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "bloodrager_bloodrager_bloodlines",
+      "title": "Bloodrager Bloodlines (Bloodrager)",
+      "anchor_heading": "### Bloodrager Bloodlines {#bloodrager_bloodlines}",
+      "end_at_heading": "#### Bloodrage (Su) {#bloodrage_su}",
+      "description": "The Bloodrager Bloodlines section of the Bloodrager class.",
+      "keywords": [
+        "bloodrager bloodlines",
+        "bloodrager"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "bloodrager_bloodrager_spells",
+      "title": "Bloodrager Spells (Bloodrager)",
+      "anchor_heading": "### Bloodrager Spells {#bloodrager_spells}",
+      "end_at_heading": "#### Improved Uncanny Dodge (Ex) {#improved_uncanny_dodge_ex}",
+      "description": "The Bloodrager Spells section of the Bloodrager class.",
+      "keywords": [
+        "bloodrager spells",
+        "bloodrager"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "bloodrager_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Bloodrager)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Empowered Bloodrage (Su) {#empowered_bloodrage_su}",
+      "description": "The Alternative Capstone Ability section of the Bloodrager class.",
+      "keywords": [
+        "alternative capstone ability",
+        "bloodrager"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "bloodrager_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Bloodrager)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

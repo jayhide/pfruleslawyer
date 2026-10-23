@@ -20,6 +20,56 @@
       ]
     },
     {
+      "id": "psychic_class_skills",
+      "title": "Class Skills (Psychic)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Psychic class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "psychic class skills",
+        "psychic"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "psychic_psi-tech_discoveries",
+      "title": "Psi-Tech Discoveries (Psychic)",
+      "anchor_heading": "### Psi-Tech Discoveries {#psi-tech_discoveries}",
+      "end_at_heading": "#### Psychic Discipline ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-) or [Sp](https://www.d20pfsrd.com/magic#TOC-Spell-Like-Abilities-Sp-)) {#psychic_discipline_ex_or_sp}",
+      "description": "The Psi-Tech Discoveries section of the Psychic class.",
+      "keywords": [
+        "psi-tech discoveries",
+        "psychic"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "psychic_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Psychic)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Phrenic Mastery (Su) {#phrenic_mastery_su}",
+      "description": "The Alternative Capstone Ability section of the Psychic class.",
+      "keywords": [
+        "alternative capstone ability",
+        "psychic"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "psychic_psychic_disciplines",
+      "title": "Psychic Disciplines (Psychic)",
+      "anchor_heading": "### Psychic Disciplines {#psychic_disciplines}",
+      "end_at_heading": null,
+      "description": "The Psychic Disciplines section of the Psychic class.",
+      "keywords": [
+        "psychic disciplines",
+        "psychic"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "psychic_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Psychic)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

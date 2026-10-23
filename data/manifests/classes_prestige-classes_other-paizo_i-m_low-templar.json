@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "low_templar_requirements",
+      "title": "Requirements (Low Templar)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Low Templar prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "low templar requirements",
+        "low templar"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "low_templar_class_skills",
+      "title": "Class Skills (Low Templar)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Low Templar class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "low templar class skills",
+        "low templar"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "low_templar_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Low Templar)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

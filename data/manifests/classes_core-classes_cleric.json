@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "cleric_class_skills",
+      "title": "Class Skills (Cleric)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Cleric class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "cleric class skills",
+        "cleric"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "cleric_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Cleric)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Proxy (Su) {#proxy_su}",
+      "description": "The Alternative Capstone Ability section of the Cleric class.",
+      "keywords": [
+        "alternative capstone ability",
+        "cleric"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "cleric_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Cleric)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

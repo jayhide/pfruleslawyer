@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "false_priest_requirements",
+      "title": "Requirements (False Priest)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the False Priest prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "false priest requirements",
+        "false priest"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "false_priest_class_skills",
+      "title": "Class Skills (False Priest)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the False Priest class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "false priest class skills",
+        "false priest"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "false_priest_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (False Priest)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "unchained_barbarian_class_skills",
+      "title": "Class Skills (Unchained Barbarian)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Unchained Barbarian class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "unchained barbarian class skills",
+        "unchained barbarian"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "unchained_barbarian_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Unchained Barbarian)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Unstoppable (Ex) {#unstoppable_ex}",
+      "description": "The Alternative Capstone Ability section of the Unchained Barbarian class.",
+      "keywords": [
+        "alternative capstone ability",
+        "unchained barbarian"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "unchained_barbarian_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Unchained Barbarian)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
@@ -203,12 +229,12 @@
       "description": "At 7th level the barbarian subtracts 1 from damage taken from weapons or natural attacks, rising by 1 at 10th level and every 3 levels after (max 5 at 19th). It can reduce damage to 0 but not below.",
       "keywords": [
         "damage reduction",
-        "DR/\u2014",
+        "DR/—",
         "barbarian DR",
         "unchained barbarian damage reduction",
         "weapon and natural attack damage",
         "DR progression",
-        "DR 5/\u2014 at 19th level",
+        "DR 5/— at 19th level",
         "stacks with increased damage reduction",
         "always-on DR not only while raging"
       ]
@@ -274,10 +300,10 @@
       "id": "unchained_barbarian_unstoppable_ex",
       "title": "Unstoppable (Ex) (Unchained Barbarian)",
       "anchor_heading": "#### Unstoppable (Ex) {#unstoppable_ex}",
-      "description": "At 20th level the barbarian gains DR 3/\u2014 or increases existing damage reduction by 3, and gains resistance to acid, cold, electricity, and fire equal to her DR/\u2014 value.",
+      "description": "At 20th level the barbarian gains DR 3/— or increases existing damage reduction by 3, and gains resistance to acid, cold, electricity, and fire equal to her DR/— value.",
       "keywords": [
         "unstoppable",
-        "DR 3/\u2014",
+        "DR 3/—",
         "capstone",
         "20th level capstone",
         "energy resistance acid cold electricity fire",

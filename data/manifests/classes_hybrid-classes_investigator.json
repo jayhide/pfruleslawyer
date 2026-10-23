@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "investigator_class_skills",
+      "title": "Class Skills (Investigator)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Investigator class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "investigator class skills",
+        "investigator"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "investigator_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Investigator)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Deadly Study (Ex) {#deadly_study_ex}",
+      "description": "The Alternative Capstone Ability section of the Investigator class.",
+      "keywords": [
+        "alternative capstone ability",
+        "investigator"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "investigator_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Investigator)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

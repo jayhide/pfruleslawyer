@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "purity_legion_enforcer_requirements",
+      "title": "Requirements (Purity Legion Enforcer)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Purity Legion Enforcer prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "purity legion enforcer requirements",
+        "purity legion enforcer"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "purity_legion_enforcer_class_skills",
+      "title": "Class Skills (Purity Legion Enforcer)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Purity Legion Enforcer class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "purity legion enforcer class skills",
+        "purity legion enforcer"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "purity_legion_enforcer_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Purity Legion Enforcer)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

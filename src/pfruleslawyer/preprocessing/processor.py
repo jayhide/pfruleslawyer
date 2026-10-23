@@ -546,27 +546,102 @@ def slugify(text: str, max_length: int = 60) -> str:
     return text[:max_length]
 
 
-def extract_faq_keywords(question: str) -> list[str]:
-    """Extract likely keywords from FAQ question text.
+# FAQ keyword extraction. A Paizo FAQ question often opens with a topic label
+# ("Item Creation Feats: Does having a caster level from..."); the label and
+# the question's noun phrases are the terms a rules question shares with it.
+FAQ_TOPIC_MAX_CHARS = 70
+FAQ_MAX_KEYWORDS = 12
+# One-word noun phrases that say nothing about which FAQ this is
+FAQ_GENERIC_WORDS = frozenset({
+    'place', 'rule', 'term', 'purpose', 'instance', 'example', 'way', 'case',
+    'thing', 'something', 'anything', 'question', 'answer', 'effect', 'bonus',
+    'time', 'level', 'character', 'creature', 'ability', 'spell', 'feat',
+    'check', 'roll', 'action', 'attack', 'damage', 'description', 'page',
+    'core rulebook', 'rulebook', 'text', 'part', 'kind', 'type', 'sort',
+})
+# A short FAQ answer ("No.") is no description of the entry on its own
+FAQ_SHORT_ANSWER_CHARS = 40
 
-    Removes common question words and keeps game-relevant terms.
+_NOUN_CHUNK_NLP = None
+
+
+def _noun_chunk_nlp():
+    """spaCy pipeline with the dependency parser, which noun chunks need.
+
+    The search Lemmatizer loads the same model without the parser, so FAQ
+    processing keeps its own instance.
+    """
+    global _NOUN_CHUNK_NLP
+    if _NOUN_CHUNK_NLP is None:
+        import spacy
+        _NOUN_CHUNK_NLP = spacy.load("en_core_web_sm", disable=["ner"])
+    return _NOUN_CHUNK_NLP
+
+
+_QUESTION_OPENER = re.compile(
+    r"^(what|how|does|do|can|is|are|if|when|which|why|who|where|should|would|will|could|did|was|were|i|my)\b",
+    re.IGNORECASE,
+)
+
+
+def faq_topic(question: str) -> str | None:
+    """The topic label a FAQ question opens with, if it has one.
+
+    "Item Creation Feats: Does having a caster level..." -> "Item Creation Feats".
+    A label is the text before the first colon when that text is short and
+    is not itself a question (no "?" and no opening question word).
+    """
+    head, sep, rest = question.partition(":")
+    head = head.strip()
+    if not sep or not rest.strip() or not head or len(head) > FAQ_TOPIC_MAX_CHARS or "?" in head:
+        return None
+    if _QUESTION_OPENER.match(head):
+        return None
+    return head
+
+
+def extract_faq_keywords(question: str) -> list[str]:
+    """Keywords for a FAQ entry: its topic label and the question's noun phrases.
+
+    The topic label ("Size increases and effective size increases") is kept
+    whole and also split on commas and and/or into its parts. Each noun
+    phrase of the question is kept minus its determiners, pronouns and stop
+    words ("my actual size" -> "actual size"); a one-word phrase is dropped
+    when it is a generic rules word ("effect", "bonus", "rules"). Keywords
+    are lowercased, deduplicated, and capped at ``FAQ_MAX_KEYWORDS``.
 
     Args:
         question: The FAQ question text
 
     Returns:
-        List of keywords (max 10)
+        List of keyword phrases
     """
-    stopwords = {
-        'what', 'how', 'does', 'the', 'a', 'an', 'is', 'are', 'if', 'can',
-        'when', 'which', 'why', 'who', 'where', 'do', 'this', 'that', 'it',
-        'to', 'of', 'in', 'for', 'on', 'with', 'as', 'at', 'by', 'from',
-        'or', 'and', 'be', 'have', 'has', 'was', 'were', 'been', 'being',
-        'would', 'could', 'should', 'will', 'may', 'might', 'must',
-        'my', 'your', 'his', 'her', 'its', 'our', 'their', 'i', 'you', 'he', 'she'
-    }
-    words = re.findall(r'\b\w+\b', question.lower())
-    return [w for w in words if w not in stopwords and len(w) > 2][:10]
+    keywords: list[str] = []
+
+    def add(phrase: str) -> None:
+        phrase = phrase.strip(" ,.;:\"'\u201c\u201d\u2018\u2019()").lower()
+        if phrase and phrase not in keywords and len(keywords) < FAQ_MAX_KEYWORDS:
+            keywords.append(phrase)
+
+    topic = faq_topic(question)
+    if topic:
+        add(topic)
+        for part in re.split(r",\s*(?:and\s+|or\s+)?|\s+and\s+|\s+or\s+", topic):
+            add(part)
+
+    doc = _noun_chunk_nlp()(question)
+    for chunk in doc.noun_chunks:
+        tokens = [
+            t for t in chunk
+            if not (t.is_stop or t.is_punct or t.pos_ in ("DET", "PRON", "NUM"))
+        ]
+        if not tokens:
+            continue
+        if len(tokens) == 1 and tokens[0].lemma_.lower() in FAQ_GENERIC_WORDS:
+            continue
+        add(" ".join(t.text for t in tokens))
+
+    return keywords
 
 
 def process_markdown_faq(
@@ -618,11 +693,14 @@ def process_markdown_faq(
             slug = slugify(question)
             section_id = f"faq_{slug}"
 
-            # Truncate description if answer is long
-            if len(answer) > 150:
-                description = answer[:147].strip() + "..."
+            # The description is the answer; a short answer ("No.") says
+            # nothing on its own, so the question is appended to it.
+            if len(answer) <= FAQ_SHORT_ANSWER_CHARS:
+                description = f"{answer} ({question})"
             else:
                 description = answer
+            if len(description) > 150:
+                description = description[:147].strip() + "..."
 
             sections.append({
                 "id": section_id,
@@ -766,6 +844,99 @@ def extract_class_features(markdown: str, class_name: str) -> list[dict]:
     return features
 
 
+# H3 blocks of a class page that every class has. Their headings are indexed
+# as titles only in qualified form ("Requirements (Mystic Theurge)"): the
+# bare heading would make "requirements" a title key shared by 128 prestige
+# classes.
+CLASS_HEADING_MIN_CHARS = 80
+CLASS_GENERIC_HEADINGS = frozenset({"requirements", "class skills", "class features"})
+
+
+def class_heading_metadata(heading: str, class_name: str) -> tuple[str, list[str]]:
+    """Template description and keywords for an H3 block of a class page.
+
+    Used when no LLM metadata is available for the block (the class
+    manifests were backfilled without one in October 2026) and as the
+    fallback when the LLM skips an id.
+    """
+    key = heading.lower()
+    cls = class_name.lower()
+    if key == "requirements":
+        return (
+            f"Requirements to qualify for the {class_name} prestige class: the skill ranks, "
+            f"feats, spellcasting or other prerequisites a character needs before taking its first level.",
+            ["requirements", "prerequisites", "qualify", f"{cls} requirements", cls],
+        )
+    if key == "class skills":
+        return (
+            f"Class skills and skill ranks per level of the {class_name} class, "
+            f"with its level progression table (base attack bonus, saves, special abilities).",
+            ["class skills", "skill ranks", f"{cls} class skills", cls],
+        )
+    if key == "class features":
+        return (f"Introduction to the class features of the {class_name}.", ["class features", cls])
+    return (f"The {heading} section of the {class_name} class.", [key, cls])
+
+
+def extract_class_heading_sections(markdown: str, class_name: str) -> list[dict]:
+    """Extract the H3 blocks of a class page as sections.
+
+    A class page is an H1 with H3 headings (Requirements, Class Skills, Class
+    Features, and for some classes further option lists such as the
+    fighter's Advanced Armor Training) whose class features are H4
+    headings. ``extract_class_overview()`` stops at the first H3 and
+    ``extract_class_features()`` takes only H4s, so the text directly under
+    an H3 was never indexed: no prestige class had its Requirements or
+    Class Skills (with the level table) in the index.
+
+    Each H3 with at least ``CLASS_HEADING_MIN_CHARS`` of text before the next
+    heading of any level becomes a section bounded by that next heading.
+
+    Args:
+        markdown: Full markdown content
+        class_name: Name of the class for ID prefixing and titles
+
+    Returns:
+        List of section dicts with 'id', 'title', 'anchor_heading',
+        'end_at_heading', 'description', 'keywords', 'index_anchor' and
+        'content' (the block's text, for the LLM metadata prompt)
+    """
+    lines = markdown.split('\n')
+    heading_lines = [i for i, line in enumerate(lines) if get_heading_level(line) is not None]
+    class_prefix = slugify(class_name)
+    sections = []
+
+    for n, idx in enumerate(heading_lines):
+        if get_heading_level(lines[idx]) != 3:
+            continue
+        end = heading_lines[n + 1] if n + 1 < len(heading_lines) else len(lines)
+        body = '\n'.join(lines[idx + 1:end]).strip()
+        if len(body) < CLASS_HEADING_MIN_CHARS:
+            continue
+
+        heading_text = lines[idx][3:].strip()
+        title_clean, anchor_id = heading_text, None
+        anchor_match = re.match(r'^(.+?)\s*\{#([^}]+)\}\s*$', heading_text)
+        if anchor_match:
+            title_clean = anchor_match.group(1).strip()
+            anchor_id = anchor_match.group(2)
+        title_clean = title_clean.rstrip(':').strip()  # "Alternate Requirements:"
+
+        description, keywords = class_heading_metadata(title_clean, class_name)
+        sections.append({
+            'id': f"{class_prefix}_{anchor_id or slugify(title_clean)}",
+            'title': f"{title_clean} ({class_name})",
+            'anchor_heading': lines[idx],
+            'end_at_heading': lines[end] if end < len(lines) else None,
+            'description': description,
+            'keywords': keywords,
+            'index_anchor': title_clean.lower() not in CLASS_GENERIC_HEADINGS,
+            'content': '\n'.join(lines[idx:end]).strip(),
+        })
+
+    return sections
+
+
 def extract_class_overview(markdown: str, class_name: str) -> dict | None:
     """Extract the class overview section (intro through before Class Skills).
 
@@ -850,8 +1021,10 @@ def process_markdown_class(
     # Extract overview section
     overview = extract_class_overview(markdown, title)
 
-    # Extract class features (H4 headings)
+    # Extract class features (H4 headings) and the H3 blocks above them
+    # (Requirements, Class Skills with the level table, option lists)
     features = extract_class_features(markdown, title)
+    heading_sections = extract_class_heading_sections(markdown, title)
 
     # Build sections list starting with overview
     sections = []
@@ -866,9 +1039,10 @@ def process_markdown_class(
             'keywords': [title.lower(), 'class', 'hit die', 'role', 'alignment']
         })
 
-    # Call Claude to generate descriptions and keywords for features
-    if features:
-        prompt = format_class_features_prompt(title, features)
+    # Call Claude to generate descriptions and keywords for features and
+    # H3 blocks; the H3 blocks fall back to their template metadata
+    if features or heading_sections:
+        prompt = format_class_features_prompt(title, heading_sections + features)
 
         message = client.messages.create(
             model=model,
@@ -880,6 +1054,18 @@ def process_markdown_class(
         response_text = response_text_of(message)
         result = extract_json_from_response(response_text)
         feature_metadata = result.get('features', {})
+
+        for block in heading_sections:
+            metadata = feature_metadata.get(block['id'], {})
+            sections.append({
+                'id': block['id'],
+                'title': block['title'],
+                'anchor_heading': block['anchor_heading'],
+                'end_at_heading': block['end_at_heading'],
+                'description': metadata.get('description', block['description']),
+                'keywords': metadata.get('keywords', block['keywords']),
+                'index_anchor': block['index_anchor'],
+            })
 
         for feature in features:
             metadata = feature_metadata.get(feature['id'], {})

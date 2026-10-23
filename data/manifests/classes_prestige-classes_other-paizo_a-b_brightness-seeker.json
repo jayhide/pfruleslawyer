@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "brightness_seeker_35e_requirements",
+      "title": "Requirements (Brightness Seeker (3.5E))",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Brightness Seeker (3.5E) prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "brightness seeker (3.5e) requirements",
+        "brightness seeker (3.5e)"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "brightness_seeker_35e_class_skills",
+      "title": "Class Skills (Brightness Seeker (3.5E))",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Brightness Seeker (3.5E) class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "brightness seeker (3.5e) class skills",
+        "brightness seeker (3.5e)"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "brightness_seeker_35e_discover_omen_su",
       "title": "**Discover Omen (Su)** (Brightness Seeker (3.5E))",
       "anchor_heading": "#### **Discover Omen (Su)** {#discover_omen_su}",

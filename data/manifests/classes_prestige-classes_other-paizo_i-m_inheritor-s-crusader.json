@@ -1,18 +1,18 @@
 {
   "file": "inheritor-s-crusader.md",
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/i-m/inheritor-s-crusader/",
-  "source_name": "Prestige Class: Inheritor\u2019s Crusader",
+  "source_name": "Prestige Class: Inheritor’s Crusader",
   "category": "Classes",
   "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills\\*](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spells per Day](#spells_per_day)\n  + [Champion of Honor](#champion_of_honor)\n  + [Aura of Great Courage (Su)](#aura_of_great_courage_su)\n  + [Destroyer of Tyranny (Su)](#destroyer_of_tyranny_su)\n  + [Sword Against Injustice (Su)](#sword_against_injustice_su)",
   "sections": [
     {
       "id": "inheritors_crusader_overview",
-      "title": "Inheritor\u2019s Crusader (Class Overview)",
-      "anchor_heading": "# Inheritor\u2019s Crusader",
+      "title": "Inheritor’s Crusader (Class Overview)",
+      "anchor_heading": "# Inheritor’s Crusader",
       "end_at_heading": "### Requirements {#requirements}",
-      "description": "Overview of the Inheritor\u2019s Crusader class including role, alignment, hit die, and starting wealth.",
+      "description": "Overview of the Inheritor’s Crusader class including role, alignment, hit die, and starting wealth.",
       "keywords": [
-        "inheritor\u2019s crusader",
+        "inheritor’s crusader",
         "class",
         "hit die",
         "role",
@@ -20,8 +20,47 @@
       ]
     },
     {
+      "id": "inheritors_crusader_requirements",
+      "title": "Requirements (Inheritor’s Crusader)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills\\* {#class_skills}",
+      "description": "Requirements to qualify for the Inheritor’s Crusader prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "inheritor’s crusader requirements",
+        "inheritor’s crusader"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "inheritors_crusader_class_skills",
+      "title": "Class Skills\\* (Inheritor’s Crusader)",
+      "anchor_heading": "### Class Skills\\* {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "The Class Skills\\* section of the Inheritor’s Crusader class.",
+      "keywords": [
+        "class skills\\*",
+        "inheritor’s crusader"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "inheritors_crusader_class_features",
+      "title": "Class Features (Inheritor’s Crusader)",
+      "anchor_heading": "### Class Features {#class_features}",
+      "end_at_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Introduction to the class features of the Inheritor’s Crusader.",
+      "keywords": [
+        "class features",
+        "inheritor’s crusader"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "inheritors_crusader_weapon_and_armor_proficiency",
-      "title": "Weapon and Armor Proficiency (Inheritor\u2019s Crusader)",
+      "title": "Weapon and Armor Proficiency (Inheritor’s Crusader)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
       "description": "Inheritor's crusaders gain no additional proficiency in weapons or armor beyond their base classes.",
       "keywords": [
@@ -33,7 +72,7 @@
     },
     {
       "id": "inheritors_crusader_spells_per_day",
-      "title": "Spells per Day (Inheritor\u2019s Crusader)",
+      "title": "Spells per Day (Inheritor’s Crusader)",
       "anchor_heading": "#### Spells per Day {#spells_per_day}",
       "description": "Crusader levels advance spellcasting progression for cleric or paladin spells per day and effective caster level, but grant no other class features.",
       "keywords": [
@@ -47,7 +86,7 @@
     },
     {
       "id": "inheritors_crusader_champion_of_honor",
-      "title": "Champion of Honor (Inheritor\u2019s Crusader)",
+      "title": "Champion of Honor (Inheritor’s Crusader)",
       "anchor_heading": "#### Champion of Honor {#champion_of_honor}",
       "description": "The crusader follows the paladin code of conduct with same penalties, and crusader levels stack with paladin levels for smite evil effects.",
       "keywords": [
@@ -61,7 +100,7 @@
     },
     {
       "id": "inheritors_crusader_aura_of_great_courage_su",
-      "title": "Aura of Great Courage (Su) (Inheritor\u2019s Crusader)",
+      "title": "Aura of Great Courage (Su) (Inheritor’s Crusader)",
       "anchor_heading": "#### Aura of Great Courage (Su) {#aura_of_great_courage_su}",
       "description": "Grants aura of courage equivalent to a 3rd-level paladin, or increases existing aura range to 20 feet.",
       "keywords": [
@@ -75,7 +114,7 @@
     },
     {
       "id": "inheritors_crusader_destroyer_of_tyranny_su",
-      "title": "Destroyer of Tyranny (Su) (Inheritor\u2019s Crusader)",
+      "title": "Destroyer of Tyranny (Su) (Inheritor’s Crusader)",
       "anchor_heading": "#### Destroyer of Tyranny (Su) {#destroyer_of_tyranny_su}",
       "description": "Channel energy or lay on hands grants new saves against charm and compulsion effects, and crusader can use swift action to attempt saves against such effects on themselves.",
       "keywords": [
@@ -91,7 +130,7 @@
     },
     {
       "id": "inheritors_crusader_sword_against_injustice_su",
-      "title": "Sword Against Injustice (Su) (Inheritor\u2019s Crusader)",
+      "title": "Sword Against Injustice (Su) (Inheritor’s Crusader)",
       "anchor_heading": "#### Sword Against Injustice (Su) {#sword_against_injustice_su}",
       "description": "Divine judgment ability that automatically hits guilty targets or stops short for innocent ones, usable once per day as a standard action with fatigue for additional uses.",
       "keywords": [

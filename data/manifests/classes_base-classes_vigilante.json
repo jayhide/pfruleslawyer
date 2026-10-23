@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "vigilante_class_skills",
+      "title": "Class Skills (Vigilante)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Vigilante class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "vigilante class skills",
+        "vigilante"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "vigilante_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Vigilante)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Past Your Limits (Ex) {#past_your_limits_ex}",
+      "description": "The Alternative Capstone Ability section of the Vigilante class.",
+      "keywords": [
+        "alternative capstone ability",
+        "vigilante"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "vigilante_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Vigilante)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

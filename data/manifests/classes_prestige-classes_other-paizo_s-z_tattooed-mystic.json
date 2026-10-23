@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "tattooed_mystic_requirements",
+      "title": "Requirements (Tattooed Mystic)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Tattooed Mystic prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "tattooed mystic requirements",
+        "tattooed mystic"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "tattooed_mystic_class_skills",
+      "title": "Class Skills (Tattooed Mystic)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Tattooed Mystic class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "tattooed mystic class skills",
+        "tattooed mystic"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "tattooed_mystic_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Tattooed Mystic)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "darechaser_requirements",
+      "title": "Requirements (Darechaser)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Darechaser prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "darechaser requirements",
+        "darechaser"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "darechaser_class_skills",
+      "title": "Class Skills (Darechaser)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Darechaser class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "darechaser class skills",
+        "darechaser"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "darechaser_adrenaline_rush_ex",
       "title": "Adrenaline Rush (Ex) (Darechaser)",
       "anchor_heading": "#### Adrenaline Rush (Ex) {#adrenaline_rush_ex}",

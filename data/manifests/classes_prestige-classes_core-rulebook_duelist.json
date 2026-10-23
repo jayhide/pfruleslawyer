@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "duelist_requirements",
+      "title": "Requirements (Duelist)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Duelist prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "duelist requirements",
+        "duelist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "duelist_class_skills",
+      "title": "Class Skills (Duelist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Duelist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "duelist class skills",
+        "duelist"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "duelist_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Duelist)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

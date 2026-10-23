@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "dissident_of_dawn_requirements",
+      "title": "Requirements (Dissident of Dawn)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Dissident of Dawn prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "dissident of dawn requirements",
+        "dissident of dawn"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "dissident_of_dawn_class_skills",
+      "title": "Class Skills (Dissident of Dawn)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "#### Table: Dissident of dawn {#table_dissident_of_dawn}",
+      "description": "Class skills and skill ranks per level of the Dissident of Dawn class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "dissident of dawn class skills",
+        "dissident of dawn"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "dissident_of_dawn_table_dissident_of_dawn",
       "title": "Table: Dissident of dawn (Dissident of Dawn)",
       "anchor_heading": "#### Table: Dissident of dawn {#table_dissident_of_dawn}",

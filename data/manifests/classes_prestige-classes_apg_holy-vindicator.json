@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/apg/holy-vindicator/",
   "source_name": "Prestige Class: Holy Vindicator",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiencies](#weapon_and_armor_proficiencies)\n  + [Spells per Day](#spells_per_day)\n  + [Channel Energy (Su)](#channel_energy_su)\n  + [Vindicator\u2019s Shield (Su)](#vindicators_shield_su)\n  + [Stigmata (Su)](#stigmata_su)\n  + [Faith Healing (Su)](#faith_healing_su)\n  + [Divine Wrath (Sp)](#divine_wrath_sp)\n  + [Bloodfire (Su)](#bloodfire_su)\n  + [Channel Smite](#channel_smite)\n  + [Versatile Channel (Su)](#versatile_channel_su)\n  + [Divine Judgment (Sp)](#divine_judgment_sp)\n  + [Bloodrain (Su)](#bloodrain_su)\n  + [Divine Retribution (Sp)](#divine_retribution_sp)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiencies](#weapon_and_armor_proficiencies)\n  + [Spells per Day](#spells_per_day)\n  + [Channel Energy (Su)](#channel_energy_su)\n  + [Vindicator’s Shield (Su)](#vindicators_shield_su)\n  + [Stigmata (Su)](#stigmata_su)\n  + [Faith Healing (Su)](#faith_healing_su)\n  + [Divine Wrath (Sp)](#divine_wrath_sp)\n  + [Bloodfire (Su)](#bloodfire_su)\n  + [Channel Smite](#channel_smite)\n  + [Versatile Channel (Su)](#versatile_channel_su)\n  + [Divine Judgment (Sp)](#divine_judgment_sp)\n  + [Bloodrain (Su)](#bloodrain_su)\n  + [Divine Retribution (Sp)](#divine_retribution_sp)",
   "sections": [
     {
       "id": "holy_vindicator_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "holy_vindicator_requirements",
+      "title": "Requirements (Holy Vindicator)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Holy Vindicator prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "holy vindicator requirements",
+        "holy vindicator"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "holy_vindicator_class_skills",
+      "title": "Class Skills (Holy Vindicator)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Holy Vindicator class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "holy vindicator class skills",
+        "holy vindicator"
+      ],
+      "index_anchor": false
     },
     {
       "id": "holy_vindicator_weapon_and_armor_proficiencies",
@@ -63,8 +92,8 @@
     },
     {
       "id": "holy_vindicator_vindicators_shield_su",
-      "title": "Vindicator\u2019s Shield (Su) (Holy Vindicator)",
-      "anchor_heading": "#### Vindicator\u2019s Shield (Su) {#vindicators_shield_su}",
+      "title": "Vindicator’s Shield (Su) (Holy Vindicator)",
+      "anchor_heading": "#### Vindicator’s Shield (Su) {#vindicators_shield_su}",
       "description": "Channel energy into a shield as a standard action to grant sacred or profane AC bonus equal to channel dice for 24 hours or until struck in combat.",
       "keywords": [
         "vindicator's shield",

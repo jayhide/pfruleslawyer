@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "sun_seeker_requirements",
+      "title": "Requirements (Sun Seeker)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Sun Seeker prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "sun seeker requirements",
+        "sun seeker"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "sun_seeker_class_skills",
+      "title": "Class Skills (Sun Seeker)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Sun Seeker class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "sun seeker class skills",
+        "sun seeker"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "sun_seeker_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Sun Seeker)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

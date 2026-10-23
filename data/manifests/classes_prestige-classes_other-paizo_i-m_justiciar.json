@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "justiciar_requirements",
+      "title": "Requirements (Justiciar)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Justiciar prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "justiciar requirements",
+        "justiciar"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "justiciar_class_skills",
+      "title": "Class Skills (Justiciar)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Justiciar class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "justiciar class skills",
+        "justiciar"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "justiciar_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Justiciar)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

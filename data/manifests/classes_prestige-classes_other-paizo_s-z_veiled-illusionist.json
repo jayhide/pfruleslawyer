@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/s-z/veiled-illusionist/",
   "source_name": "Prestige Class: Veiled Illusionist",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Veil Pool (Sp)](#veil_pool_sp)\n  + [Goddess\u2019s Veils](#goddess8217s_veils)\n  + [Quick Veil](#quick_veil)\n  + [True Veil](#true_veil)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Veil Pool (Sp)](#veil_pool_sp)\n  + [Goddess’s Veils](#goddess8217s_veils)\n  + [Quick Veil](#quick_veil)\n  + [True Veil](#true_veil)",
   "sections": [
     {
       "id": "veiled_illusionist_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "veiled_illusionist_requirements",
+      "title": "Requirements (Veiled Illusionist)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Veiled Illusionist prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "veiled illusionist requirements",
+        "veiled illusionist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "veiled_illusionist_class_skills",
+      "title": "Class Skills (Veiled Illusionist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Veiled Illusionist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "veiled illusionist class skills",
+        "veiled illusionist"
+      ],
+      "index_anchor": false
     },
     {
       "id": "veiled_illusionist_weapon_and_armor_proficiency",
@@ -53,8 +82,8 @@
     },
     {
       "id": "veiled_illusionist_goddess8217s_veils",
-      "title": "Goddess\u2019s Veils (Veiled Illusionist)",
-      "anchor_heading": "#### Goddess\u2019s Veils {#goddess8217s_veils}",
+      "title": "Goddess’s Veils (Veiled Illusionist)",
+      "anchor_heading": "#### Goddess’s Veils {#goddess8217s_veils}",
       "description": "Six racial disguise forms that provide enhanced disguise bonuses and unique magical abilities when assumed using the veil pool.",
       "keywords": [
         "goddess veils",

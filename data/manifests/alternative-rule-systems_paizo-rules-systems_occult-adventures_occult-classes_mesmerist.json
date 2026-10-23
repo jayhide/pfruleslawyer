@@ -20,6 +20,56 @@
       ]
     },
     {
+      "id": "mesmerist_class_skills",
+      "title": "Class Skills (Mesmerist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Mesmerist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "mesmerist class skills",
+        "mesmerist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "mesmerist_stare_feats",
+      "title": "Stare Feats (Mesmerist)",
+      "anchor_heading": "### Stare Feats {#stare_feats}",
+      "end_at_heading": "#### Towering Ego (Su) {#towering_ego_su}",
+      "description": "The Stare Feats section of the Mesmerist class.",
+      "keywords": [
+        "stare feats",
+        "mesmerist"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "mesmerist_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Mesmerist)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Piercing Gaze (Su) {#piercing_gaze_su}",
+      "description": "The Alternative Capstone Ability section of the Mesmerist class.",
+      "keywords": [
+        "alternative capstone ability",
+        "mesmerist"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "mesmerist_devilbane_gazes",
+      "title": "Devilbane Gazes (Mesmerist)",
+      "anchor_heading": "### Devilbane Gazes {#devilbane_gazes}",
+      "end_at_heading": null,
+      "description": "The Devilbane Gazes section of the Mesmerist class.",
+      "keywords": [
+        "devilbane gazes",
+        "mesmerist"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "mesmerist_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Mesmerist)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
@@ -78,7 +128,7 @@
       "id": "mesmerist_hypnotic_stare_su",
       "title": "Hypnotic Stare (Su) (Mesmerist)",
       "anchor_heading": "#### Hypnotic Stare (Su) {#hypnotic_stare_su}",
-      "description": "Swift action to stare at one creature within 30 feet, imposing a \u20132 penalty on its Will saves (\u20133 at 8th level). It is a psychic, mind-affecting effect that lasts until the mesmerist changes targets or the target dies or moves beyond 30 feet, and it can be used while blinded with a DC 20 concentration check.",
+      "description": "Swift action to stare at one creature within 30 feet, imposing a –2 penalty on its Will saves (–3 at 8th level). It is a psychic, mind-affecting effect that lasts until the mesmerist changes targets or the target dies or moves beyond 30 feet, and it can be used while blinded with a DC 20 concentration check.",
       "keywords": [
         "hypnotic stare",
         "stare penalty",
@@ -313,7 +363,7 @@
       "id": "mesmerist_rule_minds_su",
       "title": "Rule Minds (Su) (Mesmerist)",
       "anchor_heading": "#### Rule Minds (Su) {#rule_minds_su}",
-      "description": "At 20th level, when the mesmerist affects his hypnotic stare target with a saving-throw enchantment spell, the target makes a second Will save at the spell's DC (\u20135 if non-humanoid). On a failure it becomes a permanent thrall as with dominate monster, limited to one enthralled creature at a time.",
+      "description": "At 20th level, when the mesmerist affects his hypnotic stare target with a saving-throw enchantment spell, the target makes a second Will save at the spell's DC (–5 if non-humanoid). On a failure it becomes a permanent thrall as with dominate monster, limited to one enthralled creature at a time.",
       "keywords": [
         "rule minds",
         "permanent enslavement",

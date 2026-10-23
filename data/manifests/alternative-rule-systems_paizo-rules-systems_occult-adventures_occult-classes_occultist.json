@@ -20,6 +20,44 @@
       ]
     },
     {
+      "id": "occultist_class_skills",
+      "title": "Class Skills (Occultist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Occultist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "occultist class skills",
+        "occultist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "occultist_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Occultist)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Collector of the Strange (Su) {#collector_of_the_strange_su}",
+      "description": "The Alternative Capstone Ability section of the Occultist class.",
+      "keywords": [
+        "alternative capstone ability",
+        "occultist"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "occultist_occultist_spells",
+      "title": "Occultist Spells (Occultist)",
+      "anchor_heading": "### Occultist Spells {#occultist_spells}",
+      "end_at_heading": "#### 0-Level Occultist Spells {#0-level_occultist_spells}",
+      "description": "The Occultist Spells section of the Occultist class.",
+      "keywords": [
+        "occultist spells",
+        "occultist"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "occultist_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Occultist)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

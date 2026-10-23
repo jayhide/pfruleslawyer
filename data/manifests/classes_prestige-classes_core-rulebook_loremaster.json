@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "loremaster_requirements",
+      "title": "Requirements (Loremaster)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Loremaster prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "loremaster requirements",
+        "loremaster"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "loremaster_class_skills",
+      "title": "Class Skills (Loremaster)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Loremaster class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "loremaster class skills",
+        "loremaster"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "loremaster_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Loremaster)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "planes_walker_requirements",
+      "title": "Requirements (Planes Walker)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Planes Walker prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "planes walker requirements",
+        "planes walker"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "planes_walker_class_skills",
+      "title": "Class Skills (Planes Walker)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Planes Walker class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "planes walker class skills",
+        "planes walker"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "planes_walker_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Planes Walker)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

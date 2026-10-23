@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "twilight_talon_requirements",
+      "title": "Requirements (Twilight Talon)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Twilight Talon prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "twilight talon requirements",
+        "twilight talon"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "twilight_talon_class_skills",
+      "title": "Class Skills (Twilight Talon)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Twilight Talon class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "twilight talon class skills",
+        "twilight talon"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "twilight_talon_many_hats_ex",
       "title": "Many Hats (Ex) (Twilight Talon)",
       "anchor_heading": "#### Many Hats (Ex) {#many_hats_ex}",

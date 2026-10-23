@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "divine_scion_requirements",
+      "title": "Requirements (Divine Scion)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Divine Scion prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "divine scion requirements",
+        "divine scion"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "divine_scion_class_skills",
+      "title": "Class Skills (Divine Scion)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Divine Scion class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "divine scion class skills",
+        "divine scion"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "divine_scion_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Divine Scion)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

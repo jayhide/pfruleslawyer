@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "vates_chronicler_archetype_requirements",
+      "title": "Requirement(s) (Vates (Chronicler Archetype))",
+      "anchor_heading": "### Requirement(s) {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "The Requirement(s) section of the Vates (Chronicler Archetype) class.",
+      "keywords": [
+        "requirement(s)",
+        "vates (chronicler archetype)"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "vates_chronicler_archetype_class_skills",
+      "title": "Class Skills (Vates (Chronicler Archetype))",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "#### Spellcasting {#spellcasting}",
+      "description": "Class skills and skill ranks per level of the Vates (Chronicler Archetype) class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "vates (chronicler archetype) class skills",
+        "vates (chronicler archetype)"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "vates_chronicler_archetype_spellcasting",
       "title": "Spellcasting (Vates (Chronicler Archetype))",
       "anchor_heading": "#### Spellcasting {#spellcasting}",

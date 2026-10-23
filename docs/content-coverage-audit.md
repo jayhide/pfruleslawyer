@@ -105,7 +105,7 @@ Lives under `/alternative-rule-systems/paizo-rules-systems/occult-adventures/`, 
 | NPC statblocks, unique monsters, fan conversions | 1,551 | not rules |
 | Bestiary index pages (alphabetical, CR, terrain) | 44 | navigation |
 | Backgrounds, contacts, relationships, retirement, horror characters | 6 | optional |
-| Chained barbarian, monk, rogue, summoner | 4 | the unchained versions are indexed; their archetypes and talents still come from the chained class folders. Rules that differ between the two (the chained monk's flurry forbids natural attacks in addition to it; the unchained text does not) are answered from the unchained version |
+| Chained (core) barbarian, monk, rogue, summoner | 4 | **Decision (2026-10-23): not supported.** The unchained versions are the ones indexed, and the chained class pages stay out even though they are cached; this is a choice, not a gap to fill. Their archetypes and talents still come from the chained class folders. Rules that differ between the two (the chained monk's flurry forbids natural attacks in addition to it; the unchained text does not) are answered from the unchained version, and a benchmark question that turns on the chained text (`monk-flurry-with-claws`) is expected to miss |
 | Skills: background, consolidated, grouped, alternate crafting | 6 | optional |
 | Monster classes, 3rd-party anything | | |
 

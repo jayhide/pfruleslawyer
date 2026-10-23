@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "halfling_opportunist_requirements",
+      "title": "Requirements (Halfling Opportunist)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Halfling Opportunist prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "halfling opportunist requirements",
+        "halfling opportunist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "halfling_opportunist_class_skills",
+      "title": "Class Skills (Halfling Opportunist)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Halfling Opportunist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "halfling opportunist class skills",
+        "halfling opportunist"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "halfling_opportunist_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Halfling Opportunist)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

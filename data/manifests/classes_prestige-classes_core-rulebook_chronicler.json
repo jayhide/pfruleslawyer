@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "chronicler_requirements",
+      "title": "Requirements (Chronicler)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Chronicler prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "chronicler requirements",
+        "chronicler"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "chronicler_class_skills",
+      "title": "Class Skills (Chronicler)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Chronicler class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "chronicler class skills",
+        "chronicler"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "chronicler_bardic_knowledge_ex",
       "title": "Bardic Knowledge (Ex) (Chronicler)",
       "anchor_heading": "#### Bardic Knowledge (Ex) {#bardic_knowledge_ex}",

@@ -20,6 +20,47 @@
       ]
     },
     {
+      "id": "spirit_channeler_emissary_requirements",
+      "title": "Requirements (Spirit Channeler Emissary)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Spirit Channeler Emissary prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "spirit channeler emissary requirements",
+        "spirit channeler emissary"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "spirit_channeler_emissary_class_skills",
+      "title": "Class Skills (Spirit Channeler Emissary)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Spirit Channeler Emissary class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "spirit channeler emissary class skills",
+        "spirit channeler emissary"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "spirit_channeler_emissary_class_features",
+      "title": "Class Features (Spirit Channeler Emissary)",
+      "anchor_heading": "### Class Features {#class_features}",
+      "end_at_heading": "#### Spirit Animal (Ex) {#spirit_animal_ex}",
+      "description": "Introduction to the class features of the Spirit Channeler Emissary.",
+      "keywords": [
+        "class features",
+        "spirit channeler emissary"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "spirit_channeler_emissary_spirit_animal_ex",
       "title": "Spirit Animal (Ex) (Spirit Channeler Emissary)",
       "anchor_heading": "#### Spirit Animal (Ex) {#spirit_animal_ex}",

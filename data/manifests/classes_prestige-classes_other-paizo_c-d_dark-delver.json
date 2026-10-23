@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "dark_delver_requirements",
+      "title": "Requirements (Dark Delver)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Dark Delver prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "dark delver requirements",
+        "dark delver"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "dark_delver_class_skills",
+      "title": "Class Skills (Dark Delver)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Dark Delver class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "dark delver class skills",
+        "dark delver"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "dark_delver_bardic_knowledge_ex",
       "title": "Bardic Knowledge (Ex) (Dark Delver)",
       "anchor_heading": "#### Bardic Knowledge (Ex) {#bardic_knowledge_ex}",

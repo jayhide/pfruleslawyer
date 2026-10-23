@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "ritualist_requirements",
+      "title": "Requirements (Ritualist)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Ritualist prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "ritualist requirements",
+        "ritualist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "ritualist_class_skills",
+      "title": "Class Skills (Ritualist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Ritualist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "ritualist class skills",
+        "ritualist"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "ritualist_spells_per_day",
       "title": "Spells per Day (Ritualist)",
       "anchor_heading": "#### Spells per Day {#spells_per_day}",

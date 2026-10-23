@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "skald_class_skills",
+      "title": "Class Skills (Skald)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Skald class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "skald class skills",
+        "skald"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "skald_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Skald)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Great Kenning (Su) {#great_kenning_su}",
+      "description": "The Alternative Capstone Ability section of the Skald class.",
+      "keywords": [
+        "alternative capstone ability",
+        "skald"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "skald_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Skald)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

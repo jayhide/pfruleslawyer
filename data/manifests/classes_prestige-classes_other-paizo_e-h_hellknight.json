@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "hell_knight_requirements",
+      "title": "Requirements (Hell Knight)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Hell Knight prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "hell knight requirements",
+        "hell knight"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "hell_knight_class_skills",
+      "title": "Class Skills (Hell Knight)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Hell Knight class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "hell knight class skills",
+        "hell knight"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "hell_knight_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Hell Knight)",
       "anchor_heading": "#### Weapon and Armor Proficiency",
@@ -194,8 +223,8 @@
     },
     {
       "id": "hell_knight_hells_knight_su",
-      "title": "Hell\u2019s Knight (Su) (Hell Knight)",
-      "anchor_heading": "#### Hell\u2019s Knight (Su)",
+      "title": "Hell’s Knight (Su) (Hell Knight)",
+      "anchor_heading": "#### Hell’s Knight (Su)",
       "description": "Allows granting axiomatic, flaming burst, or unholy weapon properties to touched weapons and provides fire immunity while wearing Hell Knight plate.",
       "keywords": [
         "hell's knight",

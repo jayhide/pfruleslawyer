@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "master_spy_requirements",
+      "title": "Requirements (Master Spy)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Master Spy prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "master spy requirements",
+        "master spy"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "master_spy_class_skills",
+      "title": "Class Skills (Master Spy)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "#### Table: Master Spy {#table_master_spy}",
+      "description": "Class skills and skill ranks per level of the Master Spy class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "master spy class skills",
+        "master spy"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "master_spy_table_master_spy",
       "title": "Table: Master Spy (Master Spy)",
       "anchor_heading": "#### Table: Master Spy {#table_master_spy}",

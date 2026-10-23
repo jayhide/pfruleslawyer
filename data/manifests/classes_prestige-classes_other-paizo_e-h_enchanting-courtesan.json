@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/e-h/enchanting-courtesan/",
   "source_name": "Prestige Class: Enchanting Courtesan",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Covert Spells (Su)](#covert_spells_su)\n  + [Enchanting Touch (Su)](#enchanting_touch_su)\n  + [Seducer\u2019s Leverage (Ex)](#seducers_leverage_ex)\n  + [Poison Use (Ex)](#poison_use_ex)\n  + [Seductive Intuition (Su)](#seductive_intuition_su)\n  + [Hidden Spell (Su)](#hidden_spell_su)\n  + [Master Poisoner (Ex)](#master_poisoner_ex)\n  + [Contact Poison Wielder (Ex)](#contact_poison_wielder_ex)\n  + [Deluding Touch (Su)](#deluding_touch_su)\n  + [Informative Liaisons (Ex)](#informative_liaisons_ex)\n  + [Overwhelming Touch (Su)](#overwhelming_touch_su)\n  + [Touch of Ecstasy (Ex)](#touch_of_ecstasy_ex)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Covert Spells (Su)](#covert_spells_su)\n  + [Enchanting Touch (Su)](#enchanting_touch_su)\n  + [Seducer’s Leverage (Ex)](#seducers_leverage_ex)\n  + [Poison Use (Ex)](#poison_use_ex)\n  + [Seductive Intuition (Su)](#seductive_intuition_su)\n  + [Hidden Spell (Su)](#hidden_spell_su)\n  + [Master Poisoner (Ex)](#master_poisoner_ex)\n  + [Contact Poison Wielder (Ex)](#contact_poison_wielder_ex)\n  + [Deluding Touch (Su)](#deluding_touch_su)\n  + [Informative Liaisons (Ex)](#informative_liaisons_ex)\n  + [Overwhelming Touch (Su)](#overwhelming_touch_su)\n  + [Touch of Ecstasy (Ex)](#touch_of_ecstasy_ex)",
   "sections": [
     {
       "id": "enchanting_courtesan_overview",
@@ -18,6 +18,47 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "enchanting_courtesan_requirements",
+      "title": "Requirements (Enchanting Courtesan)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Enchanting Courtesan prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "enchanting courtesan requirements",
+        "enchanting courtesan"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "enchanting_courtesan_class_skills",
+      "title": "Class Skills (Enchanting Courtesan)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Enchanting Courtesan class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "enchanting courtesan class skills",
+        "enchanting courtesan"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "enchanting_courtesan_class_features",
+      "title": "Class Features (Enchanting Courtesan)",
+      "anchor_heading": "### Class Features {#class_features}",
+      "end_at_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Introduction to the class features of the Enchanting Courtesan.",
+      "keywords": [
+        "class features",
+        "enchanting courtesan"
+      ],
+      "index_anchor": false
     },
     {
       "id": "enchanting_courtesan_weapon_and_armor_proficiency",
@@ -71,8 +112,8 @@
     },
     {
       "id": "enchanting_courtesan_seducers_leverage_ex",
-      "title": "Seducer\u2019s Leverage (Ex) (Enchanting Courtesan)",
-      "anchor_heading": "#### Seducer\u2019s Leverage (Ex) {#seducers_leverage_ex}",
+      "title": "Seducer’s Leverage (Ex) (Enchanting Courtesan)",
+      "anchor_heading": "#### Seducer’s Leverage (Ex) {#seducers_leverage_ex}",
       "description": "Provides access to an informant network that can determine influence relationships between individuals and organizations, and grants edges in verbal duels.",
       "keywords": [
         "seducer's leverage",

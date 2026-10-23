@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "spherewalker_requirements",
+      "title": "Requirements (Spherewalker)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Spherewalker prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "spherewalker requirements",
+        "spherewalker"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "spherewalker_class_skills",
+      "title": "Class Skills (Spherewalker)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Spherewalker class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "spherewalker class skills",
+        "spherewalker"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "spherewalker_landmark_su",
       "title": "Landmark (Su) (Spherewalker)",
       "anchor_heading": "#### Landmark (Su) {#landmark_su}",

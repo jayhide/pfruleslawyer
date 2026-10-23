@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "brother_of_the_seal_requirements",
+      "title": "Requirements (Brother of the Seal)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Brother of the Seal prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "brother of the seal requirements",
+        "brother of the seal"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "brother_of_the_seal_class_skills",
+      "title": "Class Skills (Brother of the Seal)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Brother of the Seal class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "brother of the seal class skills",
+        "brother of the seal"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "brother_of_the_seal_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Brother of the Seal)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

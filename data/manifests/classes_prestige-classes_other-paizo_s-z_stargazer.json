@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/s-z/stargazer/",
   "source_name": "Prestige Class: Stargazer",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Guiding Light (Su)](#guiding_light_su)\n  + [Mystery Magic (Ex)](#mystery_magic_ex)\n  + [Sidereal Arcana (Su or Sp)](#sidereal_arcana_su_or_sp)\n  + [Stars\u2019 Dance (Ex)](#stars_dance_ex)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Guiding Light (Su)](#guiding_light_su)\n  + [Mystery Magic (Ex)](#mystery_magic_ex)\n  + [Sidereal Arcana (Su or Sp)](#sidereal_arcana_su_or_sp)\n  + [Stars’ Dance (Ex)](#stars_dance_ex)",
   "sections": [
     {
       "id": "stargazer_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "stargazer_requirements",
+      "title": "Requirements (Stargazer)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Stargazer prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "stargazer requirements",
+        "stargazer"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "stargazer_class_skills",
+      "title": "Class Skills (Stargazer)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Stargazer class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "stargazer class skills",
+        "stargazer"
+      ],
+      "index_anchor": false
     },
     {
       "id": "stargazer_guiding_light_su",
@@ -96,8 +125,8 @@
     },
     {
       "id": "stargazer_stars_dance_ex",
-      "title": "Stars\u2019 Dance (Ex) (Stargazer)",
-      "anchor_heading": "#### Stars\u2019 Dance (Ex) {#stars_dance_ex}",
+      "title": "Stars’ Dance (Ex) (Stargazer)",
+      "anchor_heading": "#### Stars’ Dance (Ex) {#stars_dance_ex}",
       "description": "Once per day at 10th level, the stargazer can replace one of his sidereal arcana with any other sidereal arcana permanently.",
       "keywords": [
         "stars dance",

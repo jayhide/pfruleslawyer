@@ -18,6 +18,210 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "hell_knight_orders_the_measure_and_the_chain",
+      "title": "The Measure and the Chain (Hell Knight Orders)",
+      "anchor_heading": "### The Measure and the Chain {#the_measure_and_the_chain}",
+      "end_at_heading": "### Reckonings {#reckonings}",
+      "description": "The The Measure and the Chain section of the Hell Knight Orders class.",
+      "keywords": [
+        "the measure and the chain",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_reckonings",
+      "title": "Reckonings (Hell Knight Orders)",
+      "anchor_heading": "### Reckonings {#reckonings}",
+      "end_at_heading": "### The Test {#the_test}",
+      "description": "The Reckonings section of the Hell Knight Orders class.",
+      "keywords": [
+        "reckonings",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_the_test",
+      "title": "The Test (Hell Knight Orders)",
+      "anchor_heading": "### The Test {#the_test}",
+      "end_at_heading": "## Major Orders {#major_orders}",
+      "description": "The The Test section of the Hell Knight Orders class.",
+      "keywords": [
+        "the test",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_chain",
+      "title": "Order of the Chain (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Chain {#order_of_the_chain}",
+      "end_at_heading": "### Order of the Gate {#order_of_the_gate}",
+      "description": "The Order of the Chain section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the chain",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_gate",
+      "title": "Order of the Gate (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Gate {#order_of_the_gate}",
+      "end_at_heading": "### Order of the Godclaw {#order_of_the_godclaw}",
+      "description": "The Order of the Gate section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the gate",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_godclaw",
+      "title": "Order of the Godclaw (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Godclaw {#order_of_the_godclaw}",
+      "end_at_heading": "### Order of the Nail {#order_of_the_nail}",
+      "description": "The Order of the Godclaw section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the godclaw",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_nail",
+      "title": "Order of the Nail (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Nail {#order_of_the_nail}",
+      "end_at_heading": "### Order of the Pyre {#order_of_the_pyre}",
+      "description": "The Order of the Nail section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the nail",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_pyre",
+      "title": "Order of the Pyre (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Pyre {#order_of_the_pyre}",
+      "end_at_heading": "### Order of the Rack {#order_of_the_rack}",
+      "description": "The Order of the Pyre section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the pyre",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_rack",
+      "title": "Order of the Rack (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Rack {#order_of_the_rack}",
+      "end_at_heading": "### Order of the Scourge {#order_of_the_scourge}",
+      "description": "The Order of the Rack section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the rack",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_scourge",
+      "title": "Order of the Scourge (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Scourge {#order_of_the_scourge}",
+      "end_at_heading": "## Lesser Orders {#lesser_orders}",
+      "description": "The Order of the Scourge section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the scourge",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_coil",
+      "title": "Order of the Coil (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Coil {#order_of_the_coil}",
+      "end_at_heading": "### Order of the Crux {#order_of_the_crux}",
+      "description": "The Order of the Coil section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the coil",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_crux",
+      "title": "Order of the Crux (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Crux {#order_of_the_crux}",
+      "end_at_heading": "### Order of the Glyph {#order_of_the_glyph}",
+      "description": "The Order of the Crux section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the crux",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_glyph",
+      "title": "Order of the Glyph (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Glyph {#order_of_the_glyph}",
+      "end_at_heading": "### Order of the Pike {#order_of_the_pike}",
+      "description": "The Order of the Glyph section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the glyph",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_pike",
+      "title": "Order of the Pike (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Pike {#order_of_the_pike}",
+      "end_at_heading": "### Order of the Scar {#order_of_the_scar}",
+      "description": "The Order of the Pike section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the pike",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_scar",
+      "title": "Order of the Scar (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Scar {#order_of_the_scar}",
+      "end_at_heading": "### Order of the Torrent {#order_of_the_torrent}",
+      "description": "The Order of the Scar section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the scar",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_torrent",
+      "title": "Order of the Torrent (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Torrent {#order_of_the_torrent}",
+      "end_at_heading": "### Order of the Wall {#order_of_the_wall}",
+      "description": "The Order of the Torrent section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the torrent",
+        "hell knight orders"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "hell_knight_orders_order_of_the_wall",
+      "title": "Order of the Wall (Hell Knight Orders)",
+      "anchor_heading": "### Order of the Wall {#order_of_the_wall}",
+      "end_at_heading": null,
+      "description": "The Order of the Wall section of the Hell Knight Orders class.",
+      "keywords": [
+        "order of the wall",
+        "hell knight orders"
+      ],
+      "index_anchor": true
     }
   ]
 }

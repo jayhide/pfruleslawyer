@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "stalwart_defender_requirements",
+      "title": "Requirements (Stalwart Defender)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Stalwart Defender prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "stalwart defender requirements",
+        "stalwart defender"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "stalwart_defender_class_skills",
+      "title": "Class Skills (Stalwart Defender)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Stalwart Defender class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "stalwart defender class skills",
+        "stalwart defender"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "stalwart_defender_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Stalwart Defender)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
@@ -117,7 +146,7 @@
       "id": "stalwart_defender_damage_reduction_ex",
       "title": "Damage Reduction (Ex) (Stalwart Defender)",
       "anchor_heading": "#### Damage Reduction (Ex) {#damage_reduction_ex}",
-      "description": "Grants damage reduction that scales from 1/\u2014 at 5th level to 5/\u2014 at 10th level, with special stacking rules for armor DR.",
+      "description": "Grants damage reduction that scales from 1/— at 5th level to 5/— at 10th level, with special stacking rules for armor DR.",
       "keywords": [
         "damage reduction",
         "DR",

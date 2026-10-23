@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/core-classes/wizard/",
   "source_name": "Class: Wizard",
   "category": "Classes",
-  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Spells](#spells)\n  - [Bonus Languages](#bonus_languages)\n  - [Arcane Bond (Ex or Sp)](#arcane_bond_ex_or_sp)\n  - [Arcane School](#arcane_school)\n  - [Elemental Arcane Schools](#elemental_arcane_schools)\n  - [Cantrips](#cantrips)\n  - [Scribe Scroll](#scribe_scroll)\n  - [Bonus Feats](#bonus_feats)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Well-Prepared (Su)](#well-prepared_su)\n+ [Spellbooks](#spellbooks)\n  - [Adding Spells to a Wizard\u2019s Spellbook](#adding_spells_to_a_wizard8217s_spellbook)\n+ [Arcane Spells and Armor](#arcane_spells_and_armor)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Spells](#spells)\n  - [Bonus Languages](#bonus_languages)\n  - [Arcane Bond (Ex or Sp)](#arcane_bond_ex_or_sp)\n  - [Arcane School](#arcane_school)\n  - [Elemental Arcane Schools](#elemental_arcane_schools)\n  - [Cantrips](#cantrips)\n  - [Scribe Scroll](#scribe_scroll)\n  - [Bonus Feats](#bonus_feats)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Well-Prepared (Su)](#well-prepared_su)\n+ [Spellbooks](#spellbooks)\n  - [Adding Spells to a Wizard’s Spellbook](#adding_spells_to_a_wizard8217s_spellbook)\n+ [Arcane Spells and Armor](#arcane_spells_and_armor)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
   "sections": [
     {
       "id": "wizard_overview",
@@ -18,6 +18,56 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "wizard_class_skills",
+      "title": "Class Skills (Wizard)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Wizard class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "wizard class skills",
+        "wizard"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "wizard_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Wizard)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Well-Prepared (Su) {#well-prepared_su}",
+      "description": "The Alternative Capstone Ability section of the Wizard class.",
+      "keywords": [
+        "alternative capstone ability",
+        "wizard"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "wizard_spellbooks",
+      "title": "Spellbooks (Wizard)",
+      "anchor_heading": "### Spellbooks {#spellbooks}",
+      "end_at_heading": "#### Adding Spells to a Wizard’s Spellbook {#adding_spells_to_a_wizard8217s_spellbook}",
+      "description": "The Spellbooks section of the Wizard class.",
+      "keywords": [
+        "spellbooks",
+        "wizard"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "wizard_arcane_spells_and_armor",
+      "title": "Arcane Spells and Armor (Wizard)",
+      "anchor_heading": "### Arcane Spells and Armor {#arcane_spells_and_armor}",
+      "end_at_heading": null,
+      "description": "The Arcane Spells and Armor section of the Wizard class.",
+      "keywords": [
+        "arcane spells and armor",
+        "wizard"
+      ],
+      "index_anchor": true
     },
     {
       "id": "wizard_weapon_and_armor_proficiency",
@@ -192,8 +242,8 @@
     },
     {
       "id": "wizard_adding_spells_to_a_wizard8217s_spellbook",
-      "title": "Adding Spells to a Wizard\u2019s Spellbook (Wizard)",
-      "anchor_heading": "#### Adding Spells to a Wizard\u2019s Spellbook {#adding_spells_to_a_wizard8217s_spellbook}",
+      "title": "Adding Spells to a Wizard’s Spellbook (Wizard)",
+      "anchor_heading": "#### Adding Spells to a Wizard’s Spellbook {#adding_spells_to_a_wizard8217s_spellbook}",
       "description": "Wizards can add new spells to their spellbooks through level advancement or by copying from scrolls and other spellbooks using Spellcraft checks.",
       "keywords": [
         "adding spells",

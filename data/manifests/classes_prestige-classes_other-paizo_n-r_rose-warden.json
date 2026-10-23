@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "rose_warden_requirements",
+      "title": "Requirements (Rose Warden)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Rose Warden prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "rose warden requirements",
+        "rose warden"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "rose_warden_class_skills",
+      "title": "Class Skills (Rose Warden)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Rose Warden class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "rose warden class skills",
+        "rose warden"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "rose_warden_anonymity_ex",
       "title": "Anonymity (Ex) (Rose Warden)",
       "anchor_heading": "#### Anonymity (Ex) {#anonymity_ex}",

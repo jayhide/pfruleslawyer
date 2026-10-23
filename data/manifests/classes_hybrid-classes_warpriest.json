@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "warpriest_class_skills",
+      "title": "Class Skills (Warpriest)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Warpriest class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "warpriest class skills",
+        "warpriest"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "warpriest_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Warpriest)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Hammer of God (Su) {#hammer_of_god_su}",
+      "description": "The Alternative Capstone Ability section of the Warpriest class.",
+      "keywords": [
+        "alternative capstone ability",
+        "warpriest"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "warpriest_weapon_and_armor_proficiencies",
       "title": "Weapon and Armor Proficiencies (Warpriest)",
       "anchor_heading": "#### Weapon and Armor Proficiencies {#weapon_and_armor_proficiencies}",
@@ -237,7 +263,7 @@
       "id": "warpriest_aspect_of_war_su",
       "title": "Aspect of War (Su) (Warpriest)",
       "anchor_heading": "#### Aspect of War (Su) {#aspect_of_war_su}",
-      "description": "Once per day transformation that treats level as base attack bonus, grants DR 10/\u2014, ignores armor speed penalties, and provides unlimited blessing uses for 1 minute.",
+      "description": "Once per day transformation that treats level as base attack bonus, grants DR 10/—, ignores armor speed penalties, and provides unlimited blessing uses for 1 minute.",
       "keywords": [
         "aspect of war",
         "base attack bonus",

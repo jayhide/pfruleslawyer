@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/s-z/sanctified-prophet/",
   "source_name": "Prestige Class: Sanctified Prophet",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spells](#spells)\n  + [Auspicious Display (Ex)](#auspicious_display_ex)\n  + [Purchase Spells (Su)](#purchase_spells_su)\n  + [Business Acumen (Ex)](#business_acumen_ex)\n  + [Mystical Contacts (Ex)](#mystical_contacts_ex)\n  + [Prophet\u2019s Chest (Sp)](#prophet8217s_chest_sp)\n  + [Planar Contacts (Su)](#planar_contacts_su)\n  + [Ex-Prophets](#ex-prophets)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spells](#spells)\n  + [Auspicious Display (Ex)](#auspicious_display_ex)\n  + [Purchase Spells (Su)](#purchase_spells_su)\n  + [Business Acumen (Ex)](#business_acumen_ex)\n  + [Mystical Contacts (Ex)](#mystical_contacts_ex)\n  + [Prophet’s Chest (Sp)](#prophet8217s_chest_sp)\n  + [Planar Contacts (Su)](#planar_contacts_su)\n  + [Ex-Prophets](#ex-prophets)",
   "sections": [
     {
       "id": "sanctified_prophet_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "sanctified_prophet_requirements",
+      "title": "Requirements (Sanctified Prophet)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Sanctified Prophet prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "sanctified prophet requirements",
+        "sanctified prophet"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "sanctified_prophet_class_skills",
+      "title": "Class Skills (Sanctified Prophet)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Sanctified Prophet class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "sanctified prophet class skills",
+        "sanctified prophet"
+      ],
+      "index_anchor": false
     },
     {
       "id": "sanctified_prophet_weapon_and_armor_proficiency",
@@ -127,8 +156,8 @@
     },
     {
       "id": "sanctified_prophet_prophet8217s_chest_sp",
-      "title": "Prophet\u2019s Chest (Sp) (Sanctified Prophet)",
-      "anchor_heading": "#### Prophet\u2019s Chest (Sp) {#prophet8217s_chest_sp}",
+      "title": "Prophet’s Chest (Sp) (Sanctified Prophet)",
+      "anchor_heading": "#### Prophet’s Chest (Sp) {#prophet8217s_chest_sp}",
       "description": "Can hide a chest on the Ethereal Plane and summon it back as a standard action up to three times per day, similar to secret chest but without expensive components.",
       "keywords": [
         "prophet's chest",

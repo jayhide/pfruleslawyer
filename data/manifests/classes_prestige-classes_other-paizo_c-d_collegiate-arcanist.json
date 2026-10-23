@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "collegiate_arcanist_requirements",
+      "title": "Requirements (Collegiate Arcanist)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Collegiate Arcanist prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "collegiate arcanist requirements",
+        "collegiate arcanist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "collegiate_arcanist_class_skills",
+      "title": "Class Skills (Collegiate Arcanist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Collegiate Arcanist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "collegiate arcanist class skills",
+        "collegiate arcanist"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "collegiate_arcanist_aura_of_good_ex",
       "title": "Aura of Good (Ex) (Collegiate Arcanist)",
       "anchor_heading": "#### Aura of Good (Ex) {#aura_of_good_ex}",

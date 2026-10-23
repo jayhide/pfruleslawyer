@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/base-classes/witch/",
   "source_name": "Class: Witch",
   "category": "Classes",
-  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Spells](#spells)\n  - [Hex](#hex)\n  - [Patron Spells](#patron_spells)\n  - [Witch\u2019s Familiar (Ex)](#witch8217s_familiar_ex)\n  - [Major Hex](#major_hex)\n  - [Major Hexes](#major_hexes)\n  - [Grand Hex](#grand_hex)\n  - [Grand Hexes](#grand_hexes)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Spells](#spells)\n  - [Hex](#hex)\n  - [Patron Spells](#patron_spells)\n  - [Witch’s Familiar (Ex)](#witch8217s_familiar_ex)\n  - [Major Hex](#major_hex)\n  - [Major Hexes](#major_hexes)\n  - [Grand Hex](#grand_hex)\n  - [Grand Hexes](#grand_hexes)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
   "sections": [
     {
       "id": "witch_overview",
@@ -18,6 +18,20 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "witch_class_skills",
+      "title": "Class Skills (Witch)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Witch class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "witch class skills",
+        "witch"
+      ],
+      "index_anchor": false
     },
     {
       "id": "witch_weapon_and_armor_proficiency",
@@ -85,8 +99,8 @@
     },
     {
       "id": "witch_witch8217s_familiar_ex",
-      "title": "Witch\u2019s Familiar ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) (Witch)",
-      "anchor_heading": "#### Witch\u2019s Familiar ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) {#witch8217s_familiar_ex}",
+      "title": "Witch’s Familiar ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) (Witch)",
+      "anchor_heading": "#### Witch’s Familiar ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) {#witch8217s_familiar_ex}",
       "description": "A witch bonds with a familiar that stores all her known spells and is required for daily spell preparation, functioning similarly to a wizard's arcane bond but with spell storage capabilities.",
       "keywords": [
         "witch familiar",

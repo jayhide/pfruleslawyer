@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "envoy_of_balance_requirements",
+      "title": "Requirements (Envoy of Balance)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Envoy of Balance prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "envoy of balance requirements",
+        "envoy of balance"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "envoy_of_balance_class_skills",
+      "title": "Class Skills (Envoy of Balance)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Envoy of Balance class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "envoy of balance class skills",
+        "envoy of balance"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "envoy_of_balance_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Envoy of Balance)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

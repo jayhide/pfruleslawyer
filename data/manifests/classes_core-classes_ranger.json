@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/core-classes/ranger/",
   "source_name": "Class: Ranger",
   "category": "Classes",
-  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Favored Enemy (Ex)](#favored_enemy_ex)\n  - [Track (Ex)](#track_ex)\n  - [Wild Empathy (Ex)](#wild_empathy_ex)\n  - [Combat Style Feat (Ex)](#combat_style_feat_ex)\n  - [Endurance](#endurance)\n  - [Favored Terrain (Ex)](#favored_terrain_ex)\n  - [Hunter\u2019s Bond (Ex)](#hunter8217s_bond_ex)\n  - [Spells](#spells)\n  - [Woodland Stride (Ex)](#woodland_stride_ex)\n  - [Swift Tracker (Ex)](#swift_tracker_ex)\n  - [Evasion (Ex)](#evasion_ex)\n  - [Quarry (Ex)](#quarry_ex)\n  - [Camouflage (Ex)](#camouflage_ex)\n  - [Improved Evasion (Ex)](#improved_evasion_ex)\n  - [Hide in Plain Sight (Ex)](#hide_in_plain_sight_ex)\n  - [Improved Quarry (Ex)](#improved_quarry_ex)\n  - [Master Hunter (Ex)](#master_hunter_ex)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Seen It Before (Ex)](#seen_it_before_ex)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Favored Enemy (Ex)](#favored_enemy_ex)\n  - [Track (Ex)](#track_ex)\n  - [Wild Empathy (Ex)](#wild_empathy_ex)\n  - [Combat Style Feat (Ex)](#combat_style_feat_ex)\n  - [Endurance](#endurance)\n  - [Favored Terrain (Ex)](#favored_terrain_ex)\n  - [Hunter’s Bond (Ex)](#hunter8217s_bond_ex)\n  - [Spells](#spells)\n  - [Woodland Stride (Ex)](#woodland_stride_ex)\n  - [Swift Tracker (Ex)](#swift_tracker_ex)\n  - [Evasion (Ex)](#evasion_ex)\n  - [Quarry (Ex)](#quarry_ex)\n  - [Camouflage (Ex)](#camouflage_ex)\n  - [Improved Evasion (Ex)](#improved_evasion_ex)\n  - [Hide in Plain Sight (Ex)](#hide_in_plain_sight_ex)\n  - [Improved Quarry (Ex)](#improved_quarry_ex)\n  - [Master Hunter (Ex)](#master_hunter_ex)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Seen It Before (Ex)](#seen_it_before_ex)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
   "sections": [
     {
       "id": "ranger_overview",
@@ -18,6 +18,44 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "ranger_class_skills",
+      "title": "Class Skills (Ranger)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Ranger class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "ranger class skills",
+        "ranger"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "ranger_class_features",
+      "title": "Class Features (Ranger)",
+      "anchor_heading": "### Class Features {#class_features}",
+      "end_at_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Introduction to the class features of the Ranger.",
+      "keywords": [
+        "class features",
+        "ranger"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "ranger_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Ranger)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Seen It Before (Ex) {#seen_it_before_ex}",
+      "description": "The Alternative Capstone Ability section of the Ranger class.",
+      "keywords": [
+        "alternative capstone ability",
+        "ranger"
+      ],
+      "index_anchor": true
     },
     {
       "id": "ranger_weapon_and_armor_proficiency",
@@ -131,8 +169,8 @@
     },
     {
       "id": "ranger_hunter8217s_bond_ex",
-      "title": "Hunter\u2019s Bond ([Ex](https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Extraordinary-Abilities-Ex-)) (Ranger)",
-      "anchor_heading": "#### Hunter\u2019s Bond ([Ex](https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Extraordinary-Abilities-Ex-)) {#hunter8217s_bond_ex}",
+      "title": "Hunter’s Bond ([Ex](https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Extraordinary-Abilities-Ex-)) (Ranger)",
+      "anchor_heading": "#### Hunter’s Bond ([Ex](https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Extraordinary-Abilities-Ex-)) {#hunter8217s_bond_ex}",
       "description": "Rangers choose between sharing favored enemy bonuses with allies as a move action or gaining an animal companion with shared bonuses.",
       "keywords": [
         "hunter's bond",

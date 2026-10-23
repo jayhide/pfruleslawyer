@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "divine_assessor_requirements",
+      "title": "Requirements (Divine Assessor)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Divine Assessor prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "divine assessor requirements",
+        "divine assessor"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "divine_assessor_class_skills",
+      "title": "Class Skills (Divine Assessor)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Divine Assessor class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "divine assessor class skills",
+        "divine assessor"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "divine_assessor_spellcasting",
       "title": "Spellcasting (Divine Assessor)",
       "anchor_heading": "#### Spellcasting {#spellcasting}",

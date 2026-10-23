@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "field_agent_requirements",
+      "title": "Requirements (Field Agent)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Field Agent prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "field agent requirements",
+        "field agent"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "field_agent_class_skills",
+      "title": "Class Skills (Field Agent)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Field Agent class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "field agent class skills",
+        "field agent"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "field_agent_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Field Agent)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

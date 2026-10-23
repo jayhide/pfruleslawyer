@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "nature_warden_requirements",
+      "title": "Requirements (Nature Warden)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Nature Warden prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "nature warden requirements",
+        "nature warden"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "nature_warden_class_skills",
+      "title": "Class Skills (Nature Warden)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Nature Warden class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "nature warden class skills",
+        "nature warden"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "nature_warden_weapon_and_armor_proficiencies",
       "title": "Weapon and Armor Proficiencies (Nature Warden)",
       "anchor_heading": "#### Weapon and Armor Proficiencies {#weapon_and_armor_proficiencies}",

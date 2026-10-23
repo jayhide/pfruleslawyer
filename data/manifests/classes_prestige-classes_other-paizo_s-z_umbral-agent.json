@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "umbral_agent_requirements",
+      "title": "Requirements (Umbral Agent)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Umbral Agent prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "umbral agent requirements",
+        "umbral agent"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "umbral_agent_class_skills",
+      "title": "Class Skills (Umbral Agent)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Umbral Agent class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "umbral agent class skills",
+        "umbral agent"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "umbral_agent_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Umbral Agent)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

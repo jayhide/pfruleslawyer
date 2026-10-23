@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/a-b/agent-of-the-grave/",
   "source_name": "Prestige Class: Agent of the Grave",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spells per Day/Spells Known](#spells_per_dayspells_known)\n  + [Inspired Necromancy (Ex)](#inspired_necromancy_ex)\n  + [Lich\u2019s Touch (Su)](#lichs_touch_su)\n  + [Unholy Fortitude (Su)](#unholy_fortitude_su)\n  + [Undead Manipulator (Ex)](#undead_manipulator_ex)\n  + [Negative Energy Conduit (Ex)](#negative_energy_conduit_ex)\n  + [Death\u2019s Shroud (Su)](#deaths_shroud_su)\n  + [Negative Energy Affinity (Ex)](#negative_energy_affinity_ex)\n  + [Secrets of Death (Ex)](#secrets_of_death_ex)\n  + [Undeath Initiate (Ex)](#undeath_initiate_ex)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spells per Day/Spells Known](#spells_per_dayspells_known)\n  + [Inspired Necromancy (Ex)](#inspired_necromancy_ex)\n  + [Lich’s Touch (Su)](#lichs_touch_su)\n  + [Unholy Fortitude (Su)](#unholy_fortitude_su)\n  + [Undead Manipulator (Ex)](#undead_manipulator_ex)\n  + [Negative Energy Conduit (Ex)](#negative_energy_conduit_ex)\n  + [Death’s Shroud (Su)](#deaths_shroud_su)\n  + [Negative Energy Affinity (Ex)](#negative_energy_affinity_ex)\n  + [Secrets of Death (Ex)](#secrets_of_death_ex)\n  + [Undeath Initiate (Ex)](#undeath_initiate_ex)",
   "sections": [
     {
       "id": "agent_of_the_grave_overview",
@@ -18,6 +18,47 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "agent_of_the_grave_requirements",
+      "title": "Requirements (Agent of the Grave)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Agent of the Grave prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "agent of the grave requirements",
+        "agent of the grave"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "agent_of_the_grave_class_skills",
+      "title": "Class Skills (Agent of the Grave)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Agent of the Grave class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "agent of the grave class skills",
+        "agent of the grave"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "agent_of_the_grave_class_features",
+      "title": "Class Features (Agent of the Grave)",
+      "anchor_heading": "### Class Features {#class_features}",
+      "end_at_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Introduction to the class features of the Agent of the Grave.",
+      "keywords": [
+        "class features",
+        "agent of the grave"
+      ],
+      "index_anchor": false
     },
     {
       "id": "agent_of_the_grave_weapon_and_armor_proficiency",
@@ -61,8 +102,8 @@
     },
     {
       "id": "agent_of_the_grave_lichs_touch_su",
-      "title": "Lich\u2019s Touch (Su) (Agent of the Grave)",
-      "anchor_heading": "#### Lich\u2019s Touch (Su) {#lichs_touch_su}",
+      "title": "Lich’s Touch (Su) (Agent of the Grave)",
+      "anchor_heading": "#### Lich’s Touch (Su) {#lichs_touch_su}",
       "description": "A melee touch attack that deals 1d6 negative energy damage per Agent of the Grave level, usable 3 + Charisma modifier times per day and can heal undead.",
       "keywords": [
         "lich's touch",
@@ -119,8 +160,8 @@
     },
     {
       "id": "agent_of_the_grave_deaths_shroud_su",
-      "title": "Death\u2019s Shroud (Su) (Agent of the Grave)",
-      "anchor_heading": "#### Death\u2019s Shroud (Su) {#deaths_shroud_su}",
+      "title": "Death’s Shroud (Su) (Agent of the Grave)",
+      "anchor_heading": "#### Death’s Shroud (Su) {#deaths_shroud_su}",
       "description": "Grants the ability to use nondetection or undetectable alignment once per day at the Agent's highest caster level.",
       "keywords": [
         "death's shroud",

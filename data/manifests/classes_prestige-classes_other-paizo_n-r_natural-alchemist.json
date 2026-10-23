@@ -20,6 +20,47 @@
       ]
     },
     {
+      "id": "natural_alchemist_requirements",
+      "title": "Requirements (Natural Alchemist)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Natural Alchemist prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "natural alchemist requirements",
+        "natural alchemist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "natural_alchemist_class_skills",
+      "title": "Class Skills (Natural Alchemist)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Natural Alchemist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "natural alchemist class skills",
+        "natural alchemist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "natural_alchemist_new_discoveries",
+      "title": "New Discoveries (Natural Alchemist)",
+      "anchor_heading": "### New Discoveries",
+      "end_at_heading": "#### Shared Infusion (Su)",
+      "description": "The New Discoveries section of the Natural Alchemist class.",
+      "keywords": [
+        "new discoveries",
+        "natural alchemist"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "natural_alchemist_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Natural Alchemist)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

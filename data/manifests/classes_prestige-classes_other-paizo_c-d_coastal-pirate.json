@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "coastal_pirate_requirements",
+      "title": "Requirements (Coastal Pirate)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Coastal Pirate prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "coastal pirate requirements",
+        "coastal pirate"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "coastal_pirate_class_skills",
+      "title": "Class Skills (Coastal Pirate)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Coastal Pirate class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "coastal pirate class skills",
+        "coastal pirate"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "coastal_pirate_quick_appraise_ex",
       "title": "Quick Appraise (Ex) (Coastal Pirate)",
       "anchor_heading": "#### Quick Appraise (Ex) {#quick_appraise_ex}",

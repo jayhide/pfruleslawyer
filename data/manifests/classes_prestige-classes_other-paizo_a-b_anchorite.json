@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "anchorite_of_dawn_requirements",
+      "title": "Requirements (Anchorite of Dawn)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Anchorite of Dawn prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "anchorite of dawn requirements",
+        "anchorite of dawn"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "anchorite_of_dawn_class_skills",
+      "title": "Class Skills (Anchorite of Dawn)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Anchorite of Dawn class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "anchorite of dawn class skills",
+        "anchorite of dawn"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "anchorite_of_dawn_solar_invocation_su",
       "title": "Solar Invocation (Su) (Anchorite of Dawn)",
       "anchor_heading": "#### Solar Invocation (Su) {#solar_invocation_su}",

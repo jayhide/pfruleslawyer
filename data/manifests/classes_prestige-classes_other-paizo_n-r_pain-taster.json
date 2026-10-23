@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/n-r/pain-taster/",
   "source_name": "Prestige Class: Pain Taster",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Disciple of Pain (Su)](#disciple_of_pain_su)\n  + [Masochism (Ex)](#masochism_ex)\n  + [Scourge (Ex)](#scourge_ex)\n  + [Cruelty (Ex)](#cruelty_ex)\n  + [Damage Reduction (Ex)](#damage_reduction_ex)\n  + [Blood Control (Ex)](#blood_control_ex)\n  + [Torturer\u2019s Mettle (Ex)](#torturer8217s_mettle_ex)\n  + [Pain Mastery (Ex)](#pain_mastery_ex)\n  + [Exquisite Lash (Ex)](#exquisite_lash_ex)\n  + [Sadism (Ex)](#sadism_ex)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Disciple of Pain (Su)](#disciple_of_pain_su)\n  + [Masochism (Ex)](#masochism_ex)\n  + [Scourge (Ex)](#scourge_ex)\n  + [Cruelty (Ex)](#cruelty_ex)\n  + [Damage Reduction (Ex)](#damage_reduction_ex)\n  + [Blood Control (Ex)](#blood_control_ex)\n  + [Torturer’s Mettle (Ex)](#torturer8217s_mettle_ex)\n  + [Pain Mastery (Ex)](#pain_mastery_ex)\n  + [Exquisite Lash (Ex)](#exquisite_lash_ex)\n  + [Sadism (Ex)](#sadism_ex)",
   "sections": [
     {
       "id": "pain_taster_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "pain_taster_requirements",
+      "title": "Requirements (Pain Taster)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Pain Taster prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "pain taster requirements",
+        "pain taster"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "pain_taster_class_skills",
+      "title": "Class Skills (Pain Taster)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Pain Taster class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "pain taster class skills",
+        "pain taster"
+      ],
+      "index_anchor": false
     },
     {
       "id": "pain_taster_weapon_and_armor_proficiency",
@@ -137,8 +166,8 @@
     },
     {
       "id": "pain_taster_torturer8217s_mettle_ex",
-      "title": "Torturer\u2019s Mettle (Ex) (Pain Taster)",
-      "anchor_heading": "#### Torturer\u2019s Mettle (Ex) {#torturer8217s_mettle_ex}",
+      "title": "Torturer’s Mettle (Ex) (Pain Taster)",
+      "anchor_heading": "#### Torturer’s Mettle (Ex) {#torturer8217s_mettle_ex}",
       "description": "Grants temporary hit points equal to class level as a swift action lasting 1 minute, usable once per day plus additional uses every 3 levels.",
       "keywords": [
         "torturer's mettle",

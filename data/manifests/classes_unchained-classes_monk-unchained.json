@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "unchained_monk_class_skills",
+      "title": "Class Skills (Unchained Monk)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Unchained Monk class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "unchained monk class skills",
+        "unchained monk"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "unchained_monk_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Unchained Monk)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Old Master (Ex) {#old_master_ex}",
+      "description": "The Alternative Capstone Ability section of the Unchained Monk class.",
+      "keywords": [
+        "alternative capstone ability",
+        "unchained monk"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "unchained_monk_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Unchained Monk)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

@@ -20,6 +20,47 @@
       ]
     },
     {
+      "id": "evangelist_requirements",
+      "title": "Requirements (Evangelist)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Alternate Requirements: {#alternate_requirements}",
+      "description": "Requirements to qualify for the Evangelist prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "evangelist requirements",
+        "evangelist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "evangelist_alternate_requirements",
+      "title": "Alternate Requirements (Evangelist)",
+      "anchor_heading": "### Alternate Requirements: {#alternate_requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "The Alternate Requirements section of the Evangelist class.",
+      "keywords": [
+        "alternate requirements",
+        "evangelist"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "evangelist_class_skills",
+      "title": "Class Skills (Evangelist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Evangelist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "evangelist class skills",
+        "evangelist"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "evangelist_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Evangelist)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

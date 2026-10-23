@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "scar_seeker_requirements",
+      "title": "Requirements (Scar Seeker)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Scar Seeker prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "scar seeker requirements",
+        "scar seeker"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "scar_seeker_class_skills",
+      "title": "Class Skills (Scar Seeker)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Scar Seeker class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "scar seeker class skills",
+        "scar seeker"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "scar_seeker_enduring_scar_su",
       "title": "Enduring Scar (Su) (Scar Seeker)",
       "anchor_heading": "#### Enduring Scar (Su) {#enduring_scar_su}",

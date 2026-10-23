@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "sorcerer_class_skills",
+      "title": "Class Skills (Sorcerer)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Sorcerer class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "sorcerer class skills",
+        "sorcerer"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "sorcerer_unique_bloodline_su",
+      "title": "Unique Bloodline (Su) (Sorcerer)",
+      "anchor_heading": "### Unique Bloodline (Su) {#unique_bloodline_su}",
+      "end_at_heading": null,
+      "description": "The Unique Bloodline (Su) section of the Sorcerer class.",
+      "keywords": [
+        "unique bloodline (su)",
+        "sorcerer"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "sorcerer_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Sorcerer)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

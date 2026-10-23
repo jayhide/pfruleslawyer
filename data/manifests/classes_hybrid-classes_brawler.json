@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/brawler/",
   "source_name": "Class: Brawler",
   "category": "Classes",
-  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Brawler\u2019s Cunning (Ex)](#brawler8217s_cunning_ex)\n  - [Martial Flexibility (Ex)](#martial_flexibility_ex)\n  - [Martial Training (Ex)](#martial_training_ex)\n  - [Unarmed Strike](#unarmed_strike)\n  - [Bonus Combat Feats](#bonus_combat_feats)\n  - [Brawler\u2019s Flurry (Ex)](#brawler8217s_flurry_ex)\n  - [Maneuver Training (Ex)](#maneuver_training_ex)\n  - [AC Bonus (Ex)](#ac_bonus_ex)\n  - [Knockout (Ex)](#knockout_ex)\n  - [Brawler\u2019s Strike (Ex)](#brawler8217s_strike_ex)\n  - [Close Weapon Mastery (Ex)](#close_weapon_mastery_ex)\n  - [Awesome Blow (Ex)](#awesome_blow_ex)\n  - [Improved Awesome Blow (Ex)](#improved_awesome_blow_ex)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Perfect Warrior (Ex)](#perfect_warrior_ex)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)\n  + [All Archetypes](#all_archetypes)",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Brawler’s Cunning (Ex)](#brawler8217s_cunning_ex)\n  - [Martial Flexibility (Ex)](#martial_flexibility_ex)\n  - [Martial Training (Ex)](#martial_training_ex)\n  - [Unarmed Strike](#unarmed_strike)\n  - [Bonus Combat Feats](#bonus_combat_feats)\n  - [Brawler’s Flurry (Ex)](#brawler8217s_flurry_ex)\n  - [Maneuver Training (Ex)](#maneuver_training_ex)\n  - [AC Bonus (Ex)](#ac_bonus_ex)\n  - [Knockout (Ex)](#knockout_ex)\n  - [Brawler’s Strike (Ex)](#brawler8217s_strike_ex)\n  - [Close Weapon Mastery (Ex)](#close_weapon_mastery_ex)\n  - [Awesome Blow (Ex)](#awesome_blow_ex)\n  - [Improved Awesome Blow (Ex)](#improved_awesome_blow_ex)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Perfect Warrior (Ex)](#perfect_warrior_ex)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)\n  + [All Archetypes](#all_archetypes)",
   "sections": [
     {
       "id": "brawler_overview",
@@ -18,6 +18,32 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "brawler_class_skills",
+      "title": "Class Skills (Brawler)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Brawler class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "brawler class skills",
+        "brawler"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "brawler_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Brawler)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Perfect Warrior (Ex) {#perfect_warrior_ex}",
+      "description": "The Alternative Capstone Ability section of the Brawler class.",
+      "keywords": [
+        "alternative capstone ability",
+        "brawler"
+      ],
+      "index_anchor": true
     },
     {
       "id": "brawler_weapon_and_armor_proficiency",
@@ -38,8 +64,8 @@
     },
     {
       "id": "brawler_brawler8217s_cunning_ex",
-      "title": "Brawler\u2019s Cunning (Ex) (Brawler)",
-      "anchor_heading": "#### Brawler\u2019s Cunning (Ex) {#brawler8217s_cunning_ex}",
+      "title": "Brawler’s Cunning (Ex) (Brawler)",
+      "anchor_heading": "#### Brawler’s Cunning (Ex) {#brawler8217s_cunning_ex}",
       "description": "Treats Intelligence as 13 for combat feat prerequisites if actual Intelligence is lower than 13.",
       "keywords": [
         "brawler's cunning",
@@ -114,8 +140,8 @@
     },
     {
       "id": "brawler_brawler8217s_flurry_ex",
-      "title": "Brawler\u2019s Flurry (Ex) (Brawler)",
-      "anchor_heading": "#### Brawler\u2019s Flurry (Ex) {#brawler8217s_flurry_ex}",
+      "title": "Brawler’s Flurry (Ex) (Brawler)",
+      "anchor_heading": "#### Brawler’s Flurry (Ex) {#brawler8217s_flurry_ex}",
       "description": "Grants Two-Weapon Fighting benefits when full attacking with unarmed strikes, close weapons, or monk weapons, with full Strength on all attacks.",
       "keywords": [
         "brawler's flurry",
@@ -184,8 +210,8 @@
     },
     {
       "id": "brawler_brawler8217s_strike_ex",
-      "title": "Brawler\u2019s Strike (Ex) (Brawler)",
-      "anchor_heading": "#### Brawler\u2019s Strike (Ex) {#brawler8217s_strike_ex}",
+      "title": "Brawler’s Strike (Ex) (Brawler)",
+      "anchor_heading": "#### Brawler’s Strike (Ex) {#brawler8217s_strike_ex}",
       "description": "Makes unarmed strikes count as magic, cold iron, silver, alignment, and adamantine weapons for overcoming damage reduction at different levels.",
       "keywords": [
         "brawler's strike",

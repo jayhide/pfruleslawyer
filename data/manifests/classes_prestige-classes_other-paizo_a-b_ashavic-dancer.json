@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/a-b/ashavic-dancer/",
   "source_name": "Prestige Class: Ashavic Dancer",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Ashavic Performance (Su)](#ashavic_performance_su)\n  + [Deathwaking Dance (Su)](#deathwaking_dance_su)\n  + [Untethering Steps (Su)](#untethering_steps_su)\n  + [Soothing Performance (Su)](#soothing_performance_su)\n  + [Exorcist\u2019s Waltz (Su)](#exorcists_waltz_su)\n  + [True Spark\u2019s Guidance (Su)](#true_sparks_guidance_su)\n  + [Ashavic Rites (Su)](#ashavic_rites_su)\n  + [Peerless Dancer (Ex)](#peerless_dancer_ex)\n  + [Ghostly Grace (Su)](#ghostly_grace_su)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Ashavic Performance (Su)](#ashavic_performance_su)\n  + [Deathwaking Dance (Su)](#deathwaking_dance_su)\n  + [Untethering Steps (Su)](#untethering_steps_su)\n  + [Soothing Performance (Su)](#soothing_performance_su)\n  + [Exorcist’s Waltz (Su)](#exorcists_waltz_su)\n  + [True Spark’s Guidance (Su)](#true_sparks_guidance_su)\n  + [Ashavic Rites (Su)](#ashavic_rites_su)\n  + [Peerless Dancer (Ex)](#peerless_dancer_ex)\n  + [Ghostly Grace (Su)](#ghostly_grace_su)",
   "sections": [
     {
       "id": "ashavic_dancer_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "ashavic_dancer_requirements",
+      "title": "Requirements (Ashavic Dancer)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Ashavic Dancer prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "ashavic dancer requirements",
+        "ashavic dancer"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "ashavic_dancer_class_skills",
+      "title": "Class Skills (Ashavic Dancer)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Ashavic Dancer class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "ashavic dancer class skills",
+        "ashavic dancer"
+      ],
+      "index_anchor": false
     },
     {
       "id": "ashavic_dancer_ashavic_performance_su",
@@ -88,8 +117,8 @@
     },
     {
       "id": "ashavic_dancer_exorcists_waltz_su",
-      "title": "Exorcist\u2019s Waltz (Su) (Ashavic Dancer)",
-      "anchor_heading": "#### Exorcist\u2019s Waltz (Su) {#exorcists_waltz_su}",
+      "title": "Exorcist’s Waltz (Su) (Ashavic Dancer)",
+      "anchor_heading": "#### Exorcist’s Waltz (Su) {#exorcists_waltz_su}",
       "description": "Requires 4 consecutive rounds of performance to end compulsion or possession effects, functioning like break enchantment or granting new saves against possession. Prevents re-possession for 24 hours.",
       "keywords": [
         "exorcist's waltz",
@@ -106,8 +135,8 @@
     },
     {
       "id": "ashavic_dancer_true_sparks_guidance_su",
-      "title": "True Spark\u2019s Guidance (Su) (Ashavic Dancer)",
-      "anchor_heading": "#### True Spark\u2019s Guidance (Su) {#true_sparks_guidance_su}",
+      "title": "True Spark’s Guidance (Su) (Ashavic Dancer)",
+      "anchor_heading": "#### True Spark’s Guidance (Su) {#true_sparks_guidance_su}",
       "description": "Targets one undead per round within 60 feet, dealing massive damage and applying staggered condition on failed Will saves, or halving speed on successful saves. Penalties apply near consecrated areas or origin points.",
       "keywords": [
         "true spark's guidance",

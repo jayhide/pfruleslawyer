@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "guild_agent_requirements",
+      "title": "Requirements (Guild Agent)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Guild Agent prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "guild agent requirements",
+        "guild agent"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "guild_agent_class_skills",
+      "title": "Class Skills (Guild Agent)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Guild Agent class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "guild agent class skills",
+        "guild agent"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "guild_agent_trap_sense_ex",
       "title": "Trap Sense (Ex) (Guild Agent)",
       "anchor_heading": "#### Trap Sense (Ex) {#trap_sense_ex}",

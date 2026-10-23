@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "devoted_muse_requirements",
+      "title": "Requirements (Devoted Muse)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Devoted Muse prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "devoted muse requirements",
+        "devoted muse"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "devoted_muse_class_skills",
+      "title": "Class Skills (Devoted Muse)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Devoted Muse class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "devoted muse class skills",
+        "devoted muse"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "devoted_muse_artful_defense_ex",
       "title": "Artful Defense (Ex) (Devoted Muse)",
       "anchor_heading": "#### Artful Defense (Ex) {#artful_defense_ex}",

@@ -20,6 +20,47 @@
       ]
     },
     {
+      "id": "swordlord_requirements",
+      "title": "Requirements (Swordlord)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Swordlord prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "swordlord requirements",
+        "swordlord"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "swordlord_class_skills",
+      "title": "Class Skills (Swordlord)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Swordlord class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "swordlord class skills",
+        "swordlord"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "swordlord_class_features",
+      "title": "Class Features (Swordlord)",
+      "anchor_heading": "### Class Features {#class_features}",
+      "end_at_heading": "#### Deft Strike (Ex) {#deft_strike_ex}",
+      "description": "Introduction to the class features of the Swordlord.",
+      "keywords": [
+        "class features",
+        "swordlord"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "swordlord_deft_strike_ex",
       "title": "Deft Strike (Ex) (Swordlord)",
       "anchor_heading": "#### Deft Strike (Ex) {#deft_strike_ex}",

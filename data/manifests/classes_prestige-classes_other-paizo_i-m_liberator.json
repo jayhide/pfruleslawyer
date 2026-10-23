@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/i-m/liberator/",
   "source_name": "Prestige Class: Liberator",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [To the Rescue (Su)](#to_the_rescue_su)\n  + [Poison Resistance (Ex)](#poison_resistance_ex)\n  + [Lockbreaker (Ex)](#lockbreaker_ex)\n  + [Bonus Feat](#bonus_feat)\n  + [Silent Sunder (Ex)](#silent_sunder_ex)\n  + [Slaver\u2019s Ruin (Ex)](#slavers_ruin_ex)\n  + [Greater Sunder (Ex)](#greater_sunder_ex)\n  + [Steely Resolve (Ex)](#steely_resolve_ex)\n  + [Darkvision (Su)](#darkvision_su)\n  + [Quick Pick (Ex)](#quick_pick_ex)\n  + [Freedom of Movement (Su)](#freedom_of_movement_su)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [To the Rescue (Su)](#to_the_rescue_su)\n  + [Poison Resistance (Ex)](#poison_resistance_ex)\n  + [Lockbreaker (Ex)](#lockbreaker_ex)\n  + [Bonus Feat](#bonus_feat)\n  + [Silent Sunder (Ex)](#silent_sunder_ex)\n  + [Slaver’s Ruin (Ex)](#slavers_ruin_ex)\n  + [Greater Sunder (Ex)](#greater_sunder_ex)\n  + [Steely Resolve (Ex)](#steely_resolve_ex)\n  + [Darkvision (Su)](#darkvision_su)\n  + [Quick Pick (Ex)](#quick_pick_ex)\n  + [Freedom of Movement (Su)](#freedom_of_movement_su)",
   "sections": [
     {
       "id": "liberator_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "liberator_requirements",
+      "title": "Requirements (Liberator)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Liberator prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "liberator requirements",
+        "liberator"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "liberator_class_skills",
+      "title": "Class Skills (Liberator)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Liberator class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "liberator class skills",
+        "liberator"
+      ],
+      "index_anchor": false
     },
     {
       "id": "liberator_to_the_rescue_su",
@@ -100,8 +129,8 @@
     },
     {
       "id": "liberator_slavers_ruin_ex",
-      "title": "Slaver\u2019s Ruin (Ex) (Liberator)",
-      "anchor_heading": "#### Slaver\u2019s Ruin (Ex) {#slavers_ruin_ex}",
+      "title": "Slaver’s Ruin (Ex) (Liberator)",
+      "anchor_heading": "#### Slaver’s Ruin (Ex) {#slavers_ruin_ex}",
       "description": "Designates creatures engaged in slavery as flat-footed against the liberator's next attack, unless they have immunity to being flat-footed.",
       "keywords": [
         "slavers ruin",

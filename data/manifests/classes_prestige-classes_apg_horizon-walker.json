@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "horizon_walker_requirements",
+      "title": "Requirements (Horizon Walker)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Horizon Walker prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "horizon walker requirements",
+        "horizon walker"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "horizon_walker_class_skills",
+      "title": "Class Skills (Horizon Walker)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Horizon Walker class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "horizon walker class skills",
+        "horizon walker"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "horizon_walker_weapon_and_armor_proficiencies",
       "title": "Weapon and Armor Proficiencies (Horizon Walker)",
       "anchor_heading": "#### Weapon and Armor Proficiencies {#weapon_and_armor_proficiencies}",

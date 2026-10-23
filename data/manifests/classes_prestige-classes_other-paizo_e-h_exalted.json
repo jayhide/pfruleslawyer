@@ -20,6 +20,47 @@
       ]
     },
     {
+      "id": "exalted_requirements",
+      "title": "Requirements (Exalted)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Alternate Requirements: {#alternate_requirements}",
+      "description": "Requirements to qualify for the Exalted prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "exalted requirements",
+        "exalted"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "exalted_alternate_requirements",
+      "title": "Alternate Requirements (Exalted)",
+      "anchor_heading": "### Alternate Requirements: {#alternate_requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "The Alternate Requirements section of the Exalted class.",
+      "keywords": [
+        "alternate requirements",
+        "exalted"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "exalted_class_skills",
+      "title": "Class Skills (Exalted)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Exalted class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "exalted class skills",
+        "exalted"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "exalted_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Exalted)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

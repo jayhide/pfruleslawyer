@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "bloatmage_requirements",
+      "title": "Requirements (Bloatmage)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Bloatmage prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "bloatmage requirements",
+        "bloatmage"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "bloatmage_class_skills",
+      "title": "Class Skills (Bloatmage)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Bloatmage class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "bloatmage class skills",
+        "bloatmage"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "bloatmage_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Bloatmage)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

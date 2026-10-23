@@ -37,6 +37,10 @@ At query time `query()` fetches several hundred passages, keeps the best distanc
 
 Exact-match sections not reached by the passage search are scored by embedding the query and taking the best cosine distance over their passages (scaled to match ChromaDB's squared-L2 space).
 
+### FAQ lane
+
+The Paizo FAQ entries (category `FAQ`) have no title or subheading boosts: their title is the whole question, which no query repeats. On semantic score alone (0.4-0.7) they compete against sections stacking boosts up to +1.4, so the FAQ that settles a question sat at pre-rerank rank 55-113 for five of the answer benchmark's misses and never reached the 30-candidate rerank pool, although Jev ranked it first or second whenever it was in the pool. `query()` therefore runs a second, filtered Chroma query (`where={"category": "FAQ"}`, about 0.13s) for the `FAQ_LANE_PASSAGES` (8) closest FAQ passages and appends their sections to the rerank candidates when they are not already there. They are scored like any other result; only pool membership is guaranteed. The lane is skipped when `rerank=False`, since without a reranker there is nothing to promote them. Measured on `pfrules-bench` with Jev: 7/10 cases to 8/10 from the lane alone, 9/10 with the keyword dedupe below.
+
 The first passage of a section is often a short lead-in (a heading plus one sentence; 99 of the 1,201 multi-passage sections have one under 300 characters), and because it carries the title, description, and keywords it tends to be the closest passage for a question that uses those keywords. The rerankers then judge the section on a sentence of preamble: for "Does Freedom of Movement mean I'm unaffected by difficult terrain?" the Terrain and Obstacles lead-in scored 0.14 with ms-marco while the Difficult Terrain passage scored 0.68. So when the query matched one of the section's subheadings exactly, `_prefer_matched_subheading_passages()` swaps `best_passage` to the passage under that heading (the closest one, if the heading spans several) for the rerank candidates. The retrieval score is unchanged; only what the rerankers and the judge see changes. A match on the section's own heading is ignored: it does not say which part is relevant, and swapping to it moved the Charge section from its "Movement During a Charge" passage to its FAQ lead-in.
 
 ### Lemmatizer
@@ -118,7 +122,7 @@ During `--build`, lemmatized indices are precomputed and saved to `data/vectordb
 **File format** (`lemmatized_indices.json`):
 ```json
 {
-  "version": 2,
+  "version": 3,
   "keyword_index": {"<lemmatized_keyword>": ["<unique_id>", ...]},
   "title_index": {"<lemmatized_title>": ["<unique_id>", ...]},
   "subheading_index": {"<lemmatized_subheading>": ["<unique_id>", ...]},
@@ -135,7 +139,7 @@ During `--build`, lemmatized indices are precomputed and saved to `data/vectordb
 
 ## Exact Matching
 
-`_find_exact_matches()` lemmatizes the query and looks up every contiguous n-gram of it (about a hundred for a sentence) in the keyword, subheading, and title indices. The query lemmas and the index keys are both space-joined alphabetic tokens (spaCy `is_alpha` tokens, lowercased), so an n-gram equality is the same thing as a whole-word regex match of the key against the lemmatized query. The previous implementation ran one regex per index key (36,000 keys) and took about 900ms per query; the lookup takes under 2ms, with identical output over 1,300 test queries.
+`_find_exact_matches()` lemmatizes the query and looks up every contiguous n-gram of it (about a hundred for a sentence) in the keyword, subheading, and title indices. A keyword key credits each of its sections `min(1, KEYWORD_COMMON_DF / df)` of a match, where `df` is the number of sections holding the key and `KEYWORD_COMMON_DF` is 10: a key on ten or fewer sections is worth a full match, "attack of opportunity" (51 sections) a fifth of one, "swift action" (109) a tenth, "animal companion" (155) and the class-overview tags "hit die"/"role"/"alignment" (170-180) next to nothing. Before this, 116 keys shared by more than 20 sections each handed +0.2 to all of them on any query that used the phrase, which is noise rather than evidence. The build also lists a section once per key: the alchemist's Poison Resistance had keywords "+2 bonus", "+4 bonus", "+6 bonus", all lemmatizing to "bonus", and earned +0.60 for it on bow, ray and armor questions (410 sections had such duplicates). The query lemmas and the index keys are both space-joined alphabetic tokens (spaCy `is_alpha` tokens, lowercased), so an n-gram equality is the same thing as a whole-word regex match of the key against the lemmatized query. The previous implementation ran one regex per index key (36,000 keys) and took about 900ms per query; the lookup takes under 2ms, with identical output over 1,300 test queries.
 
 ## Longest Matching Name Wins
 

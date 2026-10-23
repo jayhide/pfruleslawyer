@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "furious_guardian_requirements",
+      "title": "Requirements (Furious Guardian)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Furious Guardian prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "furious guardian requirements",
+        "furious guardian"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "furious_guardian_class_skills",
+      "title": "Class Skills (Furious Guardian)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Furious Guardian class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "furious guardian class skills",
+        "furious guardian"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "furious_guardian_chosen_ally_ex",
       "title": "Chosen Ally (Ex) (Furious Guardian)",
       "anchor_heading": "#### Chosen Ally (Ex) {#chosen_ally_ex}",

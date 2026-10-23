@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "cyphermage_requirements",
+      "title": "Requirements (Cyphermage)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Cyphermage prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "cyphermage requirements",
+        "cyphermage"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "cyphermage_class_skills",
+      "title": "Class Skills (Cyphermage)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Cyphermage class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "cyphermage class skills",
+        "cyphermage"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "cyphermage_cypher_lore",
       "title": "Cypher Lore (Cyphermage)",
       "anchor_heading": "#### Cypher Lore {#cypher_lore}",

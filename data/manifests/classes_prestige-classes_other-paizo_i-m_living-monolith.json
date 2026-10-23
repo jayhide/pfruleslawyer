@@ -20,6 +20,47 @@
       ]
     },
     {
+      "id": "living_monolith_requirements",
+      "title": "Requirements (Living Monolith)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Living Monolith prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "living monolith requirements",
+        "living monolith"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "living_monolith_class_skills",
+      "title": "Class Skills (Living Monolith)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Living Monolith class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "living monolith class skills",
+        "living monolith"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "living_monolith_class_features",
+      "title": "Class Features (Living Monolith)",
+      "anchor_heading": "### Class Features",
+      "end_at_heading": "#### Weapon and Armor Proficiency",
+      "description": "Introduction to the class features of the Living Monolith.",
+      "keywords": [
+        "class features",
+        "living monolith"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "living_monolith_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Living Monolith)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

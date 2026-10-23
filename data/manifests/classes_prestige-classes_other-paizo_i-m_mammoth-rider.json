@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/i-m/mammoth-rider/",
   "source_name": "Prestige Class: Mammoth Rider",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Gigantic Steed (Ex)](#gigantic_steed_ex)\n  + [Steed (Ex)](#steed_ex)\n  + [Wild Coercion (Ex)](#wild_coercion_ex)\n  + [Born Survivor (Ex)](#born_survivor_ex)\n  + [Colossus Hunter (Ex)](#colossus_hunter_ex)\n  + [Rapid Straddle (Ex)](#rapid_straddle_ex)\n  + [Rugged Steed (Ex)](#rugged_steed_ex)\n  + [Mistrust of Magic (Ex)](#mistrust_of_magic_ex)\n  + [Undaunted (Ex)](#undaunted_ex)\n  + [Valiant Devotion (Ex)](#valiant_devotion_ex)\n  + [Hunter\u2019s Instinct (Ex)](#hunter8217s_instinct_ex)\n  + [Steed\u2019s Reach (Ex)](#steed8217s_reach_ex)\n  + [Combined Might (Ex)](#combined_might_ex)\n  + [Pulverizing Assault (Ex)](#pulverizing_assault_ex)\n  + [Mammoth Lord (Ex)](#mammoth_lord_ex)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Gigantic Steed (Ex)](#gigantic_steed_ex)\n  + [Steed (Ex)](#steed_ex)\n  + [Wild Coercion (Ex)](#wild_coercion_ex)\n  + [Born Survivor (Ex)](#born_survivor_ex)\n  + [Colossus Hunter (Ex)](#colossus_hunter_ex)\n  + [Rapid Straddle (Ex)](#rapid_straddle_ex)\n  + [Rugged Steed (Ex)](#rugged_steed_ex)\n  + [Mistrust of Magic (Ex)](#mistrust_of_magic_ex)\n  + [Undaunted (Ex)](#undaunted_ex)\n  + [Valiant Devotion (Ex)](#valiant_devotion_ex)\n  + [Hunter’s Instinct (Ex)](#hunter8217s_instinct_ex)\n  + [Steed’s Reach (Ex)](#steed8217s_reach_ex)\n  + [Combined Might (Ex)](#combined_might_ex)\n  + [Pulverizing Assault (Ex)](#pulverizing_assault_ex)\n  + [Mammoth Lord (Ex)](#mammoth_lord_ex)",
   "sections": [
     {
       "id": "mammoth_rider_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "mammoth_rider_requirements",
+      "title": "Requirements (Mammoth Rider)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Mammoth Rider prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "mammoth rider requirements",
+        "mammoth rider"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "mammoth_rider_class_skills",
+      "title": "Class Skills (Mammoth Rider)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Mammoth Rider class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "mammoth rider class skills",
+        "mammoth rider"
+      ],
+      "index_anchor": false
     },
     {
       "id": "mammoth_rider_gigantic_steed_ex",
@@ -173,8 +202,8 @@
     },
     {
       "id": "mammoth_rider_hunter8217s_instinct_ex",
-      "title": "Hunter\u2019s Instinct (Ex) (Mammoth Rider)",
-      "anchor_heading": "#### Hunter\u2019s Instinct (Ex) {#hunter8217s_instinct_ex}",
+      "title": "Hunter’s Instinct (Ex) (Mammoth Rider)",
+      "anchor_heading": "#### Hunter’s Instinct (Ex) {#hunter8217s_instinct_ex}",
       "description": "Grants the ranger's quarry ability usable on any creature type, or improved quarry if the rider already has quarry from another class.",
       "keywords": [
         "hunter's instinct",
@@ -188,8 +217,8 @@
     },
     {
       "id": "mammoth_rider_steed8217s_reach_ex",
-      "title": "Steed\u2019s Reach (Ex) (Mammoth Rider)",
-      "anchor_heading": "#### Steed\u2019s Reach (Ex) {#steed8217s_reach_ex}",
+      "title": "Steed’s Reach (Ex) (Mammoth Rider)",
+      "anchor_heading": "#### Steed’s Reach (Ex) {#steed8217s_reach_ex}",
       "description": "Increases the steed's reach to 15 feet at 7th level.",
       "keywords": [
         "steed's reach",

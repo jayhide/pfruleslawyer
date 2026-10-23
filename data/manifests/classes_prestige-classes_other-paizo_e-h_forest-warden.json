@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "forest_warden_requirements",
+      "title": "Requirements (Forest Warden)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Forest Warden prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "forest warden requirements",
+        "forest warden"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "forest_warden_class_skills",
+      "title": "Class Skills (Forest Warden)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Forest Warden class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "forest warden class skills",
+        "forest warden"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "forest_warden_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Forest Warden)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

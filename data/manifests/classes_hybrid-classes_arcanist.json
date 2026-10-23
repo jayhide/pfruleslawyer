@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "arcanist_class_skills",
+      "title": "Class Skills (Arcanist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Arcanist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "arcanist class skills",
+        "arcanist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "arcanist_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Arcanist)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Deep Reservoir (Su) {#deep_reservoir_su}",
+      "description": "The Alternative Capstone Ability section of the Arcanist class.",
+      "keywords": [
+        "alternative capstone ability",
+        "arcanist"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "arcanist_weapon_and_armor_proficiencies",
       "title": "Weapon and Armor Proficiencies (Arcanist)",
       "anchor_heading": "#### Weapon and Armor Proficiencies {#weapon_and_armor_proficiencies}",

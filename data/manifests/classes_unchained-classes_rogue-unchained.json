@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/",
   "source_name": "Class: Unchained Rogue",
   "category": "Classes",
-  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Sneak Attack](#sneak_attack)\n  - [Trapfinding](#trapfinding)\n  - [Finesse Training (Ex)](#finesse_training_ex)\n  - [Evasion (Ex)](#evasion_ex)\n  - [Rogue Talents](#rogue_talents)\n  - [Danger Sense (Ex)](#danger_sense_ex)\n  - [Debilitating Injury (Ex)](#debilitating_injury_ex)\n  - [Uncanny Dodge (Ex)](#uncanny_dodge_ex)\n  - [Rogue\u2019s Edge (Ex)](#rogue8217s_edge_ex)\n  - [Improved Uncanny Dodge (Ex)](#improved_uncanny_dodge_ex)\n  - [Advanced Talents](#advanced_talents)\n  - [Master Strike (Ex)](#master_strike_ex)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Masterful Talent (Ex)](#masterful_talent_ex)\n+ [Unmodified Rogue Talents](#unmodified_rogue_talents)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Sneak Attack](#sneak_attack)\n  - [Trapfinding](#trapfinding)\n  - [Finesse Training (Ex)](#finesse_training_ex)\n  - [Evasion (Ex)](#evasion_ex)\n  - [Rogue Talents](#rogue_talents)\n  - [Danger Sense (Ex)](#danger_sense_ex)\n  - [Debilitating Injury (Ex)](#debilitating_injury_ex)\n  - [Uncanny Dodge (Ex)](#uncanny_dodge_ex)\n  - [Rogue’s Edge (Ex)](#rogue8217s_edge_ex)\n  - [Improved Uncanny Dodge (Ex)](#improved_uncanny_dodge_ex)\n  - [Advanced Talents](#advanced_talents)\n  - [Master Strike (Ex)](#master_strike_ex)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Masterful Talent (Ex)](#masterful_talent_ex)\n+ [Unmodified Rogue Talents](#unmodified_rogue_talents)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
   "sections": [
     {
       "id": "unchained_rogue_overview",
@@ -18,6 +18,44 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "unchained_rogue_class_skills",
+      "title": "Class Skills (Unchained Rogue)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Unchained Rogue class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "unchained rogue class skills",
+        "unchained rogue"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "unchained_rogue_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Unchained Rogue)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Masterful Talent (Ex) {#masterful_talent_ex}",
+      "description": "The Alternative Capstone Ability section of the Unchained Rogue class.",
+      "keywords": [
+        "alternative capstone ability",
+        "unchained rogue"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "unchained_rogue_unmodified_rogue_talents",
+      "title": "Unmodified Rogue Talents (Unchained Rogue)",
+      "anchor_heading": "### Unmodified Rogue Talents {#unmodified_rogue_talents}",
+      "end_at_heading": null,
+      "description": "The Unmodified Rogue Talents section of the Unchained Rogue class.",
+      "keywords": [
+        "unmodified rogue talents",
+        "unchained rogue"
+      ],
+      "index_anchor": true
     },
     {
       "id": "unchained_rogue_weapon_and_armor_proficiency",
@@ -178,8 +216,8 @@
     },
     {
       "id": "unchained_rogue_rogue8217s_edge_ex",
-      "title": "Rogue\u2019s Edge (Ex) (Unchained Rogue)",
-      "anchor_heading": "#### Rogue\u2019s Edge (Ex) {#rogue8217s_edge_ex}",
+      "title": "Rogue’s Edge (Ex) (Unchained Rogue)",
+      "anchor_heading": "#### Rogue’s Edge (Ex) {#rogue8217s_edge_ex}",
       "description": "Gains skill unlock powers for one skill at 5th level and additional skills at 10th, 15th, and 20th levels, providing abilities beyond normal skill boundaries.",
       "keywords": [
         "rogue's edge",

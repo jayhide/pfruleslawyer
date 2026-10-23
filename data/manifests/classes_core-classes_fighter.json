@@ -20,6 +20,56 @@
       ]
     },
     {
+      "id": "fighter_class_skills",
+      "title": "Class Skills (Fighter)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Fighter class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "fighter class skills",
+        "fighter"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "fighter_advanced_armor_training",
+      "title": "Advanced Armor Training (Fighter)",
+      "anchor_heading": "### Advanced Armor Training {#advanced_armor_training}",
+      "end_at_heading": "### Advanced Weapon Training {#advanced_weapon_training}",
+      "description": "The Advanced Armor Training section of the Fighter class.",
+      "keywords": [
+        "advanced armor training",
+        "fighter"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "fighter_advanced_weapon_training",
+      "title": "Advanced Weapon Training (Fighter)",
+      "anchor_heading": "### Advanced Weapon Training {#advanced_weapon_training}",
+      "end_at_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "description": "The Advanced Weapon Training section of the Fighter class.",
+      "keywords": [
+        "advanced weapon training",
+        "fighter"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "fighter_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Fighter)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Veteran of Endless War (Ex) {#veteran_of_endless_war_ex}",
+      "description": "The Alternative Capstone Ability section of the Fighter class.",
+      "keywords": [
+        "alternative capstone ability",
+        "fighter"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "fighter_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Fighter)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
@@ -118,7 +168,7 @@
       "id": "fighter_armor_mastery_ex",
       "title": "Armor Mastery (Ex) (Fighter)",
       "anchor_heading": "#### Armor Mastery (Ex) {#armor_mastery_ex}",
-      "description": "Grants damage reduction 5/\u2014 when wearing armor or using a shield at 19th level.",
+      "description": "Grants damage reduction 5/— when wearing armor or using a shield at 19th level.",
       "keywords": [
         "armor mastery",
         "damage reduction",

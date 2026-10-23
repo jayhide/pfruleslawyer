@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/s-z/steel-falcon/",
   "source_name": "Prestige Class: Steel Falcon",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Enemy of Slavers (Ex)](#enemy_of_slavers_ex)\n  + [Heart of Freedom (Ex)](#heart_of_freedom_ex)\n  + [Sailor and Survivalist (Ex)](#sailor_and_survivalist_ex)\n  + [Luck of the Eagle (Ex)](#luck_of_the_eagle_ex)\n  + [Heroic Speech (Su)](#heroic_speech_su)\n  + [Natural Traps (Ex)](#natural_traps_ex)\n  + [Comrade\u2019s Bond (Ex)](#comrade8217s_bond_ex)\n  + [Superior Aid (Ex)](#superior_aid_ex)\n  + [Subtle Manipulator (Ex)](#subtle_manipulator_ex)\n  + [Sky\u2019s Blessing (Su)](#sky8217s_blessing_su)\n  + [Chainbreaker (Ex)](#chainbreaker_ex)\n  + [Sky\u2019s Fury (Su)](#sky8217s_fury_su)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Enemy of Slavers (Ex)](#enemy_of_slavers_ex)\n  + [Heart of Freedom (Ex)](#heart_of_freedom_ex)\n  + [Sailor and Survivalist (Ex)](#sailor_and_survivalist_ex)\n  + [Luck of the Eagle (Ex)](#luck_of_the_eagle_ex)\n  + [Heroic Speech (Su)](#heroic_speech_su)\n  + [Natural Traps (Ex)](#natural_traps_ex)\n  + [Comrade’s Bond (Ex)](#comrade8217s_bond_ex)\n  + [Superior Aid (Ex)](#superior_aid_ex)\n  + [Subtle Manipulator (Ex)](#subtle_manipulator_ex)\n  + [Sky’s Blessing (Su)](#sky8217s_blessing_su)\n  + [Chainbreaker (Ex)](#chainbreaker_ex)\n  + [Sky’s Fury (Su)](#sky8217s_fury_su)",
   "sections": [
     {
       "id": "steel_falcon_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "steel_falcon_requirements",
+      "title": "Requirements (Steel Falcon)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Steel Falcon prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "steel falcon requirements",
+        "steel falcon"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "steel_falcon_class_skills",
+      "title": "Class Skills (Steel Falcon)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Steel Falcon class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "steel falcon class skills",
+        "steel falcon"
+      ],
+      "index_anchor": false
     },
     {
       "id": "steel_falcon_enemy_of_slavers_ex",
@@ -130,8 +159,8 @@
     },
     {
       "id": "steel_falcon_comrade8217s_bond_ex",
-      "title": "Comrade\u2019s Bond (Ex) (Steel Falcon)",
-      "anchor_heading": "#### Comrade\u2019s Bond (Ex) {#comrade8217s_bond_ex}",
+      "title": "Comrade’s Bond (Ex) (Steel Falcon)",
+      "anchor_heading": "#### Comrade’s Bond (Ex) {#comrade8217s_bond_ex}",
       "description": "Grants allies half the Steel Falcon's enemy of slavers bonus as a move action that improves to swift then free action at higher levels.",
       "keywords": [
         "comrade's bond",
@@ -181,8 +210,8 @@
     },
     {
       "id": "steel_falcon_sky8217s_blessing_su",
-      "title": "Sky\u2019s Blessing (Su) (Steel Falcon)",
-      "anchor_heading": "#### Sky\u2019s Blessing (Su) {#sky8217s_blessing_su}",
+      "title": "Sky’s Blessing (Su) (Steel Falcon)",
+      "anchor_heading": "#### Sky’s Blessing (Su) {#sky8217s_blessing_su}",
       "description": "Provides bonuses to Acrobatics jumps and Perception checks, plus constant feather fall that can be reactivated as a move action if dispelled.",
       "keywords": [
         "sky's blessing",
@@ -220,8 +249,8 @@
     },
     {
       "id": "steel_falcon_sky8217s_fury_su",
-      "title": "Sky\u2019s Fury (Su) (Steel Falcon)",
-      "anchor_heading": "#### Sky\u2019s Fury (Su) {#sky8217s_fury_su}",
+      "title": "Sky’s Fury (Su) (Steel Falcon)",
+      "anchor_heading": "#### Sky’s Fury (Su) {#sky8217s_fury_su}",
       "description": "Creates a fear aura that affects enemies with a fear spell while allowing allies to make new saves against charm, compulsion, and possession effects.",
       "keywords": [
         "sky's fury",

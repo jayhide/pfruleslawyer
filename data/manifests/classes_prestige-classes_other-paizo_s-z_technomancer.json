@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "technomancer_requirements",
+      "title": "Requirements (Technomancer)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Technomancer prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "technomancer requirements",
+        "technomancer"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "technomancer_class_skills",
+      "title": "Class Skills (Technomancer)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Technomancer class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "technomancer class skills",
+        "technomancer"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "technomancer_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Technomancer)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

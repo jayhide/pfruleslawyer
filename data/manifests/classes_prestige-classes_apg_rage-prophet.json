@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "rage_prophet_requirements",
+      "title": "Requirements (Rage Prophet)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Rage Prophet prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "rage prophet requirements",
+        "rage prophet"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "rage_prophet_class_skills",
+      "title": "Class Skills (Rage Prophet)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Rage Prophet class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "rage prophet class skills",
+        "rage prophet"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "rage_prophet_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Rage Prophet)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

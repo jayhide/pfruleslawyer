@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "guild_poisoner_requirements",
+      "title": "Requirements (Guild Poisoner)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Guild Poisoner prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "guild poisoner requirements",
+        "guild poisoner"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "guild_poisoner_class_skills",
+      "title": "Class Skills (Guild Poisoner)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Guild Poisoner class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "guild poisoner class skills",
+        "guild poisoner"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "guild_poisoner_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Guild Poisoner)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

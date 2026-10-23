@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/e-h/guild-devil/",
   "source_name": "Prestige Class: Guild Devil",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Classically Trained (Ex)](#classically_trained_ex)\n  + [Founders\u2019 Favor (Su)](#founders8217_favor_su)\n  + [Eye of the Seer (Su)](#eye_of_the_seer_su)\n  + [Council\u2019s Guidance (Su)](#council8217s_guidance_su)\n  + [Council\u2019s Craftsmanship (Sp)](#council8217s_craftsmanship_sp)\n  + [Council\u2019s Bounty (Sp)](#council8217s_bounty_sp)\n  + [Council\u2019s Recovery (Sp)](#council8217s_recovery_sp)\n  + [Council\u2019s Shroud (Su)](#council8217s_shroud_su)\n  + [Sneak Attack (Ex)](#sneak_attack_ex)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Classically Trained (Ex)](#classically_trained_ex)\n  + [Founders’ Favor (Su)](#founders8217_favor_su)\n  + [Eye of the Seer (Su)](#eye_of_the_seer_su)\n  + [Council’s Guidance (Su)](#council8217s_guidance_su)\n  + [Council’s Craftsmanship (Sp)](#council8217s_craftsmanship_sp)\n  + [Council’s Bounty (Sp)](#council8217s_bounty_sp)\n  + [Council’s Recovery (Sp)](#council8217s_recovery_sp)\n  + [Council’s Shroud (Su)](#council8217s_shroud_su)\n  + [Sneak Attack (Ex)](#sneak_attack_ex)",
   "sections": [
     {
       "id": "guild_devil_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "guild_devil_requirements",
+      "title": "Requirements (Guild Devil)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Guild Devil prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "guild devil requirements",
+        "guild devil"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "guild_devil_class_skills",
+      "title": "Class Skills (Guild Devil)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Guild Devil class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "guild devil class skills",
+        "guild devil"
+      ],
+      "index_anchor": false
     },
     {
       "id": "guild_devil_weapon_and_armor_proficiency",
@@ -46,8 +75,8 @@
     },
     {
       "id": "guild_devil_founders8217_favor_su",
-      "title": "Founders\u2019 Favor (Su) (Guild Devil)",
-      "anchor_heading": "#### Founders\u2019 Favor (Su) {#founders8217_favor_su}",
+      "title": "Founders’ Favor (Su) (Guild Devil)",
+      "anchor_heading": "#### Founders’ Favor (Su) {#founders8217_favor_su}",
       "description": "Provides a pool of favor points that can be spent to enhance skill checks or activate founder-inspired abilities.",
       "keywords": [
         "Founders' Favor",
@@ -76,8 +105,8 @@
     },
     {
       "id": "guild_devil_council8217s_guidance_su",
-      "title": "Council\u2019s Guidance (Su) (Guild Devil)",
-      "anchor_heading": "#### Council\u2019s Guidance (Su) {#council8217s_guidance_su}",
+      "title": "Council’s Guidance (Su) (Guild Devil)",
+      "anchor_heading": "#### Council’s Guidance (Su) {#council8217s_guidance_su}",
       "description": "Grants speed bonus and skill bonuses in urban environments, with enhanced chase mechanics.",
       "keywords": [
         "Council's Guidance",
@@ -94,8 +123,8 @@
     },
     {
       "id": "guild_devil_council8217s_craftsmanship_sp",
-      "title": "Council\u2019s Craftsmanship (Sp) (Guild Devil)",
-      "anchor_heading": "#### Council\u2019s Craftsmanship (Sp) {#council8217s_craftsmanship_sp}",
+      "title": "Council’s Craftsmanship (Sp) (Guild Devil)",
+      "anchor_heading": "#### Council’s Craftsmanship (Sp) {#council8217s_craftsmanship_sp}",
       "description": "Provides spell-like abilities to manipulate wood, including warp wood and meld into wood effects.",
       "keywords": [
         "Council's Craftsmanship",
@@ -111,8 +140,8 @@
     },
     {
       "id": "guild_devil_council8217s_bounty_sp",
-      "title": "Council\u2019s Bounty (Sp) (Guild Devil)",
-      "anchor_heading": "#### Council\u2019s Bounty (Sp) {#council8217s_bounty_sp}",
+      "title": "Council’s Bounty (Sp) (Guild Devil)",
+      "anchor_heading": "#### Council’s Bounty (Sp) {#council8217s_bounty_sp}",
       "description": "Grants water breathing for 24 hours as an immediate action, affecting multiple creatures.",
       "keywords": [
         "Council's Bounty",
@@ -125,8 +154,8 @@
     },
     {
       "id": "guild_devil_council8217s_recovery_sp",
-      "title": "Council\u2019s Recovery (Sp) (Guild Devil)",
-      "anchor_heading": "#### Council\u2019s Recovery (Sp) {#council8217s_recovery_sp}",
+      "title": "Council’s Recovery (Sp) (Guild Devil)",
+      "anchor_heading": "#### Council’s Recovery (Sp) {#council8217s_recovery_sp}",
       "description": "Provides healing and restoration spell-like abilities including cure serious wounds and restoration effects.",
       "keywords": [
         "Council's Recovery",
@@ -141,8 +170,8 @@
     },
     {
       "id": "guild_devil_council8217s_shroud_su",
-      "title": "Council\u2019s Shroud (Su) (Guild Devil)",
-      "anchor_heading": "#### Council\u2019s Shroud (Su) {#council8217s_shroud_su}",
+      "title": "Council’s Shroud (Su) (Guild Devil)",
+      "anchor_heading": "#### Council’s Shroud (Su) {#council8217s_shroud_su}",
       "description": "Grants bonuses against city guards including skill bonuses, AC bonus, and saving throw bonuses.",
       "keywords": [
         "Council's Shroud",

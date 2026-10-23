@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "samurai_class_skills",
+      "title": "Class Skills (Samurai)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Samurai class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "samurai class skills",
+        "samurai"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "samurai_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Samurai)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Indomitable Spirit (Ex) {#indomitable_spirit_ex}",
+      "description": "The Alternative Capstone Ability section of the Samurai class.",
+      "keywords": [
+        "alternative capstone ability",
+        "samurai"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "samurai_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Samurai)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
@@ -342,7 +368,7 @@
         "Yabusame",
         "Jito",
         "Kuge",
-        "Nit\u014djutsu Sensei",
+        "Nitōjutsu Sensei",
         "Unearthed Samurai",
         "Order of the Songbird",
         "Ronin Knight Errant"

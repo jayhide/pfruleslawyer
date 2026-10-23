@@ -121,3 +121,40 @@ class TestPreferMatchedSubheadingPassage:
         store._prefer_matched_subheading_passages(results, exact, "difficult terrain")
         assert results[0]["best_passage"] is None
         store.collection.get.assert_not_called()
+
+
+class TestKeywordCredit:
+    """Keyword credit is damped for keys that tag many sections."""
+
+    def test_rare_keyword_full_credit(self, tmp_path):
+        store = _make_store(tmp_path, title_index={}, keyword_index={"swift action": ["a::x", "a::y"]})
+        matches = store._find_exact_matches("Is drawing a weapon a swift action?")
+        assert matches["a::x"]["keyword_matches"] == 1.0
+
+    def test_common_keyword_damped(self, tmp_path):
+        uids = [f"a::{i}" for i in range(50)]
+        store = _make_store(tmp_path, title_index={}, keyword_index={"swift action": uids})
+        matches = store._find_exact_matches("Is drawing a weapon a swift action?")
+        assert matches["a::0"]["keyword_matches"] == pytest.approx(10 / 50)
+
+    def test_build_lists_a_section_once_per_key(self, tmp_path):
+        """"+2 bonus", "+4 bonus" and "+6 bonus" all lemmatize to "bonus"; one entry."""
+        manifests = tmp_path / "manifests"
+        manifests.mkdir()
+        (manifests / "m.json").write_text(json.dumps({
+            "file": "alchemist.md",
+            "source_path": "rules/alchemist.md",
+            "category": "Classes",
+            "sections": [{
+                "id": "poison_resistance",
+                "title": "Poison Resistance (Alchemist)",
+                "description": "d",
+                "keywords": ["+2 bonus", "+4 bonus", "+6 bonus"],
+                "anchor_heading": "#### Poison Resistance",
+            }],
+        }))
+        store = _make_store(tmp_path, title_index={})
+        store.manifests_dir = manifests
+        store._sections = {}
+        store._build_lemmatized_indices()
+        assert store._keyword_index["bonus"] == ["rules/alchemist.md::poison_resistance"]

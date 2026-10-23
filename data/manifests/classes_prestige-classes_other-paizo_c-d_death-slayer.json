@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "death_slayer_requirements",
+      "title": "Requirements (Death Slayer)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Death Slayer prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "death slayer requirements",
+        "death slayer"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "death_slayer_class_skills",
+      "title": "Class Skills (Death Slayer)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Death Slayer class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "death slayer class skills",
+        "death slayer"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "death_slayer_channel_energy_su",
       "title": "Channel Energy (Su) (Death Slayer)",
       "anchor_heading": "#### Channel Energy (Su) {#channel_energy_su}",

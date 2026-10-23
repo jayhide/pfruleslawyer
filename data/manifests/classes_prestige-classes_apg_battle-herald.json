@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "battle_herald_requirements",
+      "title": "Requirements (Battle Herald)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Battle Herald prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "battle herald requirements",
+        "battle herald"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "battle_herald_class_skills",
+      "title": "Class Skills (Battle Herald)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Battle Herald class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "battle herald class skills",
+        "battle herald"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "battle_herald_weapon_and_armor_proficiencies",
       "title": "Weapon and Armor Proficiencies (Battle Herald)",
       "anchor_heading": "#### Weapon and Armor Proficiencies {#weapon_and_armor_proficiencies}",

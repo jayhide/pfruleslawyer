@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "inquisitor_class_skills",
+      "title": "Class Skills (Inquisitor)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Inquisitor class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "inquisitor class skills",
+        "inquisitor"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "inquisitor_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Inquisitor)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Team Leader (Ex) {#team_leader_ex}",
+      "description": "The Alternative Capstone Ability section of the Inquisitor class.",
+      "keywords": [
+        "alternative capstone ability",
+        "inquisitor"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "inquisitor_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Inquisitor)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "group_leader_requirements",
+      "title": "Requirements (Group Leader)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Group Leader prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "group leader requirements",
+        "group leader"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "group_leader_class_skills",
+      "title": "Class Skills (Group Leader)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Group Leader class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "group leader class skills",
+        "group leader"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "group_leader_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Group Leader)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

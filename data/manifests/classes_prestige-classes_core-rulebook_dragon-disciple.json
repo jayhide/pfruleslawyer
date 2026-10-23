@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "dragon_disciple_requirements",
+      "title": "Requirements (Dragon Disciple)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Dragon Disciple prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "dragon disciple requirements",
+        "dragon disciple"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "dragon_disciple_class_skills",
+      "title": "Class Skills (Dragon Disciple)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Dragon Disciple class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "dragon disciple class skills",
+        "dragon disciple"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "dragon_disciple_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Dragon Disciple)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

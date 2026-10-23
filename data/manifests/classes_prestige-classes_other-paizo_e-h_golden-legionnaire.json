@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "golden_legionnaire_requirements",
+      "title": "Requirements (Golden Legionnaire)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Golden Legionnaire prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "golden legionnaire requirements",
+        "golden legionnaire"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "golden_legionnaire_class_skills",
+      "title": "Class Skills (Golden Legionnaire)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Golden Legionnaire class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "golden legionnaire class skills",
+        "golden legionnaire"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "golden_legionnaire_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Golden Legionnaire)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

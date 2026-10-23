@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "green_faith_acolyte_requirements",
+      "title": "Requirements (Green Faith Acolyte)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Green Faith Acolyte prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "green faith acolyte requirements",
+        "green faith acolyte"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "green_faith_acolyte_class_skills",
+      "title": "Class Skills (Green Faith Acolyte)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Green Faith Acolyte class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "green faith acolyte class skills",
+        "green faith acolyte"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "green_faith_acolyte_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Green Faith Acolyte)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

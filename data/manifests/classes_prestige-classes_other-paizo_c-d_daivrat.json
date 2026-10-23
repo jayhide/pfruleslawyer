@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/c-d/daivrat/",
   "source_name": "Prestige Class: Daivrat",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spells](#spells)\n  + [Elemental Focus (Su)](#elemental_focus_su)\n  + [Genie-Tongue](#genie-tongue)\n  + [Spell-Fetch (Su)](#spell-fetch_su)\n  + [Genie\u2019s Friend (Su)](#genies_friend_su)\n  + [Elemental Attunement (Ex)](#elemental_attunement_ex)\n  + [Zhyen Familiar](#zhyen_familiar)\n  + [Greater Elemental Focus (Su)](#greater_elemental_focus_su)\n  + [Genie-kin (Ex)](#genie-kin_ex)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spells](#spells)\n  + [Elemental Focus (Su)](#elemental_focus_su)\n  + [Genie-Tongue](#genie-tongue)\n  + [Spell-Fetch (Su)](#spell-fetch_su)\n  + [Genie’s Friend (Su)](#genies_friend_su)\n  + [Elemental Attunement (Ex)](#elemental_attunement_ex)\n  + [Zhyen Familiar](#zhyen_familiar)\n  + [Greater Elemental Focus (Su)](#greater_elemental_focus_su)\n  + [Genie-kin (Ex)](#genie-kin_ex)",
   "sections": [
     {
       "id": "daivrat_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "daivrat_requirements",
+      "title": "Requirements (Daivrat)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Daivrat prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "daivrat requirements",
+        "daivrat"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "daivrat_class_skills",
+      "title": "Class Skills (Daivrat)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Daivrat class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "daivrat class skills",
+        "daivrat"
+      ],
+      "index_anchor": false
     },
     {
       "id": "daivrat_weapon_and_armor_proficiency",
@@ -95,8 +124,8 @@
     },
     {
       "id": "daivrat_genies_friend_su",
-      "title": "Genie\u2019s Friend (Su) (Daivrat)",
-      "anchor_heading": "#### Genie\u2019s Friend (Su) {#genies_friend_su}",
+      "title": "Genie’s Friend (Su) (Daivrat)",
+      "anchor_heading": "#### Genie’s Friend (Su) {#genies_friend_su}",
       "description": "The daivrat gains a bonus to caster level when conjuring genies.",
       "keywords": [
         "genie's friend",

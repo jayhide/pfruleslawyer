@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/hybrid-classes/shaman/",
   "source_name": "Class: Shaman",
   "category": "Classes",
-  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Spell Casting](#spell_casting)\n  - [Orisons](#orisons)\n  - [Spirit (Su)](#spirit_su)\n  - [Spirit Animal (Ex)](#spirit_animal_ex)\n  - [Spirit Animal](#spirit_animal)\n  - [Spirit Magic](#spirit_magic)\n  - [Hex](#hex)\n  - [Wandering Spirit (Su)](#wandering_spirit_su)\n  - [Wandering Hex](#wandering_hex)\n  - [Manifestation (Su)](#manifestation_su)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Hex Mastery (Su)](#hex_mastery_su)\n+ [Spirits](#spirits)\n  - [Paizo \u2013 Shaman Spirits](#paizo_8211_shaman_spirits)\n  - [3rd Party \u2013 Shaman Spirits](#3rd_party_8211_shaman_spirits)\n+ [Shaman Spells](#shaman_spells)\n+ [Spirit Specialization Variant (Optional)](#spirit_specialization_variant_optional)\n  - [Shell of Succor (Su)](#shell_of_succor_su)\n  - [Spirit Boost (Su)](#spirit_boost_su)\n  - [Spirit of Life (Su)](#spirit_of_life_su)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Spell Casting](#spell_casting)\n  - [Orisons](#orisons)\n  - [Spirit (Su)](#spirit_su)\n  - [Spirit Animal (Ex)](#spirit_animal_ex)\n  - [Spirit Animal](#spirit_animal)\n  - [Spirit Magic](#spirit_magic)\n  - [Hex](#hex)\n  - [Wandering Spirit (Su)](#wandering_spirit_su)\n  - [Wandering Hex](#wandering_hex)\n  - [Manifestation (Su)](#manifestation_su)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Hex Mastery (Su)](#hex_mastery_su)\n+ [Spirits](#spirits)\n  - [Paizo – Shaman Spirits](#paizo_8211_shaman_spirits)\n  - [3rd Party – Shaman Spirits](#3rd_party_8211_shaman_spirits)\n+ [Shaman Spells](#shaman_spells)\n+ [Spirit Specialization Variant (Optional)](#spirit_specialization_variant_optional)\n  - [Shell of Succor (Su)](#shell_of_succor_su)\n  - [Spirit Boost (Su)](#spirit_boost_su)\n  - [Spirit of Life (Su)](#spirit_of_life_su)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)",
   "sections": [
     {
       "id": "shaman_overview",
@@ -18,6 +18,68 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "shaman_class_skills",
+      "title": "Class Skills (Shaman)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Shaman class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "shaman class skills",
+        "shaman"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "shaman_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Shaman)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Hex Mastery (Su) {#hex_mastery_su}",
+      "description": "The Alternative Capstone Ability section of the Shaman class.",
+      "keywords": [
+        "alternative capstone ability",
+        "shaman"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "shaman_spirits",
+      "title": "Spirits (Shaman)",
+      "anchor_heading": "### Spirits {#spirits}",
+      "end_at_heading": "### Shaman Spells {#shaman_spells}",
+      "description": "The Spirits section of the Shaman class.",
+      "keywords": [
+        "spirits",
+        "shaman"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "shaman_shaman_spells",
+      "title": "Shaman Spells (Shaman)",
+      "anchor_heading": "### Shaman Spells {#shaman_spells}",
+      "end_at_heading": "### Spirit Specialization Variant (Optional) {#spirit_specialization_variant_optional}",
+      "description": "The Shaman Spells section of the Shaman class.",
+      "keywords": [
+        "shaman spells",
+        "shaman"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "shaman_spirit_specialization_variant_optional",
+      "title": "Spirit Specialization Variant (Optional) (Shaman)",
+      "anchor_heading": "### Spirit Specialization Variant (Optional) {#spirit_specialization_variant_optional}",
+      "end_at_heading": "#### Shell of Succor (Su) {#shell_of_succor_su}",
+      "description": "The Spirit Specialization Variant (Optional) section of the Shaman class.",
+      "keywords": [
+        "spirit specialization variant (optional)",
+        "shaman"
+      ],
+      "index_anchor": true
     },
     {
       "id": "shaman_weapon_and_armor_proficiency",

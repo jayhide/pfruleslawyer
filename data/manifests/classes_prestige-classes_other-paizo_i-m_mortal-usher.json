@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "mortal_usher_requirements",
+      "title": "Requirements (Mortal Usher)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Mortal Usher prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "mortal usher requirements",
+        "mortal usher"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "mortal_usher_class_skills",
+      "title": "Class Skills (Mortal Usher)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Mortal Usher class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "mortal usher class skills",
+        "mortal usher"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "mortal_usher_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Mortal Usher)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

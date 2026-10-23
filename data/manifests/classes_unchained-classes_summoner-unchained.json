@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/unchained-classes/summoner-unchained/",
   "source_name": "Class: Unchained Summoner",
   "category": "Classes",
-  "toc_content": "Contents\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spellcasting](#spellcasting)\n  + [Eidolon](#eidolon)\n  + [Life Link (Su)](#life_link_su)\n  + [Summon Monster I (Sp)](#summon_monster_i_sp)\n  + [Bond Senses (Su)](#bond_senses_su)\n  + [Shield Ally (Ex)](#shield_ally_ex)\n  + [Maker\u2019s Call (Su)](#maker8217s_call_su)\n  + [Transposition (Su)](#transposition_su)\n  + [Aspect (Su)](#aspect_su)\n  + [Greater Shield Ally (Su)](#greater_shield_ally_su)\n  + [Life Bond (Su)](#life_bond_su)\n  + [Merge Forms (Su)](#merge_forms_su)\n  + [Greater Aspect (Su)](#greater_aspect_su)\n  + [Twin Eidolon (Su)](#twin_eidolon_su)\n* [Alternative Capstone Ability](#alternative_capstone_ability)\n  + [Grand Eidolon (Su)](#grand_eidolon_su)",
+  "toc_content": "Contents\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spellcasting](#spellcasting)\n  + [Eidolon](#eidolon)\n  + [Life Link (Su)](#life_link_su)\n  + [Summon Monster I (Sp)](#summon_monster_i_sp)\n  + [Bond Senses (Su)](#bond_senses_su)\n  + [Shield Ally (Ex)](#shield_ally_ex)\n  + [Maker’s Call (Su)](#maker8217s_call_su)\n  + [Transposition (Su)](#transposition_su)\n  + [Aspect (Su)](#aspect_su)\n  + [Greater Shield Ally (Su)](#greater_shield_ally_su)\n  + [Life Bond (Su)](#life_bond_su)\n  + [Merge Forms (Su)](#merge_forms_su)\n  + [Greater Aspect (Su)](#greater_aspect_su)\n  + [Twin Eidolon (Su)](#twin_eidolon_su)\n* [Alternative Capstone Ability](#alternative_capstone_ability)\n  + [Grand Eidolon (Su)](#grand_eidolon_su)",
   "sections": [
     {
       "id": "unchained_summoner_overview",
@@ -18,6 +18,32 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "unchained_summoner_class_skills",
+      "title": "Class Skills (Unchained Summoner)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Unchained Summoner class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "unchained summoner class skills",
+        "unchained summoner"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "unchained_summoner_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Unchained Summoner)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Grand Eidolon (Su) {#grand_eidolon_su}",
+      "description": "The Alternative Capstone Ability section of the Unchained Summoner class.",
+      "keywords": [
+        "alternative capstone ability",
+        "unchained summoner"
+      ],
+      "index_anchor": true
     },
     {
       "id": "unchained_summoner_weapon_and_armor_proficiency",
@@ -166,8 +192,8 @@
     },
     {
       "id": "unchained_summoner_maker8217s_call_su",
-      "title": "Maker\u2019s Call (Su) (Unchained Summoner)",
-      "anchor_heading": "#### Maker\u2019s Call (Su) {#maker8217s_call_su}",
+      "title": "Maker’s Call (Su) (Unchained Summoner)",
+      "anchor_heading": "#### Maker’s Call (Su) {#maker8217s_call_su}",
       "description": "As a standard action, the summoner calls his eidolon to his side with an effect like dimension door at his caster level. The eidolon appears adjacent to him, the use is wasted if it is out of range, and the ability starts at once per day with another use every four levels after 6th.",
       "keywords": [
         "maker's call",

@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "lion_blade_requirements",
+      "title": "Requirements (Lion Blade)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Lion Blade prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "lion blade requirements",
+        "lion blade"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "lion_blade_class_skills",
+      "title": "Class Skills (Lion Blade)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Lion Blade class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "lion blade class skills",
+        "lion blade"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "lion_blade_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Lion Blade)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "assassin_requirements",
+      "title": "Requirements (Assassin)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Assassin prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "assassin requirements",
+        "assassin"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "assassin_class_skills",
+      "title": "Class Skills (Assassin)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "#### Table: Assassin {#table_assassin}",
+      "description": "Class skills and skill ranks per level of the Assassin class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "assassin class skills",
+        "assassin"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "assassin_table_assassin",
       "title": "Table: Assassin (Assassin)",
       "anchor_heading": "#### Table: Assassin {#table_assassin}",

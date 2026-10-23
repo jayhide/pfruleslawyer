@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/a-b/asavir/",
   "source_name": "Prestige Class: Asavir",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Camaraderie (Ex)](#camaraderie_ex)\n  + [Equine Bond (Ex)](#equine_bond_ex)\n  + [Shaitan\u2019s Blessing (Su)](#shaitan8217s_blessing_su)\n  + [Thunderous Charge (Su)](#thunderous_charge_su)\n  + [Aura of Courage (Su)](#aura_of_courage_su)\n  + [Flank Breaker (Ex)](#flank_breaker_ex)\n  + [Controlled Charge (Ex)](#controlled_charge_ex)\n  + [Djinni\u2019s Blessing (Su)](#djinni8217s_blessing_su)\n  + [Marid\u2019s Blessing (Su)](#marid8217s_blessing_su)\n  + [Trampling Gallop (Ex)](#trampling_gallop_ex)\n  + [All Eyes on Me (Su)](#all_eyes_on_me_su)\n  + [Efreeti\u2019s Blessing (Su)](#efreeti8217s_blessing_su)\n  + [Inspiring Leader (Su)](#inspiring_leader_su)\n  + [Janni\u2019s Blessing (Su)](#janni8217s_blessing_su)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Camaraderie (Ex)](#camaraderie_ex)\n  + [Equine Bond (Ex)](#equine_bond_ex)\n  + [Shaitan’s Blessing (Su)](#shaitan8217s_blessing_su)\n  + [Thunderous Charge (Su)](#thunderous_charge_su)\n  + [Aura of Courage (Su)](#aura_of_courage_su)\n  + [Flank Breaker (Ex)](#flank_breaker_ex)\n  + [Controlled Charge (Ex)](#controlled_charge_ex)\n  + [Djinni’s Blessing (Su)](#djinni8217s_blessing_su)\n  + [Marid’s Blessing (Su)](#marid8217s_blessing_su)\n  + [Trampling Gallop (Ex)](#trampling_gallop_ex)\n  + [All Eyes on Me (Su)](#all_eyes_on_me_su)\n  + [Efreeti’s Blessing (Su)](#efreeti8217s_blessing_su)\n  + [Inspiring Leader (Su)](#inspiring_leader_su)\n  + [Janni’s Blessing (Su)](#janni8217s_blessing_su)",
   "sections": [
     {
       "id": "asavir_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "asavir_requirements",
+      "title": "Requirements (Asavir)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Asavir prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "asavir requirements",
+        "asavir"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "asavir_class_skills",
+      "title": "Class Skills (Asavir)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Asavir class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "asavir class skills",
+        "asavir"
+      ],
+      "index_anchor": false
     },
     {
       "id": "asavir_weapon_and_armor_proficiency",
@@ -70,8 +99,8 @@
     },
     {
       "id": "asavir_shaitan8217s_blessing_su",
-      "title": "Shaitan\u2019s Blessing (Su) (Asavir)",
-      "anchor_heading": "#### Shaitan\u2019s Blessing (Su) {#shaitan8217s_blessing_su}",
+      "title": "Shaitan’s Blessing (Su) (Asavir)",
+      "anchor_heading": "#### Shaitan’s Blessing (Su) {#shaitan8217s_blessing_su}",
       "description": "Grants the asavir's mount a +2 racial bonus on saves against mind-affecting and fear effects, increasing to +4 at 9th level.",
       "keywords": [
         "shaitan's blessing",
@@ -144,8 +173,8 @@
     },
     {
       "id": "asavir_djinni8217s_blessing_su",
-      "title": "Djinni\u2019s Blessing (Su) (Asavir)",
-      "anchor_heading": "#### Djinni\u2019s Blessing (Su) {#djinni8217s_blessing_su}",
+      "title": "Djinni’s Blessing (Su) (Asavir)",
+      "anchor_heading": "#### Djinni’s Blessing (Su) {#djinni8217s_blessing_su}",
       "description": "Increases mount's speed by 10 feet, removes barding movement penalties, and allows carrying a second rider without penalty.",
       "keywords": [
         "djinni's blessing",
@@ -158,8 +187,8 @@
     },
     {
       "id": "asavir_marid8217s_blessing_su",
-      "title": "Marid\u2019s Blessing (Su) (Asavir)",
-      "anchor_heading": "#### Marid\u2019s Blessing (Su) {#marid8217s_blessing_su}",
+      "title": "Marid’s Blessing (Su) (Asavir)",
+      "anchor_heading": "#### Marid’s Blessing (Su) {#marid8217s_blessing_su}",
       "description": "Eliminates concentration checks for riders due to mount movement and grants the mount a +2 racial bonus on Reflex saves.",
       "keywords": [
         "marid's blessing",
@@ -202,8 +231,8 @@
     },
     {
       "id": "asavir_efreeti8217s_blessing_su",
-      "title": "Efreeti\u2019s Blessing (Su) (Asavir)",
-      "anchor_heading": "#### Efreeti\u2019s Blessing (Su) {#efreeti8217s_blessing_su}",
+      "title": "Efreeti’s Blessing (Su) (Asavir)",
+      "anchor_heading": "#### Efreeti’s Blessing (Su) {#efreeti8217s_blessing_su}",
       "description": "Grants the mount fire resistance 5 and adds 1d6 fire damage to its hoof attacks.",
       "keywords": [
         "efreeti's blessing",
@@ -233,8 +262,8 @@
     },
     {
       "id": "asavir_janni8217s_blessing_su",
-      "title": "Janni\u2019s Blessing (Su) (Asavir)",
-      "anchor_heading": "#### Janni\u2019s Blessing (Su) {#janni8217s_blessing_su}",
+      "title": "Janni’s Blessing (Su) (Asavir)",
+      "anchor_heading": "#### Janni’s Blessing (Su) {#janni8217s_blessing_su}",
       "description": "Allows rerolling d20s once per day for both asavir and mount, plus grants +1 luck bonus on all saving throws.",
       "keywords": [
         "janni's blessing",

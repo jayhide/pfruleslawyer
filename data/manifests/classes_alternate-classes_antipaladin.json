@@ -20,6 +20,30 @@
       ]
     },
     {
+      "id": "antipaladin_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Antipaladin)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Tip of the Spear (Su) {#tip_of_the_spear_su}",
+      "description": "The Alternative Capstone Ability section of the Antipaladin class.",
+      "keywords": [
+        "alternative capstone ability",
+        "antipaladin"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "antipaladin_associates",
+      "title": "Associates (Antipaladin)",
+      "anchor_heading": "### Associates {#associates}",
+      "end_at_heading": "## Ex-AntiPaladins {#ex-antipaladins}",
+      "description": "The Associates section of the Antipaladin class.",
+      "keywords": [
+        "associates",
+        "antipaladin"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "antipaladin_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Antipaladin)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

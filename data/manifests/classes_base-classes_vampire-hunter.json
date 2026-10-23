@@ -20,6 +20,56 @@
       ]
     },
     {
+      "id": "vampire_hunter_class_skills",
+      "title": "Class Skills (Vampire Hunter)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Vampire Hunter class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "vampire hunter class skills",
+        "vampire hunter"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "vampire_hunter_favored_class_bonuses",
+      "title": "Favored Class Bonuses (Vampire Hunter)",
+      "anchor_heading": "### Favored Class Bonuses {#favored_class_bonuses}",
+      "end_at_heading": "### Variant Multiclassing {#variant_multiclassing}",
+      "description": "The Favored Class Bonuses section of the Vampire Hunter class.",
+      "keywords": [
+        "favored class bonuses",
+        "vampire hunter"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "vampire_hunter_variant_multiclassing",
+      "title": "Variant Multiclassing (Vampire Hunter)",
+      "anchor_heading": "### Variant Multiclassing {#variant_multiclassing}",
+      "end_at_heading": "### Mythic Vampire Hunter {#mythic_vampire_hunter}",
+      "description": "The Variant Multiclassing section of the Vampire Hunter class.",
+      "keywords": [
+        "variant multiclassing",
+        "vampire hunter"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "vampire_hunter_mythic_vampire_hunter",
+      "title": "Mythic Vampire Hunter (Vampire Hunter)",
+      "anchor_heading": "### Mythic Vampire Hunter {#mythic_vampire_hunter}",
+      "end_at_heading": null,
+      "description": "The Mythic Vampire Hunter section of the Vampire Hunter class.",
+      "keywords": [
+        "mythic vampire hunter",
+        "vampire hunter"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "vampire_hunter_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Vampire Hunter)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

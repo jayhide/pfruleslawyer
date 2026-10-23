@@ -20,6 +20,44 @@
       ]
     },
     {
+      "id": "gunslinger_class_skills",
+      "title": "Class Skills (Gunslinger)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Gunslinger class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "gunslinger class skills",
+        "gunslinger"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "gunslinger_daring_act_dares",
+      "title": "Daring Act & Dares (Gunslinger)",
+      "anchor_heading": "### Daring Act & Dares {#daring_act_dares}",
+      "end_at_heading": "#### Daring Act {#daring_act}",
+      "description": "The Daring Act & Dares section of the Gunslinger class.",
+      "keywords": [
+        "daring act & dares",
+        "gunslinger"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "gunslinger_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Gunslinger)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Personal Armory (Ex) {#personal_armory_ex}",
+      "description": "The Alternative Capstone Ability section of the Gunslinger class.",
+      "keywords": [
+        "alternative capstone ability",
+        "gunslinger"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "gunslinger_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Gunslinger)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

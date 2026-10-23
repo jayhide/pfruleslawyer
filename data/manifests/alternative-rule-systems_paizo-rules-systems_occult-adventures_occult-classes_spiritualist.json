@@ -20,6 +20,68 @@
       ]
     },
     {
+      "id": "spiritualist_class_skills",
+      "title": "Class Skills (Spiritualist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Spiritualist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "spiritualist class skills",
+        "spiritualist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "spiritualist_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Spiritualist)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Potent Phantom (Su) {#potent_phantom_su}",
+      "description": "The Alternative Capstone Ability section of the Spiritualist class.",
+      "keywords": [
+        "alternative capstone ability",
+        "spiritualist"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "spiritualist_phantoms",
+      "title": "Phantoms (Spiritualist)",
+      "anchor_heading": "### Phantoms {#phantoms}",
+      "end_at_heading": "#### Class Level {#class_level}",
+      "description": "The Phantoms section of the Spiritualist class.",
+      "keywords": [
+        "phantoms",
+        "spiritualist"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "spiritualist_phantom_statistics",
+      "title": "Phantom Statistics (Spiritualist)",
+      "anchor_heading": "### Phantom Statistics {#phantom_statistics}",
+      "end_at_heading": "#### Full Manifestation Forms {#full_manifestation_forms}",
+      "description": "The Phantom Statistics section of the Spiritualist class.",
+      "keywords": [
+        "phantom statistics",
+        "spiritualist"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "spiritualist_emotional_focus",
+      "title": "Emotional Focus (Spiritualist)",
+      "anchor_heading": "### Emotional Focus {#emotional_focus}",
+      "end_at_heading": null,
+      "description": "The Emotional Focus section of the Spiritualist class.",
+      "keywords": [
+        "emotional focus",
+        "spiritualist"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "spiritualist_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Spiritualist)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
@@ -572,7 +634,7 @@
       "id": "spiritualist_full_manifestation_forms",
       "title": "Full Manifestation Forms (Spiritualist)",
       "anchor_heading": "#### Full Manifestation Forms {#full_manifestation_forms}",
-      "description": "Each time she fully manifests the phantom, the spiritualist chooses ectoplasmic or incorporeal form, which modifies its base statistics. Ectoplasmic form grants damage reduction (5/slashing, then 5/magic at 5th, 10/magic at 10th, 15/magic at 15th, DR 15/\u2014 at 20th).",
+      "description": "Each time she fully manifests the phantom, the spiritualist chooses ectoplasmic or incorporeal form, which modifies its base statistics. Ectoplasmic form grants damage reduction (5/slashing, then 5/magic at 5th, 10/magic at 10th, 15/magic at 15th, DR 15/— at 20th).",
       "keywords": [
         "full manifestation forms",
         "ectoplasmic form",
@@ -581,7 +643,7 @@
         "DR 5/slashing",
         "DR 5/magic",
         "DR 10/magic",
-        "DR 15/\u2014",
+        "DR 15/—",
         "Table 1-11 manifested phantom statistics",
         "choose manifestation form"
       ]

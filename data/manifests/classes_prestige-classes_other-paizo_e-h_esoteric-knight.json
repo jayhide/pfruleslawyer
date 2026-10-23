@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/e-h/esoteric-knight/",
   "source_name": "Prestige Class: Esoteric Knight",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spells per Day](#spells_per_day)\n  + [Martial Esoterica](#martial_esoterica)\n  + [Psychic Esoterica](#psychic_esoterica)\n  + [Battle Mind (Su)](#battle_mind_su)\n  + [Confounding Projection (Su)](#confounding_projection_su)\n  + [Eldritch Armor (Su)](#eldritch_armor_su)\n  + [Eldritch Weapon (Su)](#eldritch_weapon_su)\n  + [Phantom\u2019s Armory (Su)](#phantoms_armory_su)\n  + [Shadow Projection (Su)](#shadow_projection_su)\n  + [Step through Reality (Sp)](#step_through_reality_sp)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Spells per Day](#spells_per_day)\n  + [Martial Esoterica](#martial_esoterica)\n  + [Psychic Esoterica](#psychic_esoterica)\n  + [Battle Mind (Su)](#battle_mind_su)\n  + [Confounding Projection (Su)](#confounding_projection_su)\n  + [Eldritch Armor (Su)](#eldritch_armor_su)\n  + [Eldritch Weapon (Su)](#eldritch_weapon_su)\n  + [Phantom’s Armory (Su)](#phantoms_armory_su)\n  + [Shadow Projection (Su)](#shadow_projection_su)\n  + [Step through Reality (Sp)](#step_through_reality_sp)",
   "sections": [
     {
       "id": "esoteric_knight_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "esoteric_knight_requirements",
+      "title": "Requirements (Esoteric Knight)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Esoteric Knight prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "esoteric knight requirements",
+        "esoteric knight"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "esoteric_knight_class_skills",
+      "title": "Class Skills (Esoteric Knight)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Esoteric Knight class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "esoteric knight class skills",
+        "esoteric knight"
+      ],
+      "index_anchor": false
     },
     {
       "id": "esoteric_knight_weapon_and_armor_proficiency",
@@ -163,8 +192,8 @@
     },
     {
       "id": "esoteric_knight_phantoms_armory_su",
-      "title": "Phantom\u2019s Armory (Su) (Esoteric Knight)",
-      "anchor_heading": "#### Phantom\u2019s Armory (Su) {#phantoms_armory_su}",
+      "title": "Phantom’s Armory (Su) (Esoteric Knight)",
+      "anchor_heading": "#### Phantom’s Armory (Su) {#phantoms_armory_su}",
       "description": "Makes attacks and armor function as ghost touch for 1 minute, affecting both weapon attacks and kinetic blasts.",
       "keywords": [
         "phantom's armory",

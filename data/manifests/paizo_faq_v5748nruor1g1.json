@@ -10,15 +10,12 @@
       "description": "No, the +6 replaces the normal +4 Strength bonus of the alchemist\u2019s Strength mutagen. This will be updated in a future printing ofUltimate Combatas...",
       "keywords": [
         "alchemist",
-        "strength",
-        "bonus",
-        "rage",
-        "mutagen",
-        "ability",
-        "ragechemist",
-        "archetype",
-        "page",
-        "addition"
+        "strength bonus",
+        "rage mutagen ability",
+        "ragechemist archetype",
+        "addition",
+        "normal bonus",
+        "strength mutagen"
       ]
     },
     {
@@ -27,16 +24,10 @@
       "anchor_heading": "## Barbarian--Totem Warrior: Does this APG archetype allow you to take more than one type of totem rage powers?",
       "description": "No, the line inUltimate Combatis in error; a barbarian cannot select from more than one group of totem rage powers.This error will be corrected in...",
       "keywords": [
-        "barbarian",
-        "totem",
-        "warrior",
-        "apg",
-        "archetype",
-        "allow",
-        "take",
-        "more",
-        "than",
-        "one"
+        "barbarian--totem warrior",
+        "totem warrior",
+        "apg archetype",
+        "totem rage powers"
       ]
     },
     {
@@ -45,16 +36,13 @@
       "anchor_heading": "## Dead Shot: When it says you make the number of attack rolls based on your base attack bonus, would that also include extra attacks from things like haste or Rapid Shot?",
       "description": "No, dead shot only includes attacks from base attack bonus (so two attack rolls at 7th, three at 11th, four at 16th). Dead shot is meant more of a...",
       "keywords": [
-        "dead",
-        "shot",
-        "says",
-        "make",
+        "dead shot",
         "number",
-        "attack",
-        "rolls",
-        "based",
-        "base",
-        "attack"
+        "attack rolls",
+        "base attack bonus",
+        "extra attacks",
+        "haste",
+        "rapid shot"
       ]
     },
     {
@@ -63,16 +51,12 @@
       "anchor_heading": "## Dragon Totem Resilience: Dragon totem resilience says that I get energy resistance equal to twice my barbarian DR, but then it says \u201cThis DR increases by 2 for each dragon totem rage power she possesses\u201d. From the context, it seems like it meant that the energy resistance increases. Which one is right?",
       "description": "It should say that the energy resistance increases by 2 for each dragon totem rage power. This will be reflected in the next errata",
       "keywords": [
-        "dragon",
-        "totem",
-        "resilience",
-        "dragon",
-        "totem",
-        "resilience",
-        "says",
-        "get",
-        "energy",
-        "resistance"
+        "dragon totem resilience",
+        "energy resistance",
+        "barbarian dr",
+        "dr",
+        "dragon totem rage power",
+        "context"
       ]
     },
     {
@@ -82,15 +66,12 @@
       "description": "Ultimate Magicis correct.\n\nUpdate: Page 52, in the first column, in the Inquisitions section, in the second paragraph, replace the first two senten...",
       "keywords": [
         "inquisitor",
-        "ultimate",
-        "magicstates",
-        "any",
-        "domain",
-        "using",
-        "class",
-        "take",
+        "ultimate magicstates",
+        "domain class",
         "inquisitions",
-        "whileultimate"
+        "combatstates",
+        "inquisitors",
+        "source"
       ]
     },
     {
@@ -99,15 +80,12 @@
       "anchor_heading": "## Monk, Martial Artist: How can I use abundant step if this archetype replaces my ki pool?",
       "description": "The archetype should have replaced all ki-based abilities, but abundant step was left in by accident. The archetype should also replace abundant st...",
       "keywords": [
+        "monk, martial artist",
         "monk",
-        "martial",
-        "artist",
-        "use",
-        "abundant",
-        "step",
+        "martial artist",
+        "abundant step",
         "archetype",
-        "replaces",
-        "pool"
+        "ki pool"
       ]
     },
     {
@@ -116,16 +94,14 @@
       "anchor_heading": "## Magus, Kensai: Many of the kensai\u2019s abilities refer to \u201chis chosen weapon.\u201d Is that the \u201csingle martial or exotic melee weapon of his choice\u201d from the Weapon and Armor Proficiency ability? If it isn\u2019t, how do I decide what his chosen weapon actually is?",
       "description": "The chosen weapon does indeed refer to the single martial or exotic melee weapon he chose.",
       "keywords": [
+        "magus, kensai",
         "magus",
         "kensai",
-        "many",
-        "kensai",
-        "abilities",
-        "refer",
-        "chosen",
-        "weapon",
-        "single",
-        "martial"
+        "kensai abilities",
+        "chosen weapon",
+        "single martial exotic melee weapon",
+        "choice",
+        "weapon armor proficiency ability"
       ]
     },
     {
@@ -134,16 +110,12 @@
       "anchor_heading": "## Magus, Myrmidarch: Do my weapon training and armor training abilities stack if I multiclass into fighter?",
       "description": "Yes.Armor training requires more explanation as to how they stack:Fighter armor training 1 (gained at 3rd level) also gives a fighter the ability t...",
       "keywords": [
+        "magus, myrmidarch",
         "magus",
         "myrmidarch",
-        "weapon",
-        "training",
-        "armor",
-        "training",
-        "abilities",
-        "stack",
-        "multiclass",
-        "into"
+        "weapon training",
+        "armor training abilities",
+        "fighter"
       ]
     },
     {
@@ -152,16 +124,12 @@
       "anchor_heading": "## Monk, Sohei: Can a sohei use flurry of blows while wearing light armor?",
       "description": "Yes (but not medium or heavy armor). However, a sohei does not gain his monk AC bonus class feature when wearing armor.\n\nThe next printing ofUltima...",
       "keywords": [
+        "monk, sohei",
         "monk",
         "sohei",
-        "sohei",
-        "use",
-        "flurry",
+        "sohei use flurry",
         "blows",
-        "while",
-        "wearing",
-        "light",
-        "armor"
+        "light armor"
       ]
     },
     {
@@ -170,16 +138,15 @@
       "anchor_heading": "## Monk, Tetori: This archetype has three bonus feats that do not exist: Crushing Embrace, Twin Lock, anh Backbreaker. What feats should replace those missing feats?",
       "description": "Update: Page 16, change \"2nd level--Crushing Embrace\" to \"2nd level--Stunning Pin\"; change \"10th level--Twin Lock\" to \"10th-level--Pinning Knockout...",
       "keywords": [
+        "monk, tetori",
         "monk",
         "tetori",
         "archetype",
-        "three",
-        "bonus",
-        "feats",
-        "not",
-        "exist",
-        "crushing",
-        "embrace"
+        "bonus feats",
+        "embrace",
+        "twin lock",
+        "anh backbreaker",
+        "missing feats"
       ]
     },
     {
@@ -188,16 +155,12 @@
       "anchor_heading": "## Ranger, Wild Stalker: How can I have the rage powers ability and the wild talents ability if they both replace favored enemy?",
       "description": "The rage powers ability and the wild talents ability should be considered one single ability granted by the archetype and replacing the 2nd, 3rd, 4...",
       "keywords": [
+        "ranger, wild stalker",
         "ranger",
-        "wild",
-        "stalker",
-        "rage",
-        "powers",
-        "ability",
-        "wild",
-        "talents",
-        "ability",
-        "they"
+        "wild stalker",
+        "rage powers ability",
+        "wild talents ability",
+        "favored enemy"
       ]
     },
     {
@@ -206,16 +169,13 @@
       "anchor_heading": "## Boar Style: Boar Style seems to deal 2d6 bleed damage, which by the normal rules of bleed damage would apply each round, but then Boar Shred, which requires Boar Style and a much higher level, deals 1d6 bleed damage and specifies that it happens on each round. Did Boar Style mean something else?",
       "description": "Yes, Boar Style means to say that it deals 2d6 additional damage once when you hit a foe twice, similar to the rend ability, and then Boar Shred ac...",
       "keywords": [
-        "boar",
-        "style",
-        "boar",
-        "style",
-        "seems",
-        "deal",
-        "2d6",
-        "bleed",
-        "damage",
-        "normal"
+        "boar style",
+        "bleed damage",
+        "normal rules",
+        "round",
+        "boar shred",
+        "higher level",
+        "specifies"
       ]
     },
     {
@@ -224,10 +184,8 @@
       "anchor_heading": "## Channeled Revival: What is the range of this ability?",
       "description": "It uses the range of your channel energy ability.",
       "keywords": [
-        "channeled",
-        "revival",
-        "range",
-        "ability"
+        "channeled revival",
+        "range"
       ]
     },
     {
@@ -236,16 +194,12 @@
       "anchor_heading": "## Channeling Scourge: This feat has Inquisitor channel energy class feature as a prerequisite, but I see no inquisitor archetype that grants the channel energy class feature. How can an inquisitor take this feat?",
       "description": "The feat is for inquisitors that multiclass with a class that does have that class feature.\n\nUpdate: Page 92, In the first column, in the Channelin...",
       "keywords": [
-        "channeling",
-        "scourge",
-        "feat",
-        "inquisitor",
-        "channel",
-        "energy",
-        "class",
-        "feature",
+        "channeling scourge",
+        "inquisitor channel energy class feature",
         "prerequisite",
-        "but"
+        "inquisitor archetype",
+        "channel energy class feature",
+        "inquisitor"
       ]
     },
     {
@@ -254,16 +208,10 @@
       "anchor_heading": "## Dragon Ferocity and Tiger Claws: These feats both tell me to add 1/2 my Strength bonus to damage. How does that affect my damage? Does that reduce down to 1/2?",
       "description": "No, Dragon Ferocity should read \"While using Dragon Style, increase your Strength bonus on unarmed strike damage rolls by an additional one-half yo...",
       "keywords": [
-        "dragon",
-        "ferocity",
-        "tiger",
-        "claws",
-        "these",
-        "feats",
-        "both",
-        "tell",
-        "add",
-        "strength"
+        "dragon ferocity and tiger claws",
+        "dragon ferocity",
+        "tiger claws",
+        "strength bonus"
       ]
     },
     {
@@ -272,16 +220,11 @@
       "anchor_heading": "## Feral Combat Training: What does \u201cwith\u201d in the Special line for this feat mean for monks making a flurry of blows?",
       "description": "Normally a monk who has natural attacks (such as a lizardfolk monk with claw attacks) cannot use those natural attacks as part of a flurry of blows...",
       "keywords": [
-        "feral",
-        "combat",
-        "training",
-        "special",
-        "line",
-        "feat",
-        "mean",
+        "feral combat training",
+        "special line",
         "monks",
-        "making",
-        "flurry"
+        "flurry",
+        "blows"
       ]
     },
     {
@@ -290,16 +233,8 @@
       "anchor_heading": "## Prone Shooter: What does this feat do? It says that you do not take a penalty for shooting while prone, but there is no such penalty.",
       "description": "You are of course correct here. As currently written, the feat does not function as intended. To fix this issue, make the following changes.\n\nRemov...",
       "keywords": [
-        "prone",
-        "shooter",
-        "feat",
-        "says",
-        "not",
-        "take",
-        "penalty",
-        "shooting",
-        "while",
-        "prone"
+        "prone shooter",
+        "penalty"
       ]
     },
     {
@@ -308,16 +243,12 @@
       "anchor_heading": "## Snap Shot: Can a character with Snap Shot (page 119) and Combat Reflexes make multiple attacks of opportunity with a ranged weapon, assuming that loading the ranged weapon is a free action?",
       "description": "Yes. As long as you can reload your weapon with a free action you can reload your weapon as part of the ranged attack attack of opportunity you are...",
       "keywords": [
-        "snap",
-        "shot",
-        "character",
-        "snap",
-        "shot",
-        "page",
-        "119",
-        "combat",
-        "reflexes",
-        "make"
+        "snap shot",
+        "combat reflexes",
+        "multiple attacks",
+        "opportunity",
+        "ranged weapon",
+        "free action"
       ]
     },
     {
@@ -326,16 +257,9 @@
       "anchor_heading": "## Vicious Stomp: How does this interact with Greater Trip? Do you get two AOOs or just one?",
       "description": "Using these feats together provokes two AOOs, because the two AOO-triggering acts are similar, but different.Greater Trip gives you an AOO when you...",
       "keywords": [
-        "vicious",
-        "stomp",
-        "interact",
-        "greater",
-        "trip",
-        "get",
-        "two",
-        "aoos",
-        "just",
-        "one"
+        "vicious stomp",
+        "greater trip",
+        "aoos"
       ]
     },
     {
@@ -344,16 +268,15 @@
       "anchor_heading": "## Advanced Firearms and Rapid Reload: How does Rapid Reload work with advanced firearms? It seems like I can reload an early firearm with alchemical cartridges and Rapid Reload faster than an advanced firearm. Are advanced firearms meant to receive an additional reload reduction for using metal cartridges? Are they meant to work differently with Rapid Reload than early firearms?",
       "description": "Advanced firearms do not receive an additional reload reduction for using metal cartridges; their reload speed is the one listed in the chart, and...",
       "keywords": [
-        "advanced",
-        "firearms",
-        "rapid",
-        "reload",
-        "rapid",
-        "reload",
-        "work",
-        "advanced",
-        "firearms",
-        "seems"
+        "advanced firearms and rapid reload",
+        "advanced firearms",
+        "rapid reload",
+        "early firearm",
+        "alchemical cartridges",
+        "advanced firearm",
+        "additional reload reduction",
+        "metal cartridges",
+        "early firearms"
       ]
     },
     {
@@ -362,16 +285,11 @@
       "anchor_heading": "## Double-Barreled Musket: Is the range increment for a double-barreled musket 10 feet? A single-barreled musket's range increment is 40 feet.",
       "description": "\"10 feet\" is an error, and will be fixed in the next printing ofUltimate Combat. The correct range increment is \"40 feet.\"",
       "keywords": [
-        "double",
-        "barreled",
-        "musket",
-        "range",
-        "increment",
-        "double",
-        "barreled",
-        "musket",
-        "feet",
-        "single"
+        "double-barreled musket",
+        "double barreled musket",
+        "range increment",
+        "single barreled musket range increment",
+        "feet"
       ]
     },
     {
@@ -380,16 +298,18 @@
       "anchor_heading": "## Double-barreled Muskets and other Double-Barreled Weapons: In the third printing of Ultimate Combat, double-barreled musket\u2019s wording received an erratum to clarify, but not double-barreled pistol or shotgun, which have similar wording. Should they also use the double-barreled musket\u2019s erratum?",
       "description": "Yes, all three should use the new wording from double-barreled musket.",
       "keywords": [
-        "double",
-        "barreled",
-        "muskets",
-        "other",
-        "double",
-        "barreled",
-        "weapons",
-        "third",
+        "double-barreled muskets and other double-barreled weapons",
+        "double-barreled muskets",
+        "other double-barreled weapons",
+        "double barreled muskets",
+        "double barreled weapons",
         "printing",
-        "ultimate"
+        "ultimate combat",
+        "double barreled musket wording",
+        "erratum",
+        "double barreled pistol",
+        "shotgun",
+        "similar wording"
       ]
     },
     {
@@ -399,13 +319,8 @@
       "description": "You cannot misfire on a critical hit confirmation roll. If you roll a misfire when attempting to confirm a critical hit, just treat it as a normal...",
       "keywords": [
         "firearms",
-        "roll",
         "misfire",
-        "attempting",
-        "confirm",
-        "critical",
-        "hit",
-        "happens"
+        "critical hit"
       ]
     },
     {
@@ -414,16 +329,10 @@
       "anchor_heading": "## Monk Weapons: If a weapon is specified as a monk weapon, does that mean that monks are automatically proficient with that weapon?",
       "description": "No. It means that they can use this weapon while using flurry of blows. It does not mean that it is added to the list of weapons that a monk is pro...",
       "keywords": [
-        "monk",
-        "weapons",
+        "monk weapons",
         "weapon",
-        "specified",
-        "monk",
-        "weapon",
-        "mean",
-        "monks",
-        "automatically",
-        "proficient"
+        "monk weapon",
+        "monks"
       ]
     },
     {
@@ -432,16 +341,10 @@
       "anchor_heading": "## Inappropriately Sized Firearms: Does this rule (page 136) allow a Medium or smaller creature to use larger firearms of any size?",
       "description": "The text of the rule is,\"The size of a firearm never affects how many hands you need to use to shoot it.\"The intent of that rule was to prevent a M...",
       "keywords": [
-        "inappropriately",
-        "sized",
-        "firearms",
-        "rule",
-        "page",
-        "136",
-        "allow",
-        "medium",
-        "smaller",
-        "creature"
+        "inappropriately sized firearms",
+        "medium smaller creature",
+        "larger firearms",
+        "size"
       ]
     },
     {
@@ -450,16 +353,8 @@
       "anchor_heading": "## Scorpion Whips: How do scorpion whips work? There are several published sources of scorpion whips, and they seem inconsistent.",
       "description": "Change the last sentence in the Ultimate Combat scorpion whip's description to say \"If you are proficient with both scorpion whips and whips, you c...",
       "keywords": [
-        "scorpion",
-        "whips",
-        "scorpion",
-        "whips",
-        "work",
-        "there",
-        "several",
-        "published",
-        "sources",
-        "scorpion"
+        "scorpion whips",
+        "published sources"
       ]
     },
     {
@@ -469,15 +364,12 @@
       "description": "Treat these weapons as 1/2 lb weapons for the purpose of creating a mithral version of the weapon.",
       "keywords": [
         "weapons",
-        "there",
-        "melee",
-        "weapons",
-        "inultimate",
-        "combat",
-        "pages",
-        "131",
-        "132",
-        "weight"
+        "combat(pages",
+        "weight",
+        "metal",
+        "kerambit",
+        "cost",
+        "mithral versions"
       ]
     }
   ],

@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/base-classes/shifter/",
   "source_name": "Class: Shifter",
   "category": "Classes",
-  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Bonus Languages](#bonus_languages)\n  - [Shifter Aspect (Su)](#shifter_aspect_su)\n  - [Shifter Claws (Su)](#shifter_claws_su)\n  - [Wild Empathy (Ex)](#wild_empathy_ex)\n  - [Defensive Instinct (Ex)](#defensive_instinct_ex)\n  - [Track (Ex)](#track_ex)\n  - [Woodland Stride (Ex)](#woodland_stride_ex)\n  - [Wild Shape (Su)](#wild_shape_su)\n  - [Trackless Step (Ex)](#trackless_step_ex)\n  - [Shifter\u2019s Fury (Ex)](#shifters_fury_ex)\n  - [Chimeric Aspect (Su)](#chimeric_aspect_su)\n  - [Greater Chimeric Aspect (Su)](#greater_chimeric_aspect_su)\n  - [A Thousand Faces (Ex)](#a_thousand_faces_ex)\n  - [Timeless Body (Ex)](#timeless_body_ex)\n  - [Final Aspect (Su)](#final_aspect_su)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Flexible Form (Su)](#flexible_form_su)\n+ [Aspects](#aspects)\n  - [Bat](#bat)\n  - [Bear](#bear)\n  - [Boar](#boar)\n  - [Bull](#bull)\n  - [Crocodile](#crocodile)\n  - [Deinonychus](#deinonychus)\n  - [Dolphin](#dolphin)\n  - [Dragonfly](#dragonfly)\n  - [Electric Eel](#electric_eel)\n  - [Elephant](#elephant)\n  - [Falcon](#falcon)\n  - [Frog](#frog)\n  - [Giant Wasp](#giant_wasp)\n  - [Horse](#horse)\n  - [Lion](#lion)\n  - [Lizard](#lizard)\n  - [Mantis](#mantis)\n  - [Monkey](#monkey)\n  - [Mouse](#mouse)\n  - [Octopus](#octopus)\n  - [Owl](#owl)\n  - [Peafowl](#peafowl)\n  - [Scorpion](#scorpion)\n  - [Snake](#snake)\n  - [Snapping Turtle](#snapping_turtle)\n  - [Spider](#spider)\n  - [Stag](#stag)\n  - [Tiger](#tiger)\n  - [Wolf](#wolf)\n  - [Wolverine](#wolverine)\n* [Ex-Shifters](#ex-shifters)\n* [Favored Class Options](#favored_class_options)",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Bonus Languages](#bonus_languages)\n  - [Shifter Aspect (Su)](#shifter_aspect_su)\n  - [Shifter Claws (Su)](#shifter_claws_su)\n  - [Wild Empathy (Ex)](#wild_empathy_ex)\n  - [Defensive Instinct (Ex)](#defensive_instinct_ex)\n  - [Track (Ex)](#track_ex)\n  - [Woodland Stride (Ex)](#woodland_stride_ex)\n  - [Wild Shape (Su)](#wild_shape_su)\n  - [Trackless Step (Ex)](#trackless_step_ex)\n  - [Shifter’s Fury (Ex)](#shifters_fury_ex)\n  - [Chimeric Aspect (Su)](#chimeric_aspect_su)\n  - [Greater Chimeric Aspect (Su)](#greater_chimeric_aspect_su)\n  - [A Thousand Faces (Ex)](#a_thousand_faces_ex)\n  - [Timeless Body (Ex)](#timeless_body_ex)\n  - [Final Aspect (Su)](#final_aspect_su)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Flexible Form (Su)](#flexible_form_su)\n+ [Aspects](#aspects)\n  - [Bat](#bat)\n  - [Bear](#bear)\n  - [Boar](#boar)\n  - [Bull](#bull)\n  - [Crocodile](#crocodile)\n  - [Deinonychus](#deinonychus)\n  - [Dolphin](#dolphin)\n  - [Dragonfly](#dragonfly)\n  - [Electric Eel](#electric_eel)\n  - [Elephant](#elephant)\n  - [Falcon](#falcon)\n  - [Frog](#frog)\n  - [Giant Wasp](#giant_wasp)\n  - [Horse](#horse)\n  - [Lion](#lion)\n  - [Lizard](#lizard)\n  - [Mantis](#mantis)\n  - [Monkey](#monkey)\n  - [Mouse](#mouse)\n  - [Octopus](#octopus)\n  - [Owl](#owl)\n  - [Peafowl](#peafowl)\n  - [Scorpion](#scorpion)\n  - [Snake](#snake)\n  - [Snapping Turtle](#snapping_turtle)\n  - [Spider](#spider)\n  - [Stag](#stag)\n  - [Tiger](#tiger)\n  - [Wolf](#wolf)\n  - [Wolverine](#wolverine)\n* [Ex-Shifters](#ex-shifters)\n* [Favored Class Options](#favored_class_options)",
   "sections": [
     {
       "id": "shifter_overview",
@@ -18,6 +18,44 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "shifter_class_skills",
+      "title": "Class Skills (Shifter)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Shifter class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "shifter class skills",
+        "shifter"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "shifter_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Shifter)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Flexible Form (Su) {#flexible_form_su}",
+      "description": "The Alternative Capstone Ability section of the Shifter class.",
+      "keywords": [
+        "alternative capstone ability",
+        "shifter"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "shifter_aspects",
+      "title": "Aspects (Shifter)",
+      "anchor_heading": "### Aspects {#aspects}",
+      "end_at_heading": "#### Bat {#bat}",
+      "description": "The Aspects section of the Shifter class.",
+      "keywords": [
+        "aspects",
+        "shifter"
+      ],
+      "index_anchor": true
     },
     {
       "id": "shifter_weapon_and_armor_proficiency",
@@ -168,8 +206,8 @@
     },
     {
       "id": "shifter_shifters_fury_ex",
-      "title": "Shifter\u2019s Fury (Ex) (Shifter)",
-      "anchor_heading": "#### Shifter\u2019s Fury (Ex) {#shifters_fury_ex}",
+      "title": "Shifter’s Fury (Ex) (Shifter)",
+      "anchor_heading": "#### Shifter’s Fury (Ex) {#shifters_fury_ex}",
       "description": "Allows iterative attacks with a single natural weapon while treating other natural attacks as secondary attacks.",
       "keywords": [
         "shifter's fury",

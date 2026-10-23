@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "noble_scion_requirements",
+      "title": "Requirements (Noble Scion)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Noble Scion prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "noble scion requirements",
+        "noble scion"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "noble_scion_class_skills",
+      "title": "Class Skills (Noble Scion)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Noble Scion class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "noble scion class skills",
+        "noble scion"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "noble_scion_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Noble Scion)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
@@ -37,7 +66,7 @@
       "id": "noble_scion_affluent_ex",
       "title": "Affluent ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) (Noble Scion)",
       "anchor_heading": "#### Affluent ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) {#affluent_ex}",
-      "description": "Provides a regular stipend of gold pieces equal to 750 \u00d7 class level at each level gained.",
+      "description": "Provides a regular stipend of gold pieces equal to 750 × class level at each level gained.",
       "keywords": [
         "affluent",
         "stipend",

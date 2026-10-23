@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "alchemist_class_skills",
+      "title": "Class Skills (Alchemist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Alchemist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "alchemist class skills",
+        "alchemist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "alchemist_spontaneous_alchemy_optional_rules",
+      "title": "Spontaneous Alchemy Optional Rules (Alchemist)",
+      "anchor_heading": "### Spontaneous Alchemy Optional Rules {#spontaneous_alchemy_optional_rules}",
+      "end_at_heading": null,
+      "description": "The Spontaneous Alchemy Optional Rules section of the Alchemist class.",
+      "keywords": [
+        "spontaneous alchemy optional rules",
+        "alchemist"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "alchemist_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Alchemist)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

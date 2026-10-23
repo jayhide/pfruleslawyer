@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "runeguard_requirements",
+      "title": "Requirements (Runeguard)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Runeguard prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "runeguard requirements",
+        "runeguard"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "runeguard_class_skills",
+      "title": "Class Skills (Runeguard)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Runeguard class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "runeguard class skills",
+        "runeguard"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "runeguard_rune_magic",
       "title": "Rune Magic (Runeguard)",
       "anchor_heading": "#### Rune Magic {#rune_magic}",

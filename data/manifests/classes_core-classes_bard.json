@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "bard_class_skills",
+      "title": "Class Skills (Bard)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Bard class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "bard class skills",
+        "bard"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "bard_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Bard)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Adoring Fan (Su) {#adoring_fan_su}",
+      "description": "The Alternative Capstone Ability section of the Bard class.",
+      "keywords": [
+        "alternative capstone ability",
+        "bard"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "bard_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Bard)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

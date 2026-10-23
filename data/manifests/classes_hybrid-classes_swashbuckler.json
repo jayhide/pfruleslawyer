@@ -20,6 +20,32 @@
       ]
     },
     {
+      "id": "swashbuckler_class_skills",
+      "title": "Class Skills (Swashbuckler)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Swashbuckler class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "swashbuckler class skills",
+        "swashbuckler"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "swashbuckler_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Swashbuckler)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Incredible Luck (Ex) {#incredible_luck_ex}",
+      "description": "The Alternative Capstone Ability section of the Swashbuckler class.",
+      "keywords": [
+        "alternative capstone ability",
+        "swashbuckler"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "swashbuckler_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Swashbuckler)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

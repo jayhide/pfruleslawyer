@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/e-h/heritor-knight/",
   "source_name": "Prestige Class: Heritor Knight",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Skill and Heart as One (Ex)](#skill_and_heart_as_one_ex)\n  + [Savior of the Swallowed (Ex)](#savior_of_the_swallowed_ex)\n  + [Heritor\u2019s Honor (Su)](#heritors_honor_su)\n  + [Witches\u2019 Woe (Sp, Su)](#witches_woe_sp_su)\n  + [Skyreaver (Su)](#skyreaver_su)\n  + [Wraithwall (Su)](#wraithwall_su)\n  + [Mohrgbreaker (Su)](#mohrgbreaker_su)\n  + [Mighty Strike (Ex)](#mighty_strike_ex)\n  + [Reforged Heart (Su/Sp)](#reforged_heart_susp)\n  + [Image of Divinity (Su)](#image_of_divinity_su)\n  + [Redeemer of Undeath (Su)](#redeemer_of_undeath_su)\n  + [Freed by Blood (Su)](#freed_by_blood_su)\n  + [Sky Stride (Su)](#sky_stride_su)\n  + [Unveiling Mistress (Su)](#unveiling_mistress_su)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Skill and Heart as One (Ex)](#skill_and_heart_as_one_ex)\n  + [Savior of the Swallowed (Ex)](#savior_of_the_swallowed_ex)\n  + [Heritor’s Honor (Su)](#heritors_honor_su)\n  + [Witches’ Woe (Sp, Su)](#witches_woe_sp_su)\n  + [Skyreaver (Su)](#skyreaver_su)\n  + [Wraithwall (Su)](#wraithwall_su)\n  + [Mohrgbreaker (Su)](#mohrgbreaker_su)\n  + [Mighty Strike (Ex)](#mighty_strike_ex)\n  + [Reforged Heart (Su/Sp)](#reforged_heart_susp)\n  + [Image of Divinity (Su)](#image_of_divinity_su)\n  + [Redeemer of Undeath (Su)](#redeemer_of_undeath_su)\n  + [Freed by Blood (Su)](#freed_by_blood_su)\n  + [Sky Stride (Su)](#sky_stride_su)\n  + [Unveiling Mistress (Su)](#unveiling_mistress_su)",
   "sections": [
     {
       "id": "heritor_knight_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "heritor_knight_requirements",
+      "title": "Requirements (Heritor Knight)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Heritor Knight prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "heritor knight requirements",
+        "heritor knight"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "heritor_knight_class_skills",
+      "title": "Class Skills (Heritor Knight)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Heritor Knight class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "heritor knight class skills",
+        "heritor knight"
+      ],
+      "index_anchor": false
     },
     {
       "id": "heritor_knight_skill_and_heart_as_one_ex",
@@ -51,8 +80,8 @@
     },
     {
       "id": "heritor_knight_heritors_honor_su",
-      "title": "Heritor\u2019s Honor (Su) (Heritor Knight)",
-      "anchor_heading": "#### Heritor\u2019s Honor (Su) {#heritors_honor_su}",
+      "title": "Heritor’s Honor (Su) (Heritor Knight)",
+      "anchor_heading": "#### Heritor’s Honor (Su) {#heritors_honor_su}",
       "description": "Gains a bonus on Will saves equal to Charisma modifier.",
       "keywords": [
         "heritor's honor",
@@ -64,8 +93,8 @@
     },
     {
       "id": "heritor_knight_witches_woe_sp_su",
-      "title": "Witches\u2019 Woe (Sp, Su) (Heritor Knight)",
-      "anchor_heading": "#### Witches\u2019 Woe (Sp, Su) {#witches_woe_sp_su}",
+      "title": "Witches’ Woe (Sp, Su) (Heritor Knight)",
+      "anchor_heading": "#### Witches’ Woe (Sp, Su) {#witches_woe_sp_su}",
       "description": "Gains bonus to saves against hexes and curses, plus daily remove curse spell-like ability.",
       "keywords": [
         "witches' woe",

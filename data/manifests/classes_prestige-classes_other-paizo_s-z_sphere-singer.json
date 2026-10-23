@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "sphere_singer_requirements",
+      "title": "Requirements (Sphere Singer)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Sphere Singer prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "sphere singer requirements",
+        "sphere singer"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "sphere_singer_class_skills",
+      "title": "Class Skills (Sphere Singer)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Sphere Singer class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "sphere singer class skills",
+        "sphere singer"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "sphere_singer_graceful_hand_ex",
       "title": "Graceful Hand (Ex) (Sphere Singer)",
       "anchor_heading": "#### Graceful Hand (Ex) {#graceful_hand_ex}",

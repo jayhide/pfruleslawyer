@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "diabolist_requirements",
+      "title": "Requirements (Diabolist)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Diabolist prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "diabolist requirements",
+        "diabolist"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "diabolist_class_skills",
+      "title": "Class Skills (Diabolist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Diabolist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "diabolist class skills",
+        "diabolist"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "diabolist_spells_per_dayspells_known",
       "title": "Spells per Day/Spells Known (Diabolist)",
       "anchor_heading": "#### Spells per Day/Spells Known {#spells_per_dayspells_known}",

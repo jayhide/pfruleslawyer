@@ -20,6 +20,44 @@
       ]
     },
     {
+      "id": "magus_class_skills",
+      "title": "Class skills (Magus)",
+      "anchor_heading": "### Class skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Magus class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "magus class skills",
+        "magus"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "magus_class_features",
+      "title": "Class Features (Magus)",
+      "anchor_heading": "### Class Features {#class_features}",
+      "end_at_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Introduction to the class features of the Magus.",
+      "keywords": [
+        "class features",
+        "magus"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "magus_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Magus)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Legendary Blade (Su) {#legendary_blade_su}",
+      "description": "The Alternative Capstone Ability section of the Magus class.",
+      "keywords": [
+        "alternative capstone ability",
+        "magus"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "magus_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Magus)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

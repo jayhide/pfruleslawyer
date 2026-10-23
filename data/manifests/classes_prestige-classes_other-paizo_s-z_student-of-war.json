@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "student_of_war_requirements",
+      "title": "Requirements (Student of War)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Student of War prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "student of war requirements",
+        "student of war"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "student_of_war_class_skills",
+      "title": "Class Skills (Student of War)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Student of War class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "student of war class skills",
+        "student of war"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "student_of_war_additional_skill",
       "title": "Additional Skill (Student of War)",
       "anchor_heading": "#### Additional Skill {#additional_skill}",

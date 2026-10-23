@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "shadowdancer_requirements",
+      "title": "Requirements (Shadowdancer)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Shadowdancer prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "shadowdancer requirements",
+        "shadowdancer"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "shadowdancer_class_skills",
+      "title": "Class Skills (Shadowdancer)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Shadowdancer class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "shadowdancer class skills",
+        "shadowdancer"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "shadowdancer_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Shadowdancer)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
@@ -233,7 +262,7 @@
       "id": "shadowdancer_shadow_master_su",
       "title": "Shadow Master (Su) (Shadowdancer)",
       "anchor_heading": "#### Shadow Master (Su) {#shadow_master_su}",
-      "description": "While in dim light, gains DR 10/\u2014 and +2 luck bonus on saves, plus blinds critically hit foes in dim light for 1d6 rounds.",
+      "description": "While in dim light, gains DR 10/— and +2 luck bonus on saves, plus blinds critically hit foes in dim light for 1d6 rounds.",
       "keywords": [
         "shadow master",
         "dim light",

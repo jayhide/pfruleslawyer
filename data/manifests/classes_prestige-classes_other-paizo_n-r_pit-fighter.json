@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "pit_fighter_requirements",
+      "title": "Requirements (Pit Fighter)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Pit Fighter prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "pit fighter requirements",
+        "pit fighter"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "pit_fighter_class_skills",
+      "title": "Class Skills (Pit Fighter)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Pit Fighter class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "pit fighter class skills",
+        "pit fighter"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "pit_fighter_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Pit Fighter)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

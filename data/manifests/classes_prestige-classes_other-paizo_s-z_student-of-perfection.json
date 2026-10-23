@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "student_of_perfection_requirements",
+      "title": "Requirements (Student of Perfection)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Student of Perfection prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "student of perfection requirements",
+        "student of perfection"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "student_of_perfection_class_skills",
+      "title": "Class Skills (Student of Perfection)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Student of Perfection class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "student of perfection class skills",
+        "student of perfection"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "student_of_perfection_weapon_proficiency",
       "title": "Weapon Proficiency (Student of Perfection)",
       "anchor_heading": "#### Weapon Proficiency {#weapon_proficiency}",

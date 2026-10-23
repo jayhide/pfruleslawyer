@@ -20,6 +20,59 @@
       ]
     },
     {
+      "id": "champion_of_the_enlightened_requirements",
+      "title": "Requirements (Champion of the Enlightened)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Champion of the Enlightened prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "champion of the enlightened requirements",
+        "champion of the enlightened"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "champion_of_the_enlightened_class_skills",
+      "title": "Class Skills (Champion of the Enlightened)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Champion of the Enlightened class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "champion of the enlightened class skills",
+        "champion of the enlightened"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "champion_of_the_enlightened_class_features",
+      "title": "Class Features (Champion of the Enlightened)",
+      "anchor_heading": "### Class Features {#class_features}",
+      "end_at_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
+      "description": "Introduction to the class features of the Champion of the Enlightened.",
+      "keywords": [
+        "class features",
+        "champion of the enlightened"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "champion_of_the_enlightened_code_of_conduct",
+      "title": "Code of Conduct (Champion of the Enlightened)",
+      "anchor_heading": "### Code of Conduct {#code_of_conduct}",
+      "end_at_heading": null,
+      "description": "The Code of Conduct section of the Champion of the Enlightened class.",
+      "keywords": [
+        "code of conduct",
+        "champion of the enlightened"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "champion_of_the_enlightened_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Champion of the Enlightened)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

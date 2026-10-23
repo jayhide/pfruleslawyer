@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "winter_witch_requirements",
+      "title": "Requirements (Winter Witch)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Winter Witch prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "winter witch requirements",
+        "winter witch"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "winter_witch_class_skills",
+      "title": "Class Skills (Winter Witch)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Winter Witch class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "winter witch class skills",
+        "winter witch"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "winter_witch_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Winter Witch)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

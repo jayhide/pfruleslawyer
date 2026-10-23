@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "brewkeeper_requirements",
+      "title": "Requirements (Brewkeeper)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Brewkeeper prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "brewkeeper requirements",
+        "brewkeeper"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "brewkeeper_class_skills",
+      "title": "Class Skills (Brewkeeper)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Brewkeeper class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "brewkeeper class skills",
+        "brewkeeper"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "brewkeeper_distilled_spells_su",
       "title": "Distilled Spells (Su) (Brewkeeper)",
       "anchor_heading": "#### Distilled Spells (Su) {#distilled_spells_su}",

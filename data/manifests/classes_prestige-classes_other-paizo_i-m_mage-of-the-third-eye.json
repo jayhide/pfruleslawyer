@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/prestige-classes/other-paizo/i-m/mage-of-the-third-eye/",
   "source_name": "Prestige Class: Mage of the Third Eye",
   "category": "Classes",
-  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Mystic Pedagogue (Ex)](#mystic_pedagogue_ex)\n  + [Third Eye (Su)](#third_eye_su)\n  + [Artificer\u2019s Touch (Sp)](#artificer8217s_touch_sp)\n  + [Scholiast (Sp)](#scholiast_sp)\n  + [Arcane Architect (Ex)](#arcane_architect_ex)\n  + [Improved Third Eye (Sp)](#improved_third_eye_sp)\n  + [Extradimensional Extension (Su)](#extradimensional_extension_su)\n  + [Call for Aid (Su)](#call_for_aid_su)\n  + [Greater Third Eye (Sp)](#greater_third_eye_sp)",
+  "toc_content": "Contents\n* [Requirements](#requirements)\n* [Class Skills](#class_skills)\n* [Class Features](#class_features)\n  + [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  + [Mystic Pedagogue (Ex)](#mystic_pedagogue_ex)\n  + [Third Eye (Su)](#third_eye_su)\n  + [Artificer’s Touch (Sp)](#artificer8217s_touch_sp)\n  + [Scholiast (Sp)](#scholiast_sp)\n  + [Arcane Architect (Ex)](#arcane_architect_ex)\n  + [Improved Third Eye (Sp)](#improved_third_eye_sp)\n  + [Extradimensional Extension (Su)](#extradimensional_extension_su)\n  + [Call for Aid (Su)](#call_for_aid_su)\n  + [Greater Third Eye (Sp)](#greater_third_eye_sp)",
   "sections": [
     {
       "id": "mage_of_the_third_eye_overview",
@@ -18,6 +18,35 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "mage_of_the_third_eye_requirements",
+      "title": "Requirements (Mage of the Third Eye)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Mage of the Third Eye prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "mage of the third eye requirements",
+        "mage of the third eye"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "mage_of_the_third_eye_class_skills",
+      "title": "Class Skills (Mage of the Third Eye)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Mage of the Third Eye class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "mage of the third eye class skills",
+        "mage of the third eye"
+      ],
+      "index_anchor": false
     },
     {
       "id": "mage_of_the_third_eye_weapon_and_armor_proficiency",
@@ -62,8 +91,8 @@
     },
     {
       "id": "mage_of_the_third_eye_artificer8217s_touch_sp",
-      "title": "Artificer\u2019s Touch (Sp) (Mage of the Third Eye)",
-      "anchor_heading": "#### Artificer\u2019s Touch (Sp) {#artificer8217s_touch_sp}",
+      "title": "Artificer’s Touch (Sp) (Mage of the Third Eye)",
+      "anchor_heading": "#### Artificer’s Touch (Sp) {#artificer8217s_touch_sp}",
       "description": "Expends hand of the apprentice use to activate the Artifice domain's artificer's touch power using caster level as cleric level.",
       "keywords": [
         "artificer's touch",

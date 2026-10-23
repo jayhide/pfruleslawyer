@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "chevalier_35e_requirements",
+      "title": "Requirements (Chevalier (3.5e))",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Chevalier (3.5e) prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "chevalier (3.5e) requirements",
+        "chevalier (3.5e)"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "chevalier_35e_class_skills",
+      "title": "Class Skills (Chevalier (3.5e))",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Chevalier (3.5e) class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "chevalier (3.5e) class skills",
+        "chevalier (3.5e)"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "chevalier_35e_aura_of_courage_su",
       "title": "Aura of Courage (Su) (Chevalier (3.5e))",
       "anchor_heading": "#### Aura of Courage (Su) {#aura_of_courage_su}",

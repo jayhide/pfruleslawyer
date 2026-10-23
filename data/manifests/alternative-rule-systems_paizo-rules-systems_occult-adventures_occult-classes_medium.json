@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/alternative-rule-systems/paizo-rules-systems/occult-adventures/occult-classes/medium/",
   "source_name": "Class: Medium",
   "category": "Classes",
-  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Spell Casting](#spell_casting)\n  - [Spirit (Su)](#spirit_su)\n  - [Spirit Bonus (Su)](#spirit_bonus_su)\n  - [Spirit Surge (Su)](#spirit_surge_su)\n  - [Shared Seance (Su)](#shared_seance_su)\n  - [Taboo (Ex)](#taboo_ex)\n  - [Haunt Channeler (Su)](#haunt_channeler_su)\n  - [Location Channel (Sp)](#location_channel_sp)\n  - [Connection Channel (Sp)](#connection_channel_sp)\n  - [Propitiation (Su)](#propitiation_su)\n  - [Ask the Spirits (Sp)](#ask_the_spirits_sp)\n  - [Astral Journey (Sp)](#astral_journey_sp)\n  - [Trance of Three (Su)](#trance_of_three_su)\n  - [Spacious Soul (Su)](#spacious_soul_su)\n  - [Spirit Mastery (Ex)](#spirit_mastery_ex)\n  - [Astral Beacon (Su)](#astral_beacon_su)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Hardened Soul (Su)](#hardened_soul_su)\n* [Spirits](#spirits)\n  + [Archmage](#archmage)\n  + [Berserker](#berserker)\n    - [Berserker\u2019s Fury (Lesser, Su)](#berserkers_fury_lesser_su)\n    - [Rage Powers (Intermediate, Su)](#rage_powers_intermediate_su)\n* [Legendary Spirits](#legendary_spirits)\n  + [Legendary Archmage](#legendary_archmage)",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Spell Casting](#spell_casting)\n  - [Spirit (Su)](#spirit_su)\n  - [Spirit Bonus (Su)](#spirit_bonus_su)\n  - [Spirit Surge (Su)](#spirit_surge_su)\n  - [Shared Seance (Su)](#shared_seance_su)\n  - [Taboo (Ex)](#taboo_ex)\n  - [Haunt Channeler (Su)](#haunt_channeler_su)\n  - [Location Channel (Sp)](#location_channel_sp)\n  - [Connection Channel (Sp)](#connection_channel_sp)\n  - [Propitiation (Su)](#propitiation_su)\n  - [Ask the Spirits (Sp)](#ask_the_spirits_sp)\n  - [Astral Journey (Sp)](#astral_journey_sp)\n  - [Trance of Three (Su)](#trance_of_three_su)\n  - [Spacious Soul (Su)](#spacious_soul_su)\n  - [Spirit Mastery (Ex)](#spirit_mastery_ex)\n  - [Astral Beacon (Su)](#astral_beacon_su)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Hardened Soul (Su)](#hardened_soul_su)\n* [Spirits](#spirits)\n  + [Archmage](#archmage)\n  + [Berserker](#berserker)\n    - [Berserker’s Fury (Lesser, Su)](#berserkers_fury_lesser_su)\n    - [Rage Powers (Intermediate, Su)](#rage_powers_intermediate_su)\n* [Legendary Spirits](#legendary_spirits)\n  + [Legendary Archmage](#legendary_archmage)",
   "sections": [
     {
       "id": "medium_overview",
@@ -18,6 +18,68 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "medium_class_skills",
+      "title": "Class Skills (Medium)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Medium class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "medium class skills",
+        "medium"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "medium_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Medium)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Hardened Soul (Su) {#hardened_soul_su}",
+      "description": "The Alternative Capstone Ability section of the Medium class.",
+      "keywords": [
+        "alternative capstone ability",
+        "medium"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "medium_archmage",
+      "title": "Archmage (Medium)",
+      "anchor_heading": "### Archmage {#archmage}",
+      "end_at_heading": "### Berserker {#berserker}",
+      "description": "The Archmage section of the Medium class.",
+      "keywords": [
+        "archmage",
+        "medium"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "medium_berserker",
+      "title": "Berserker (Medium)",
+      "anchor_heading": "### Berserker {#berserker}",
+      "end_at_heading": "#### Berserker’s Fury (Lesser, Su) {#berserkers_fury_lesser_su}",
+      "description": "The Berserker section of the Medium class.",
+      "keywords": [
+        "berserker",
+        "medium"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "medium_legendary_archmage",
+      "title": "Legendary Archmage (Medium)",
+      "anchor_heading": "### Legendary Archmage {#legendary_archmage}",
+      "end_at_heading": null,
+      "description": "The Legendary Archmage section of the Medium class.",
+      "keywords": [
+        "legendary archmage",
+        "medium"
+      ],
+      "index_anchor": true
     },
     {
       "id": "medium_weapon_and_armor_proficiency",
@@ -135,7 +197,7 @@
       "id": "medium_taboo_ex",
       "title": "Taboo (Ex) (Medium)",
       "anchor_heading": "#### Taboo (Ex) {#taboo_ex}",
-      "description": "At 2nd level the medium may accept a single taboo during his seance, gaining two free spirit surges without influence. Breaking the taboo imposes a \u20132 penalty for 1 hour and gives the spirit 1 influence; reaching 5 influence this way banishes the spirit and bars that legend for a week.",
+      "description": "At 2nd level the medium may accept a single taboo during his seance, gaining two free spirit surges without influence. Breaking the taboo imposes a –2 penalty for 1 hour and gives the spirit 1 influence; reaching 5 influence this way banishes the spirit and bars that legend for a week.",
       "keywords": [
         "taboo",
         "break taboo",
@@ -343,8 +405,8 @@
     },
     {
       "id": "medium_berserkers_fury_lesser_su",
-      "title": "Berserker\u2019s Fury (Lesser, Su) (Medium)",
-      "anchor_heading": "#### Berserker\u2019s Fury (Lesser, Su) {#berserkers_fury_lesser_su}",
+      "title": "Berserker’s Fury (Lesser, Su) (Medium)",
+      "anchor_heading": "#### Berserker’s Fury (Lesser, Su) {#berserkers_fury_lesser_su}",
       "description": "While channeling the Berserker, the medium can enter a barbarian-style rage as a free action for rounds per day equal to his Constitution modifier plus spirit bonus. The rounds need not be consecutive.",
       "keywords": [
         "Berserker spirit",

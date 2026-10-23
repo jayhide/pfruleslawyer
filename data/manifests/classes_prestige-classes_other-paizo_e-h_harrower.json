@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "harrower_requirements",
+      "title": "Requirements (Harrower)",
+      "anchor_heading": "### Requirements",
+      "end_at_heading": "### Class Skills",
+      "description": "Requirements to qualify for the Harrower prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "harrower requirements",
+        "harrower"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "harrower_class_skills",
+      "title": "Class Skills (Harrower)",
+      "anchor_heading": "### Class Skills",
+      "end_at_heading": "### Class Features",
+      "description": "Class skills and skill ranks per level of the Harrower class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "harrower class skills",
+        "harrower"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "harrower_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Harrower)",
       "anchor_heading": "#### Weapon and Armor Proficiency",

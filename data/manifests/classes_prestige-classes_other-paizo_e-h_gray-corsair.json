@@ -20,6 +20,35 @@
       ]
     },
     {
+      "id": "gray_corsair_requirements",
+      "title": "Requirements (Gray Corsair)",
+      "anchor_heading": "### Requirements {#requirements}",
+      "end_at_heading": "### Class Skills {#class_skills}",
+      "description": "Requirements to qualify for the Gray Corsair prestige class: the skill ranks, feats, spellcasting or other prerequisites a character needs before taking its first level.",
+      "keywords": [
+        "requirements",
+        "prerequisites",
+        "qualify",
+        "gray corsair requirements",
+        "gray corsair"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "gray_corsair_class_skills",
+      "title": "Class Skills (Gray Corsair)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Gray Corsair class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "gray corsair class skills",
+        "gray corsair"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "gray_corsair_favored_port_ex",
       "title": "Favored Port (Ex) (Gray Corsair)",
       "anchor_heading": "#### Favored Port (Ex) {#favored_port_ex}",

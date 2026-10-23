@@ -20,6 +20,20 @@
       ]
     },
     {
+      "id": "kineticist_class_skills",
+      "title": "Class Skills (Kineticist)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Kineticist class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "kineticist class skills",
+        "kineticist"
+      ],
+      "index_anchor": false
+    },
+    {
       "id": "kineticist_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Kineticist)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",

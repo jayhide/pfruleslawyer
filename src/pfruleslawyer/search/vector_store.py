@@ -19,6 +19,14 @@ DEFAULT_MODEL = "all-MiniLM-L6-v2"
 KEYWORD_MATCH_BOOST = 0.2
 SUBHEADING_MATCH_BOOST = 0.2
 TITLE_MATCH_BOOST = 0.3
+# A keyword key held by more sections than this earns proportionally less
+# credit: "swift action" tags 109 sections, "animal companion" 155, and a +0.2
+# boost to each of them is noise that outranks good semantic hits.
+KEYWORD_COMMON_DF = 10
+# The closest FAQ passages are always offered to the reranker. FAQ entries
+# have no title or subheading boosts, so on retrieval score alone they sit
+# at rank 50-110 even when one answers the question outright.
+FAQ_LANE_PASSAGES = 8
 
 # Default paths relative to project root
 DEFAULT_PERSIST_DIR = Path(__file__).parent.parent.parent.parent / "data" / "vectordb"
@@ -41,7 +49,7 @@ PASSAGE_OVERLAP_CHARS = 150
 LEMMATIZED_INDICES_FILENAME = "lemmatized_indices.json"
 # Bump when lemmatization rules change so stale indices are rebuilt.
 # v2: spaCy lemma for known words, Porter only for unknown; markdown escapes stripped.
-LEMMATIZED_INDICES_VERSION = 2
+LEMMATIZED_INDICES_VERSION = 3
 
 
 def strip_markdown_links(text: str) -> str:
@@ -560,12 +568,15 @@ class RulesVectorStore:
                     "category": manifest.get("category", "Uncategorized")
                 }
 
-                # Index keywords (lemmatized for matching)
+                # Index keywords (lemmatized for matching). A section whose
+                # keywords lemmatize to the same key ("+2 bonus", "+4 bonus",
+                # "+6 bonus" -> "bonus") is listed under it once, so it earns
+                # that key's boost once.
                 for keyword in section["keywords"]:
                     kw_lemma = _lemmatize_phrase(keyword)
-                    if kw_lemma not in self._keyword_index:
-                        self._keyword_index[kw_lemma] = []
-                    self._keyword_index[kw_lemma].append(unique_id)
+                    uids = self._keyword_index.setdefault(kw_lemma, [])
+                    if unique_id not in uids:
+                        uids.append(unique_id)
 
                 # Index section title (lemmatized)
                 title_lemma = _lemmatize_phrase(section["title"])
@@ -817,7 +828,11 @@ class RulesVectorStore:
         and "Movement" inside "Freedom of Movement", "Shield" inside "Shield
         Other") is a different entry whose name happens to overlap, and gets no
         credit for that occurrence. Keywords are topic tags, not names, and are
-        not subject to this rule.
+        not subject to this rule. A keyword shared by many sections says
+        little about any of them, so its credit is damped by document
+        frequency: full credit up to ``KEYWORD_COMMON_DF`` sections, then
+        ``KEYWORD_COMMON_DF / df`` ("swift action" on 109 sections is worth
+        0.09 of a match).
 
         Args:
             query_text: The search query
@@ -826,8 +841,8 @@ class RulesVectorStore:
             Dict mapping unique_id to dict of raw match counts by type
             (keyword_matches, subheading_matches, title_matches) plus
             ``subheadings``, the lemmatized subheadings that matched.
-            Counts are raw, not weighted - weights are applied per-category
-            in the query() method.
+            Counts are unweighted by category (weights are applied in
+            query()); keyword counts carry the document-frequency damping.
         """
         self._load_keyword_index()
         self._load_category_weights()
@@ -860,10 +875,15 @@ class RulesVectorStore:
                 span = (starts[i], starts[j - 1] + len(query_lemmas[j - 1]))
                 ngram_spans.setdefault(phrase, []).append(span)
 
-        # Keywords: every occurrence of a keyword phrase in the query counts once
+        # Keywords: every occurrence of a keyword phrase in the query counts
+        # once, damped for keys that tag many sections
         for phrase in ngram_spans:
-            for uid in self._keyword_index.get(phrase, ()):
-                _ensure_entry(uid)["keyword_matches"] += 1.0
+            uids = self._keyword_index.get(phrase, ())
+            if not uids:
+                continue
+            credit = min(1.0, KEYWORD_COMMON_DF / len(uids))
+            for uid in uids:
+                _ensure_entry(uid)["keyword_matches"] += credit
 
         # Locate subheading and title matches before crediting them, so longer
         # names can suppress the shorter names they contain.
@@ -1093,7 +1113,9 @@ class RulesVectorStore:
         the best score among its passages, and the matching passage is
         returned as ``best_passage`` for reranking and display. Exact
         keyword/subheading/title matches add boosts, and a reranker can
-        reorder the top candidates.
+        reorder the top candidates. The ``FAQ_LANE_PASSAGES`` closest FAQ
+        passages are always among those candidates, whatever their
+        retrieval rank.
 
         Args:
             query_text: The search query
@@ -1133,6 +1155,29 @@ class RulesVectorStore:
                     "text": meta.get("text", ""),
                     "heading": meta.get("heading") or None,
                 }
+
+        # FAQ lane: FAQ entries have no title or subheading boosts, so on
+        # semantic score alone they rarely reach the rerank pool even when
+        # one answers the question outright (pre-rerank rank 55-113 for the
+        # five FAQs the answer benchmark missed, while the reranker put them
+        # first when it saw them). The closest few are always candidates.
+        lane_ids: set[str] = set()
+        if rerank and FAQ_LANE_PASSAGES:
+            faq = self.collection.query(
+                query_texts=[query_text],
+                n_results=FAQ_LANE_PASSAGES,
+                where={"category": "FAQ"},
+                include=["metadatas", "distances"],
+            )
+            for meta, distance in zip(faq["metadatas"][0], faq["distances"][0]):
+                parent = meta["parent_id"]
+                lane_ids.add(parent)
+                if parent not in best_by_parent or distance < best_by_parent[parent]["distance"]:
+                    best_by_parent[parent] = {
+                        "distance": distance,
+                        "text": meta.get("text", ""),
+                        "heading": meta.get("heading") or None,
+                    }
 
         def _get_raw_matches(uid: str) -> dict:
             """Get raw match counts for a uid, defaulting to zeros."""
@@ -1245,6 +1290,9 @@ class RulesVectorStore:
         # Take top candidates for reranking. The reranker can only promote what
         # it sees, so hand it a pool well beyond n_results.
         candidates = sorted_results[:max(n_results * 2, RERANK_CANDIDATES)] if rerank else sorted_results[:n_results]
+        if lane_ids:
+            have = {r["id"] for r in candidates}
+            candidates += [r for r in sorted_results if r["id"] in lane_ids and r["id"] not in have]
 
         # Where the query named one of a section's subheadings, show the
         # rerankers and the judge the passage under that heading.

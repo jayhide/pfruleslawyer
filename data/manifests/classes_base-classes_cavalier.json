@@ -3,7 +3,7 @@
   "source_path": "https://www.d20pfsrd.com/classes/base-classes/cavalier/",
   "source_name": "Class: Cavalier",
   "category": "Classes",
-  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Challenge (Ex)](#challenge_ex)\n  - [Mount (Ex)](#mount_ex)\n+ [Animal Companion Feats](#animal_companion_feats)\n+ [Animal Companion Archetypes](#animal_companion_archetypes)\n  - [Order (Ex)](#order_ex)\n  - [Tactician (Ex)](#tactician_ex)\n  - [Cavalier\u2019s Charge (Ex)](#cavalier8217s_charge_ex)\n  - [Expert Trainer (Ex)](#expert_trainer_ex)\n  - [Banner (Ex)](#banner_ex)\n  - [Bonus Feat](#bonus_feat)\n  - [Greater Tactician (Ex)](#greater_tactician_ex)\n  - [Mighty Charge (Ex)](#mighty_charge_ex)\n  - [Demanding Challenge (Ex)](#demanding_challenge_ex)\n  - [Greater Banner (Ex)](#greater_banner_ex)\n  - [Master Tactician (Ex)](#master_tactician_ex)\n  - [Supreme Charge (Ex)](#supreme_charge_ex)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Tactical Genius (Ex)](#tactical_genius_ex)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)\n  + [Archetypes & Other Class Options](#archetypes_other_class_options)",
+  "toc_content": "Contents\n+ [Class Skills](#class_skills)\n+ [Class Features](#class_features)\n  - [Weapon and Armor Proficiency](#weapon_and_armor_proficiency)\n  - [Challenge (Ex)](#challenge_ex)\n  - [Mount (Ex)](#mount_ex)\n+ [Animal Companion Feats](#animal_companion_feats)\n+ [Animal Companion Archetypes](#animal_companion_archetypes)\n  - [Order (Ex)](#order_ex)\n  - [Tactician (Ex)](#tactician_ex)\n  - [Cavalier’s Charge (Ex)](#cavalier8217s_charge_ex)\n  - [Expert Trainer (Ex)](#expert_trainer_ex)\n  - [Banner (Ex)](#banner_ex)\n  - [Bonus Feat](#bonus_feat)\n  - [Greater Tactician (Ex)](#greater_tactician_ex)\n  - [Mighty Charge (Ex)](#mighty_charge_ex)\n  - [Demanding Challenge (Ex)](#demanding_challenge_ex)\n  - [Greater Banner (Ex)](#greater_banner_ex)\n  - [Master Tactician (Ex)](#master_tactician_ex)\n  - [Supreme Charge (Ex)](#supreme_charge_ex)\n+ [Alternative Capstone Ability](#alternative_capstone_ability)\n  - [Tactical Genius (Ex)](#tactical_genius_ex)\n* [Favored Class Bonuses](#favored_class_bonuses)\n* [Archetypes & Alternate Class Features](#archetypes_alternate_class_features)\n  + [Archetypes & Other Class Options](#archetypes_other_class_options)",
   "sections": [
     {
       "id": "cavalier_overview",
@@ -18,6 +18,56 @@
         "role",
         "alignment"
       ]
+    },
+    {
+      "id": "cavalier_class_skills",
+      "title": "Class Skills (Cavalier)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Cavalier class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "cavalier class skills",
+        "cavalier"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "cavalier_animal_companion_feats",
+      "title": "Animal Companion Feats (Cavalier)",
+      "anchor_heading": "### Animal Companion Feats {#animal_companion_feats}",
+      "end_at_heading": "### Animal Companion Archetypes {#animal_companion_archetypes}",
+      "description": "The Animal Companion Feats section of the Cavalier class.",
+      "keywords": [
+        "animal companion feats",
+        "cavalier"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "cavalier_animal_companion_archetypes",
+      "title": "Animal Companion Archetypes (Cavalier)",
+      "anchor_heading": "### Animal Companion Archetypes {#animal_companion_archetypes}",
+      "end_at_heading": "#### Order ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) {#order_ex}",
+      "description": "The Animal Companion Archetypes section of the Cavalier class.",
+      "keywords": [
+        "animal companion archetypes",
+        "cavalier"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "cavalier_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Cavalier)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Tactical Genius (Ex) {#tactical_genius_ex}",
+      "description": "The Alternative Capstone Ability section of the Cavalier class.",
+      "keywords": [
+        "alternative capstone ability",
+        "cavalier"
+      ],
+      "index_anchor": true
     },
     {
       "id": "cavalier_weapon_and_armor_proficiency",
@@ -111,8 +161,8 @@
     },
     {
       "id": "cavalier_cavalier8217s_charge_ex",
-      "title": "Cavalier\u2019s Charge ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) (Cavalier)",
-      "anchor_heading": "#### Cavalier\u2019s Charge ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) {#cavalier8217s_charge_ex}",
+      "title": "Cavalier’s Charge ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) (Cavalier)",
+      "anchor_heading": "#### Cavalier’s Charge ([Ex](https://www.d20pfsrd.com/magic#TOC-Extraordinary-Abilities-Ex-)) {#cavalier8217s_charge_ex}",
       "description": "While mounted, the cavalier gains +4 bonus on charge attack rolls instead of +2 and suffers no AC penalty after charging.",
       "keywords": [
         "cavalier's charge",

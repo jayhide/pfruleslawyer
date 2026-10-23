@@ -20,6 +20,56 @@
       ]
     },
     {
+      "id": "paladin_class_skills",
+      "title": "Class Skills (Paladin)",
+      "anchor_heading": "### Class Skills {#class_skills}",
+      "end_at_heading": "### Class Features {#class_features}",
+      "description": "Class skills and skill ranks per level of the Paladin class, with its level progression table (base attack bonus, saves, special abilities).",
+      "keywords": [
+        "class skills",
+        "skill ranks",
+        "paladin class skills",
+        "paladin"
+      ],
+      "index_anchor": false
+    },
+    {
+      "id": "paladin_animal_companion_feats_and_archetypes",
+      "title": "Animal Companion Feats and Archetypes (Paladin)",
+      "anchor_heading": "### Animal Companion Feats and Archetypes {#animal_companion_feats_and_archetypes}",
+      "end_at_heading": "### Divine Bond Variants (Optional) {#divine_bond_variants_optional}",
+      "description": "The Animal Companion Feats and Archetypes section of the Paladin class.",
+      "keywords": [
+        "animal companion feats and archetypes",
+        "paladin"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "paladin_divine_bond_variants_optional",
+      "title": "Divine Bond Variants (Optional) (Paladin)",
+      "anchor_heading": "### Divine Bond Variants (Optional) {#divine_bond_variants_optional}",
+      "end_at_heading": "#### Aura of Resolve ([Su](https://www.d20pfsrd.com/magic#TOC-Supernatural-Abilities-Su-)) {#aura_of_resolve_su}",
+      "description": "The Divine Bond Variants (Optional) section of the Paladin class.",
+      "keywords": [
+        "divine bond variants (optional)",
+        "paladin"
+      ],
+      "index_anchor": true
+    },
+    {
+      "id": "paladin_alternative_capstone_ability",
+      "title": "Alternative Capstone Ability (Paladin)",
+      "anchor_heading": "### Alternative Capstone Ability {#alternative_capstone_ability}",
+      "end_at_heading": "#### Crusader Champion (Su) {#crusader_champion_su}",
+      "description": "The Alternative Capstone Ability section of the Paladin class.",
+      "keywords": [
+        "alternative capstone ability",
+        "paladin"
+      ],
+      "index_anchor": true
+    },
+    {
       "id": "paladin_weapon_and_armor_proficiency",
       "title": "Weapon and Armor Proficiency (Paladin)",
       "anchor_heading": "#### Weapon and Armor Proficiency {#weapon_and_armor_proficiency}",
