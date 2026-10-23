@@ -30,6 +30,7 @@ from .rules_lawyer import (
     interactive_mode,
 )
 from .lookup import lookup_rules, format_lookup
+from .cite import cite_rules, format_cite, CiteResult
 
 __all__ = [
     "Colors",
@@ -61,4 +62,7 @@ __all__ = [
     "interactive_mode",
     "lookup_rules",
     "format_lookup",
+    "cite_rules",
+    "format_cite",
+    "CiteResult",
 ]

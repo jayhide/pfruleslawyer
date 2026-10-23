@@ -1,14 +1,18 @@
 export type RerankerModel = 'ms-marco' | 'bge-large' | 'llm-haiku' | 'jev';
 
 // 'ruling' asks the lawyer for an answer; 'lookup' returns the matching
-// rules sections with snippets and no LLM.
-export type QueryMode = 'ruling' | 'lookup';
+// rules sections with snippets and no LLM; 'cite' has the lawyer research
+// the question (follow-up searches included) but return verbatim quotes
+// instead of a ruling.
+export type QueryMode = 'ruling' | 'lookup' | 'cite';
+
+export type ModelName = 'sonnet' | 'opus' | 'haiku';
 
 // Settings types - mirrors backend AskRequest model
 export interface Settings {
   mode: QueryMode; // default 'ruling'
   lookup_extractive: boolean; // default false - lookup mode quotes chosen by Claude Haiku
-  model: 'sonnet' | 'opus';
+  model: ModelName;
   n_results: number; // 1-20, default 7
   rerank: boolean; // default true
   use_tools: boolean; // default true
@@ -35,7 +39,7 @@ export const DEFAULT_SETTINGS: Settings = {
 export interface AskRequest {
   question: string;
   n_results?: number;
-  model?: 'sonnet' | 'opus';
+  model?: ModelName;
   rerank?: boolean;
   use_tools?: boolean;
   reranker_model?: RerankerModel | null;
@@ -83,6 +87,32 @@ export interface LookupResponse {
   question: string;
   results: LookupResultInfo[];
   search_ms: number;
+}
+
+// Cite mode: one verbatim quotation, checked against the section text on
+// the server. `about` is the lawyer's label for what it covers (never a
+// conclusion); `url` deep-links to the sub-heading the quote sits under.
+export interface QuoteInfo {
+  text: string;
+  about: string | null;
+  heading: string | null;
+  url: string;
+}
+
+export interface CitedSourceInfo extends SourceInfo {
+  quotes: QuoteInfo[];
+}
+
+export interface CiteResponse {
+  question: string;
+  citations: CitedSourceInfo[]; // most relevant first
+  missing: string[]; // what the lawyer reported it could not find
+  dropped: number; // quotes rejected as not verbatim
+  unparsed: boolean; // the final message held no citations
+  raw: string; // the lawyer's final message, for debugging
+  sources: SourceInfo[]; // everything the lawyer read
+  conversation?: Conversation | null;
+  elapsed_ms: number;
 }
 
 export interface HealthResponse {
@@ -197,6 +227,7 @@ export interface Message {
   transcript?: Transcript; // Full API transcript for debugging
   lookup?: LookupResultInfo[]; // Lookup-mode results (content is empty)
   lookupMs?: number;
+  cite?: CiteResponse; // Cite-mode results (content is empty)
 }
 
 export interface ChatState {

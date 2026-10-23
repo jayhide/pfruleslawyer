@@ -745,6 +745,11 @@ class RulesVectorStore:
     def _get_section_result(self, unique_id: str) -> dict:
         """Get full section data for a unique_id.
 
+    def section_content(self, unique_id: str) -> str | None:
+        """The markdown text of a section by unique id, or None if unknown."""
+        record = self._load_sections().get(unique_id)
+        return record.get("content") if record else None
+
         Args:
             unique_id: Section unique ID (source_path::section_id)
 

@@ -5,6 +5,7 @@ import type {
   StatsResponse,
   Conversation,
   LookupResponse,
+  CiteResponse,
 } from '../types';
 
 /**
@@ -106,6 +107,39 @@ export async function lookupQuestion(
       reranker_model: settings.reranker_model,
       extractive: settings.lookup_extractive,
       verbose: settings.verbose,
+    }),
+    signal,
+  });
+  if (!response.ok) {
+    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+  }
+  return response.json();
+}
+
+/**
+ * Have the lawyer research a question (initial search plus its own
+ * follow-up searches) and return verified verbatim quotations instead of
+ * a ruling. Plain JSON; the lawyer's reasoning is not shown. With a
+ * conversation, the question is a follow-up to it.
+ */
+export async function citeQuestion(
+  question: string,
+  settings: Settings,
+  conversation: Conversation | null = null,
+  signal?: AbortSignal
+): Promise<CiteResponse> {
+  const response = await fetch('/api/cite', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      question,
+      n_results: settings.n_results,
+      model: settings.model,
+      rerank: settings.rerank,
+      use_tools: settings.use_tools,
+      reranker_model: settings.reranker_model,
+      verbose: settings.verbose,
+      conversation,
     }),
     signal,
   });

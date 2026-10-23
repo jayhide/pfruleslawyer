@@ -15,12 +15,14 @@ load_dotenv()
 MODEL_IDS = {
     "sonnet": "claude-sonnet-5-5",
     "opus": "claude-opus-5-5",
+    "haiku": "claude-haiku-5-5",
 }
 
 # USD per million tokens (first-party API rates). Cache writes bill at 1.25x input.
 MODEL_PRICING = {
     "claude-sonnet-5-5": {"input": 2.00, "output": 10.00, "cache_read": 0.20, "cache_write": 2.50},
     "claude-opus-5-5": {"input": 4.00, "output": 20.00, "cache_read": 0.20, "cache_write": 5.00},
+    "claude-haiku-5-5": {"input": 0.10, "output": 0.50, "cache_read": 0.01, "cache_write": 0.125},
 }
 
 
@@ -115,6 +117,7 @@ class Colors:
     MAGENTA = "\033[35m"   # Model reasoning
     RED = "\033[31m"       # Warnings
     GREEN = "\033[32m"     # Success messages
+    BOLD = "\033[1m"       # Result titles
     RESET = "\033[0m"      # Reset to default
 
 
@@ -172,6 +175,10 @@ class SourceRegistry:
     def __init__(self):
         self._numbers: dict[str, int] = {}
         self._sources: list[dict] = []
+        # Section text by number, for checking quotes against it (cite mode).
+        # Not part of the serialized source records; a restored registry has
+        # none until the section is delivered again.
+        self._contents: dict[int, str] = {}
 
     @classmethod
     def from_sources(cls, sources: list[dict]) -> "SourceRegistry":
@@ -199,12 +206,18 @@ class SourceRegistry:
             n = len(self._sources) + 1
             self._numbers[key] = n
             self._sources.append(source_from_result(result, n))
+        if result.get("content") and n not in self._contents:
+            self._contents[n] = result["content"]
         return n
 
     def get(self, n: int) -> dict | None:
         if 1 <= n <= len(self._sources):
             return self._sources[n - 1]
         return None
+
+    def content(self, n: int) -> str | None:
+        """The text of section `n` as delivered, if it was delivered this question."""
+        return self._contents.get(n)
 
     @property
     def sources(self) -> list[dict]:
@@ -315,6 +328,7 @@ class RulesAnswer:
     citations: list[dict] = field(default_factory=list)  # cited, in order of first citation
     sources: list[dict] = field(default_factory=list)    # everything the judge received
     conversation: Conversation | None = None             # pass back to ask a follow-up
+    registry: SourceRegistry | None = field(default=None, repr=False)  # numbering and section text
 
 
 def content_to_dicts(content) -> list[dict]:
@@ -328,7 +342,8 @@ def content_to_dicts(content) -> list[dict]:
     return [block.model_dump(mode="json", exclude_none=True) for block in content]
 
 
-def start_followup(conversation: Conversation, question: str) -> tuple[SourceRegistry, list[dict]]:
+def start_followup(conversation: Conversation, question: str,
+                   template: str = FOLLOWUP_PROMPT_TEMPLATE) -> tuple[SourceRegistry, list[dict]]:
     """Restore a conversation and append the follow-up question.
 
     No initial search is run for a follow-up: the judge already holds the
@@ -336,7 +351,7 @@ def start_followup(conversation: Conversation, question: str) -> tuple[SourceReg
     """
     registry = SourceRegistry.from_sources(conversation.sources)
     messages = list(conversation.messages)
-    messages.append({"role": "user", "content": FOLLOWUP_PROMPT_TEMPLATE.format(question=question)})
+    messages.append({"role": "user", "content": template.format(question=question)})
     return registry, messages
 
 
@@ -550,6 +565,10 @@ def answer_rules_question(
     timing: bool = False,
     store: RulesVectorStore | None = None,
     conversation: Conversation | None = None,
+    system_prompt: str = SYSTEM_PROMPT,
+    prompt_template: str = USER_PROMPT_TEMPLATE,
+    followup_template: str = FOLLOWUP_PROMPT_TEMPLATE,
+    client: anthropic.Anthropic | None = None,
 ) -> RulesAnswer:
     """Ask a question about Pathfinder rules using RAG.
 
@@ -568,6 +587,10 @@ def answer_rules_question(
             `question` as a follow-up to it. The judge keeps the sections
             and numbering it already has and runs no initial search; it
             searches for more rules itself when the follow-up needs them.
+        system_prompt, prompt_template, followup_template: Override the
+            judge's instructions. Cite mode (`rag.cite`) runs the same loop
+            with prompts that ask for quotations instead of a ruling.
+        client: Anthropic client to use (tests pass a fake).
 
     Returns:
         The answer text (with inline `[Sn]` markers), the sources it cites,
@@ -581,12 +604,12 @@ def answer_rules_question(
     if store is None:
         with optional_timing(ctx, "Vector store init"):
             store = RulesVectorStore()
-    client = anthropic.Anthropic()
+    client = client or anthropic.Anthropic()
 
     if conversation is not None:
         print(f"{Colors.CYAN}[Follow-up]{Colors.RESET} \"{question}\" "
               f"{Colors.DIM}({len(conversation.sources)} sections already delivered){Colors.RESET}", file=sys.stderr)
-        registry, messages = start_followup(conversation, question)
+        registry, messages = start_followup(conversation, question, template=followup_template)
     else:
         # Initial search for relevant sections
         print(f"{Colors.CYAN}[Initial search]{Colors.RESET} \"{question}\"", file=sys.stderr)
@@ -608,7 +631,7 @@ def answer_rules_question(
 
         # Format context and prompt
         context = format_context(results, max_sections=n_results, registry=registry)
-        user_prompt = USER_PROMPT_TEMPLATE.format(context=context, question=question)
+        user_prompt = prompt_template.format(context=context, question=question)
 
         # Show context once (as sent to model) in verbose mode
         if verbose:
@@ -641,6 +664,7 @@ def answer_rules_question(
             citations=extract_citations(text, registry),
             sources=registry.sources,
             conversation=Conversation(messages=messages, sources=registry.sources),
+            registry=registry,
         )
 
     while True:
@@ -648,7 +672,7 @@ def answer_rules_question(
         kwargs = {
             "model": model_id,
             "max_tokens": 8192,
-            "system": SYSTEM_PROMPT,
+            "system": system_prompt,
             "messages": messages,
         }
         if use_tools:
@@ -679,11 +703,14 @@ def answer_rules_question(
 
         # Check tool call limit
         if tool_calls >= max_tool_calls:
-            print(f"{Colors.RED}[Warning] Reached max tool calls ({max_tool_calls}), returning current response{Colors.RESET}", file=sys.stderr)
-            # Close out the unanswered tool calls so the history stays valid for a follow-up
+            print(f"{Colors.RED}[Warning] Reached max tool calls ({max_tool_calls}), asking for an answer from the rules retrieved{Colors.RESET}", file=sys.stderr)
+            # Close out the unanswered tool calls (so the history stays valid
+            # for a follow-up) and give the judge one last turn, without
+            # tools, to answer from what it already has.
             messages.append({"role": "assistant", "content": content_to_dicts(response.content)})
             messages.append({"role": "user", "content": tool_limit_results(tool_uses)})
-            return finish(text_response if text_response else "I was unable to complete the search. Please try rephrasing your question.")
+            use_tools = False
+            continue
 
         # Process tool calls
         tool_results = []

@@ -47,3 +47,32 @@ questions:
       attacks of opportunity against a creature you cannot see. Whether that
       restriction carries over to the parry is a judgment call between the
       deed text and the invisibility rules.
+
+  - question: "If I cast a touch spell and choose to deliver it through my familiar, does my familiar get a free action to deliver it on its turn?"
+    note: >
+      The Deliver Touch Spells familiar ability says the familiar can deliver
+      the spell "as if the master were casting it", and the touch-spell rules
+      give the caster a free touch in the casting round. Whether that free
+      action transfers to the familiar on its own turn, or whether delivering
+      is a standard action for it, is not spelled out by either rule, so the
+      answer needs the familiar ability, the touch-spell rules and the
+      holding-the-charge rules read together.
+
+  - question: "If I'm grappled can I safely cast a spell with a wand without provoking AOOs or making a concentration check?"
+    note: >
+      Using a wand is a standard action that provokes like casting, needs a
+      free hand, and uses spell trigger activation, which has no somatic
+      component. Whether that sidesteps the grappled concentration check (a
+      spell-like-ability check, or only "casting a spell") and whether the
+      grappler still gets an attack of opportunity takes the grappled
+      condition, the wand rules, magic item activation and attacks of
+      opportunity together.
+
+  - question: "If a grappled creature turns invisible, does its grappler still suffer concealment trying to attack it?"
+    note: >
+      The grappler is holding the creature, so it plainly knows which square
+      it is in, but the invisibility rules give total concealment (50% miss
+      chance) to attacks against an invisible creature even when its square
+      is known. Whether grappling counts as pinpointing or touching for the
+      purpose of the miss chance depends on the invisibility special ability,
+      the concealment rules and the grapple rules.

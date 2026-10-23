@@ -43,7 +43,7 @@ class AskRequest(BaseModel):
     n_results: int = Field(
         default=7, ge=1, le=20, description="Number of sections to retrieve"
     )
-    model: Literal["sonnet", "opus"] = Field(
+    model: Literal["sonnet", "opus", "haiku"] = Field(
         default="sonnet", description="Claude model to use"
     )
     rerank: bool = Field(
@@ -131,6 +131,54 @@ class LookupResponse(BaseModel):
     question: str
     results: list[LookupResult]
     search_ms: int = Field(default=0, description="Server time spent searching and building snippets")
+
+
+class CiteRequest(BaseModel):
+    """Request body for cite mode: the judge's research, returned as verbatim quotations."""
+
+    question: str = Field(..., min_length=1, description="The rules question")
+    conversation: ConversationState | None = Field(
+        default=None, description="Conversation from a previous cite response; makes this a follow-up"
+    )
+    n_results: int = Field(default=7, ge=1, le=20, description="Number of sections to retrieve per search")
+    model: Literal["sonnet", "opus", "haiku"] = Field(default="sonnet", description="Claude model to use")
+    rerank: bool = Field(default=True, description="Whether to rerank the retrieval candidates")
+    use_tools: bool = Field(default=True, description="Whether to allow follow-up searches")
+    reranker_model: Literal["ms-marco", "bge-large", "llm-haiku", "jev"] | None = Field(
+        default=None, description="Reranker model (default: jev)"
+    )
+    verbose: bool = Field(default=False, description="Print verbose debug output to server logs")
+
+
+class Quote(BaseModel):
+    """One verified verbatim quotation."""
+
+    text: str = Field(..., description="The rules text, exactly as it appears in the section")
+    about: str | None = Field(default=None, description="The model's label for what the quote covers")
+    heading: str | None = Field(default=None, description="Sub-heading the quote sits under, if any")
+    url: str = Field(..., description="Deep link to the quote's heading on d20pfsrd")
+
+
+class CitedSource(SourceRef):
+    """A section with the quotes taken from it."""
+
+    quotes: list[Quote]
+
+
+class CiteResponse(BaseModel):
+    """Verified citations, most relevant first."""
+
+    question: str
+    citations: list[CitedSource]
+    missing: list[str] = Field(default_factory=list, description="What the model reported it could not find")
+    dropped: int = Field(default=0, description="Quotes rejected as not verbatim")
+    unparsed: bool = Field(default=False, description="The model's final message held no citations")
+    raw: str = Field(default="", description="The model's final message, for debugging")
+    sources: list[SourceRef] = Field(default_factory=list, description="Every source the judge received")
+    conversation: ConversationState | None = Field(
+        default=None, description="Pass back with the next question to ask a follow-up"
+    )
+    elapsed_ms: int = 0
 
 
 class HealthResponse(BaseModel):

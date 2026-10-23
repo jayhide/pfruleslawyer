@@ -35,7 +35,8 @@ pfruleslawyer/
 │   │   └── extractive.py        # Optional Haiku quote tier for lookup mode
 │   ├── rag/                     # RAG application logic
 │   │   ├── rules_lawyer.py      # Q&A logic
-│   │   └── lookup.py            # Lookup mode: search results with snippets, no judge
+│   │   ├── lookup.py            # Lookup mode: search results with snippets, no judge
+│   │   └── cite.py              # Cite mode: the judge's research as verified quotations, no ruling
 │   └── web/                     # FastAPI web server
 │       ├── app.py               # FastAPI app with frontend serving
 │       ├── models.py            # Request/response models
@@ -108,6 +109,7 @@ poetry run pfrules --lookup "How does grappling work?"  # Matching sections with
 poetry run pfrules-vectordb --build            # Build search index
 poetry run pfrules-preprocess -v               # Process markdown to manifests
 poetry run pfrules-db stats                    # Database statistics
+poetry run pfrules --cite "Can I cast a spell while grappled?"  # Judge's research as verbatim quotes, no ruling
 poetry run pfrules-bench                       # Compare rerankers on hard queries
 poetry run pfrules-server                      # Start web server
 ```
@@ -146,6 +148,8 @@ Root `package.json` provides convenience scripts (`build`, `dev`, `type-check`, 
 Each directory contains its own CLAUDE.md with detailed documentation:
 
 | Directory | Description |
+**Cite mode** - Between lookup and a ruling: the judge runs its full research loop (follow-up searches, link following, follow-up questions) but returns verified verbatim quotations grouped by section, each with a short label and a deep link, instead of a ruling. Lookup mode fails on questions whose answer is spread over several rules or turns on a term the top results only reference; cite mode fixes that at the judge's cost (8-13s, $0.02-0.06 with Sonnet). `pfrules --cite`, `POST /api/cite`, and the Cite position of the Ruling/Lookup/Cite switch in the web UI. See `src/pfruleslawyer/rag/CLAUDE.md`, "Cite mode".
+
 |-----------|-------------|
 | `src/pfruleslawyer/` | Main Python package |
 | `src/pfruleslawyer/core/` | Domain models (Section, HtmlCacheDB) |

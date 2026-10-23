@@ -16,6 +16,7 @@ interface QueryInputProps {
 const MODES: { value: QueryMode; label: string; title: string }[] = [
   { value: 'ruling', label: 'Ruling', title: 'The lawyer reads the rules and answers' },
   { value: 'lookup', label: 'Lookup', title: 'Just the matching rules sections, no LLM' },
+  { value: 'cite', label: 'Cite', title: 'The lawyer researches the question and quotes the rules verbatim, no ruling' },
 ];
 
 function ModeSwitch({ mode, onChange }: { mode: QueryMode; onChange: (mode: QueryMode) => void }) {
@@ -78,6 +79,7 @@ export function QueryInput({
   };
 
   const isLookup = mode === 'lookup';
+  const isCite = mode === 'cite';
   const asksFollowUp = canFollowUp && followUp && !isLookup;
 
   return (
@@ -90,9 +92,13 @@ export function QueryInput({
               ? 'Matching rules sections with the relevant passage. You make the call.'
               : canFollowUp
                 ? asksFollowUp
-                  ? 'Following up on the ruling above. The lawyer keeps its sources and can search for more.'
+                  ? isCite
+                    ? 'Following up on the research above. The lawyer keeps its sources and quotes more rules.'
+                    : 'Following up on the ruling above. The lawyer keeps its sources and can search for more.'
                   : 'Asking a new question. The lawyer starts from a fresh search.'
-                : 'The lawyer reads the rules and gives a ruling with citations.'}
+                : isCite
+                  ? 'The lawyer searches and reads the rules, then quotes the relevant text verbatim. You make the call.'
+                  : 'The lawyer reads the rules and gives a ruling with citations.'}
           </span>
         </div>
         {canFollowUp && !isLookup && (
@@ -129,7 +135,9 @@ export function QueryInput({
                 ? 'Look up a rule...'
                 : asksFollowUp
                   ? 'Ask a follow-up question...'
-                  : 'Ask a rules question...'
+                  : isCite
+                    ? 'Ask a rules question to get the relevant quotes...'
+                    : 'Ask a rules question...'
             }
             disabled={isLoading}
             rows={1}

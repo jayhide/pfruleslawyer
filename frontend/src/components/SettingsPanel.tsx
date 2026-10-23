@@ -93,6 +93,20 @@ export function SettingsPanel({
                     <span className="text-gray-500">(more capable)</span>
                   </span>
                 </label>
+                <label className="flex items-center gap-2 cursor-pointer">
+                  <input
+                    type="radio"
+                    name="model"
+                    value="haiku"
+                    checked={settings.model === 'haiku'}
+                    onChange={() => onUpdateSetting('model', 'haiku')}
+                    className="w-4 h-4 text-primary-600"
+                  />
+                  <span className="text-sm text-gray-900">
+                    Claude Haiku{' '}
+                    <span className="text-gray-500">(cheapest; skips searches more often)</span>
+                  </span>
+                </label>
               </div>
             </div>
 

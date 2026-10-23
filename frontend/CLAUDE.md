@@ -24,11 +24,12 @@ frontend/
 │   │   ├── RulesMarkdown.tsx # Markdown renderer that links [Sn] citation markers
 │   │   ├── SourcesList.tsx   # Cited sources, then the rest of the retrieved sections
 │   │   ├── LookupResults.tsx # Lookup-mode result cards with highlighted snippets
+│   │   ├── CiteResults.tsx   # Cite-mode cards: verbatim quotes grouped by section
 │   │   ├── TranscriptModal.tsx # Debug modal for API transcript
 │   │   └── index.ts          # Component exports
 │   ├── hooks/
 │   │   ├── useSettings.ts    # Settings with localStorage persistence
-│   │   └── useStreamingQuestion.ts # SSE consumer, lookup requests, and chat state
+│   │   └── useStreamingQuestion.ts # SSE consumer, lookup and cite requests, and chat state
 │   ├── services/
 │   │   └── api.ts            # API calls and SSE streaming
 │   ├── types/
@@ -99,6 +100,7 @@ The frontend connects to the FastAPI backend:
 - **POST /api/ask** - Streaming SSE endpoint for questions
 - **POST /api/ask/sync** - Synchronous JSON endpoint
 - **POST /api/lookup** - Lookup mode: ranked sections with snippets, JSON, no ruling
+- **POST /api/cite** - Cite mode: the lawyer's research as verified verbatim quotes, JSON, no ruling
 - **GET /api/health** - Health check
 - **GET /api/stats** - Vector store statistics
 
@@ -123,11 +125,17 @@ The server is stateless; `useStreamingQuestion` keeps the `conversation` from th
 
 ### Lookup mode
 
-`Settings.mode` is `'ruling'` (ask the lawyer) or `'lookup'` (just the rules). `QueryInput` shows a Ruling/Lookup switch above the textarea, persisted with the other settings. In lookup mode `askQuestion` calls `lookupQuestion()` (`services/api.ts`, plain JSON) instead of the SSE stream, shows a "Searching the rules…" line while it runs, and appends an assistant message whose `lookup` field holds the `LookupResultInfo[]`; `ChatContainer` renders that message with `LookupResults`. A lookup never sends or creates a `conversation`, so the follow-up switch is hidden and a later ruling starts fresh.
+`Settings.mode` is `'ruling'` (ask the lawyer), `'lookup'` (just the rules) or `'cite'` (the lawyer's research, quoted; see below). `QueryInput` shows a Ruling/Lookup/Cite switch above the textarea, persisted with the other settings. In lookup mode `askQuestion` calls `lookupQuestion()` (`services/api.ts`, plain JSON) instead of the SSE stream, shows a "Searching the rules…" line while it runs, and appends an assistant message whose `lookup` field holds the `LookupResultInfo[]`; `ChatContainer` renders that message with `LookupResults`. A lookup never sends or creates a `conversation`, so the follow-up switch is hidden and a later ruling starts fresh.
 
 `LookupResults` renders one card per section: number, title › sub-heading as a deep link, source name, category pill, and a Jev label ("answers the question" / "defines a term") when the server supplied the probabilities. Results the server flagged `primary` start expanded; the others expand on click. `SnippetText` prints `snippet.text` as plain pre-wrapped text with the `highlights` spans wrapped in `<mark>` and ellipses where `truncated_start`/`truncated_end` are set. The mark style follows `highlight_kind`: a light wash for the question's terms, a stronger amber mark with a tooltip for the key phrases Haiku marked as answering the question. A pill marks snippets with `extracted` set: "quoted by Haiku", or "quoted by Haiku, answer marked" when the highlights are answer phrases.
 
 `Settings.lookup_extractive` ("Quote with Haiku" under the Lookup mode heading of the settings panel, off by default) is sent as `extractive` on `/api/lookup`: the server has Claude Haiku pick verbatim quotes for the primary results instead of the heuristic excerpt (about 1s more). It has no effect in ruling mode.
+
+### Cite mode
+
+In cite mode `askQuestion` calls `citeQuestion()` (`services/api.ts`, plain JSON on `/api/cite`, same request fields as a ruling including the `conversation` for a follow-up), shows a "Searching and reading the rules…" line while it runs (about ten seconds; nothing streams back), and appends an assistant message whose `cite` field holds the `CiteResponse` and whose `sources` are everything the lawyer read. The response's `conversation` becomes the chat's conversation, so the follow-up switch works as after a ruling, and a ruling can follow up on research or the other way round (the server applies the current mode's prompt to the shared history).
+
+`CiteResults` renders one card per cited section, most relevant first: number, title › sub-heading as a deep link, source name, then each quote as an amber blockquote under the lawyer's `about` label, with its own sub-heading link when the quote sits under a different heading than the card's. Below the cards: any "Not found" notes (`missing`), a collapsed list of the sections read but not quoted, and a footer with the quote and section counts, the number of quotes the server dropped as not verbatim, and the time taken. When `unparsed` is set (the lawyer's final message held no citations) the raw message is shown in a plain bubble instead.
 
 ### Citations
 
@@ -137,9 +145,9 @@ Every `SourceInfo` carries `n`, the section's `SOURCE n` number on the server. T
 
 Settings are persisted to localStorage under the key `pf-rules-settings`:
 
-- **mode**: "ruling" | "lookup" (default: "ruling") - ask the lawyer, or return the matching sections with snippets
+- **mode**: "ruling" | "lookup" | "cite" (default: "ruling") - ask the lawyer, return the matching sections with snippets, or have the lawyer quote the rules it finds
 - **lookup_extractive**: boolean (default: false) - in lookup mode, Claude Haiku picks verbatim quotes for the top results
-- **model**: "sonnet" | "opus" (default: "sonnet")
+- **model**: "sonnet" | "opus" | "haiku" (default: "sonnet") - applies to ruling and cite modes
 - **n_results**: 1-20 (default: 7)
 - **rerank**: boolean (default: true)
 - **use_tools**: boolean (default: true)
@@ -160,13 +168,13 @@ Multi-line textarea with:
 - Auto-resize up to 200px
 - Enter to submit, Shift+Enter for newline
 - Stop button during streaming
-- Ruling/Lookup mode switch with a one-line description of the mode
-- "Follow up" switch once a ruling exists (continue the conversation vs ask a new question); hidden in lookup mode
+- Ruling/Lookup/Cite mode switch with a one-line description of the mode
+- "Follow up" switch once a ruling or cite result exists (continue the conversation vs ask a new question); hidden in lookup mode
 
 ### SettingsPanel
 
 Slide-out drawer with:
-- Model selection (radio buttons)
+- Model selection (radio buttons: Sonnet, Opus, Haiku)
 - Result count slider
 - Reranking toggle
 - Follow-up searches toggle
@@ -191,6 +199,10 @@ Renders AI responses with:
 ### LookupResults
 
 Lookup-mode result list (see "Lookup mode" above): one card per section with the deep link, category, optional Jev label, and the highlighted snippet, expanded for `primary` results.
+
+### CiteResults
+
+Cite-mode result list (see "Cite mode" above): one card per quoted section with the verbatim quotes, labels and deep links, then not-found notes, the unquoted sections and a footer with counts and timing.
 
 ### TranscriptModal
 

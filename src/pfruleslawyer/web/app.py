@@ -13,12 +13,15 @@ from fastapi.staticfiles import StaticFiles
 from sse_starlette.sse import EventSourceResponse
 
 from pfruleslawyer.rag import Conversation, answer_rules_question
+from pfruleslawyer.rag.cite import cite_rules
 from pfruleslawyer.rag.lookup import lookup_rules
 from pfruleslawyer.search import RulesVectorStore
 from pfruleslawyer.search import snippets
 from pfruleslawyer.web.models import (
     AskRequest,
     AskResponse,
+    CiteRequest,
+    CiteResponse,
     ConversationState,
     HealthResponse,
     LookupRequest,
@@ -142,6 +145,46 @@ async def lookup(request: LookupRequest) -> LookupResponse:
         question=request.question,
         results=results,
         search_ms=round((time.perf_counter() - start) * 1000),
+    )
+
+
+@app.post("/api/cite", response_model=CiteResponse)
+async def cite(request: CiteRequest) -> CiteResponse:
+    """Run the judge's research for a question and return verified verbatim quotations, no ruling.
+
+    The model searches and follows links as for `/api/ask`, then its
+    citations are checked against the section text; quotes that are not
+    verbatim are dropped.
+    """
+    loop = asyncio.get_event_loop()
+    start = time.perf_counter()
+    result = await loop.run_in_executor(
+        None,
+        lambda: cite_rules(
+            request.question,
+            n_results=request.n_results,
+            model=request.model,
+            verbose=request.verbose,
+            rerank=request.rerank,
+            use_tools=request.use_tools,
+            reranker_model=request.reranker_model,
+            store=get_store(),
+            conversation=to_conversation(request.conversation),
+        ),
+    )
+    return CiteResponse(
+        question=request.question,
+        citations=result.citations,
+        missing=result.missing,
+        dropped=result.dropped,
+        unparsed=result.unparsed,
+        raw=result.raw,
+        sources=result.sources,
+        conversation=ConversationState(
+            messages=result.conversation.messages,
+            sources=result.conversation.sources,
+        ) if result.conversation else None,
+        elapsed_ms=round((time.perf_counter() - start) * 1000),
     )
 
 

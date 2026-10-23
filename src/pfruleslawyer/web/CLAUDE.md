@@ -10,7 +10,7 @@ FastAPI REST API for the Pathfinder Rules Lawyer with integrated frontend servin
 
 ## Shared vector store
 
-`streaming.get_store()` builds one `RulesVectorStore`, calls `warmup()` on it (indices, lemmatizer, embedding model), and returns the same instance for every request. `app.py`'s lifespan calls it at startup so the first request is warm, and `/api/stats`, `/api/ask/sync` and `/api/lookup` use the same instance. The lifespan also calls `snippets.warmup()` to load the ms-marco cross-encoder that lookup mode scores passages with (about 2s); if that fails the server still starts and snippets fall back to the retrieval's passages. Building a store per request used to reload about 55MB of JSON and the ONNX model on every question (about 500ms).
+`streaming.get_store()` builds one `RulesVectorStore`, calls `warmup()` on it (indices, lemmatizer, embedding model), and returns the same instance for every request. `app.py`'s lifespan calls it at startup so the first request is warm, and `/api/stats`, `/api/ask/sync`, `/api/lookup` and `/api/cite` use the same instance. The lifespan also calls `snippets.warmup()` to load the ms-marco cross-encoder that lookup mode scores passages with (about 2s); if that fails the server still starts and snippets fall back to the retrieval's passages. Building a store per request used to reload about 55MB of JSON and the ONNX model on every question (about 500ms).
 
 ## Frontend
 
@@ -29,6 +29,7 @@ Then access the web UI at `http://localhost:8000/`.
 | POST | `/api/ask` | Ask question (SSE streaming) |
 | POST | `/api/ask/sync` | Ask question (JSON response) |
 | POST | `/api/lookup` | Look up the rules: ranked sections with snippets, no ruling (JSON) |
+| POST | `/api/cite` | The judge's research as verified verbatim quotations, no ruling (JSON) |
 | GET | `/api/health` | Health check |
 | GET | `/api/stats` | Vector store statistics |
 
@@ -138,6 +139,10 @@ curl -X POST http://localhost:8000/api/ask/sync \
 - `reranker_model` (default: null, meaning "jev") - Reranker: "ms-marco", "bge-large", "llm-haiku", or "jev"
 - `verbose` (default: false) - Print debug output to server terminal
 - `timing` (default: false) - Include timing events in SSE stream
+
+## Cite
+
+`POST /api/cite` takes `question`, an optional `conversation` (from a previous cite response, making this a follow-up), `n_results`, `model` (`sonnet`, `opus`, `haiku`), `rerank`, `use_tools`, `reranker_model` and `verbose`. It runs `rag.cite.cite_rules()` in the executor (see `rag/CLAUDE.md`, "Cite mode"): the full judge loop with follow-up searches, returning `citations` (source records with `quotes: [{text, about, heading, url}]`, most relevant first), `missing` (what the model could not find), `dropped` (quotes rejected as not verbatim), `unparsed`/`raw` (the final message held no citations), `sources`, the `conversation` to pass back, and `elapsed_ms`. Plain JSON, not streamed: the result is structured, and the model's reasoning text is not shown. Takes 8-13s with Sonnet. The frontend's Cite mode calls it (see `frontend/CLAUDE.md`, "Cite mode").
 
 ## Lookup
 

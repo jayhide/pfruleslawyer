@@ -8,3 +8,4 @@ export { SourcesList } from './SourcesList';
 export { RulesMarkdown } from './RulesMarkdown';
 export { TranscriptModal } from './TranscriptModal';
 export { LookupResults } from './LookupResults';
+export { CiteResults } from './CiteResults';

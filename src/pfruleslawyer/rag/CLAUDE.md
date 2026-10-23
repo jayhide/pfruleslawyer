@@ -6,6 +6,7 @@ Retrieval-Augmented Generation for answering rules questions.
 
 - `rules_lawyer.py` - Core Q&A logic with tool use
 - `lookup.py` - Lookup mode: the search results with snippets, no judge
+- `cite.py` - Cite mode: the judge's research (searches, links) returned as verified verbatim quotations, no ruling
 
 ## Key Functions
 
@@ -20,7 +21,7 @@ same arguments and returns just the text.
 answer = answer_rules_question(
     "How does grappling work?",
     n_results=7,      # Sections to retrieve
-    model="sonnet",   # or "opus" - aliases map to MODEL_IDS (claude-sonnet-5-5 / claude-opus-5-5)
+    model="sonnet",   # or "opus" / "haiku" - aliases map to MODEL_IDS (claude-sonnet-5-5 / claude-opus-5-5 / claude-haiku-5-5)
     verbose=False,    # Print debug info
     rerank=True,      # Use cross-encoder
     use_tools=True,   # Allow follow-up searches
@@ -29,7 +30,9 @@ answer = answer_rules_question(
 )
 ```
 
-Pass `conversation=answer.conversation` to ask a follow-up (see below).
+Pass `conversation=answer.conversation` to ask a follow-up (see below). `system_prompt`, `prompt_template` and `followup_template` override the judge's instructions (cite mode runs the same loop with its own); `client` overrides the Anthropic client (tests pass a fake). The returned `RulesAnswer` also carries the `registry` (numbering and the delivered section text, see below).
+
+When the judge hits the tool-call budget (5 per question), its pending tool calls are closed with `tool_limit_results()` and it gets one final turn **without tools** to answer from the rules it already has. It used to return a canned "unable to complete" string instead, which left cite mode with nothing to parse.
 
 ### interactive_mode()
 REPL for continuous Q&A sessions. After a ruling, further questions are
@@ -74,6 +77,16 @@ Latency is the search (about 0.3-0.6s) plus snippet selection (about 0.1s). `for
 
 **Extractive quotes (`extractive=True`).** `extract_for_primary()` sends the primary results to Claude Haiku through `search.extractive` (see `search/CLAUDE.md`, "Extractive tier") and replaces their snippets with the verified verbatim quotes it returns; a result the model found nothing in keeps its heuristic snippet, and a failed call leaves every snippet as it was. A section that fits in `EXTRACT_PASSAGE_CHARS` (2,000 chars cleaned) is sent whole, so the quote can come from any part of it (the Freedom of Movement spell quotes its main effect rather than the underwater paragraph the cross-encoder picked); the snippet's `heading` is then cleared because the quote may sit under any sub-heading. Longer sections send the passage their snippet was cut from. Snippets carry `extracted: True` when quoted, the CLI prints `quoted:` above them, and verbose mode reports the call's time, how many results were quoted, and its cost. `client=` overrides the Anthropic client for tests. Adds about 1s; off by default (`pfrules --lookup --extract`, `extractive` in `/api/lookup`, "Quote with Haiku" in the web settings).
 
+## Cite mode
+
+`cite_rules(question, n_results=7, model="sonnet", ...)` takes the arguments of `answer_rules_question()` and runs the same loop (initial search, `search_rules`, `follow_link`, follow-ups via `conversation=`) under `CITE_SYSTEM_PROMPT`, which asks the model for the *evidence* instead of a ruling: its final message is `{"citations": [{"source": n, "quote": "...", "about": "..."}, ...]}`, ordered by how directly each quote bears on the question (deciding rule, then rules it depends on, then definitions), with `about` a label of at most ten words that may not state a conclusion. A `{"source": 0, "about": "no rule found for: ..."}` entry reports what the rules do not cover. The reader makes the ruling; this sits between lookup mode (no searches, so a question whose answer is spread over several rules or turns on an undefined term gets only the initial results) and a ruling.
+
+`parse_citations()` takes the last citations object in the final text (the model may reason first). Every quote is then checked with `verify_quote()` against the delivered section text (`SourceRegistry.content(n)`, or `store.section_content(id)` for a section restored from an earlier conversation): the quote and the section are both cleaned (`snippets.clean_text`, plus italic markers stripped by `display_text()`), and the quote must be a substring, whitespace and curly quotes aside (`extractive.locate_quote`, cap `CITE_MAX_QUOTE_CHARS` 1,200). A quote with ellipses is checked piece by piece and shown with the pieces joined by `…`. Anything else is dropped and counted in `dropped`; the user reads only rules text. `section_blocks()` splits the section at its headings so each quote knows the sub-heading it sits under, and its `url` deep-links there (`section_anchor`).
+
+`CiteResult` has `citations` (source records grouped in order of first citation, each with `quotes: [{text, about, heading, url}]`; the record's own `url`/`heading` are its first quote's), `missing`, `dropped`, `unparsed` (no citations JSON at all; `raw` keeps the final text), `sources` and `conversation`. `format_cite()` renders it for the CLI (`pfrules --cite`), `cite_interactive()` is the REPL with follow-ups.
+
+Measured on the hard benchmark questions (Oct 2026): Sonnet makes 1-2 follow-up searches and returns 5-7 verified quotes from 3-5 sections in 8-13s for $0.02-0.06, with no quote dropped as non-verbatim. Haiku is about 40x cheaper (7s, $0.0014) but skipped the searches and missed the Pinned and Concentration rules on "Can I cast a spell while grappled?", so Sonnet stays the default. A follow-up ("what if the healer casts heal instead?") searched for the new terms and quoted them under continued numbering.
+
 ## Tools
 
 The model has access to two tools:
@@ -85,7 +98,7 @@ The model has access to two tools:
 `format_context()` and `format_followed_section()` (the `follow_link` result) both go through `format_section_for_judge()`:
 
 - Whole sections, headed `# SOURCE n: Title (from Source)`, with a `*Most relevant subsection: ...*` line when the matching passage sits under a sub-heading of a long section.
-- **Numbering is per question, not per call.** A `SourceRegistry` assigns each section its number the first time it is delivered, whether in the initial search, a `search_rules` result or a `follow_link` result, and a re-delivered section keeps its number. Callers that pass no registry (tests, ad-hoc use) get numbering from 1 within that call.
+- **Numbering is per question, not per call.** A `SourceRegistry` assigns each section its number the first time it is delivered, whether in the initial search, a `search_rules` result or a `follow_link` result, and a re-delivered section keeps its number. Callers that pass no registry (tests, ad-hoc use) get numbering from 1 within that call. The registry also keeps each delivered section's text (`content(n)`) so cite mode can verify quotes; a registry restored from a conversation has none until the section is delivered again.
 - **Link tables are compacted.** A section over 20,000 characters that shrinks by at least half when its link URLs are removed is a reference list (the 173k "Complete List of Paizo Wondrous Items", slot tables, the exotic weapons table), not prose. It is delivered with every row and all lead-in text but without URLs, plus a note saying the named items can be fetched by exact name with `search_rules`. Wondrous item and weapon pages are indexed title-only for exactly that. Long prose (e.g. a 51k talent list) is never compacted.
 
 ## Citations

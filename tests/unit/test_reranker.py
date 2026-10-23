@@ -9,6 +9,15 @@ from pfruleslawyer.search.reranker import (
 )
 
 
+
+@pytest.fixture(autouse=True)
+def _reset_reranker_singletons():
+    """Drop the Reranker instances these tests mock so later tests (the lookup
+    integration tests use the real ms-marco scorer) do not inherit a MagicMock."""
+    yield
+    for name in ("ms-marco", "llm-haiku", "jev", "bge-large", "invalid-model"):
+        Reranker._instances.pop(name, None)
+
 def make_result(id: str, title: str, description: str = "Test description") -> dict:
     """Create a mock search result."""
     return {

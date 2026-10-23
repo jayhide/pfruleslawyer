@@ -78,15 +78,16 @@ class Extraction:
         return (self.input_tokens * EXTRACT_PRICING["input"] + self.output_tokens * EXTRACT_PRICING["output"]) / 1_000_000
 
 
-def locate_quote(quote: str, source: str) -> tuple[int, int] | None:
+def locate_quote(quote: str, source: str, max_chars: int = EXTRACT_MAX_QUOTE_CHARS) -> tuple[int, int] | None:
     """Character span of ``quote`` in ``source``, or None if it is not verbatim.
 
     Exact match first; otherwise whitespace runs and curly quotes are
     allowed to differ, since the model may normalize them. Anything else
-    (a changed word, a dropped clause) is rejected.
+    (a changed word, a dropped clause) is rejected, as is a quote longer
+    than ``max_chars``.
     """
     quote = quote.strip()
-    if not quote or len(quote) > EXTRACT_MAX_QUOTE_CHARS:
+    if not quote or len(quote) > max_chars:
         return None
     idx = source.find(quote)
     if idx >= 0:

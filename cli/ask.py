@@ -5,6 +5,7 @@ import argparse
 import sys
 
 from pfruleslawyer.rag import answer_rules_question, format_citations, interactive_mode, Colors
+from pfruleslawyer.rag.cite import cite_interactive, cite_rules, format_cite
 from pfruleslawyer.rag.lookup import format_lookup, lookup_interactive, lookup_rules
 from pfruleslawyer.search import DEFAULT_RERANKER
 
@@ -26,9 +27,9 @@ def main():
     )
     parser.add_argument(
         "--model",
-        choices=["sonnet", "opus"],
+        choices=["sonnet", "opus", "haiku"],
         default="sonnet",
-        help="Claude model to use: sonnet or opus (default: sonnet)"
+        help="Claude model to use: sonnet, opus or haiku (default: sonnet)"
     )
     parser.add_argument(
         "-v", "--verbose",
@@ -62,6 +63,11 @@ def main():
         help="Return the matching rules sections with snippets instead of a ruling (no LLM)"
     )
     parser.add_argument(
+        "--cite",
+        action="store_true",
+        help="Run the judge's research (with follow-up searches) but return verified verbatim quotations instead of a ruling"
+    )
+    parser.add_argument(
         "--extract",
         action="store_true",
         help="With --lookup: have Claude Haiku pick verbatim quotes for the top results (one small model call)"
@@ -70,7 +76,30 @@ def main():
     args = parser.parse_args()
 
     try:
-        if args.lookup:
+        if args.cite:
+            if args.question:
+                result = cite_rules(
+                    args.question,
+                    n_results=args.results,
+                    model=args.model,
+                    verbose=args.verbose,
+                    rerank=not args.no_rerank,
+                    use_tools=not args.no_tools,
+                    reranker_model=args.reranker,
+                    timing=args.timing,
+                )
+                print(format_cite(result, color=sys.stdout.isatty()), end="")
+            else:
+                cite_interactive(
+                    n_results=args.results,
+                    model=args.model,
+                    rerank=not args.no_rerank,
+                    use_tools=not args.no_tools,
+                    verbose=args.verbose,
+                    reranker_model=args.reranker,
+                    timing=args.timing,
+                )
+        elif args.lookup:
             if args.question:
                 records = lookup_rules(
                     args.question,

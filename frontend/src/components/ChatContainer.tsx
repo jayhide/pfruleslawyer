@@ -3,6 +3,7 @@ import type { ChatState } from '../types';
 import { UserMessage } from './UserMessage';
 import { AssistantMessage } from './AssistantMessage';
 import { LookupResults } from './LookupResults';
+import { CiteResults } from './CiteResults';
 
 interface ChatContainerProps {
   state: ChatState;
@@ -63,6 +64,8 @@ export function ChatContainer({ state, showReasoning, showTranscript }: ChatCont
               />
             ) : message.lookup ? (
               <LookupResults key={message.id} results={message.lookup} searchMs={message.lookupMs} />
+            ) : message.cite ? (
+              <CiteResults key={message.id} response={message.cite} />
             ) : (
               <AssistantMessage
                 key={message.id}
@@ -82,6 +85,15 @@ export function ChatContainer({ state, showReasoning, showTranscript }: ChatCont
           {state.isStreaming && state.currentMode === 'lookup' && (
             <div className="flex justify-start mb-4">
               <div className="text-sm text-gray-500 animate-pulse">Searching the rules…</div>
+            </div>
+          )}
+
+          {/* Cite in flight: the lawyer searches and reads; nothing streams back */}
+          {state.isStreaming && state.currentMode === 'cite' && (
+            <div className="flex justify-start mb-4">
+              <div className="text-sm text-gray-500 animate-pulse">
+                Searching and reading the rules… this takes about ten seconds.
+              </div>
             </div>
           )}
 

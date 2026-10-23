@@ -207,17 +207,22 @@ class TestAnswerConversation:
         """A turn cut off at the tool-call limit closes its tool_use blocks."""
         store = MagicMock()
         store.query.return_value = [make_result(f"{PAGE}::x", "X")]
-        # Each turn issues one search; the sixth is refused
+        # Each turn issues one search; the sixth is refused and the judge
+        # gets a final turn without tools
         turns = [response([tool_use_block(f"tu_{i}", f"q{i}")], stop_reason="tool_use") for i in range(6)]
+        turns.append(response([text_block("Best effort [S1].")]))
         client = make_client(turns)
 
         with patch("pfruleslawyer.rag.rules_lawyer.anthropic.Anthropic", return_value=client):
             answer = answer_rules_question("q", store=store)
 
         messages = answer.conversation.messages
-        assert messages[-2]["role"] == "assistant"
-        assert messages[-2]["content"][0]["id"] == "tu_5"
-        assert messages[-1] == {"role": "user", "content": tool_limit_results([{"id": "tu_5"}])}
+        assert messages[-3]["role"] == "assistant"
+        assert messages[-3]["content"][0]["id"] == "tu_5"
+        assert messages[-2] == {"role": "user", "content": tool_limit_results([{"id": "tu_5"}])}
+        assert messages[-1] == {"role": "assistant", "content": [{"type": "text", "text": "Best effort [S1]."}]}
+        assert answer.text == "Best effort [S1]."
+        assert "tools" not in client.messages.create.call_args.kwargs
 
     def test_content_to_dicts_uses_block_dump(self):
         assert content_to_dicts([text_block("hi")]) == [{"type": "text", "text": "hi"}]

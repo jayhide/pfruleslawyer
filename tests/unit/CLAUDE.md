@@ -20,6 +20,7 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_lookup.py` - Tests for `rag.lookup` with a fake store and a stub passage scorer
 - `test_extractive.py` - Tests for the Haiku quote tier (`search.extractive`, `snippets.apply_quotes`, `lookup_rules(extractive=True)`) with a fake Anthropic client
 
+- `test_cite.py` - Tests for cite mode (`rag.cite`): citations JSON parsing, quote verification against section text, grouping and deep links, follow-ups, with a fake Anthropic client
 ## Test Coverage
 
 ### test_snippets.py
@@ -45,6 +46,16 @@ Tests for `pfruleslawyer.search.extractive` and the extractive path in `rag.look
 - `TestLookupExtractive` - Only primary results are sent and quoted, the key phrase reaches the record as an `answer` highlight, a failed call keeps heuristic snippets, a section that fits is sent whole and loses its sub-heading
 
 ### test_lookup.py
+### test_cite.py
+
+Tests for `pfruleslawyer.rag.cite` (reuses the fake client and response helpers from `test_conversation.py`):
+
+- `TestParseCitations` - The last citations object wins over reasoning text; fields coerced, junk entries skipped, the `source: 0` not-found entry kept; no object is None
+- `TestSectionBlocks` - The section's own heading is not a sub-heading; text without headings; lead-in text before the first sub-heading
+- `TestVerifyQuote` - Verbatim quote with its sub-heading; markdown (italics, links) in the quote tolerated; an ellipsis splits the quote into pieces verified separately; paraphrases, a failed piece and empty quotes rejected; `display_text` strips italics but not arithmetic
+- `TestCiteRules` - Cite prompts are sent; non-verbatim and never-delivered sources are dropped and counted; quotes grouped by source with per-quote and per-record deep links; sections found by `search_rules` can be quoted; a follow-up fetches text for restored sections from the store; a final message without JSON is reported, not raised
+- `TestFormatCite` - CLI rendering of labels, quotes, links, not-found notes and the dropped count
+
 
 Tests for `pfruleslawyer.rag.lookup`:
 
@@ -58,7 +69,7 @@ Tests for follow-up questions in `pfruleslawyer.rag.rules_lawyer`:
 
 - `TestSourceRegistryRestore` - `SourceRegistry.from_sources()` continues numbering, keeps numbers of known sections, exposes `ids`, rejects out-of-order records
 - `TestStartFollowup` - Follow-up prompt appended after the prior history without mutating it; `tool_limit_results()` closes every tool_use
-- `TestAnswerConversation` - With a fake client and store: the first answer returns a serializable conversation; a follow-up skips the initial search, sends the full history, numbers new sections after old ones, resolves citations across both questions; a turn cut off at the tool-call limit leaves valid history
+- `TestAnswerConversation` - With a fake client and store: the first answer returns a serializable conversation; a follow-up skips the initial search, sends the full history, numbers new sections after old ones, resolves citations across both questions; a turn cut off at the tool-call limit closes its tool calls and gets one final turn without tools
 
 ### test_disambiguation.py
 
@@ -138,5 +149,6 @@ poetry run pytest tests/unit/ -v
 
 Place tests here when:
 - Testing pure functions with no external dependencies
+- An autouse fixture drops the mocked `Reranker` singletons after each test; without it the lookup integration tests inherited a MagicMock ms-marco model when the suites ran together
 - Testing data transformations or parsing logic
 - Tests can run without database or vector index

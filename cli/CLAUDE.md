@@ -26,11 +26,15 @@ poetry run pfrules                       # interactive mode
 poetry run pfrules --lookup "Can I 5-foot step while grappled?"  # matching sections with snippets, no LLM
 poetry run pfrules --lookup              # interactive lookup
 poetry run pfrules --lookup --extract "..."  # Claude Haiku picks verbatim quotes for the top results
+poetry run pfrules --cite "Can I cast a spell while grappled?"  # the judge's research as verified quotations, no ruling
+poetry run pfrules --cite                # interactive cite mode with follow-ups
 ```
 
 Interactive mode keeps a conversation: after a ruling, the prompt becomes `Follow-up:` and the next question is answered in context (the lawyer keeps its sources and searches for more as needed). Type `new` to start a fresh conversation.
 
 `--lookup` skips the judge: it prints the ranked sections with their d20pfsrd links and, for the results near the top score, the passage most relevant to the question (see `src/pfruleslawyer/rag/CLAUDE.md`, "Lookup mode"). `-n`, `--no-rerank` and `--reranker` apply; `--model` and `--no-tools` do not. `-v` or `--timing` prints the search and snippet times. `--extract` adds one Claude Haiku call that replaces the primary results' snippets with verbatim quotes (verified against the rules text; about 1s, needs `ANTHROPIC_API_KEY`); quoted snippets print under a `quoted:` line.
+
+`--cite` runs the full judge loop (initial search plus the model's own `search_rules`/`follow_link` calls) but returns verbatim quotations instead of a ruling (see `src/pfruleslawyer/rag/CLAUDE.md`, "Cite mode"). Each quote is verified against the section text and dropped if it is not verbatim; the output lists sections in order of relevance, each quote under a short label of what it covers, with a deep link to the sub-heading it sits under. `--model` (`sonnet`, `opus`, `haiku`), `-n`, `--no-tools`, `--reranker` and `--timing` apply. Without a question it runs a REPL where further questions are follow-ups in the same conversation (`new` starts over). About 8-13s and $0.02-0.06 with Sonnet.
 
 The answer cites rules inline as `[S2]` markers and is followed by a `Sources cited:` list with a d20pfsrd.com link per cited section (see `src/pfruleslawyer/rag/CLAUDE.md`).
 

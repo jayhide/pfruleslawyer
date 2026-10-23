@@ -8,14 +8,16 @@ import type {
   Transcript,
   Conversation,
   LookupResultInfo,
+  CiteResponse,
   QueryMode,
 } from '../types';
 import { initialChatState } from '../types';
-import { streamQuestion, lookupQuestion } from '../services/api';
+import { streamQuestion, lookupQuestion, citeQuestion } from '../services/api';
 
 type ChatAction =
   | { type: 'START_STREAMING'; question: string; isFollowUp: boolean; mode: QueryMode }
   | { type: 'COMPLETE_LOOKUP'; results: LookupResultInfo[]; searchMs: number }
+  | { type: 'COMPLETE_CITE'; response: CiteResponse }
   | { type: 'APPEND_TEXT'; text: string }
   | { type: 'ADD_TOOL_CALL'; toolCall: ToolCallData }
   | { type: 'ADD_SOURCES'; sources: SourceInfo[] }
@@ -72,6 +74,24 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
       return {
         ...state,
         messages: [...state.messages, lookupMessage],
+        isStreaming: false,
+      };
+    }
+
+    case 'COMPLETE_CITE': {
+      const citeMessage: Message = {
+        id: generateId(),
+        role: 'assistant',
+        content: '',
+        timestamp: new Date(),
+        cite: action.response,
+        sources: action.response.sources,
+      };
+      return {
+        ...state,
+        messages: [...state.messages, citeMessage],
+        // The lawyer's research can be followed up on like a ruling
+        conversation: action.response.conversation ?? state.conversation,
         isStreaming: false,
       };
     }
@@ -245,10 +265,15 @@ export function useStreamingQuestion() {
       abortControllerRef.current = new AbortController();
       dispatch({ type: 'START_STREAMING', question, isFollowUp, mode: settings.mode });
 
-      if (settings.mode === 'lookup') {
+      if (settings.mode === 'lookup' || settings.mode === 'cite') {
         try {
-          const response = await lookupQuestion(question, settings, abortControllerRef.current.signal);
-          dispatch({ type: 'COMPLETE_LOOKUP', results: response.results, searchMs: response.search_ms });
+          if (settings.mode === 'cite') {
+            const response = await citeQuestion(question, settings, conversation, abortControllerRef.current.signal);
+            dispatch({ type: 'COMPLETE_CITE', response });
+          } else {
+            const response = await lookupQuestion(question, settings, abortControllerRef.current.signal);
+            dispatch({ type: 'COMPLETE_LOOKUP', results: response.results, searchMs: response.search_ms });
+          }
         } catch (error) {
           if (error instanceof Error && error.name === 'AbortError') {
             dispatch({ type: 'ABORT' });
