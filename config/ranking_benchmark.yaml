@@ -86,3 +86,38 @@ cases:
       longest-name rule must not leave the monster without credit.
     expect:
       - {title: "Nalfeshnee", source: "Monster", top: 3}
+
+  # Cases from the answer benchmark (config/community_questions.yaml): the
+  # Paizo FAQ section that settles the question is indexed but was not
+  # retrieved, so the judge ruled the opposite way (October 2026 baseline).
+
+  - name: improved-natural-attack-effective-size
+    query: "Does the Improved Natural Attack feat stack with a class ability like the rageshaper's that increases a natural attack's damage by one die step?"
+    note: >
+      The feat text alone suggests the two stack; the FAQ on effective size
+      increases says they do not. The FAQ's title never mentions Improved
+      Natural Attack or die steps, so it has to be found by meaning.
+    expect:
+      - {title: "Improved Natural Attack", source: "Feat", top: 3}
+      - {title: "Size increases and effective size increases: How does damage work if I have various effects that change my actual size, my effective size, and my damage dice?", source: "Paizo FAQ", top: 5}
+
+  - name: inspire-courage-rays-damage-once
+    query: "Does a bard's inspire courage bonus on weapon attack and damage rolls apply to a wizard's scorching ray, and if so does the damage bonus apply to each ray?"
+    note: >
+      The 2011 "rays count as weapons" FAQ surfaces easily; the 2016 FAQ that
+      limits damage bonuses to once per casting has a long generic title about
+      "ranged weapon attacks" and special abilities, and the judge ruled
+      "every ray" without it.
+    expect:
+      - {title: "Ray: Do rays count as weapons for the purpose of spells and effects that affect weapons?", source: "Paizo FAQ", top: 5}
+      - {title: "Weapon Attacks and Special Abilities: Many places in the rules use the term “ranged weapon attacks” and similar terms, but how does this apply to spells, spell-like abilities, supernatural abilities, and extraordinary abilities (heretoafter called special abilities) that require ranged attacks but might not necessarily seem like weapons?", source: "Paizo FAQ", top: 5}
+
+  - name: sla-item-creation-feat-caster-level
+    query: "Can a creature use a spell-like ability to satisfy a magic item's spell requirement when crafting, and does the caster level of that spell-like ability let it qualify for an item creation feat?"
+    note: >
+      Two FAQ entries answer the two halves in opposite directions. The item
+      creation feat one is a single word ("No.") under a long title, which
+      gives the passage scorer almost nothing to match; the judge made four
+      searches and still called it a GM call.
+    expect:
+      - {title: "Item Creation Feats: Does having a caster level from a spell-like ability meet the caster level prerequisite for selecting an item creation feat?", source: "Paizo FAQ", top: 5}

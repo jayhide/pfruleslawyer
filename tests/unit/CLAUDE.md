@@ -16,6 +16,7 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_citations.py` - Tests for source numbering (`SourceRegistry`), `[Sn]` marker parsing, citation resolution and d20pfsrd deep-link anchors
 - `test_conversation.py` - Tests for follow-up questions: registry restore, follow-up history, and `answer_rules_question()` with a fake Anthropic client
 - `test_benchmark.py` - Tests for `cli.benchmark` case matching and pass/fail evaluation
+- `test_answer_benchmark.py` - Tests for `cli.answer_benchmark`: question selection, grader reply parsing, grading with a fake client, scoring, summary and comparison reports
 - `test_monsters.py` - Tests for bestiary statblock parsing, monster titles/aliases, third-party detection and the entry content filters
 - `test_snippets.py` - Tests for lookup-mode snippet selection (`search.snippets`)
 - `test_lookup.py` - Tests for `rag.lookup` with a fake store and a stub passage scorer

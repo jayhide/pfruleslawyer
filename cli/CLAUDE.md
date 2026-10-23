@@ -10,6 +10,7 @@ Command-line interface entry points.
 - `preprocess.py` - Preprocessing CLI (`pfrules-preprocess`)
 - `db.py` - Database queries (`pfrules-db`)
 - `benchmark.py` - Ranking benchmark over hard queries (`pfrules-bench`)
+- `answer_benchmark.py` - Answer benchmark: the judge's rulings graded against accepted answers (`pfrules-answer-bench`)
 
 ## Commands
 
@@ -84,6 +85,19 @@ poetry run pfrules-bench --save before.json       # keep a run
 poetry run pfrules-bench --compare before.json    # pass/fail changes since that run
 ```
 Each case lists sections that must rank within `top` and tempting false positives that must rank below them. The summary gives cases passed, mean reciprocal rank of the first expected section, and average seconds per query. Add a case whenever a ranking failure is found.
+
+### pfrules-answer-bench
+Ask the judge the community questions in `config/community_questions.yaml` and grade each ruling against the accepted answer with a second model call:
+```bash
+poetry run pfrules-answer-bench                      # all 77 questions, Sonnet judge and grader
+poetry run pfrules-answer-bench --limit 5 --workers 3  # quick run, three questions at a time
+poetry run pfrules-answer-bench --topic combat --no-faq  # rules-text combat questions only
+poetry run pfrules-answer-bench --id trip-lock-standing-up -v  # one question, show the judge's searches
+poetry run pfrules-answer-bench --model haiku --save haiku.json
+poetry run pfrules-answer-bench --save after.json --compare before.json  # verdict changes since a run
+poetry run pfrules-answer-bench --regrade baseline.json --id some-question  # re-grade saved rulings only
+```
+The grader returns `correct` (reaches the reference's main conclusion, contradicts nothing), `partial` (main conclusion right but a secondary point missed or contradicted, or hedging between answers) or `wrong`, with a one-line reason printed under every non-correct question. The score counts correct as 1 and partial as 0.5. The summary splits FAQ-backed questions (whose accepted answer rests on a Paizo FAQ; the FAQs are indexed, so a miss there is usually a retrieval failure) from rules-text questions, then by topic, and totals judge time and cost. `--save` writes the report, with every ruling, after each question so an interrupted run keeps what it did. `--workers` runs questions concurrently through one shared store and client. `--regrade report.json` re-grades the rulings saved in a report without asking the judge again, for a changed grader, grader prompt or reference answer (combine with `--id` to re-grade a few). A full Sonnet run is roughly 77 x 15-30s of judge time and $3-6. Judge options (`--model`, `-n`, `--reranker`, `--no-rerank`, `--no-tools`) are those of `pfrules`.
 
 ### pfrules-db
 Query the HTML cache database:

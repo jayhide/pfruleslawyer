@@ -26,21 +26,35 @@ MODEL_PRICING = {
 }
 
 
-def summarize_cost(usages: list, model_id: str) -> str:
-    """Total token usage and USD cost across all model calls in one query."""
+def count_tokens(usages: list) -> dict:
+    """Sum the token counts of several API responses' `usage` objects."""
     tokens = {"input": 0, "output": 0, "cache_read": 0, "cache_write": 0}
     for u in usages:
         tokens["input"] += u.input_tokens
         tokens["output"] += u.output_tokens
         tokens["cache_read"] += getattr(u, "cache_read_input_tokens", 0) or 0
         tokens["cache_write"] += getattr(u, "cache_creation_input_tokens", 0) or 0
+    return tokens
+
+
+def total_cost(usages: list, model_id: str) -> float | None:
+    """USD cost of several model calls, or None when the model has no pricing."""
     prices = MODEL_PRICING.get(model_id)
+    if prices is None:
+        return None
+    tokens = count_tokens(usages)
+    return sum(tokens[k] * prices[k] for k in tokens) / 1_000_000
+
+
+def summarize_cost(usages: list, model_id: str) -> str:
+    """Total token usage and USD cost across all model calls in one query."""
+    tokens = count_tokens(usages)
     parts = f"{len(usages)} call(s), {tokens['input']:,} in / {tokens['output']:,} out"
     if tokens["cache_read"] or tokens["cache_write"]:
         parts += f", {tokens['cache_read']:,} cache read / {tokens['cache_write']:,} cache write"
-    if prices is None:
+    cost = total_cost(usages, model_id)
+    if cost is None:
         return f"{parts} (no pricing for {model_id})"
-    cost = sum(tokens[k] * prices[k] for k in tokens) / 1_000_000
     return f"${cost:.4f} ({parts})"
 
 SEARCH_TOOL = {
@@ -329,6 +343,8 @@ class RulesAnswer:
     sources: list[dict] = field(default_factory=list)    # everything the judge received
     conversation: Conversation | None = None             # pass back to ask a follow-up
     registry: SourceRegistry | None = field(default=None, repr=False)  # numbering and section text
+    cost_usd: float | None = None                        # all model calls behind this answer
+    tool_calls: int = 0                                  # searches and links the judge made
 
 
 def content_to_dicts(content) -> list[dict]:
@@ -665,6 +681,8 @@ def answer_rules_question(
             sources=registry.sources,
             conversation=Conversation(messages=messages, sources=registry.sources),
             registry=registry,
+            cost_usd=total_cost(usages, model_id),
+            tool_calls=tool_calls,
         )
 
     while True:

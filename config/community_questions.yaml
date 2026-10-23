@@ -1,0 +1,1853 @@
+# Community-sourced hard rules questions with known answers.
+#
+# A mini answer benchmark for the rules lawyer. Unlike tricky_questions.yaml
+# (questions met at the table, answers unknown) every entry here has an
+# accepted answer: an official Paizo FAQ ruling, or a rules-citing answer with
+# strong consensus on rpg.stackexchange.com or r/Pathfinder_RPG. The questions
+# were chosen because the answer needs two or three rules read together, turns
+# on a term defined elsewhere, or reversed a popular intuition. All are
+# Pathfinder 1e; 2e, 5e, Mythic, organized-play and third-party material were
+# excluded when the set was gathered (October 2026).
+#
+# Fields:
+#   id           stable slug, usable as a case name
+#   topic        combat | magic | options | items | monsters | skills
+#   question     as a player would ask it, self-contained
+#   answer       the accepted answer and the rules it rests on; the grading key
+#   rules_needed sections, spells, feats or FAQ entries the answer draws on
+#   why_hard     what makes it hard, so regressions can be judged against it
+#   confidence   high = FAQ or near-unanimous; medium = strong majority
+#   faq_backed   true when the answer rests on a Paizo FAQ entry. d20pfsrd
+#                reproduces the FAQs and they are indexed as "Paizo FAQ"
+#                sections, so a miss here is usually the FAQ not being
+#                retrieved (a ranking_benchmark.yaml case) rather than absent
+#   sources      where the question and its answer were found
+#
+# How to use: `pfrules-answer-bench` asks each question and grades the ruling
+# against `answer` with a second model call (see cli/CLAUDE.md). `rules_needed`
+# doubles as a starting point for `pfrules-bench` cases in ranking_benchmark.yaml.
+
+questions:
+  - id: acrobatics-leave-threatened-square
+    topic: combat
+    question: "If I start my turn in an enemy's threatened square, can I use Acrobatics to leave it without provoking, or does the skill only cover moving through squares?"
+    answer: >
+      Yes. The Acrobatics text says you can move through a threatened square without provoking,
+      but the Core Rulebook FAQ on Acrobatics states that you make the check the moment you
+      attempt to leave a square threatened by an enemy, once per foe, with the DC based on each
+      foe's CMD, +2 for each foe after the first and +5 for moving through a foe's space. The FAQ
+      example is a rogue who begins flanked and moves away from both foes using Acrobatics, so
+      leaving a square counts.
+    rules_needed:
+      - "Acrobatics skill (move through threatened squares)"
+      - "Attacks of Opportunity (moving out of a threatened square)"
+      - "Core Rulebook FAQ on Acrobatics and threatened squares"
+    why_hard: >
+      The skill text literally says through while the AoO rules say leaving; resolving the
+      apparent gap needs the FAQ and its worked example, not just the two sections.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://rpg.stackexchange.com/questions/134915/moving-out-vs-moving-through-a-threatened-square-with-acrobatics
+
+  - id: aoo-against-potion-vial
+    topic: combat
+    question: "When someone drinks a potion next to me and I take my attack of opportunity against the vial, what do I roll against: their AC, the vial's AC, or their CMD?"
+    answer: >
+      Attacking an object in another creature's possession is the sunder combat maneuver, so you
+      roll CMB against the drinker's CMD, and sunder can be used in place of any melee attack,
+      including an attack of opportunity (per the Core Rulebook FAQ on sunder). On a success you
+      deal damage to the vial, which has hardness 1 and 1 hit point, so any damage destroys it and
+      stops the potion. Without Improved Sunder the attempt itself provokes.
+    rules_needed:
+      - "Potions (using a potion provokes; AoO against the container)"
+      - "Sunder"
+      - "FAQ \"Sunder as part of a full attack / in place of a melee attack\""
+      - "Damaging Objects (vial hardness and hit points)"
+      - "Improved Sunder"
+    why_hard: >
+      The potion rule is 3.5 legacy text that implies a normal attack against an object, while PF1
+      routes every attack on a held object through sunder and CMD.
+    confidence: medium
+    faq_backed: true
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1pfmomm/attack_of_opportunity_on_potion_drinker_do_you/
+
+  - id: aoo-shove-before-pickup
+    topic: combat
+    question: "An enemy picks up a dropped weapon next to me and my attack of opportunity shoves them 5 feet back; do they still get the weapon?"
+    answer: >
+      An attack of opportunity is resolved before the action that triggered it (Core Rulebook
+      FAQ), so the shove happens first. If it moves them to a square from which the weapon is no
+      longer within reach they cannot complete the pick-up and the move action is still spent; if
+      they can still reach the weapon after the shove, nothing stops them finishing the action. An
+      AoO only stops an action when its effect makes the action impossible to complete.
+    rules_needed:
+      - "Attacks of Opportunity"
+      - "FAQ \"Trip: when a prone character stands up and provokes, can I trip them again\" (AoO is resolved before the triggering action)"
+      - "Pick up an item (move action)"
+      - "Reach"
+    why_hard: >
+      The AoO timing rule lives in a FAQ, and the result depends on applying it to a positional
+      condition rather than a flat yes/no.
+    confidence: medium
+    faq_backed: true
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1dsaj9h/does_attacks_of_opportunity_prevent_the_action/
+
+  - id: armor-spikes-with-two-handed-weapon
+    topic: combat
+    question: "While wielding a greatsword in both hands, can I use two-weapon fighting to add an off-hand attack with my armor spikes in the same round?"
+    answer: >
+      No. Both of your hands are being used to wield the two-handed weapon, so your off-hand is
+      not available to make any attack, whether with armor spikes or with an armored gauntlet. The
+      armor spikes' "you can also make a regular attack with them" text does not create a free
+      extra attack alongside a two-handed weapon.
+    rules_needed:
+      - "Armor Spikes (Armor chapter)"
+      - "Two-Weapon Fighting"
+      - "Two-handed weapon rules (Weapons chapter)"
+      - "Off-hand definition"
+    why_hard: >
+      Armor spikes are not held in a hand, so the "free off-hand attack" build was a common
+      argument; the answer treats two-handed wielding as occupying the off-hand regardless of what
+      the extra weapon is.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9qw9
+
+  - id: channel-energy-while-grappled
+    topic: combat
+    question: "Can a cleric use channel energy while grappled?"
+    answer: >
+      Yes. Channel energy is a supernatural ability with one physical requirement, presenting a
+      holy symbol. The grappled condition lets you take any action that does not require two
+      hands, and supernatural abilities do not need concentration checks, so the cleric can
+      channel while grappled. A pinned creature, by contrast, can take only verbal and mental
+      actions, so channeling is not possible while pinned.
+    rules_needed:
+      - "Channel Energy (cleric class feature)"
+      - "Grappled condition"
+      - "Pinned condition"
+      - "Supernatural abilities (no concentration check)"
+    why_hard: >
+      Three sections (class feature, condition, special ability type) must be combined, and the
+      grappled-versus-pinned distinction changes the answer.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/13690/can-you-channel-energy-while-grappled
+
+  - id: charge-closest-space-reach
+    topic: combat
+    question: "When a Large creature charges, must it stop in the closest square from which it can attack measured from where it started, or can it keep going until it is adjacent to the target?"
+    answer: >
+      It must stop in the first square along its path from which it can attack, i.e. closest to
+      the charger's starting position, not closest to the target. The charge rule's "you must move
+      to the closest space from which you can attack the opponent" exists precisely so reach
+      creatures and reach-weapon users stop at their reach, and reading it as "closest to the
+      target" would make a longspear charge end adjacent where the weapon cannot attack and would
+      allow charging past an enemy to flank.
+    rules_needed:
+      - "Charge"
+      - "Reach Weapons"
+      - "Big and Little Creatures in Combat (natural reach)"
+      - "Flanking"
+    why_hard: >
+      The sentence is grammatically ambiguous and there is no FAQ; the answer comes from reading
+      charge together with reach and the consequences of the alternative.
+    confidence: medium
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/142ftfl/need_help_settling_a_charge_ruling_dispute/
+
+  - id: cleave-five-foot-step
+    topic: combat
+    question: "Can I take my 5-foot step in the middle of a Cleave, after dropping the first target, to bring a second foe within reach?"
+    answer: >
+      No. Cleave is a special action whose conditions are checked at the moment you begin it: at
+      that point all available targets must be within reach and adjacent to each other. You cannot
+      take a 5-foot step partway through and re-check the conditions, and if two qualifying
+      targets are not in reach when you start you cannot even attempt the Cleave.
+    rules_needed:
+      - "Cleave feat"
+      - "5-Foot Step (Combat chapter)"
+      - "Standard action / special attack timing"
+    why_hard: >
+      The 5-foot step rule says it can be taken before, during or after your other actions, which
+      seems to permit it; the answer depends on treating Cleave's target conditions as fixed when
+      the action begins.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9qd6
+
+  - id: double-weapon-strength-multipliers
+    topic: combat
+    question: "When I two-weapon fight with a double weapon such as a quarterstaff, what Strength multiplier does each end get, and what if I only make one attack with it?"
+    answer: >
+      A double weapon is a two-handed weapon. When you use it to get the extra off-hand attack you
+      fight as if with two weapons, so the primary end adds 1x Strength and the off-hand end adds
+      0.5x Strength (and takes the light-weapon off-hand penalty), and Power Attack is +2 per step
+      on the primary end and +1 on the off-hand end. If you do not take the extra attack (a single
+      attack, charge, or attack of opportunity), you are simply attacking with a two-handed weapon
+      and add 1.5x Strength and the +50% Power Attack bonus.
+    rules_needed:
+      - "Double Weapons (Weapons)"
+      - "Two-Weapon Fighting (Combat)"
+      - "Strength Bonus to damage (Weapons)"
+      - "Power Attack"
+    why_hard: >
+      The weapon flips between "two weapons" and "one two-handed weapon" depending on the action
+      taken, and the double-weapon paragraph only covers the attack part, so the damage
+      multipliers have to be inferred from the general TWF and two-handed rules.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1h5nyv9/double_weapon_rules/
+
+  - id: enlarged-reach-weapon-long-arm-claws
+    topic: combat
+    question: "My enlarged bloodrager wields a reach weapon in both hands, has long arm active, and has claws from his bloodline; what squares does he threaten, and do the claws let him threaten adjacent squares?"
+    answer: >
+      Enlarge person makes him Large with 10 ft natural reach; a reach weapon doubles that to 20
+      ft; long arm adds +5 ft after the doubling (per the Core FAQ on reach increases, double the
+      base reach first, then add other bonuses), so the polearm threatens 15-25 ft but not the 10
+      ft donut. The claws do not threaten adjacent squares while both hands are wielding the two-
+      handed weapon, since hands holding a weapon cannot make claw attacks; he would need a hands-
+      free natural attack (bite, gore) or armor spikes. Also, movement through his threatened area
+      provokes only one attack of opportunity per opponent per move, regardless of Combat
+      Reflexes.
+    rules_needed:
+      - "Enlarge Person"
+      - "Long Arm"
+      - "Reach Weapons"
+      - "Core FAQ: Reach increases and size changes"
+      - "Natural Attacks (Universal Monster Rules)"
+      - "Attacks of Opportunity (Combat Reflexes)"
+      - "Claws and hands FAQ"
+    why_hard: >
+      Three reach modifiers combine in a specific order given by a FAQ, and the claw question
+      depends on the rule that limbs wielding weapons cannot also make natural attacks, plus the
+      one-AoO-per-move rule that players often miss.
+    confidence: medium
+    faq_backed: true
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1ldq6bg/reach_and_threatened_area_stacking/
+
+  - id: flanking-not-flat-footed
+    topic: combat
+    question: "Does being flanked make a creature flat-footed, and does a flat-footed creature with a Dexterity penalty lose that penalty to AC?"
+    answer: >
+      No on both counts. Flanking grants a +2 bonus on melee attack rolls and lets a rogue sneak
+      attack, but it does not impose the flat-footed condition or remove Dexterity or dodge
+      bonuses. Flat-footed makes a creature lose its Dexterity bonus to AC; a Dexterity penalty is
+      not a bonus and still applies, which is why a hill giant's flat-footed AC equals its normal
+      AC.
+    rules_needed:
+      - "Flanking"
+      - "Flat-Footed (condition)"
+      - "Armor Class (Dexterity modifier)"
+      - "Sneak Attack"
+    why_hard: >
+      Two common house rules bundled together; the second half turns on the exact word "bonus" in
+      the flat-footed rule and is confirmed by monster stat blocks rather than a sentence of
+      rules.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1h0tpwz/does_flanking_not_cause_the_flat_footed_condition/
+
+  - id: flanking-with-invisible-ally
+    topic: combat
+    question: "Do I get the flanking bonus if the ally on the other side of my enemy is invisible and the enemy does not know they are there?"
+    answer: >
+      Yes. Flanking only requires that the opponent be threatened by another enemy on its opposite
+      border or corner, and you threaten every square into which you can make a melee attack
+      whether or not the target is aware of you. An invisible creature therefore still threatens
+      and still provides flanking; designer Stephen Radney-MacFarland confirmed this on the Paizo
+      boards. Many GMs house-rule otherwise, but that is not the rule.
+    rules_needed:
+      - "Flanking"
+      - "Threatened Squares (Attacks of Opportunity)"
+      - "Invisible condition / invisibility special ability"
+    why_hard: >
+      The question invites an intuitive no; the rules answer hinges on the technical definition of
+      threatened squares in the AoO section, not on anything in the flanking or invisibility text.
+    confidence: medium
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/104734/can-i-flank-with-an-invisible-ally
+
+  - id: grapple-as-attack-of-opportunity
+    topic: combat
+    question: "Can I use the grapple combat maneuver as an attack of opportunity if I have Improved Grapple?"
+    answer: >
+      No. An attack of opportunity is a single melee attack, and only the maneuvers whose text
+      says they can be performed "in place of a melee attack" (disarm, sunder, trip) can replace
+      it; grapple is its own standard action, and Improved Grapple only removes the provoke and
+      adds +2. Paizo's Core Rulebook FAQ on combat maneuvers as attacks of opportunity says the
+      same. Off-turn grapples need a specific ability such as the grab universal monster ability
+      or the Hamatula Strike feat.
+    rules_needed:
+      - "Grapple (combat maneuver)"
+      - "Attacks of Opportunity"
+      - "Combat Maneuvers (\"in place of a melee attack\")"
+      - "Improved Grapple"
+      - "Grab (universal monster rule)"
+      - "FAQ \"Combat Maneuvers as attacks of opportunity\""
+    why_hard: >
+      The answer hinges on the action type of each maneuver, which is stated per maneuver rather
+      than in the AoO rules, and 3.5 habits push players toward "grapple is just an attack roll".
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1h2o8zb/grapple_on_an_attack_of_opportunity/
+
+  - id: grapple-at-end-of-charge
+    topic: combat
+    question: "Can I grapple an enemy as the attack at the end of a charge?"
+    answer: >
+      No. A charge ends in a single melee attack, and only maneuvers that may be made "in place of
+      a melee attack" (disarm, sunder, trip) can take that slot; bull rush and overrun
+      additionally say they can be made "as part of a charge". Grapple (like dirty trick,
+      reposition, steal and drag) is a standard action with no such clause, so it cannot end a
+      charge without a specific ability such as grab, Charging Stag Style or the constable
+      cavalier's Apprehend.
+    rules_needed:
+      - "Charge"
+      - "Grapple (combat maneuver)"
+      - "Bull Rush"
+      - "Overrun"
+      - "Trip"
+      - "Disarm"
+      - "Sunder"
+      - "Grab (universal monster rule)"
+      - "Charging Stag Style"
+    why_hard: >
+      Needs the charge rule read together with the per-maneuver action types; the "it uses an
+      attack roll" intuition is wrong.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1idamgt/can_i_attempt_a_grapple_maneuver_after_a_charge/
+
+  - id: iterative-attacks-two-weapons-no-twf
+    topic: combat
+    question: "With a longsword in one hand and a mace in the other and BAB +6/+1, can I make my first attack with the sword and my iterative attack with the mace without taking two-weapon fighting penalties?"
+    answer: >
+      Yes. Two-weapon fighting penalties only apply when you use a second weapon to get an extra
+      attack beyond those your base attack bonus grants. Longsword +6 then mace +1 is still
+      exactly the two attacks your BAB gives you, so you are not two-weapon fighting and take no
+      penalty. With Quick Draw you could even draw the second weapon mid-full-attack and use it
+      for the iterative. If you do opt for the extra off-hand attack, you are locked into
+      primary/off-hand weapons and penalties for the whole full attack.
+    rules_needed:
+      - "Two-Weapon Fighting (Combat chapter)"
+      - "Full Attack and iterative attacks from base attack bonus"
+      - "Quick Draw feat"
+    why_hard: >
+      Nothing in the rules text says you may alternate weapons during iterative attacks; the
+      answer follows from what two-weapon fighting actually is (an extra attack), not from the
+      number of weapons held.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9onf
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/17hs5h7/changing_weapons_mid_full_attack/
+
+  - id: lance-one-hand-power-attack
+    topic: combat
+    question: "If I'm mounted and wielding a lance in one hand, do I still get Power Attack's increased (+50%) damage bonus for a two-handed weapon?"
+    answer: >
+      Yes. A lance is a two-handed weapon; the lance description and mounted combat rules let a
+      mounted rider wield it in one hand, but it remains a two-handed weapon, so Power Attack's
+      two-handed damage bonus (and 1-1/2 times Strength) still apply. This is different from an
+      ability that says to treat a two-handed weapon as a one-handed weapon (such as the titan
+      mauler's jotungrip): a 2013-07 FAQ says that when you wield a weapon in one hand under such
+      an ability you treat it as one-handed for Strength and Power Attack. A bastard sword
+      likewise counts as one- or two-handed according to how many hands you are using.
+    rules_needed:
+      - "Power Attack feat"
+      - "Lance weapon description"
+      - "Mounted Combat (Combat chapter)"
+      - "CRB FAQ: Weapons, Two-Handed in One Hand"
+      - "CRB FAQ: Bastard Sword handedness"
+    why_hard: >
+      Two FAQ entries give opposite-sounding answers for "a two-handed weapon in one hand"; the
+      distinction is whether the weapon is merely wielded one-handed (lance on a mount) or is
+      treated as a one-handed weapon by an ability.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9qno
+
+  - id: lance-spirited-charge-critical-multiplier
+    topic: combat
+    question: "A cavalier with Spirited Charge confirms a critical hit on a mounted lance charge; what is the total damage multiplier?"
+    answer: >
+      x5. A lance deals double damage on a mounted charge, Spirited Charge raises that to triple,
+      and a lance's critical is x3; the Core Rulebook's rule on multiplying says that when several
+      multipliers apply to the same number you add the extra multiples rather than multiply them
+      (x3 plus x3 is x5, x2 plus x3 is x4). Multiply the damage roll including Strength and other
+      multipliable bonuses; precision and energy dice are not multiplied.
+    rules_needed:
+      - "Multiplying (Core Rulebook \"Common Terms\")"
+      - "Lance"
+      - "Spirited Charge"
+      - "Mounted Combat (charging while mounted)"
+      - "Critical Hits"
+    why_hard: >
+      Requires knowing the additive-multiplier rule, which sits in the glossary rather than in the
+      combat chapter, and applying it to three separate multipliers.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1oadsqh/mounted_charge_multiplication_ruling/
+
+  - id: large-reach-weapon-dead-zone
+    topic: combat
+    question: "Does a Large giant wielding a Large longspear threaten the squares adjacent to it?"
+    answer: >
+      No. A Large creature has 10 feet of natural reach; a reach weapon doubles natural reach to
+      20 feet but cannot attack targets within the wielder's natural reach, so the giant threatens
+      only the 15- and 20-foot bands and has a 10-foot dead zone around it. Armor spikes, a spiked
+      gauntlet or a natural attack are the usual way to also threaten adjacent squares.
+    rules_needed:
+      - "Reach Weapons (weapon qualities)"
+      - "Big and Little Creatures in Combat (natural reach by size)"
+      - "Threatened Squares"
+      - "Space and reach templates"
+    why_hard: >
+      Players know "reach weapons can't hit adjacent" for Medium characters but must recompute
+      both the dead zone and the threatened ring when natural reach is 10 feet.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/174s8jz/large_size_creatures_using_reach_weapons/
+
+  - id: mutagen-does-not-provoke
+    topic: combat
+    question: "Does drinking a mutagen provoke an attack of opportunity the way drinking a potion does?"
+    answer: >
+      No. Mutagen is a supernatural class ability that takes a standard action, and the Actions in
+      Combat table says activating a supernatural ability or a special ability other than a potion
+      or oil does not provoke. The alchemist's extracts explicitly function like potions and bombs
+      explicitly provoke, but the mutagen text says neither, so it provokes only if something else
+      (like a reach enemy threatening when you move) applies.
+    rules_needed:
+      - "Mutagen (alchemist class feature)"
+      - "Actions in Combat table"
+      - "Supernatural Abilities"
+      - "Potions (provoke)"
+      - "Extracts"
+    why_hard: >
+      Intuition says "drinking is drinking"; the answer depends on the ability type and on
+      noticing which alchemist abilities are and are not written as potion-like.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1d1g0at/does_drinking_a_mutagen_provoke/
+
+  - id: pounce-iteratives-and-haste
+    topic: combat
+    question: "A barbarian with the greater beast totem rage power (pounce) charges while hasted with a greatsword: does she get her iterative attacks and the haste extra attack at the end of the charge?"
+    answer: >
+      Yes to both. Pounce allows a full attack at the end of a charge, and any melee attack
+      sequence you could make as a full attack is allowed, including iterative attacks with
+      manufactured weapons. A 2013-09 Bestiary FAQ adds that a hasted creature with pounce gets
+      haste's extra attack on that charge, because pounce is essentially a full attack even though
+      it is not the full-attack action. (A related CRB FAQ denies the lance's charge damage
+      multiplier to the iterative attacks of a pounce-charge.)
+    rules_needed:
+      - "Pounce (Bestiary universal monster rule)"
+      - "Greater beast totem rage power"
+      - "Charge"
+      - "Haste spell"
+      - "Bestiary FAQ: Pounce and iterative weapon attacks"
+      - "Bestiary FAQ: Pounce and Haste"
+      - "CRB FAQ: Lance and pounce"
+    why_hard: >
+      It stacks a monster rule granted by a class feature, the charge rules, and a spell whose
+      text names the full-attack action, and Paizo's own earlier answer on haste was the opposite.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fo#v5748eaic9p05
+
+  - id: ranged-sneak-attack-flanking
+    topic: combat
+    question: "My rogue is adjacent to an enemy with a sword in one hand and a pistol in the other, and an ally is on the enemy's far side; do my pistol shots get sneak attack damage because I am flanking?"
+    answer: >
+      No. Flanking is defined per attack: when making a melee attack you get the +2 bonus if the
+      opponent is threatened by an ally on the opposite side, so a ranged attack is never a
+      flanking attack even when fired from a flanking position, and "flanked" is not a condition
+      the target carries. The APG FAQ on Gang Up confirms that flanking-based bonuses do not apply
+      to ranged attacks. The pistol shots only get sneak attack if the target is denied its Dex
+      bonus to AC (flat-footed, blinded, feinted with Greater Feint, Shatter Defenses, etc.);
+      teamwork feats like Enfilading Fire grant a +2 but still do not make the attack a flanking
+      attack.
+    rules_needed:
+      - "Flanking (Combat)"
+      - "Sneak Attack (Rogue)"
+      - "APG FAQ: Gang Up and ranged attacks"
+      - "Enfilading Fire"
+      - "Threatened Squares"
+    why_hard: >
+      The flanking rule reads like a positional state but is written as a property of melee
+      attacks; the answer needs the flanking definition, the sneak attack trigger wording, and the
+      FAQ that settles the ranged case.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1l93av2/sword_and_pistol_and_flanking_sneak_attack/
+
+  - id: scent-vs-invisible-caster-aoo
+    topic: combat
+    question: "My creature has scent and an invisible wizard adjacent to it casts a spell; does my creature get an attack of opportunity?"
+    answer: >
+      No. Scent only reveals presence and, within 5 feet, pinpoints the square; the invisibility
+      rules say that even a pinpointed invisible creature still has total concealment, and you
+      cannot make attacks of opportunity against a creature with total concealment. The same
+      applies if the invisible creature moves away out of the threatened area. Blindsight or see
+      invisibility would be needed.
+    rules_needed:
+      - "Scent (universal monster rule)"
+      - "Invisibility (special ability rules)"
+      - "Concealment and Total Concealment"
+      - "Attacks of Opportunity"
+    why_hard: >
+      The "detect an invisible creature as it would a visible one" sentence in scent reads like it
+      defeats invisibility, but the concealment rule overrides it.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1gw7f9z/can_a_creature_with_scent_make_an_attack_of/
+
+  - id: spring-attack-through-ally-square
+    topic: combat
+    question: "Can I use Spring Attack to move into an ally's square, attack an enemy on the far side from that square, and then move back out to end my turn?"
+    answer: >
+      Yes. The relevant general rule is that you cannot end your movement in an occupied square.
+      Spring Attack is a single full-round action, one continuous movement with an attack in the
+      middle, not a move action, an attack, and another move action, so you are not ending your
+      movement in the ally's square; you end it where you finish the turn. The attack can
+      therefore be made from the occupied square so long as the final square is legal.
+    rules_needed:
+      - "Spring Attack feat"
+      - "Moving Through a Square / Ending Your Movement (Combat chapter movement rules)"
+      - "Full-Round Actions"
+    why_hard: >
+      It needs the movement rule about occupied squares plus the recognition that Spring Attack is
+      one action, so the "can't stop in an ally's square" rule does not bite mid-action.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9o64
+
+  - id: swift-action-surprise-round
+    topic: combat
+    question: "Can I take a swift action during the surprise round?"
+    answer: >
+      Yes. The surprise round rules say aware combatants each take a standard or move action and
+      can also take free actions. The swift action rules say you can take a swift action anytime
+      you would normally be allowed to take a free action, so a swift action is permitted in the
+      surprise round (still limited to one per turn).
+    rules_needed:
+      - "The Surprise Round"
+      - "Swift Actions"
+      - "Free Actions"
+    why_hard: >
+      The surprise round text never mentions swift actions; the answer only follows from reading
+      the swift action definition's 'anytime you could take a free action' clause together with
+      the surprise round's allowance for free actions.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/36963/are-swift-actions-allowed-during-surprise-round
+
+  - id: trip-as-aoo-provokes-back
+    topic: combat
+    question: "If I use my attack of opportunity to trip someone who provoked by moving past me, and I lack Improved Trip, does my trip provoke an attack of opportunity from them in return?"
+    answer: >
+      Yes. Trip can be made in place of the melee attack of an attack of opportunity, but
+      performing a combat maneuver without the matching Improved feat provokes an attack of
+      opportunity from the target of the maneuver, and nothing exempts a maneuver that is itself
+      an AoO. If their AoO hits, the damage dealt is applied as a penalty to your trip roll, and
+      with Combat Reflexes they can even trip you back.
+    rules_needed:
+      - "Combat Maneuvers (provoking and damage penalty)"
+      - "Trip"
+      - "Attacks of Opportunity"
+      - "Combat Reflexes"
+      - "Improved Trip"
+    why_hard: >
+      Combines three rules (maneuvers in place of attacks, maneuvers provoking, AoO damage as a
+      CMB penalty) and the recursion feels wrong to many players.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/194w0v6/combat_maneuver_as_aoo_without_improved/
+
+  - id: trip-lock-standing-up
+    topic: combat
+    question: "When a prone enemy stands up and provokes an attack of opportunity from me, can I use that attack to trip him again so he stays down?"
+    answer: >
+      No. An attack of opportunity is resolved before the action that triggered it, so when the
+      attack of opportunity happens the target is still prone (and you get the normal +4 melee
+      bonus against a prone target). A trip maneuver does not stop the target's action, so after
+      your attack of opportunity the target stands up as planned.
+    rules_needed:
+      - "Attacks of Opportunity (timing: resolved before the triggering action)"
+      - "Trip combat maneuver"
+      - "Prone condition"
+      - "Standing up from prone (move action that provokes)"
+    why_hard: >
+      Players expect a successful trip to keep the target down; the answer requires knowing the
+      attack of opportunity interrupts and resolves before the standing-up action completes, and
+      that trip has no "cancel the action" effect.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9n8a
+      - https://rpg.stackexchange.com/questions/65429/can-you-be-tripped-by-an-aoo-while-standing-up
+
+  - id: two-handed-weapon-release-regrasp
+    topic: combat
+    question: "What kind of action is it to let go of a two-handed weapon with one hand to cast a spell and then grab it again with both hands?"
+    answer: >
+      Both are free actions, per the Pathfinder Design Team FAQ of 03/01/13 on two-handed weapons:
+      a wizard with a quarterstaff can release one hand as a free action, cast as a standard
+      action, and re-grasp as a free action, so he can still make attacks of opportunity with the
+      weapon. The GM may limit how many times per round this happens (one release and re-grasp per
+      round is suggested). The accepted answer predates the FAQ and argued it was not an action at
+      all; the FAQ settles it as a free action.
+    rules_needed:
+      - "Core Rulebook FAQ on two-handed weapons (release and re-grasp)"
+      - "Free Actions"
+      - "Somatic components (one hand free)"
+      - "Attacks of Opportunity"
+    why_hard: >
+      Nothing in the weapon or action rules addresses re-gripping; the answer exists only as a FAQ
+      entry, and the accepted Stack Exchange answer is not the official one.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://rpg.stackexchange.com/questions/19194/what-action-is-it-to-switch-between-holding-a-weapon-two-handed-and-then-wieldi
+
+  - id: vital-strike-charge-spring-attack
+    topic: combat
+    question: "Can I use Vital Strike on the attack at the end of a charge, or on the attack made during a Spring Attack?"
+    answer: >
+      No to both. Vital Strike can only be used as part of an attack action, which is a specific
+      kind of standard action. Spring Attack is a special full-round action that includes one
+      melee attack, not an attack action, and charge uses similar language ("a single melee
+      attack" as part of a full-round or standard charge action), so neither can be combined with
+      Vital Strike.
+    rules_needed:
+      - "Vital Strike feat"
+      - "Attack action (Standard Actions in Combat chapter)"
+      - "Charge"
+      - "Spring Attack feat"
+    why_hard: >
+      It turns on the difference between "an attack" and "the attack action", a distinction the
+      Core Rulebook never spells out in one place; a charge ends with a melee attack and feels
+      like an attack action.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9pyy
+
+  - id: weapon-finesse-combat-maneuvers
+    topic: combat
+    question: "With Weapon Finesse, can I use my Dexterity bonus instead of Strength on my combat maneuver checks?"
+    answer: >
+      Only for disarm, sunder and trip, and only when using a finessable weapon, because those are
+      the maneuvers in which you are actually attacking with the weapon and so the weapon's attack
+      bonuses (including Weapon Finesse) apply to the check. For other maneuvers (grapple, bull
+      rush, overrun and so on) CMB uses Strength as normal; the Agile Maneuvers feat is the option
+      that applies Dexterity to all maneuvers.
+    rules_needed:
+      - "Weapon Finesse feat"
+      - "Combat Maneuver Bonus (CMB) definition"
+      - "Disarm / Sunder / Trip maneuver descriptions (weapon-based maneuvers)"
+      - "Agile Maneuvers feat"
+    why_hard: >
+      The CMB rule says Strength, Weapon Finesse says "attack rolls", and the answer differs by
+      maneuver depending on whether a weapon is used, which is only implicit in the maneuver
+      descriptions.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9ojt
+      - https://rpg.stackexchange.com/questions/14388/does-weapon-finesse-affect-combat-maneuvers
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1cgjgoy/pf1e_im_a_monk_with_weapon_finesse_do_i_use_dex/
+
+  - id: blindsight-vs-mirror-image
+    topic: magic
+    question: "If I have blindsight, do I still have to roll to see whether I hit one of the images from a mirror image spell?"
+    answer: >
+      No. Mirror image says "an attacker must be able to see the figments to be fooled. If you are
+      invisible or the attacker is blind, the spell has no effect (although the normal miss
+      chances still apply)". Blindsight is a non-visual sense that makes invisibility and
+      concealment irrelevant, so a blindsighted attacker neither sees the figments nor suffers a
+      concealment miss chance. Blindsense is likewise not fooled by the figments, but a
+      blindsense-only attacker still has the 50% total-concealment miss chance against a target it
+      cannot see.
+    rules_needed:
+      - "Mirror Image"
+      - "Blindsight"
+      - "Blindsense"
+      - "Concealment / total concealment"
+    why_hard: >
+      Combines the spell's "must be able to see" clause with the definition of blindsight as a
+      non-visual sense and the concealment rules; the spell also mimics sound, which tempts the
+      opposite reading, and a long Paizo-forum thread argued it.
+    confidence: medium
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/d8e5ga/does_blindsight_negate_the_effect_of_mirror_image/
+
+  - id: bonded-staff-metamagic-rod-hands
+    topic: magic
+    question: "A wizard whose bonded object is a staff or wand must hold it to cast; can he also use a metamagic rod, given that most spells need a free hand for somatic components?"
+    answer: >
+      Not without a third hand. A bonded wand, staff or weapon must be wielded (held) to cast
+      without a DC 20 + spell level concentration check, a metamagic rod must be held in hand when
+      the spell is cast, and a spell with a somatic component needs "at least one hand free to
+      gesture". With both hands occupied the wizard cannot provide the somatic component, so he
+      must choose between the rod and the bonded item, cast a spell without a somatic component or
+      a Still Spell, or have chosen a ring or amulet as the bonded object. This is the main reason
+      wand, staff and weapon bonded objects are considered poor choices.
+    rules_needed:
+      - "Wizard Arcane Bond (bonded object)"
+      - "Metamagic Rods"
+      - "Components - Somatic (S)"
+      - "Still Spell"
+    why_hard: >
+      Three rules from three chapters (class feature, magic item, spell components) interact and
+      the restriction is never stated outright anywhere.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1n484c9/wizards_cant_use_metamagic_rods/
+
+  - id: casting-defensively-multiple-threats
+    topic: magic
+    question: "If a spellcaster threatened by two or more enemies casts defensively, does it make one concentration check or one per enemy, and what happens when the check fails?"
+    answer: >
+      One check, no matter how many creatures threaten. Casting defensively is a single
+      concentration check (DC 15 + double the spell's level) made "to cast a spell without
+      provoking any attacks of opportunity"; success means no threatening creature gets an attack
+      of opportunity. On a failure the spell is lost and the slot spent, but the caster still does
+      not provoke; a failed defensive-casting check never grants an attack of opportunity.
+    rules_needed:
+      - "Casting Defensively (Magic chapter, Concentration)"
+      - "Cast a Spell (Combat chapter standard actions, attacks of opportunity)"
+      - "Concentration checks"
+    why_hard: >
+      The question joins the attack-of-opportunity rules with the concentration rules, and the
+      most common table error (failure means you provoke) is exactly what the top answers correct;
+      "one check" is never stated outright and has to be inferred from "any attacks of
+      opportunity".
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/r9yosm/quick_question_about_casting_defensively_vs/
+
+  - id: darkness-vs-torches
+    topic: magic
+    question: "If I cast darkness in a room lit by torches, does the light drop one step or does it go fully dark because torches do not count?"
+    answer: >
+      Nonmagical light sources such as torches and sunrods never raise the light level inside a
+      darkness spell. Per the Core Rulebook FAQ (Jason Bulmahn, 10/21/10), the area defaults to
+      the ambient natural light level and is then reduced one step; only a magical light source of
+      higher spell level than darkness can raise the light level in the area.
+    rules_needed:
+      - "Darkness (spell)"
+      - "Light (spell) and light-level rules"
+      - "Vision and Light (illumination levels)"
+      - "Core Rulebook FAQ on darkness and sunrods"
+    why_hard: >
+      The spell text seems to contradict itself (drop one step versus torches do not count), and
+      the resolution comes from a FAQ that introduces the concept of ambient natural light not
+      present in the spell.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://rpg.stackexchange.com/questions/21817/how-the-heck-does-magical-darkness-work-in-pathfinder
+
+  - id: detect-magic-invisible-undead
+    topic: magic
+    question: "Can detect magic be used to find an invisible creature, and can it tell whether a corpse is actually undead?"
+    answer: >
+      Yes to the first, slowly; no to the second. Invisibility (the spell) is an active magical
+      aura, so detect magic reveals its presence in the 1st round, the number and strength of
+      auras in the 2nd, and "the location of each aura" in the 3rd round of concentration - so
+      after three rounds you know the invisible creature's square, though it still has total
+      concealment (50% miss chance). Non-magical invisibility (a natural ability) and mythic
+      invisibility are not revealed. Undead are not magical once created; animate dead and create
+      undead are instantaneous, leaving only a short lingering aura (1d6 rounds to 1d6 x 10
+      minutes by spell level), so a corpse's aura usually says nothing - use detect undead.
+    rules_needed:
+      - "Detect Magic (rounds of concentration, lingering auras table)"
+      - "Invisibility (spell, aura; Invisibility special ability - total concealment)"
+      - "Duration - Instantaneous"
+      - "Animate Dead / Create Undead"
+      - "Detect Undead"
+    why_hard: >
+      Needs the round-by-round structure of detect magic, the fact that an active spell on a
+      creature is a detectable aura, and the instantaneous-duration rule that explains why undead
+      have no aura to detect.
+    confidence: medium
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/xujqb2/invisibility_and_detect_magic/
+
+  - id: dispel-magic-as-counterspell
+    topic: magic
+    question: "Can I use dispel magic to counterspell the moment an enemy starts casting, like a reaction, or does it have to be set up in advance, and do I have to identify the spell first?"
+    answer: >
+      You must ready an action on your own turn to counterspell, naming the opponent; when that
+      opponent casts, you complete the readied action. With the same spell you first identify it
+      with a Spellcraft check (DC 15 + spell level); with dispel magic you may skip identification
+      but must make a dispel check (1d20 + caster level vs DC 11 + the spell's caster level), and
+      it can fail. Only specific abilities such as the arcanist's Counterspell exploit allow
+      counterspelling as an immediate action.
+    rules_needed:
+      - "Counterspells (How Counterspells Work)"
+      - "Dispel Magic (counterspell use)"
+      - "Ready action"
+      - "Spellcraft (identify a spell being cast)"
+      - "Arcanist exploit Counterspell"
+    why_hard: >
+      Players import 5e's reaction model; the answer combines ready-action mechanics, the
+      Spellcraft identification rule and dispel magic's own counterspell clause and dispel check.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1dclfq3/can_dispel_magic_be_used_to_counterspell_on_other/
+
+  - id: dispel-magic-vs-blindness-deafness
+    topic: magic
+    question: "Can dispel magic cure blindness caused by the blindness/deafness spell, or do I need remove blindness/deafness?"
+    answer: >
+      It depends on which printing's text is in play, and the current text says no. The original
+      argument for yes: blindness/deafness has a permanent (D) duration, a permanent-duration
+      spell's magic remains for as long as the effect does, and dispel magic ends any spell that
+      is not instantaneous or marked undispellable. But later Core Rulebook printings gave
+      blindness/deafness the curse descriptor, and the descriptor rules say curses are often
+      permanent and usually cannot be dispelled, being removed instead by break enchantment,
+      limited wish, miracle, remove curse or wish. Under the current text dispel magic therefore
+      does not reliably end the spell and remove blindness/deafness (or remove curse) is the
+      answer; a ruling that says yes on the older duration argument alone has missed the
+      descriptor. Blindness from non-spell sources such as Blinding Critical is not a spell and
+      needs remove blindness/deafness.
+    rules_needed:
+      - "Dispel Magic (spell)"
+      - "Blindness/Deafness (spell)"
+      - "Duration rules (Permanent and Instantaneous)"
+      - "Remove Blindness/Deafness (spell)"
+    why_hard: >
+      The old accepted answer (dispellable because the duration is permanent, not instantaneous)
+      was overturned by a later printing's curse descriptor, so the two readings live in different
+      editions of the same book and the answer needs the spell, the duration rules and the
+      descriptor rules together.
+    confidence: medium
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/13594/can-dispel-magic-remove-blindness
+
+  - id: dispel-one-of-several-summons
+    topic: magic
+    question: "If a summoner uses summon monster III to call three elementals, does a dispel magic aimed at one of them dismiss all three?"
+    answer: >
+      Yes. Dispel magic says that when you target a creature that is the effect of an ongoing
+      spell, such as a summoned monster, you make a dispel check to end the spell that conjured
+      it. All three creatures are the effect of one summon monster spell, so ending that spell
+      sends them all away.
+    rules_needed:
+      - "Dispel Magic (targeted dispel against a summoned creature)"
+      - "Summon Monster III (multiple creatures from one casting)"
+      - "Conjuration (summoning) subschool"
+    why_hard: >
+      The intuitive reading is that each creature is dispelled individually; getting it right
+      means reading the targeted-dispel clause carefully against how summon monster's effect line
+      works.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/45306/dispel-magic-vs-multiple-summons
+
+  - id: domain-sla-concentration-dc
+    topic: magic
+    question: "A 1st-level cleric with the Air domain wants to use the Lightning Arc spell-like ability on an adjacent enemy without provoking; what is the concentration DC to use it defensively, and does that remove every attack of opportunity?"
+    answer: >
+      Using a spell-like ability is a standard action that provokes like casting a spell and may
+      be used defensively with a concentration check of DC 15 + double its effective spell level.
+      Lightning Arc duplicates no spell, so the FAQ on class-feature spell-like abilities applies
+      - its effective spell level is the highest-level spell a cleric could cast at the level the
+      ability is gained, i.e. 1st, so the DC is a fixed 17 even for a 20th-level cleric. Casting
+      defensively only covers the casting; the ranged touch attack made while threatened still
+      provokes as a ranged attack.
+    rules_needed:
+      - "Spell-Like Abilities (Special Abilities)"
+      - "Casting Defensively"
+      - "Paizo FAQ \"Cleric domains, sorcerer bloodlines, wizard schools... what's the effective spell level\" (v5748eaic9o6x)"
+      - "Cleric Air domain Lightning Arc"
+      - "Attacks of opportunity for ranged attacks"
+    why_hard: >
+      Needs the SLA rules, a FAQ that supplies a spell level the ability text lacks, and the
+      separate rule that the ranged touch attack still provokes; the intuitive answer scales the
+      DC with cleric level.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1liaezb/confusion_about_sp_abilities_and_casting/
+
+  - id: dr-vs-ice-storm-bludgeoning
+    topic: magic
+    question: "Does a zombie's DR 5/slashing reduce the bludgeoning damage of an ice storm spell?"
+    answer: >
+      Yes. The damage reduction rule's statement that creatures take normal damage from spells
+      refers to untyped magical damage. When a magical attack specifically deals bludgeoning,
+      piercing or slashing damage, DR applies to that damage as if it came from a physical weapon.
+      So ice storm's 3d6 bludgeoning is reduced by the zombie's DR 5/slashing, while its 2d6 cold
+      damage is unaffected because DR never applies to energy damage.
+    rules_needed:
+      - "Damage Reduction (Bestiary universal monster rules / CRB Special Abilities)"
+      - "Ice storm spell"
+      - "Zombie stat block"
+      - "Energy damage vs. physical damage types"
+    why_hard: >
+      The DR text literally says spells deal normal damage, so the rules-as-written reading goes
+      the other way; the ruling depends on how damage types in spells are meant to interact with
+      DR.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9qe9
+
+  - id: flame-blade-power-attack-dervish-dance
+    topic: magic
+    question: "Can I use Power Attack or Dervish Dance with a flame blade?"
+    answer: >
+      No to both. Flame blade attacks are melee touch attacks, and Power Attack explicitly says
+      its bonus damage does not apply to touch attacks. Dervish Dance lets you use Dex instead of
+      Str on attack and damage rolls with a scimitar, but flame blade says your Strength modifier
+      does not apply to the damage, so there is no Str modifier to replace; the "wield as a
+      scimitar" clause does let scimitar-specific feats like Weapon Focus (scimitar) apply to the
+      attack roll.
+    rules_needed:
+      - "Flame Blade"
+      - "Power Attack"
+      - "Dervish Dance"
+      - "Touch Attacks (Combat)"
+    why_hard: >
+      The spell says it is wielded as a scimitar, which invites applying every scimitar feat, but
+      two separate restrictions (touch attack, no Str to damage) each block one feat for a
+      different reason.
+    confidence: medium
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1mc77r6/what_does_apply_to_flame_blade/
+
+  - id: greater-dispel-vs-magic-item
+    topic: magic
+    question: "Can greater dispel magic permanently strip the magic from a magic item, or does it only suppress the item like dispel magic?"
+    answer: >
+      It only suppresses. Greater dispel magic "functions like dispel magic, except" for the
+      listed changes (one spell per four caster levels, multiple targets) and says nothing new
+      about items, so the dispel magic rule applies - on a successful dispel check against DC 11 +
+      the item's caster level the item's properties are suppressed for 1d4 rounds and then return.
+      Permanently making an item nonmagical needs mage's disjunction, and in PF1 even that only
+      suppresses for the duration unless the item rolls a natural 1 on its save.
+    rules_needed:
+      - "Greater Dispel Magic"
+      - "Dispel Magic (targeted dispel against a magic item)"
+      - "Mage's Disjunction"
+    why_hard: >
+      An "except as noted" inheritance - the asker must notice the greater version is silent on
+      items and therefore defers to the base spell, then compare with disjunction, which was
+      itself changed from 3.5.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/hzljj5/can_greater_dispel_magic_permanently_remove_the/
+
+  - id: harm-massive-damage
+    topic: magic
+    question: "Can a harm spell kill a character through the massive damage rule even though harm cannot reduce a target below 1 hit point?"
+    answer: >
+      Yes, if the optional massive damage rule is in use. The rule triggers when a single attack
+      deals damage equal to half your total hit points (minimum 50) and does not kill you
+      outright, and a failed DC 15 Fortitude save kills you regardless of your current hit points.
+      Harm leaving you at 1 hit point is exactly the case where the rule applies, and the death
+      comes from the failed save, not from hit point loss.
+    rules_needed:
+      - "Harm (spell)"
+      - "Massive Damage (optional rule in Injury and Death)"
+      - "Dead condition"
+    why_hard: >
+      The answer depends on the precise wording of an optional rule (and it doesn't kill you
+      outright, you die regardless of current hit points) interacting with a spell's floor of 1
+      hit point.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/94756/can-the-harm-spell-kill-with-massive-damage
+
+  - id: held-charge-no-concentration-check
+    topic: magic
+    question: "My witch cast shocking grasp, handed the charge to her familiar to deliver, and was then hit by an attack; does anyone have to make a concentration check to keep the held spell?"
+    answer: >
+      No. Concentration checks are only required while casting a spell (taking damage, casting
+      defensively, grappled, violent motion and so on) or while concentrating to maintain a spell
+      with a concentration duration. Shocking grasp has a 1-standard-action casting time and an
+      instantaneous duration, so once cast it is complete; holding the charge is not concentration
+      and cannot be disrupted, though casting any other spell dissipates the held charge. The
+      Deliver Touch Spells familiar ability just moves who makes the touch; it does not add a
+      check either.
+    rules_needed:
+      - "Concentration (Magic chapter - when checks are required)"
+      - "Touch Spells in Combat / Holding the Charge"
+      - "Duration (concentration)"
+      - "Familiar - Deliver Touch Spells"
+    why_hard: >
+      Players carry over 3.5/5e habits where a held or active spell is vulnerable; the answer
+      requires knowing exactly which situations the concentration rules enumerate and that holding
+      a charge is none of them.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/18qpr3s/touch_attack_spells_concentration_and_familiars/
+
+  - id: held-touch-spell-full-attack-haste
+    topic: magic
+    question: "If I cast shocking grasp, miss the free touch attack, and hold the charge, can I deliver the touch next round as part of a full attack, or with the extra attack from haste?"
+    answer: >
+      No. Beyond the free touch attack you get as part of casting, touching an enemy to deliver a
+      held touch spell is a standard action and cannot be part of a full attack. Haste's extra
+      attack applies to unarmed strikes and other attacks that work via full attacks, but not to
+      single melee touch attacks delivered round by round while holding the charge (2017-02 Haste
+      FAQ). You can instead deliver the charge through an unarmed strike or natural attack, which
+      can be part of a full attack, and a magus can deliver it through a weapon with spellstrike.
+    rules_needed:
+      - "Touch Spells in Combat (Combat chapter)"
+      - "Holding the Charge (Magic chapter)"
+      - "Haste spell"
+      - "CRB FAQ: Touch Spells (delivering to an enemy is a standard action)"
+      - "CRB FAQ: Haste and non-weapon attacks"
+      - "Magus spellstrike"
+    why_hard: >
+      The Combat chapter only says you can deliver a held touch "round after round" without naming
+      the action; the answer joins two 2017 FAQs and the unarmed-strike delivery exception.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9ve2
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/15elnjy/touch_attacks_and_haste/
+
+  - id: immediate-action-during-one-round-cast
+    topic: magic
+    question: "While I am in the middle of casting a 1-round spell like summon monster, can I cast an immediate-action spell and then keep casting?"
+    answer: >
+      No. A spell with a 1-round casting time requires continued concentration until it completes,
+      and the magic chapter says you cannot cast a spell while concentrating on another one.
+      Casting an immediate-action spell would break that concentration, so the 1-round spell is
+      lost.
+    rules_needed:
+      - "Casting Time (1-round spells)"
+      - "Concentration (losing the spell)"
+      - "Duration (Concentration)"
+      - "Immediate Actions"
+    why_hard: >
+      The immediate action rules alone seem to allow it; the prohibition comes from the
+      concentration and casting-time rules read together.
+    confidence: medium
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/78709/can-you-cast-an-immediate-action-spell-while-you-are-casting-a-one-round-spell
+
+  - id: inspire-courage-scorching-ray
+    topic: magic
+    question: "Does a bard's inspire courage bonus on weapon attack and damage rolls apply to a wizard's scorching ray, and if so does the damage bonus apply to each ray?"
+    answer: >
+      Yes, it applies: rays are treated as weapons for effects that affect weapons, so inspire
+      courage adds to ray attack rolls and ray damage rolls (2011-07 FAQ "Ray"). The 2016 FAQ on
+      weapon attacks and special abilities refines this: modifiers to attack rolls (inspire
+      courage, Point-Blank Shot, the firing-into-melee penalty) apply to every ray, but bonuses to
+      damage rolls apply only once per casting, to one ray of the caster's choice, not once per
+      ray. Abilities that enhance the weapon itself, such as Arcane Strike, never apply to rays,
+      and rays are not in any fighter weapon group even though Weapon Focus (ray) is allowed.
+      Sneak attack is likewise added once to a single ray.
+    rules_needed:
+      - "Inspire courage (bard)"
+      - "CRB FAQ: Ray (rays count as weapons)"
+      - "CRB FAQ: Weapon Attacks and Special Abilities (2016)"
+      - "Scorching ray spell"
+      - "Point-Blank Shot feat"
+      - "Arcane Strike feat"
+      - "CRB FAQ: Sneak Attack and simultaneous spell attacks"
+    why_hard: >
+      The answer combines a 2011 FAQ that says rays are weapons with a 2016 FAQ that limits damage
+      bonuses to once per casting, and distinguishes attack-roll modifiers from damage modifiers
+      from weapon-enhancing abilities.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9uxg
+
+  - id: polymorph-any-object-permanent-humanoid
+    topic: magic
+    question: "If I use polymorph any object to permanently turn my human fighter into a generic member of another humanoid race, does he keep a permanent +2 Strength or Dexterity from the alter self effect, and what are the drawbacks?"
+    answer: >
+      Yes. Polymorph any object functions as greater polymorph, which for a humanoid form
+      functions as alter self, granting +2 Strength (Medium form) or +2 Dexterity (Small form);
+      with a high enough similarity score the duration is permanent. The drawbacks come from the
+      polymorph subschool rules - only one polymorph effect at a time (a new one, including wild
+      shape, replaces it if you accept it), size-changing spells such as enlarge person have no
+      effect while polymorphed, form-dependent racial abilities such as darkvision or natural
+      attacks are lost, and the permanent effect can still be dispelled.
+    rules_needed:
+      - "Polymorph Any Object"
+      - "Greater Polymorph"
+      - "Alter Self"
+      - "Transmutation (Polymorph) subschool rules"
+    why_hard: >
+      Three nested "functions as" spells plus the subschool rules must be read together; the
+      drawbacks live in a rules section the spell never references.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/spy0kl/does_polymorph_any_object_into_another_humanoid/
+
+  - id: scorching-ray-two-aoos
+    topic: magic
+    question: "If I cast scorching ray while an enemy threatens me, do I provoke one attack of opportunity or two?"
+    answer: >
+      Two: one for casting a spell while threatened and one for making a ranged attack while
+      threatened, since they are separate provoking events. A spell that fires several
+      simultaneous rays (scorching ray at higher levels) provokes only one attack of opportunity
+      for the ranged attacks, plus the one for casting.
+    rules_needed:
+      - "Attacks of Opportunity table of provoking actions (casting a spell; making a ranged attack)"
+      - "Ranged touch attacks (Magic chapter: Aiming a Spell / Touch Spells)"
+      - "Scorching ray spell"
+    why_hard: >
+      It requires reading the provoking-actions table against the spell's separate ranged attack
+      roll and knowing that simultaneous rays are a single provoking event.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9qdc
+
+  - id: spell-resistance-area-spell-per-creature
+    topic: magic
+    question: "My wizard fireballs a room of six drow who all have spell resistance; do I make one caster level check for the fireball or a separate check against each drow?"
+    answer: >
+      One check per resistant creature. The Spell Resistance rules say that when several resistant
+      creatures are subjected to one spell, "each checks its spell resistance separately"; the
+      caster rolls 1d20 + caster level (with Spell Penetration bonuses) against each creature's
+      SR, so the fireball can affect some drow and not others.
+    rules_needed:
+      - "Spell Resistance (Magic chapter - when spell resistance applies)"
+      - "Caster level checks"
+      - "Spell Penetration"
+      - "Fireball"
+    why_hard: >
+      The sentence sits in the paragraph about individually targeted spells, so the asker must
+      extend the per-creature principle to an area spell; many GMs roll once for simplicity, which
+      makes the spell all-or-nothing.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/kxwxks/spell_resistance_of_a_group_of_drow_vs_one/
+
+  - id: still-spell-no-hands-pinned
+    topic: magic
+    question: "Can I cast a stilled spell with no free hands, and can I cast one while pinned?"
+    answer: >
+      Still Spell removes the somatic component, and only somatic components require a free hand,
+      so a stilled spell can be cast with both hands occupied. Being pinned is stricter: a pinned
+      creature cannot cast any spell with a somatic or material component and must make a
+      concentration check (DC 10 + grappler's CMB + spell level) for any spell it can cast, so you
+      need both Still Spell and either no material component or Eschew Materials.
+    rules_needed:
+      - "Still Spell (metamagic feat)"
+      - "Somatic and Material components"
+      - "Pinned condition"
+      - "Grappled condition (concentration check)"
+      - "Eschew Materials"
+    why_hard: >
+      Three separate rules (component definitions, the feat, and the pinned condition) must be
+      combined, and the pinned condition adds a material-component restriction that the free-hand
+      question does not suggest.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/100186/can-a-humanoid-character-cast-still-spells-without-free-hands
+
+  - id: two-dominate-person-effects
+    topic: magic
+    question: "What happens when a second caster casts dominate person on a creature that is already dominated by someone else?"
+    answer: >
+      Both effects apply at once. The Combining Magic Effects rules on multiple mental control
+      effects say that controls which do not remove the subject's ability to act "usually do not
+      interfere with each other"; a creature under the mental control of two or more creatures
+      obeys each to the best of its ability, and if it receives conflicting orders simultaneously
+      "the competing controllers must make opposed Charisma checks to determine which one the
+      creature obeys". The second casting does not dispel or override the first.
+    rules_needed:
+      - "Combining Magic Effects - Multiple Mental Control Effects (Magic chapter)"
+      - "Dominate Person"
+    why_hard: >
+      Nothing in the spell text answers it; the resolution is a general-rules paragraph most
+      players have never read, and the intuitive answers ("latest wins" or "higher caster level
+      wins") are both wrong.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/f6i2rl/what_happens_when_someone_casts_dominate_person/
+
+  - id: archetypes-are-not-levels
+    topic: options
+    question: "My paladin took the holy tactician archetype and the holy guide archetype; at character level 4, is he a holy tactician 3/holy guide 1, and does he get holy tactician's 8th-level ability at paladin 8?"
+    answer: >
+      Archetypes are not classes and you never take levels in them. He is simply a 4th-level
+      paladin whose class features are modified by both archetypes, so every archetype ability and
+      every unmodified paladin ability uses his full paladin level, and he gets holy tactician's
+      8th-level ability at paladin 8. The archetypes must be compatible (neither replaces or
+      alters a class feature the other touches), and you cannot multiclass a class with itself.
+      Per the retraining rules you may add an archetype later only if it does not modify any class
+      feature you already have.
+    rules_needed:
+      - "Archetypes (APG, general rules on taking more than one)"
+      - "Multiclassing"
+      - "Retraining (Ultimate Campaign) note on archetypes"
+      - "Holy Tactician and Holy Guide paladin archetypes"
+    why_hard: >
+      Players coming from games with subclasses assume archetypes are separate progressions; the
+      answer requires the APG archetype paragraph plus the observation that multiclassing only
+      applies to different classes.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1cu5wm2/how_does_archetype_stacking_work_when_calculating/
+
+  - id: divine-grace-charisma-stacking
+    topic: options
+    question: "A paladin with divine grace gains another effect that also adds her Charisma bonus to all saving throws; do the two Charisma bonuses stack?"
+    answer: >
+      No. An ability bonus such as "Charisma bonus" is considered the same source for the purpose
+      of bonuses from the same source not stacking, and the FAQ says divine grace's untyped "bonus
+      equal to her Charisma bonus" counts as the same thing as "Charisma bonus", as does any other
+      untyped "bonus equal to her [ability] bonus". A typed bonus set to an ability score, such as
+      "a deflection bonus equal to your Charisma modifier", can still be added on top of the
+      ability modifier itself.
+    rules_needed:
+      - "Divine grace (paladin)"
+      - "Stacking / Bonus rules (CRB Common Terms and Combining Magical Effects: same source does not stack)"
+      - "Ability modifiers"
+    why_hard: >
+      Both bonuses are untyped and the general rule says untyped bonuses stack unless from the
+      same source; the FAQ defines the ability score itself as the source, which is not stated
+      anywhere in the rulebook.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9sgk
+
+  - id: druid-armor-wild-shape
+    topic: options
+    question: "If my druid wears heavy armor and a shield and then uses wild shape, do the armor and shield bonuses still apply to my animal form?"
+    answer: >
+      No. Wild shape works like the beast shape spells, which are polymorph effects, and the
+      polymorph rules say that when you change into an animal, all your gear melds into your body
+      and armor and shield bonuses cease to function while melded. Only armor with the wild
+      special ability keeps its bonus. (Also, a 6th-level druid cannot take dire tiger form: wild
+      shape at that level is limited to Small and Medium animals.)
+    rules_needed:
+      - "Wild Shape (druid class feature)"
+      - "Beast Shape I/II (spells)"
+      - "Polymorph subschool rules (gear melds)"
+      - "Wild armor special ability"
+      - "Druid armor restrictions"
+    why_hard: >
+      The druid entry says nothing about gear; the answer lives in the polymorph subschool rules
+      referenced only through wild shape's 'functions like beast shape' chain, and a second rule
+      (size limits by level) also applies.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/33836/druid-with-heavy-armor-and-a-shield
+
+  - id: greater-power-attack-math
+    topic: options
+    question: "A two-handed fighter with BAB +20 uses Power Attack with his greater power attack class feature; is the damage bonus +24 or +36?"
+    answer: >
+      +24. At BAB +20 Power Attack is -6 for +12 base damage. Normally a two-handed weapon
+      increases that by half to +18; greater power attack changes the increase from 50% to 100%,
+      so the bonus doubles to +24. Adding both the 50% and the 100% would be wrong since greater
+      power attack replaces the normal two-handed increase rather than stacking with it.
+    rules_needed:
+      - "Power Attack"
+      - "Greater Power Attack (Two-Handed Fighter)"
+    why_hard: >
+      Easy to mis-stack the base two-handed +50% on top of the archetype's +100%, which is what
+      the character builder in the thread did.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1awair1/how_does_power_attack_work_with_two_handed/
+
+  - id: improved-natural-attack-die-step-stacking
+    topic: options
+    question: "Does the Improved Natural Attack feat stack with a class ability like the rageshaper's that increases a natural attack's damage by one die step?"
+    answer: >
+      No. The Core FAQ on size increases says that effects which treat a weapon as one size larger
+      or increase its damage by one step are effective size increases, and effective size
+      increases do not stack with each other; only the largest applies. An actual size change
+      (enlarge person) does stack with one effective size increase, so an enlarged bloodrager with
+      Improved Natural Attack gets both.
+    rules_needed:
+      - "Core FAQ: Size increases and effective size"
+      - "Improved Natural Attack"
+      - "Rageshaper (Bloodrager archetype)"
+      - "Enlarge Person"
+    why_hard: >
+      Neither the feat nor the archetype mentions size, so the non-stacking only follows from a
+      FAQ that redefines die-step increases as effective size changes.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/3tvukx/how_are_natural_attacks_inferior_to_manufactured/
+
+  - id: magus-spell-combat-haste-attacks
+    topic: options
+    question: "When an 8th-level magus uses spell combat while hasted, how many weapon attacks does he get alongside the spell?"
+    answer: >
+      Three: the two attacks his BAB +6/+1 allows as if making a full attack with that weapon,
+      plus the extra attack from haste, because spell combat counts as a full-attack action for
+      haste and similar effects (a revised ruling of 9/9/13; the original ruling denied the haste
+      attack). All the weapon attacks, and any attack roll made as part of the spell, take spell
+      combat's -2 penalty. The weapon must be the light or one-handed melee weapon in his other
+      hand (an unarmed strike or claw qualifies; a tail slap does not), and the spell must be a
+      magus spell cast from a magus slot.
+    rules_needed:
+      - "Magus spell combat"
+      - "Haste spell"
+      - "UM FAQ: Magus Spell Combat - how many weapon attacks"
+      - "UM FAQ: Magus Spell Combat counts as a full attack for haste"
+      - "UM FAQ: unarmed strikes / natural weapons with spell combat"
+      - "Magus spellstrike"
+    why_hard: >
+      Spell combat is its own full-round action rather than the full-attack action haste names,
+      and Paizo reversed its own earlier answer; the question also tests which weapons are
+      allowed.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fz#v5748eaic9r45
+
+  - id: monk-flurry-with-claws
+    topic: options
+    question: "My monk has claws from a feral mutagen; can I flurry of blows and also make my claw attacks in the same full attack?"
+    answer: >
+      It depends on which monk. The Core Rulebook (chained) monk's flurry of blows says a monk
+      with natural weapons cannot use them as part of a flurry, nor make natural attacks in
+      addition to his flurry attacks, so that monk must choose: flurry, or a normal full attack
+      with unarmed-strike iteratives plus each claw as a secondary natural attack at -5 (reduced
+      to -2 by Multiattack) with half Strength to damage. The Unchained monk's flurry text drops
+      that second clause: it only restricts what the flurry attacks themselves may be made with
+      (unarmed strikes and monk weapons), so the usual reading is that an unchained monk may add
+      claw attacks to the same full attack as secondary natural attacks, though they still cannot
+      be flurry attacks. Either way the claws are never part of the flurry itself without Feral
+      Combat Training, which lets a chosen natural weapon be used as a monk weapon.
+    rules_needed:
+      - "Flurry of Blows (monk)"
+      - "Natural Attacks (universal monster rule, combining with manufactured weapons and unarmed strikes)"
+      - "Multiattack"
+      - "Feral Combat Training"
+    why_hard: >
+      The chained and unchained flurry texts differ by one sentence, the natural-attack rules on
+      combining with weapon attacks live in the universal monster rules, and the Feral Combat
+      Training FAQ addresses only the chained wording; the index holds the Unchained monk rather
+      than the chained one.
+    confidence: medium
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1nlifng/question_of_natural_and_iterative_attacks_and/
+
+  - id: mystic-theurge-early-entry
+    topic: options
+    question: "Can a drow's darkness spell-like ability, or a sorcerer bonus spell known before the class table grants that spell level, satisfy Mystic Theurge's \"able to cast 2nd-level arcane spells\" requirement?"
+    answer: >
+      Neither works. Since the Feb 2015 FAQ revision, a spell-like ability only counts as a spell
+      for prerequisites that name that specific spell, not for "ability to cast Nth-level spells",
+      so racial SLAs no longer give early entry to Mystic Theurge or Eldritch Knight. A spell
+      known from an archetype or bloodline that the class table does not yet let you cast also
+      does not qualify: the ability score rules say a caster must be of high enough class level to
+      cast spells of that level, and bonus spell slots from a high ability score are unusable
+      until then. The earliest normal entry is character level 7 (e.g. cleric 3/wizard 3 plus the
+      skill ranks).
+    rules_needed:
+      - "Core FAQ: Spell-like abilities, casting, and prerequisites"
+      - "Mystic Theurge requirements"
+      - "Ability Scores and Spellcasting (bonus spells)"
+      - "Core FAQ: Bonus spells from high ability scores"
+    why_hard: >
+      Two different early-entry tricks fail for two different reasons, one from a FAQ that
+      reversed an earlier ruling and one from a sentence in the ability score chapter rather than
+      in the sorcerer class.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/3fvvyc/early_access_mystic_theurge_only_one_way/
+
+  - id: sla-feat-prerequisites
+    topic: options
+    question: "Does having a spell as a spell-like ability count as being able to cast that spell for a feat prerequisite like Dimensional Agility, and does it also satisfy prerequisites such as 'ability to cast 4th-level spells'?"
+    answer: >
+      Only if the prerequisite names the spell explicitly. Dimensional Agility requires the
+      "ability to use the abundant step class feature or cast dimension door", so a barghest with
+      dimension door as a spell-like ability meets it; but that same ability does not satisfy
+      requirements like "ability to cast 4th-level spells" or "ability to cast arcane spells". A
+      spell-like ability is not a spell, is not on any class spell list and has no spell slot
+      (which is also why it cannot activate wands or scrolls of that spell, and why metamagic
+      cannot be applied to it). This 2015 entry replaced a 2013 ruling that had let spell-like
+      abilities qualify for such prerequisites generally.
+    rules_needed:
+      - "Spell-Like Abilities (Magic chapter and universal monster rules)"
+      - "Dimensional Agility feat prerequisites"
+      - "Feat prerequisites rule"
+      - "CRB FAQ: Spell-Like Abilities, Casting, and Prerequisites"
+      - "CRB FAQ: Spell-Like Abilities as Spells (spell trigger items)"
+    why_hard: >
+      The answer splits on exact prerequisite wording, hinges on the definition of a spell-like
+      ability given elsewhere, and reversed an earlier widely-quoted ruling that many secondary
+      sources still repeat.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9qow
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/2wdr12/change_in_faq_for_spelllike_ability/
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/1eyy23c/doubt_about_flickering_step_and_dimensional/
+
+  - id: slashing-grace-power-attack-prereq
+    topic: options
+    question: "If Slashing Grace lets me use Dexterity instead of Strength for damage, can I qualify for Power Attack with Dex 13 instead of Str 13?"
+    answer: >
+      No. Power Attack's prerequisite is Str 13 and BAB +1; Slashing Grace changes which modifier
+      you add to damage but does nothing to feat prerequisites. If you meet Str 13 you can use
+      Power Attack normally with a Slashing Grace weapon (it adds flat damage, separate from the
+      Dex modifier). Piranha Strike is the Dex-based alternative, but it only applies to light
+      weapons, and Slashing Grace requires wielding a one-handed weapon, so the two do not combine
+      without something like an effortless lace.
+    rules_needed:
+      - "Power Attack"
+      - "Slashing Grace"
+      - "Piranha Strike"
+      - "Effortless Lace"
+    why_hard: >
+      Needs the prerequisite lines of two feats plus the light vs one-handed weapon category
+      distinction that makes Piranha Strike and Slashing Grace mutually exclusive.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/2qj9gk/can_you_use_power_attack_feat_with_slashing_grace/
+
+  - id: slashing-grace-spell-combat
+    topic: options
+    question: "Does a magus with Fencing Grace or Slashing Grace still add Dexterity to damage while using spell combat?"
+    answer: >
+      No. The second-printing errata to both feats says you do not gain the benefit while fighting
+      with two weapons, using flurry of blows, or any time another hand is otherwise occupied, and
+      the ACG FAQ (July 2015) spells out that flurry of blows, brawler's flurry, two-weapon
+      fighting and spell combat all do not work with Slashing Grace (bucklers are fine). Spell
+      combat requires a free hand that is treated as the off-hand weapon, so the Dex-to-damage
+      benefit is lost on rounds you use it; Dervish Dance or an agile weapon are the usual
+      workarounds.
+    rules_needed:
+      - "Fencing Grace"
+      - "Slashing Grace"
+      - "Spell Combat (Magus)"
+      - "ACG FAQ: Slashing Grace and occupied hands"
+    why_hard: >
+      Requires knowing the errata wording, the FAQ that lists spell combat explicitly, and that
+      spell combat's free hand counts as an occupied off hand even though no weapon is held in it.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/4xx8ui/i_just_found_out_about_the_errata_to_fencing/
+
+  - id: slashing-grace-weapon-finesse-to-hit
+    topic: options
+    question: "I have Weapon Finesse, Weapon Focus (longsword) and Slashing Grace (longsword); do I now use Dexterity on attack rolls with the longsword as well as on damage?"
+    answer: >
+      No. Slashing Grace lets you add Dex instead of Str to the chosen weapon's damage and lets
+      you treat it as a one-handed piercing weapon for feats and class abilities that require such
+      a weapon, but it does not make the weapon finessable. Weapon Finesse only applies Dex to
+      attack rolls with light weapons, the elven curve blade, rapier, whip and spiked chain, and a
+      longsword is none of these. You need something that finesses one-handed piercing weapons (a
+      swashbuckler's swashbuckler finesse via the "treat as piercing" clause, or an effortless
+      lace) to get Dex to hit.
+    rules_needed:
+      - "Weapon Finesse"
+      - "Slashing Grace"
+      - "Swashbuckler Finesse (Swashbuckler)"
+      - "Effortless Lace"
+    why_hard: >
+      The two feats look like they combine, but the answer turns on Weapon Finesse's closed weapon
+      list and the exact scope of Slashing Grace's "treat as a one-handed piercing weapon" clause,
+      which applies to feats that require such a weapon, not to Weapon Finesse's light-weapon
+      list.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/epp5z8/hi_one_of_my_pc_is_magus_she_wants_to_use/
+
+  - id: smite-evil-critical-hit
+    topic: options
+    question: "Is a paladin's smite evil damage bonus multiplied on a critical hit?"
+    answer: >
+      Yes. The critical hit rule multiplies damage with all your usual bonuses and excepts only
+      precision damage (such as sneak attack) and extra damage dice from weapon special abilities
+      (such as flaming). Smite evil adds a flat number of points per paladin level, is not
+      precision damage, and is not extra dice, so it is multiplied like any other flat damage
+      bonus.
+    rules_needed:
+      - "Smite Evil (paladin class feature)"
+      - "Critical Hits (what is and is not multiplied)"
+      - "Sneak Attack (precision damage, for the contrast)"
+    why_hard: >
+      The answer requires classifying smite evil against the critical hit exception list; nothing
+      in the paladin entry says what happens on a crit, and the 'extra damage' phrasing in the
+      rules is easy to misread.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/4465/is-smite-evil-damage-multiplied-by-a-critical-hit
+
+  - id: snatch-arrows-alchemist-bomb
+    topic: options
+    question: "Can a monk with Snatch Arrows catch an alchemist's bomb and throw it back?"
+    answer: >
+      You can deflect or catch it, since a thrown bomb is a ranged weapon attack, but you cannot
+      use it: the alchemist bomb class feature says a bomb becomes inert if used or carried by
+      anyone other than the alchemist who created it. Throwing it back is at most an improvised
+      thrown object. Deflecting with Deflect Arrows means you take no damage from the attack,
+      including splash.
+    rules_needed:
+      - "Snatch Arrows (feat)"
+      - "Deflect Arrows (feat)"
+      - "Alchemist bomb class feature (inert in others' hands)"
+      - "Splash weapons"
+    why_hard: >
+      The feats seem to allow it; the blocking clause is a single sentence in the alchemist's bomb
+      description, and the splash-damage question needs the Deflect Arrows wording.
+    confidence: medium
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/102856/can-you-throw-back-a-bomb-thrown-by-an-alchemist-with-snatch-arrows
+
+  - id: sneak-attack-magic-missile
+    topic: options
+    question: "Why can't I add sneak attack damage to magic missile even when the target is denied its Dexterity bonus?"
+    answer: >
+      Sneak attack requires an attack that strikes a vital spot, which in practice means an attack
+      roll, and magic missile makes no attack roll and explicitly says specific parts of a
+      creature cannot be singled out. Spells that require an attack roll (such as ray spells) can
+      carry sneak attack if the usual conditions are met; adding sneak attack to any damaging
+      spell is the arcane trickster's 10th-level surprise spells ability, a specific exception.
+    rules_needed:
+      - "Sneak Attack (rogue class feature)"
+      - "Magic Missile (spell)"
+      - "Arcane Trickster surprise spells"
+      - "Touch and ranged touch attacks with spells"
+    why_hard: >
+      The answer hinges on the single clause in magic missile about not singling out body parts
+      and on understanding that sneak attack needs an attack roll, which the sneak attack text
+      never states directly.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/76040/why-can-i-not-sneak-attack-with-magic-missile
+
+  - id: toothy-razortusk-two-bites
+    topic: options
+    question: "A half-orc with the toothy alternate racial trait takes the Razortusk feat; does he get two bite attacks per round?"
+    answer: >
+      No, unless he somehow gains a second mouth. Both options grant the same thing, a bite
+      attack, and a given natural weapon can only be used once per round. The same limit applies
+      to the barbarian's Animal Fury rage power when combined with another bite source.
+    rules_needed:
+      - "Toothy (APG half-orc alternate racial trait)"
+      - "Razortusk feat"
+      - "Natural Attacks (Bestiary universal monster rules)"
+      - "Animal Fury rage power"
+    why_hard: >
+      Two separately-worded sources of a bite look like they should stack; the answer rests on the
+      natural-attack rule that attacks are tied to body parts and each is used once per round.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fn#v5748eaic9n88
+
+  - id: two-archetypes-alter-same-feature
+    topic: options
+    question: "Two archetypes for the same class each \"alter\" the same class feature but change different parts of it in ways that do not conflict; can I take both?"
+    answer: >
+      No, by the rules as written. The APG says a character can take more than one archetype, but
+      none of the alternate class features can replace or alter the same class feature from the
+      core class as another alternate class feature; altering counts the same as replacing, and
+      compatibility in practice is irrelevant. The APG FAQ refines this only for parent features
+      with distinct subfeatures (for example two archetypes that each swap a different bloodline
+      power can coexist), but an archetype that alters the parent feature as a whole, or the same
+      subfeature, conflicts with any other archetype touching it. A GM can house-rule otherwise,
+      and PFS does not.
+    rules_needed:
+      - "Archetypes (APG rules on multiple archetypes)"
+      - "APG FAQ: Archetypes and stacking (altering subfeatures)"
+      - "Core FAQ: Archetype replacing class abilities"
+    why_hard: >
+      Many character builders and players treat "alters" as softer than "replaces"; the answer
+      needs the exact APG sentence and the FAQ carve-out about subfeatures to explain when two
+      alterations can and cannot coexist.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/u1p84a/archetype_stacking_that_alters_the_same_ability/
+
+  - id: weapon-finesse-shield-penalty
+    topic: options
+    question: "If I use Weapon Finesse while carrying a shield, is there any penalty on my attack rolls even though I am proficient with the shield?"
+    answer: >
+      Yes. Weapon Finesse says that if you carry a shield, its armor check penalty applies to your
+      attack rolls, and this is separate from the nonproficiency penalty, so even a proficient
+      wielder of a heavy steel shield (-2 ACP) takes -2 on finesse attacks. A masterwork or
+      mithral shield with an armor check penalty of 0 (for example a masterwork buckler) avoids
+      it, which is why Dex builds favor bucklers; a plain buckler still has a -1 armor check
+      penalty.
+    rules_needed:
+      - "Weapon Finesse"
+      - "Armor Check Penalty"
+      - "Shields (Armor table)"
+    why_hard: >
+      The clause is one sentence at the end of a very commonly used feat, and it is routinely
+      confused with the nonproficiency rule that only applies when using the shield to bash.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/ok7ghc/what_rules_did_you_confidently_misunderstood_or/
+
+  - id: alchemist-wand-scroll-umd
+    topic: items
+    question: "Does an alchemist need a Use Magic Device check to use a wand of cure light wounds, and what about a scroll of it?"
+    answer: >
+      No for the wand, yes for the scroll. The alchemist's Alchemy class feature says "an
+      alchemist can utilize spell-trigger items if the spell appears on his formulae list, but not
+      spell-completion items (unless he uses Use Magic Device to do so)". Wands are spell-trigger
+      items and cure light wounds is a 1st-level alchemist formula, so the wand works freely; a
+      scroll is spell completion and still needs UMD (DC 20 + caster level). The investigator
+      lacks this clause and needs UMD for both.
+    rules_needed:
+      - "Alchemist - Alchemy class feature (spell-trigger clause)"
+      - "Wands (spell trigger activation)"
+      - "Scrolls (spell completion)"
+      - "Use Magic Device"
+      - "Investigator - Alchemy"
+    why_hard: >
+      Alchemists have no spell list, so the general wand rule ("anyone whose class can cast the
+      corresponding spell") does not obviously apply; the answer is one class-specific sentence,
+      and the investigator's omission of it trips people up.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/5e44hr/do_alchemists_need_umd_for_a_wand_of_clw/
+
+  - id: bag-of-holding-antimagic-field
+    topic: items
+    question: "What happens to a bag of holding and its contents while it is inside an antimagic field?"
+    answer: >
+      The bag is suppressed, not destroyed: antimagic field suppresses any magic item brought into
+      it without dispelling it. The dispel magic description explains what suppression means for
+      such an item, saying that an interdimensional opening such as a bag of holding is
+      temporarily closed. So nothing can be retrieved while the bag is in the field, nothing is
+      lost, and the bag works normally once it leaves.
+    rules_needed:
+      - "Antimagic Field (spell)"
+      - "Dispel Magic (suppressed items and interdimensional openings)"
+      - "Bag of Holding (wondrous item)"
+    why_hard: >
+      The antimagic field text says only that items stop functioning; the answer about the
+      contents is found in the dispel magic description, which the question never points to.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/92239/what-happens-to-a-bag-of-holding-in-an-antimagic-field
+
+  - id: mage-armor-vs-magic-armor-stacking
+    topic: items
+    question: "I wear +1 leather armor of shadow (+2 armor, +1 enhancement) and someone casts mage armor on me; is my armor bonus +4, +5, or +3, and do I keep the shadow property?"
+    answer: >
+      +4, and you keep shadow. A magic armor's enhancement bonus increases the armor bonus that
+      specific suit grants (the +1 leather is simply armor granting a +3 armor bonus); there is no
+      separate "enhancement bonus to AC" on the wearer. Mage armor grants a +4 armor bonus, and
+      bonuses of the same type do not stack, so you take the higher of +3 and +4. Nothing is
+      suppressed, so the armor's special abilities (shadow) still work, and the force-based mage
+      armor still applies against incorporeal touch attacks.
+    rules_needed:
+      - "Mage Armor"
+      - "Magic Armor (enhancement bonus improves armor bonus)"
+      - "Bonus types and stacking (Combat / Armor Class)"
+      - "Incorporeal touch attacks vs force armor"
+    why_hard: >
+      Requires understanding that an armor enhancement bonus modifies the item's armor bonus
+      rather than being a separately typed bonus to the wearer, which is the classic bracers-of-
+      armor stacking trap.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/arash0/armor_bonuses_armor_enchantment_bonus_armor/
+
+  - id: magic-bow-arrows-material-dr
+    topic: items
+    question: "My +3 longbow gives its arrows a +3 enhancement bonus; do those arrows bypass DR/cold iron or DR/silver the way a +3 melee weapon does?"
+    answer: >
+      No. The enhancement bonus a magic ranged weapon shares with its ammunition only does what
+      the Core Rulebook says: the ammunition counts as magic for overcoming DR/magic, and as
+      aligned if the bow is aligned. It does not let arrows overcome cold iron, silver, adamantine
+      or alignment DR as a +3, +4 or +5 weapon would; for that an archer needs special-material
+      ammunition or ammunition with its own high enhancement bonus. (By contrast, a 2012 FAQ
+      confirms an amulet of mighty fists of +3 or more does let natural attacks bypass those DR
+      types.)
+    rules_needed:
+      - "Magic Weapons - Ranged Weapons and Ammunition (Magic Items chapter)"
+      - "Damage Reduction - enhancement bonus equivalence table (+3 cold iron/silver, +4 adamantine, +5 alignment)"
+      - "CRB FAQ: Magic Ranged Weapons and Ammunition"
+      - "CRB FAQ: Amulet of Mighty Fists and DR"
+    why_hard: >
+      The DR table maps enhancement bonuses to materials and the bow rule says ammunition gains
+      the bow's bonus, so the chain of reasoning looks valid; the FAQ limits the shared bonus to
+      "magic" and alignment only.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9vo0
+
+  - id: sla-item-crafting
+    topic: items
+    question: "Can a creature use a spell-like ability to satisfy a magic item's spell requirement when crafting, and does the caster level of that spell-like ability let it qualify for an item creation feat?"
+    answer: >
+      Yes to the first and no to the second. The item creation requirements rule (Core Rulebook p.
+      461) explicitly says a spell prerequisite may be provided by "a spell-like ability that
+      produces the desired spell effect", so a demon with Craft Magic Arms and Armor and fireball
+      as a spell-like ability can craft a +1 flaming sword. But a separate 2015-02 FAQ (Item
+      Creation Feats) says having a caster level from a spell-like ability does not meet the
+      caster level prerequisite for selecting an item creation feat in the first place.
+    rules_needed:
+      - "Magic Item Creation - Requirements (Magic Items chapter)"
+      - "Spell-Like Abilities (caster level rule)"
+      - "Item creation feat prerequisites (e.g. Craft Wondrous Item: caster level 3rd)"
+      - "CRB FAQ: Item Creation Feats (SLA caster level)"
+      - "CRB FAQ: Spell-Like Abilities and Item Crafting"
+    why_hard: >
+      Two FAQ entries about spell-like abilities and crafting point in opposite directions; the
+      resolution is that an SLA counts for a spell prerequisite of an item but not for the caster
+      level prerequisite of the feat.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fm#v5748eaic9qp1
+
+  - id: wand-multiple-charges-per-turn
+    topic: items
+    question: "Can my rogue spend several charges from a wand of magic missile in one turn to fire multiple magic missiles?"
+    answer: >
+      No. Casting a spell from a wand is a spell-trigger activation that takes a standard action
+      and casts one instance of the spell for one charge. Nothing lets you spend extra charges for
+      extra castings, and a character only has one standard action per round, so one charge and
+      one magic missile per turn (absent abilities that grant more actions).
+    rules_needed:
+      - "Wands (activation and charges)"
+      - "Spell Trigger activation"
+      - "Magic Missile (spell)"
+      - "Standard Actions / actions per round"
+    why_hard: >
+      The wand rules never say one charge per action; the answer rests on reading spell-trigger
+      activation as casting the spell, which brings the normal casting action economy with it.
+    confidence: high
+    faq_backed: false
+    sources:
+      - https://rpg.stackexchange.com/questions/148837/my-player-wants-to-cast-multiple-charges-of-magic-missile-from-a-wand
+
+  - id: disintegrate-vampire
+    topic: monsters
+    question: "If I reduce a vampire to 0 hit points with disintegrate, is it permanently destroyed, or does it still turn to mist and flee to its coffin?"
+    answer: >
+      It is not permanently destroyed. This is a conflict between two specific exceptions: the
+      vampire entry lists the only ways a vampire can be permanently killed (and disintegrate is
+      not one of them), while disintegrate does not say it can permanently kill a creature that
+      can only be killed under special circumstances. The vampire entry therefore has priority:
+      reducing it to 0 hp with disintegrate forces it into gaseous form and it retreats to its
+      coffin as usual.
+    rules_needed:
+      - "Vampire template (Bestiary: gaseous form at 0 hp; methods of permanent destruction)"
+      - "Disintegrate spell"
+      - "Specific-overrides-general and competing exceptions"
+    why_hard: >
+      Disintegrate explicitly reduces a slain creature to dust, which reads like destruction of
+      the body; the ruling requires weighing two specific rules against each other rather than
+      applying either literally.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://paizo.com/paizo/faq/v5748nruor1fo#v5748eaic9r5p
+
+  - id: power-attack-dragon-natural-attacks
+    topic: monsters
+    question: "How much extra damage does Power Attack give a Large dragon with BAB +13 on its bite, claws, tail slap and wing attacks?"
+    answer: >
+      At BAB +13 Power Attack is -4 to hit (it steps at +4, +8 and +12) for a base +8 damage. The
+      bite is a primary natural attack that adds 1-1/2 times Strength, so its bonus is increased
+      by half to +12. The claws are primary attacks with 1x Strength and get the plain +8. The
+      wings are secondary attacks (half Strength, -5 to hit without Multiattack) and get half, +4.
+      The tail slap is the contested one: a dragon's tail slap is a secondary attack (it is listed
+      at the wings' attack bonus) yet adds 1-1/2 times Strength; Power Attack halves the bonus for
+      a secondary natural weapon and only raises it for a primary one, so by the text it gets +4,
+      though the thread's accepted answer gave it +12 on the strength of the 1-1/2x Strength
+      alone. In Pathfinder the penalty is fixed by base attack bonus, not chosen.
+    rules_needed:
+      - "Power Attack"
+      - "Natural Attacks (Universal Monster Rules)"
+      - "Dragon statblock conventions"
+    why_hard: >
+      Power Attack's +50%/-50% clauses key off primary-versus-secondary and the Strength
+      multiplier at once, and a dragon's tail slap is secondary but adds 1-1/2 times Strength, so
+      the two clauses pull in opposite directions.
+    confidence: medium
+    faq_backed: false
+    sources:
+      - https://www.reddit.com/r/Pathfinder_RPG/comments/2vry5m/power_attacking_dragons_help_please/
+
+  - id: intimidate-undead
+    topic: skills
+    question: "Can I use Intimidate to demoralize an undead creature?"
+    answer: >
+      No. The Core Rulebook FAQ states that Intimidate is a mind-affecting fear effect, so
+      fearless and mindless creatures are immune to all uses of Intimidate. Undead traits grant
+      immunity to all mind-affecting effects, so undead cannot be demoralized.
+    rules_needed:
+      - "Intimidate skill (demoralize)"
+      - "Shaken condition"
+      - "Undead type traits (immunity to mind-affecting effects)"
+      - "Core Rulebook FAQ on Intimidate as a mind-affecting fear effect"
+    why_hard: >
+      Neither the Intimidate skill nor the shaken condition says they are mind-affecting; the link
+      to undead immunity exists only through a FAQ.
+    confidence: high
+    faq_backed: true
+    sources:
+      - https://rpg.stackexchange.com/questions/36906/are-undead-immune-to-intimidate-demoralize

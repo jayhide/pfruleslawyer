@@ -30,7 +30,7 @@ answer = answer_rules_question(
 )
 ```
 
-Pass `conversation=answer.conversation` to ask a follow-up (see below). `system_prompt`, `prompt_template` and `followup_template` override the judge's instructions (cite mode runs the same loop with its own); `client` overrides the Anthropic client (tests pass a fake). The returned `RulesAnswer` also carries the `registry` (numbering and the delivered section text, see below).
+Pass `conversation=answer.conversation` to ask a follow-up (see below). `system_prompt`, `prompt_template` and `followup_template` override the judge's instructions (cite mode runs the same loop with its own); `client` overrides the Anthropic client (tests pass a fake). The returned `RulesAnswer` also carries the `registry` (numbering and the delivered section text, see below), `cost_usd` (all model calls behind the answer, from `total_cost()`, None for an unpriced model) and `tool_calls` (searches and links the judge made); the answer benchmark reports both.
 
 When the judge hits the tool-call budget (5 per question), its pending tool calls are closed with `tool_limit_results()` and it gets one final turn **without tools** to answer from the rules it already has. It used to return a canned "unable to complete" string instead, which left cite mode with nothing to parse.
 
