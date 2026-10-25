@@ -48,6 +48,56 @@ Reference answer:
 Ruling to grade:
 {ruling}"""
 
+CITE_GRADER_SYSTEM = """You grade the evidence that a Pathfinder 1e rules-citation tool returned for a question. The tool makes no ruling: it returns verbatim quotations from the rules, most relevant first, with a short label on each and the decisive words of each quote wrapped in **double asterisks** (bolded). A reader is expected to reconstruct the answer from the quotes alone.
+
+The reference answer is the accepted answer (an official FAQ ruling or a strong community consensus) and is authoritative even if you would rule differently.
+
+Judge three things:
+
+1. verdict - can a careful reader who knows the game but has not seen the reference reach the reference's main conclusion from these quotes alone?
+   - correct: the quotes contain the rule(s) that settle the question and nothing quoted points the reader to a different conclusion. Missing a minor aside is fine.
+   - partial: the quotes support the main conclusion but a rule the reference relies on is missing, so the reader would have to guess or already know it, or the quotes also support a wrong reading and nothing quoted resolves it.
+   - wrong: the rule that decides the question is not quoted at all, or the quotes as given would lead a reader to a conclusion that contradicts the reference.
+   Judge only what is quoted: the labels are not evidence, and a quote that is relevant but not decisive does not count as the deciding rule.
+
+2. ordering - is the quote that most directly decides the question at the top? good: the first quote is the deciding rule (or one of two that decide it together). poor: the deciding quote sits below quotes that are only background, definitions or tangential, or the first quote is tangential.
+
+3. emphasis - do the **bolded** words mark the parts of the quotes that settle the question? good: in the deciding quotes the bolded words are exactly the clause a reader needs, not the whole quote and not an unimportant phrase. poor: the decisive clause is unbolded, the bolding is on a phrase that does not bear on the question, or most of a quote is bolded. none: no bolding at all.
+
+Reply with JSON only: {"verdict": "correct" | "partial" | "wrong", "ordering": "good" | "poor", "emphasis": "good" | "poor" | "none", "reason": "<one or two sentences: what settles the question and whether it was quoted, then any ordering or emphasis problem>", "missing": "<the rule(s) a reader would still need, or an empty string>"}"""
+
+CITE_GRADER_USER = """Question:
+{question}
+
+Reference answer:
+{reference}
+
+Citations returned (in the order the tool gave them):
+{citations}"""
+
+
+def render_citations(result) -> str:
+    """The cite result as plain text with ``**key**`` bolding, for the grader and the report."""
+    from pfruleslawyer.rag.cite import mark_key
+
+    if result.unparsed:
+        return "(no citations: the tool gave no citations JSON)"
+    lines = []
+    i = 0
+    for record in result.citations:
+        for quote in record["quotes"]:
+            i += 1
+            where = f" > {quote['heading']}" if quote.get("heading") else ""
+            label = f" - {quote['about']}" if quote.get("about") else ""
+            lines.append(f"{i}. [{record['title']} ({record['name']}){where}]{label}")
+            lines.append(f'   "{mark_key(quote["text"], quote.get("key"))}"')
+            lines.append("")
+    for note in result.missing:
+        lines.append(f"Tool note: {note}")
+    if not lines:
+        return "(no citations returned)"
+    return "\n".join(lines).rstrip()
+
 
 def load_questions(path: Path) -> list[dict]:
     with open(path) as f:
@@ -115,14 +165,39 @@ def grade_ruling(question: str, reference: str, ruling: str, client, model_id: s
     return result
 
 
+def grade_citations(question: str, reference: str, citations_text: str, client, model_id: str) -> dict:
+    """Ask the grader whether a reader could reconstruct the reference answer from the citations."""
+    from pfruleslawyer.rag.rules_lawyer import total_cost
+
+    response = client.messages.create(
+        model=model_id,
+        max_tokens=1024,
+        system=CITE_GRADER_SYSTEM,
+        messages=[{"role": "user", "content": CITE_GRADER_USER.format(
+            question=question, reference=reference, citations=citations_text)}],
+    )
+    text = "".join(block.text for block in response.content if getattr(block, "type", "") == "text")
+    result = parse_verdict(text)
+    for key in ("ordering", "emphasis", "missing"):
+        m = re.search(rf'"{key}"\s*:\s*"([^"]*)"', text)
+        result[key] = m.group(1).strip() if m else None
+    if "**" not in citations_text:
+        result["emphasis"] = "none"
+    result["grade_cost_usd"] = total_cost([response.usage], model_id)
+    return result
+
+
 def run_question(q: dict, store, client, model: str, grader_id: str, n_results: int, rerank: bool,
-                 use_tools: bool, reranker_model: str | None, verbose: bool) -> dict:
-    """Answer one question and grade the ruling. Never raises; errors become a verdict."""
+                 use_tools: bool, reranker_model: str | None, verbose: bool, mode: str = "ruling") -> dict:
+    """Answer one question and grade the ruling (or, in cite mode, the citations). Never raises; errors become a verdict."""
     from pfruleslawyer.rag import answer_rules_question
 
     record = {"id": q["id"], "topic": q.get("topic"), "faq_backed": bool(q.get("faq_backed")),
               "confidence": q.get("confidence"), "question": q["question"]}
     start = time.time()
+    if mode == "cite":
+        return run_cite_question(q, record, start, store, client, model, grader_id, n_results, rerank,
+                                 use_tools, reranker_model, verbose)
     try:
         answer = answer_rules_question(
             q["question"], n_results=n_results, model=model, verbose=verbose, rerank=rerank,
@@ -143,10 +218,48 @@ def run_question(q: dict, store, client, model: str, grader_id: str, n_results: 
     return record
 
 
-def regrade_question(q: dict, saved: dict, client, grader_id: str) -> dict:
+def run_cite_question(q: dict, record: dict, start: float, store, client, model: str, grader_id: str,
+                      n_results: int, rerank: bool, use_tools: bool, reranker_model: str | None,
+                      verbose: bool) -> dict:
+    """Cite the rules for one question and grade whether the quotes let a reader reach the answer."""
+    from pfruleslawyer.rag.cite import cite_rules
+
+    try:
+        result = cite_rules(
+            q["question"], n_results=n_results, model=model, verbose=verbose, rerank=rerank,
+            use_tools=use_tools, reranker_model=reranker_model, store=store, client=client,
+        )
+        record.update(
+            ruling=render_citations(result), citations=result.citations, missing=result.missing,
+            dropped=result.dropped, unparsed=result.unparsed, raw=result.raw if result.unparsed else None,
+            cost_usd=result.cost_usd, tool_calls=result.tool_calls,
+            cited=[c["title"] for c in result.citations],
+            sources=[s["title"] for s in result.sources],
+        )
+    except Exception as e:  # noqa: BLE001
+        record.update(ruling="", cost_usd=None, tool_calls=0, cited=[],
+                      verdict="error", reason=f"{type(e).__name__}: {e}", grade_cost_usd=None,
+                      seconds=time.time() - start)
+        return record
+    record["seconds"] = time.time() - start
+    try:
+        record.update(grade_citations(q["question"], q["answer"], record["ruling"], client, grader_id))
+    except Exception as e:  # noqa: BLE001
+        record.update(verdict="ungraded", reason=f"grader failed: {type(e).__name__}: {e}", grade_cost_usd=None)
+    return record
+
+
+def regrade_question(q: dict, saved: dict, client, grader_id: str, mode: str = "ruling") -> dict:
     """Grade a saved ruling again (new grader, grader prompt or reference answer), keeping the ruling's own numbers."""
     record = {**saved, "id": q["id"], "topic": q.get("topic"), "faq_backed": bool(q.get("faq_backed")),
               "confidence": q.get("confidence"), "question": q["question"]}
+    if mode == "cite":
+        try:
+            record.update(grade_citations(q["question"], q["answer"], saved.get("ruling") or "(no citations returned)",
+                                          client, grader_id))
+        except Exception as e:  # noqa: BLE001
+            record.update(verdict="ungraded", reason=f"grader failed: {type(e).__name__}: {e}", grade_cost_usd=None)
+        return record
     if not saved.get("ruling"):
         record.update(verdict=saved.get("verdict", "error"), reason=saved.get("reason", "no ruling saved"))
         return record
@@ -187,6 +300,15 @@ def format_summary(records: list[dict]) -> str:
     if len(topics) > 1:
         for topic, _ in topics.most_common():
             lines.append(f"  {topic + ':':<13} " + _tally([r for r in records if r.get("topic") == topic]))
+    if any(r.get("ordering") for r in records):
+        ordering = Counter(r.get("ordering") for r in records if r.get("ordering"))
+        emphasis = Counter(r.get("emphasis") for r in records if r.get("emphasis"))
+        quotes = [sum(len(c["quotes"]) for c in r.get("citations") or []) for r in records if "citations" in r]
+        dropped = sum(r.get("dropped") or 0 for r in records)
+        lines.append("  ordering:     " + ", ".join(f"{n} {k}" for k, n in ordering.most_common()))
+        lines.append("  emphasis:     " + ", ".join(f"{n} {k}" for k, n in emphasis.most_common()))
+        if quotes:
+            lines.append(f"  quotes:       {sum(quotes) / len(quotes):.1f} per question, {dropped} dropped as not verbatim")
     seconds = sum(r.get("seconds") or 0 for r in records)
     rulings = sum(r.get("cost_usd") or 0 for r in records)
     grading = sum(r.get("grade_cost_usd") or 0 for r in records)
@@ -218,8 +340,12 @@ def format_record(i: int, n: int, r: dict, verbose: bool) -> str:
     cost = f"${r['cost_usd']:.3f}" if r.get("cost_usd") is not None else "   -  "
     line = (f"[{i:>2}/{n}] {r.get('verdict', '?'):<8} {r['id']:<48} {r.get('seconds', 0):5.1f}s  {cost}"
             f"  {r.get('tool_calls', 0)} tool call(s)")
+    if r.get("ordering"):
+        line += f"  order {r['ordering']}, emphasis {r.get('emphasis')}"
     if r.get("verdict") != "correct" or verbose:
         line += f"\n         {r.get('reason', '')}"
+        if r.get("missing"):
+            line += f"\n         missing: {r['missing']}"
     return line
 
 
@@ -232,6 +358,8 @@ def main() -> int:
     faq = parser.add_mutually_exclusive_group()
     faq.add_argument("--faq", dest="faq", action="store_true", default=None, help="Only FAQ-backed questions")
     faq.add_argument("--no-faq", dest="faq", action="store_false", help="Only questions answerable from rules text")
+    parser.add_argument("--mode", choices=["ruling", "cite"], default="ruling",
+                        help="ruling: grade the judge's ruling (default); cite: grade whether cite mode's quotes let a reader reach the answer")
     parser.add_argument("--model", choices=["sonnet", "opus", "haiku"], default="sonnet", help="Judge model (default: sonnet)")
     parser.add_argument("--grader", choices=["sonnet", "opus", "haiku"], default="sonnet", help="Grader model (default: sonnet)")
     parser.add_argument("-n", "--results", type=int, default=7, help="Sections retrieved per search (default: 7)")
@@ -269,10 +397,15 @@ def main() -> int:
         store = None
         meta = {k: v for k, v in saved.items() if k != "questions"}
         meta.update(grader=args.grader, regraded_from=str(args.regrade))
+        if meta.get("mode", "ruling") != args.mode:
+            print(f"Report {args.regrade} was a {meta.get('mode', 'ruling')} run; use --mode {meta.get('mode', 'ruling')}",
+                  file=sys.stderr)
+            return 1
     else:
         store = RulesVectorStore()
-        meta = {"model": args.model, "grader": args.grader, "reranker": args.reranker, "rerank": not args.no_rerank,
-                "tools": not args.no_tools, "results": args.results, "questions_file": str(args.questions)}
+        meta = {"mode": args.mode, "model": args.model, "grader": args.grader, "reranker": args.reranker,
+                "rerank": not args.no_rerank, "tools": not args.no_tools, "results": args.results,
+                "questions_file": str(args.questions)}
 
     records: dict[str, dict] = {}
     lock = threading.Lock()
@@ -284,15 +417,15 @@ def main() -> int:
 
     def run(q):
         if saved is not None:
-            return regrade_question(q, saved["questions"][q["id"]], client, grader_id)
+            return regrade_question(q, saved["questions"][q["id"]], client, grader_id, args.mode)
         return run_question(q, store, client, args.model, grader_id, args.results, not args.no_rerank,
-                            not args.no_tools, args.reranker, args.verbose)
+                            not args.no_tools, args.reranker, args.verbose, args.mode)
 
     n = len(questions)
     if saved is not None:
         print(f"Re-grading {n} saved ruling(s) from {args.regrade} with {args.grader}")
     else:
-        print(f"Answering {n} question(s) with {args.model}, grading with {args.grader}"
+        print(f"{'Citing rules for' if args.mode == 'cite' else 'Answering'} {n} question(s) with {args.model}, grading with {args.grader}"
               + (f", {args.workers} at a time" if args.workers > 1 else ""))
     quiet = open(os.devnull, "w") if not args.verbose else None
     try:

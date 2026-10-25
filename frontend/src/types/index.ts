@@ -94,6 +94,7 @@ export interface LookupResponse {
 // conclusion); `url` deep-links to the sub-heading the quote sits under.
 export interface QuoteInfo {
   text: string;
+  key: [number, number] | null; // span in text of the phrase the question turns on
   about: string | null;
   heading: string | null;
   url: string;
@@ -113,6 +114,13 @@ export interface CiteResponse {
   sources: SourceInfo[]; // everything the lawyer read
   conversation?: Conversation | null;
   elapsed_ms: number;
+}
+
+/** GET /api/me: who is signed in and which models this server offers. */
+export interface MeResponse {
+  email: string | null;
+  auth_enabled: boolean;
+  allowed_models: ModelName[];
 }
 
 export interface HealthResponse {

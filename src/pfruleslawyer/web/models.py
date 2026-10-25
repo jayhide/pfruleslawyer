@@ -4,6 +4,9 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
+# A rules question; anything longer is not one.
+MAX_QUESTION_CHARS = 2000
+
 
 class SourceRef(BaseModel):
     """A rules section the judge received, numbered as it was cited."""
@@ -35,7 +38,7 @@ class ConversationState(BaseModel):
 class AskRequest(BaseModel):
     """Request body for asking a rules question."""
 
-    question: str = Field(..., min_length=1, description="The rules question to ask")
+    question: str = Field(..., min_length=1, max_length=MAX_QUESTION_CHARS, description="The rules question to ask")
     conversation: ConversationState | None = Field(
         default=None,
         description="Conversation from a previous answer; makes this question a follow-up to it",
@@ -82,7 +85,7 @@ class AskResponse(BaseModel):
 class LookupRequest(BaseModel):
     """Request body for a rules lookup: search results with snippets, no judge."""
 
-    question: str = Field(..., min_length=1, description="The rules question to look up")
+    question: str = Field(..., min_length=1, max_length=MAX_QUESTION_CHARS, description="The rules question to look up")
     n_results: int = Field(default=7, ge=1, le=20, description="Number of sections to return")
     rerank: bool = Field(default=True, description="Whether to rerank the retrieval candidates")
     reranker_model: Literal["ms-marco", "bge-large", "llm-haiku", "jev"] | None = Field(
@@ -136,7 +139,7 @@ class LookupResponse(BaseModel):
 class CiteRequest(BaseModel):
     """Request body for cite mode: the judge's research, returned as verbatim quotations."""
 
-    question: str = Field(..., min_length=1, description="The rules question")
+    question: str = Field(..., min_length=1, max_length=MAX_QUESTION_CHARS, description="The rules question")
     conversation: ConversationState | None = Field(
         default=None, description="Conversation from a previous cite response; makes this a follow-up"
     )
@@ -154,6 +157,7 @@ class Quote(BaseModel):
     """One verified verbatim quotation."""
 
     text: str = Field(..., description="The rules text, exactly as it appears in the section")
+    key: list[int] | None = Field(default=None, description="[start, end] span in text of the phrase the question turns on")
     about: str | None = Field(default=None, description="The model's label for what the quote covers")
     heading: str | None = Field(default=None, description="Sub-heading the quote sits under, if any")
     url: str = Field(..., description="Deep link to the quote's heading on d20pfsrd")
@@ -193,3 +197,11 @@ class StatsResponse(BaseModel):
 
     total_sections: int
     index_loaded: bool
+
+
+class MeResponse(BaseModel):
+    """Who is signed in and what this server lets them ask for."""
+
+    email: str | None = Field(default=None, description="The Cloudflare Access user, or null when authentication is off")
+    auth_enabled: bool = Field(default=False, description="Whether requests must carry a Cloudflare Access token")
+    allowed_models: list[str] = Field(default_factory=list, description="Model aliases a request may name")

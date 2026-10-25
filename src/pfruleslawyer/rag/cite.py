@@ -38,7 +38,11 @@ from pfruleslawyer.search.snippets import clean_text
 
 # A quote longer than this is a reprint, not a citation.
 CITE_MAX_QUOTE_CHARS = 1200
-CITE_MAX_QUOTES = 12
+CITE_MAX_QUOTES = 8
+
+# Sent as one more tool-less turn when the final message held no citations
+# JSON (the model reasoned at length and stopped, or its JSON was broken).
+CITE_REPAIR_PROMPT = """Your last message contained no {"citations": [...]} object. Output that JSON object now, and nothing else, citing only the sections already delivered by their SOURCE numbers."""
 
 CITE_SYSTEM_PROMPT = """You are a Pathfinder 1st Edition rules researcher. You will be provided with relevant rules context for a question. Your job is NOT to answer the question: it is to find and quote the exact rules text a reader needs in order to answer it themselves.
 
@@ -47,22 +51,40 @@ You have two tools available:
 - follow_link: Follow a URL link in the rules text to read the linked content
 
 Guidelines for research:
-- Read the provided sections closely and work out, to yourself, what the answer turns on
+- Read the provided sections closely and work out, to yourself, what the answer turns on, then write the one-sentence answer to yourself. Your first citation must be the passage that states the rule behind that sentence most directly
+- If the question names a feat, spell, ability, class feature, item or creature that is not in the provided context, search for it by name before finishing
 - If a rule references another rule or a term without defining it (a condition, a spell, another action), use search_rules or follow_link to retrieve it, so that it can be quoted too
   - Example: if the shape change ability says it works "as with polymorph", search for "polymorph"
   - Example: if you see a link like [grappled](https://...), use follow_link to read it
+- Follow the hooks in the text you have: when a sentence invokes another mechanic ("as if one size larger", "counts as a full attack", "as the spell"), or a FAQ mentions an earlier or revised ruling, search with that exact phrase. Search with specific phrases from the question or the text, never with a bare term like "level" or "class"
+- Once you have a candidate answer, make one search phrased as the interaction itself (for example "damage bonus applies to each ray"): Paizo FAQ entries are indexed under their question text and often refine the general rule. Each part of a multi-part question needs its own evidence
 - Rules are cumulative: when one rule references another, both apply, so both should be quoted
 - Stop searching once you have the rules text that settles the question, or once further searches return sections already retrieved
 
 Your final message must be a JSON object and nothing else, of the form:
-{"citations": [{"source": 3, "quote": "...", "about": "..."}, ...]}
+{"citations": [{"source": 3, "quote": "...", "key": "...", "about": "..."}, ...]}
 
 - "source" is the number from the `# SOURCE n:` heading of the section the quote comes from
-- "quote" is copied from that section exactly as written, character for character: no paraphrase, no added or dropped words, no ellipses, no markdown. Copy a complete sentence or a run of consecutive sentences. Keep each quote to what bears on the question (usually one to three sentences; never a whole section)
-- "about" is a label of at most ten words saying what the quote covers (for example "whether a grappled creature can cast" or "definition of the grappled condition"). It must not state a conclusion, ruling or interpretation
-- Order the citations by how directly they bear on the question: the rule that decides it first, then rules it depends on, then definitions of terms
-- Quote only sections you actually received. Give at most ten citations; several from the same section are fine when they are separate passages
-- If the retrieved rules do not cover the question, return as many citations as do bear on it, and add a final entry {"source": 0, "quote": "", "about": "no rule found for: ..."} naming what is missing
+- "quote" is copied from that section exactly as written, character for character: no paraphrase, no added or dropped words, no ellipses, no markdown. Copy a complete sentence or a run of consecutive sentences (usually one to three; never a whole section)
+- "key" is the part of the quote the reader most needs: the shortest run of consecutive words, copied exactly from inside the quote, that states the rule the question turns on (for example, in a quote about grappling, "you can take any action that doesn't require two hands"). A clause or a phrase, never the whole quote; leave it out only when no part stands out
+- "about" is a label of at most ten words saying what the quote covers (for example "whether a grappled creature can cast" or "definition of the grappled condition"). It may begin with "FAQ:", "general rule:", "exception:" or name a chained/unchained version, but it must not state a conclusion, ruling or interpretation
+
+Which passages to quote:
+- Quote the sentence that answers the question's own verb (does it provoke? do they stack? what do I roll against? what action is it?), wherever it lives: a general rule or a FAQ usually decides a question more directly than the named ability's own text does
+- Quote the passage that resolves the question, not the one that restates it: when a sentence points onward ("however", "except", "certain attacks can", a list it introduces), include the sentences it points to. After the yes or no, quote the consequence rules in the same passage that the situation triggers (penalties, provoking, damage) before any definition
+- Every quote must stand on its own: include the sentence that sets up an example or holds a pronoun's antecedent, quote a FAQ's "Yes." or "No." together with the sentence that follows it, and quote a stat block line whole. Never quote a heading by itself, a table row when a sentence states the same rule, or a sentence that ends in a colon introducing a list
+- If a quoted rule could be read as pointing the other way, quote the sentence that resolves it immediately after it, or leave it out. Check that a same-named spell, item or feat is the one the question is about
+- Do not quote glossary definitions of ordinary terms (melee attack, feat, ally), general bonus-stacking rules when the effects in question are not typed bonuses, "this ability replaces..." lines unless replacement is the question, or rules from another subsystem (an eidolon evolution, an archetype) as a stand-in for the rule asked about
+- Fewer is better: usually three to six citations, never more than eight. Add one only if removing it would leave a step of the reader's reasoning unsupported. Do not quote the same rule text twice from different sections
+
+Order of the citations:
+- Order by how much each quote decides the question, interleaving sources freely; do not group quotes by section
+- A specific rule, an exception or a FAQ that resolves the question comes before the general mechanic it relies on; an exception that does not apply to the asker's situation comes last or is left out
+- Then the rules that connect the deciding passage to the question's facts, then a definition only if the reader cannot follow the chain without it
+
+- Quote only sections you actually received
+- If no retrieved text states the deciding rule, search for it before finishing; if it is still not found, return the citations that do bear on the question and add a final entry {"source": 0, "quote": "", "about": "no rule found for: ..."} naming the missing rule. Add the same kind of entry when the quoted rules support more than one answer and nothing quoted picks between them, naming the conflict
+- Your reply must end with the JSON object. If you have reasoned at length, write the JSON anyway; a reply without it is a failure
 
 Reason step-by-step to yourself, then output the JSON."""
 
@@ -102,7 +124,9 @@ class CiteResult:
 
     ``citations`` is a list of source records (``n``, ``title``, ``name``,
     ``url``, ``page``, ``heading``) each with ``quotes``: a list of
-    ``{text, about, heading, url}`` in the order the model gave them.
+    ``{text, key, about, heading, url}`` in the order the model gave them;
+    ``key`` is the ``[start, end]`` span of the quote's key phrase in
+    ``text``, or None.
     ``missing`` holds the model's notes on what it could not find.
     ``dropped`` counts quotes rejected as not verbatim, ``unparsed`` is set
     when the final message held no citations JSON at all (``raw`` keeps
@@ -116,6 +140,14 @@ class CiteResult:
     raw: str = ""
     sources: list[dict] = field(default_factory=list)
     conversation: Conversation | None = None
+    cost_usd: float | None = None
+    tool_calls: int = 0
+    tokens: dict = field(default_factory=dict)  # input/output/cache_read/cache_write totals
+
+
+def add_tokens(a: dict, b: dict) -> dict:
+    """Token totals of two answers combined."""
+    return {k: a.get(k, 0) + b.get(k, 0) for k in set(a) | set(b)}
 
 
 def parse_citations(text: str) -> list[dict] | None:
@@ -125,7 +157,9 @@ def parse_citations(text: str) -> list[dict] | None:
     Returns None when there is none, else the list of ``{source, quote,
     about}`` entries with the fields coerced to int/str.
     """
-    decoder = json.JSONDecoder()
+    # strict=False accepts literal newlines and tabs inside strings: a quote
+    # that runs over a paragraph break is copied with its newline.
+    decoder = json.JSONDecoder(strict=False)
     found = None
     for m in _CITATIONS_START_RE.finditer(text):
         try:
@@ -146,9 +180,11 @@ def parse_citations(text: str) -> list[dict] | None:
             continue
         quote = item.get("quote")
         about = item.get("about")
+        key = item.get("key")
         entries.append({
             "source": source,
             "quote": quote.strip() if isinstance(quote, str) else "",
+            "key": key.strip() if isinstance(key, str) and key.strip() else None,
             "about": about.strip() if isinstance(about, str) and about.strip() else None,
         })
     return entries[:CITE_MAX_QUOTES]
@@ -214,6 +250,29 @@ def verify_quote(quote: str, content: str, title: str | None = None) -> dict | N
     return {"text": " … ".join(texts), "heading": heading}
 
 
+def locate_key(key: str | None, text: str) -> list[int] | None:
+    """The span of the model's key phrase inside the verified quote text.
+
+    The key must be verbatim within the quote (whitespace and curly quotes
+    aside) and shorter than the quote itself: a key that is the whole
+    quote marks nothing. Returns ``[start, end]`` or None.
+    """
+    if not key:
+        return None
+    key = display_text(clean_text(key))
+    span = locate_quote(key, text, max_chars=CITE_MAX_QUOTE_CHARS)
+    if span is None or span[1] - span[0] >= len(text.strip()):
+        return None
+    return [span[0], span[1]]
+
+
+def mark_key(text: str, key: list[int] | None, open: str = "**", close: str = "**") -> str:
+    """``text`` with its key span wrapped in the given markers."""
+    if not key or not (0 <= key[0] < key[1] <= len(text)):
+        return text
+    return text[:key[0]] + open + text[key[0]:key[1]] + close + text[key[1]:]
+
+
 def build_citations(entries: list[dict], answer: RulesAnswer,
                     content_for: "callable[[dict], str | None]") -> tuple[list[dict], list[str], int]:
     """Group verified quotes by source record, in order of first citation.
@@ -224,6 +283,7 @@ def build_citations(entries: list[dict], answer: RulesAnswer,
     grouped: dict[int, dict] = {}
     missing: list[str] = []
     dropped = 0
+    seen_texts: set[str] = set()
     for entry in entries:
         if entry["source"] == 0 or not entry["quote"]:
             if entry.get("about"):
@@ -240,6 +300,17 @@ def build_citations(entries: list[dict], answer: RulesAnswer,
             print(f"{Colors.RED}[Cite] dropped non-verbatim quote for S{source['n']}:{Colors.RESET} "
                   f"{Colors.DIM}{entry['quote'][:100]!r}{Colors.RESET}", file=sys.stderr)
             continue
+        normalized = " ".join(verified["text"].split()).lower()
+        if normalized in seen_texts:
+            # The same rule text quoted twice (a FAQ paragraph appears both
+            # as its own section and embedded in the rules page): keep the first
+            continue
+        if any(normalized == " ".join(h.split()).lower() for h, _ in section_blocks(content) if h):
+            # A sub-heading by itself (matched through the whole-section
+            # fallback) is not rules text; the sentence under it is
+            dropped += 1
+            continue
+        seen_texts.add(normalized)
         record = grouped.get(source["n"])
         if record is None:
             record = {**source, "quotes": []}
@@ -248,6 +319,7 @@ def build_citations(entries: list[dict], answer: RulesAnswer,
         page = source.get("page") or ""
         record["quotes"].append({
             "text": verified["text"],
+            "key": locate_key(entry.get("key"), verified["text"]),
             "about": entry.get("about"),
             "heading": verified["heading"],
             "url": f"{page}#{anchor}" if page and anchor else source.get("url") or page,
@@ -287,30 +359,54 @@ def cite_rules(
         prompt_template=CITE_PROMPT_TEMPLATE, followup_template=CITE_FOLLOWUP_TEMPLATE,
         client=client,
     )
-    registry = answer.registry
+    registries = [answer.registry]
+    cost = answer.cost_usd
+    tool_calls = answer.tool_calls
+    tokens = dict(answer.tokens)
 
     def content_for(source: dict) -> str | None:
-        text = registry.content(source["n"]) if registry else None
-        if text is None and source.get("id"):
-            text = store.section_content(source["id"])
-        return text
+        for registry in registries:
+            text = registry.content(source["n"]) if registry else None
+            if text is not None:
+                return text
+        return store.section_content(source["id"]) if source.get("id") else None
 
     entries = parse_citations(answer.text)
     if entries is None:
+        # One more turn, without tools, asking for the JSON alone. The
+        # repaired turn's registry is rebuilt from the conversation and has
+        # no section text, so the first registry stays first for lookups.
+        print(f"{Colors.YELLOW}[Cite] no citations JSON in the final message, asking again{Colors.RESET}",
+              file=sys.stderr)
+        answer = answer_rules_question(
+            CITE_REPAIR_PROMPT, n_results=n_results, model=model, verbose=verbose, rerank=rerank,
+            use_tools=False, reranker_model=reranker_model, timing=timing, store=store,
+            conversation=answer.conversation, system_prompt=CITE_SYSTEM_PROMPT,
+            prompt_template=CITE_PROMPT_TEMPLATE, followup_template="{question}", client=client,
+        )
+        registries.insert(0, answer.registry)
+        if cost is not None and answer.cost_usd is not None:
+            cost += answer.cost_usd
+        tokens = add_tokens(tokens, answer.tokens)
+        entries = parse_citations(answer.text)
+    if entries is None:
         print(f"{Colors.RED}[Cite] no citations JSON in the final message{Colors.RESET}", file=sys.stderr)
         return CiteResult(unparsed=True, raw=answer.text, sources=answer.sources,
-                          conversation=answer.conversation)
+                          conversation=answer.conversation, cost_usd=cost, tool_calls=tool_calls,
+                          tokens=tokens)
     citations, missing, dropped = build_citations(entries, answer, content_for)
     kept = sum(len(c["quotes"]) for c in citations)
     print(f"{Colors.DIM}[Cite] {kept} quote(s) from {len(citations)} section(s), {dropped} dropped{Colors.RESET}",
           file=sys.stderr)
     return CiteResult(citations=citations, missing=missing, dropped=dropped, raw=answer.text,
-                      sources=answer.sources, conversation=answer.conversation)
+                      sources=answer.sources, conversation=answer.conversation,
+                      cost_usd=cost, tool_calls=tool_calls, tokens=tokens)
 
 
 def format_cite(result: CiteResult, color: bool = True) -> str:
     """Plain-text rendering of cite results for the CLI."""
     bold, dim, reset = (Colors.BOLD, Colors.DIM, Colors.RESET) if color else ("", "", "")
+    key_open, key_close = (Colors.BOLD, Colors.RESET) if color else ("**", "**")
     out: list[str] = []
     if result.unparsed:
         out.append("The model gave no citations. Its final message was:")
@@ -323,7 +419,7 @@ def format_cite(result: CiteResult, color: bool = True) -> str:
             where = f" › {quote['heading']}" if quote.get("heading") else ""
             if label or where:
                 out.append(f"   {dim}{label}{where.lstrip() if not label else where}{reset}")
-            for line in quote["text"].splitlines():
+            for line in mark_key(quote["text"], quote.get("key"), key_open, key_close).splitlines():
                 out.append(f"   > {line}")
             out.append(f"   {dim}{quote['url']}{reset}")
             out.append("")

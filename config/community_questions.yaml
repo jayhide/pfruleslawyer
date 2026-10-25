@@ -1351,35 +1351,6 @@ questions:
     sources:
       - https://paizo.com/paizo/faq/v5748nruor1fz#v5748eaic9r45
 
-  - id: monk-flurry-with-claws
-    topic: options
-    question: "My monk has claws from a feral mutagen; can I flurry of blows and also make my claw attacks in the same full attack?"
-    answer: >
-      It depends on which monk. The Core Rulebook (chained) monk's flurry of blows says a monk
-      with natural weapons cannot use them as part of a flurry, nor make natural attacks in
-      addition to his flurry attacks, so that monk must choose: flurry, or a normal full attack
-      with unarmed-strike iteratives plus each claw as a secondary natural attack at -5 (reduced
-      to -2 by Multiattack) with half Strength to damage. The Unchained monk's flurry text drops
-      that second clause: it only restricts what the flurry attacks themselves may be made with
-      (unarmed strikes and monk weapons), so the usual reading is that an unchained monk may add
-      claw attacks to the same full attack as secondary natural attacks, though they still cannot
-      be flurry attacks. Either way the claws are never part of the flurry itself without Feral
-      Combat Training, which lets a chosen natural weapon be used as a monk weapon.
-    rules_needed:
-      - "Flurry of Blows (monk)"
-      - "Natural Attacks (universal monster rule, combining with manufactured weapons and unarmed strikes)"
-      - "Multiattack"
-      - "Feral Combat Training"
-    why_hard: >
-      The chained and unchained flurry texts differ by one sentence, the natural-attack rules on
-      combining with weapon attacks live in the universal monster rules, and the Feral Combat
-      Training FAQ addresses only the chained wording; the index holds the Unchained monk rather
-      than the chained one.
-    confidence: medium
-    faq_backed: false
-    sources:
-      - https://www.reddit.com/r/Pathfinder_RPG/comments/1nlifng/question_of_natural_and_iterative_attacks_and/
-
   - id: mystic-theurge-early-entry
     topic: options
     question: "Can a drow's darkness spell-like ability, or a sorcerer bonus spell known before the class table grants that spell level, satisfy Mystic Theurge's \"able to cast 2nd-level arcane spells\" requirement?"

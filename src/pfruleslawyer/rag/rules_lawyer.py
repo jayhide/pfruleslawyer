@@ -345,6 +345,7 @@ class RulesAnswer:
     registry: SourceRegistry | None = field(default=None, repr=False)  # numbering and section text
     cost_usd: float | None = None                        # all model calls behind this answer
     tool_calls: int = 0                                  # searches and links the judge made
+    tokens: dict = field(default_factory=dict)           # input/output/cache_read/cache_write totals
 
 
 def content_to_dicts(content) -> list[dict]:
@@ -683,6 +684,7 @@ def answer_rules_question(
             registry=registry,
             cost_usd=total_cost(usages, model_id),
             tool_calls=tool_calls,
+            tokens=count_tokens(usages),
         )
 
     while True:

@@ -39,10 +39,23 @@ function Chevron({ open }: { open: boolean }) {
   );
 }
 
+/** The quote text with its key phrase (the words the question turns on) in bold. */
+function QuoteText({ text, span }: { text: string; span: [number, number] | null }) {
+  if (!span || span[0] < 0 || span[1] > text.length || span[0] >= span[1]) return <>{text}</>;
+  return (
+    <>
+      {text.slice(0, span[0])}
+      <strong className="font-semibold text-gray-900 bg-amber-100 rounded px-0.5">{text.slice(span[0], span[1])}</strong>
+      {text.slice(span[1])}
+    </>
+  );
+}
+
 /**
  * One verbatim quote: the lawyer's label of what it covers, then the rules
- * text as it appears in the section, with a deep link to the sub-heading
- * it sits under when that differs from the card's own link.
+ * text as it appears in the section with the key phrase in bold, and a
+ * deep link to the sub-heading it sits under when that differs from the
+ * card's own link.
  */
 function Quote({ quote, cardHeading }: { quote: QuoteInfo; cardHeading: string | null | undefined }) {
   const ownHeading = quote.heading && quote.heading !== cardHeading;
@@ -65,7 +78,7 @@ function Quote({ quote, cardHeading }: { quote: QuoteInfo; cardHeading: string |
         </div>
       )}
       <blockquote className="border-l-2 border-amber-300 bg-amber-50/50 pl-3 pr-2 py-1.5 rounded-r text-sm text-gray-800 leading-relaxed whitespace-pre-wrap">
-        {quote.text}
+        <QuoteText text={quote.text} span={quote.key} />
       </blockquote>
     </li>
   );

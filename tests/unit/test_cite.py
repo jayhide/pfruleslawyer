@@ -11,6 +11,8 @@ from pfruleslawyer.rag.cite import (
     cite_rules,
     display_text,
     format_cite,
+    locate_key,
+    mark_key,
     parse_citations,
     section_blocks,
     verify_quote,
@@ -45,19 +47,23 @@ class TestParseCitations:
     def test_last_citations_object_wins_over_reasoning(self):
         text = ('First I thought {"citations": [{"source": 1, "quote": "old", "about": "x"}]} but no.\n'
                 'Final:\n```json\n{"citations": [{"source": 2, "quote": "new", "about": "  y "}]}\n```')
-        assert parse_citations(text) == [{"source": 2, "quote": "new", "about": "y"}]
+        assert parse_citations(text) == [{"source": 2, "quote": "new", "key": None, "about": "y"}]
 
     def test_fields_are_coerced_and_junk_skipped(self):
         text = json.dumps({"citations": [
-            {"source": "3", "quote": " q ", "about": ""},
+            {"source": "3", "quote": " q ", "about": "", "key": " "},
             "not an object",
             {"source": "many", "quote": "q"},
             {"source": 0, "quote": "", "about": "no rule found for: pets"},
         ]})
         assert parse_citations(text) == [
-            {"source": 3, "quote": "q", "about": None},
-            {"source": 0, "quote": "", "about": "no rule found for: pets"},
+            {"source": 3, "quote": "q", "key": None, "about": None},
+            {"source": 0, "quote": "", "key": None, "about": "no rule found for: pets"},
         ]
+
+    def test_literal_newline_inside_a_quote_is_accepted(self):
+        text = '{"citations": [{"source": 1, "quote": "line one\nline two", "about": "x"}]}'
+        assert parse_citations(text)[0]["quote"] == "line one\nline two"
 
     def test_no_object_is_none(self):
         assert parse_citations("I could not find anything.") is None
@@ -101,6 +107,26 @@ class TestVerifyQuote:
         assert display_text("cast *solid fog* at 2*3 paces") == "cast solid fog at 2*3 paces"
 
 
+class TestKeyPhrase:
+    TEXT = "You can take any action that doesn’t require two hands to perform, such as cast a spell."
+
+    def test_key_is_located_inside_the_quote(self):
+        assert locate_key("doesn't require two  hands", self.TEXT) == [29, 54]
+        assert locate_key("*cast a spell*", self.TEXT) == [75, 87]
+
+    def test_key_must_be_verbatim_and_shorter_than_the_quote(self):
+        assert locate_key("requires two hands", self.TEXT) is None
+        assert locate_key(self.TEXT, self.TEXT) is None
+        assert locate_key(None, self.TEXT) is None
+        assert locate_key("", self.TEXT) is None
+
+    def test_mark_key_wraps_the_span(self):
+        assert mark_key("a b c", [2, 3]) == "a **b** c"
+        assert mark_key("a b c", [2, 3], "<b>", "</b>") == "a <b>b</b> c"
+        assert mark_key("a b c", None) == "a b c"
+        assert mark_key("a b c", [4, 9]) == "a b c"
+
+
 def run_cite(store, replies, question="Can I cast while grappled?", **kwargs):
     client = make_client(replies)
     with patch("pfruleslawyer.rag.rules_lawyer.anthropic.Anthropic", return_value=client):
@@ -113,7 +139,8 @@ class TestCiteRules:
         store = MagicMock()
         store.query.return_value = [make_result(f"{PAGE}::grapple", "Grapple", GRAPPLE)]
         reply = json.dumps({"citations": [
-            {"source": 1, "quote": "You can give your opponent the pinned condition.", "about": "pinning"},
+            {"source": 1, "quote": "You can give your opponent the pinned condition.", "about": "pinning",
+             "key": "the **pinned** condition"},
             {"source": 1, "quote": "You can take any action that requires two hands.", "about": "paraphrased"},
             {"source": 1, "quote": "such as cast a spell.", "about": "casting"},
             {"source": 7, "quote": "never delivered", "about": "x"},
@@ -131,11 +158,43 @@ class TestCiteRules:
         record = result.citations[0]
         assert record["n"] == 1 and record["title"] == "Grapple"
         assert [q["about"] for q in record["quotes"]] == ["pinning", "casting"]
+        assert [q["key"] for q in record["quotes"]] == [[27, 47], None]
         assert record["quotes"][0]["url"] == f"{PAGE}#pin"
         assert record["quotes"][1]["url"] == f"{PAGE}#grappled"
         # The record links where its first quote sits
         assert record["url"] == f"{PAGE}#pin" and record["heading"] == "Pin"
         assert result.conversation is not None and result.sources[0]["n"] == 1
+
+    def test_duplicate_quotes_are_skipped_and_headings_are_not_body_text(self, quiet):
+        store = MagicMock()
+        store.query.return_value = [make_result(f"{PAGE}::grapple", "Grapple", GRAPPLE)]
+        reply = json.dumps({"citations": [
+            {"source": 1, "quote": "such as cast a spell.", "about": "a"},
+            {"source": 1, "quote": "such  as cast a spell.", "about": "same text again"},
+            {"source": 1, "quote": "Pin", "about": "heading only"},
+            {"source": 1, "quote": "You can give your opponent the pinned condition.", "about": "b"},
+        ]})
+        result, _ = run_cite(store, [response([text_block(reply)])])
+        assert [q["about"] for q in result.citations[0]["quotes"]] == ["a", "b"]
+        assert result.dropped == 1  # "Pin" is a heading, not rules text
+
+    def test_missing_json_gets_one_repair_turn(self, quiet):
+        store = MagicMock()
+        store.query.return_value = [make_result(f"{PAGE}::grapple", "Grapple", GRAPPLE)]
+        reply = json.dumps({"citations": [{"source": 1, "quote": "such as cast a spell.", "about": "casting"}]})
+        result, client = run_cite(store, [
+            response([text_block("I reasoned at length and forgot the JSON.")]),
+            response([text_block(reply)]),
+        ])
+        assert result.unparsed is False
+        assert result.citations[0]["quotes"][0]["text"] == "such as cast a spell."
+        repair_call = client.messages.create.call_args_list[1].kwargs
+        assert "tools" not in repair_call
+        content = [m for m in repair_call["messages"] if m["role"] == "user"][-1]["content"]
+        content = content if isinstance(content, str) else content[0]["text"]
+        assert content.startswith("Your last message contained no")
+        # The first turn's section text is used for verification; nothing was re-fetched
+        store.section_content.assert_not_called()
 
     def test_sections_found_by_search_can_be_quoted(self, quiet):
         store = MagicMock()
@@ -168,9 +227,11 @@ class TestCiteRules:
     def test_no_json_is_reported_not_raised(self, quiet):
         store = MagicMock()
         store.query.return_value = [make_result(f"{PAGE}::grapple", "Grapple", GRAPPLE)]
-        result, _ = run_cite(store, [response([text_block("I found nothing relevant.")])])
+        result, _ = run_cite(store, [response([text_block("I found nothing relevant.")]),
+                                     response([text_block("Still nothing.")])])
         assert result.unparsed is True and result.citations == []
-        assert "I found nothing relevant." in format_cite(result, color=False)
+        assert result.raw == "Still nothing."
+        assert "Still nothing." in format_cite(result, color=False)
 
 
 class TestFormatCite:
@@ -178,7 +239,8 @@ class TestFormatCite:
         store = MagicMock()
         store.query.return_value = [make_result(f"{PAGE}::grapple", "Grapple", GRAPPLE)]
         reply = json.dumps({"citations": [
-            {"source": 1, "quote": "You can give your opponent the pinned condition.", "about": "pinning"},
+            {"source": 1, "quote": "You can give your opponent the pinned condition.", "about": "pinning",
+             "key": "pinned condition"},
             {"source": 1, "quote": "not in the text", "about": "x"},
             {"source": 0, "quote": "", "about": "no rule found for: pets"},
         ]})
@@ -186,7 +248,7 @@ class TestFormatCite:
             result, _ = run_cite(store, [response([text_block(reply)])])
         text = format_cite(result, color=False)
         assert "[S1] Grapple (Combat Rules)" in text
-        assert "   pinning › Pin\n   > You can give your opponent the pinned condition.\n" in text
+        assert "   pinning › Pin\n   > You can give your opponent the **pinned condition**.\n" in text
         assert f"{PAGE}#pin" in text
         assert "Not found: no rule found for: pets" in text
         assert "(1 quote(s) dropped as not verbatim)" in text
