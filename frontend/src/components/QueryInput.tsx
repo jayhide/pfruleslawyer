@@ -6,7 +6,7 @@ interface QueryInputProps {
   onSubmit: (question: string) => void;
   isLoading: boolean;
   onAbort?: () => void;
-  mode?: QueryMode; // ruling (ask the lawyer) or lookup (rules sections only)
+  mode?: QueryMode; // ruling (ask the lawyer) or cite (verbatim quotes, no ruling)
   onModeChange?: (mode: QueryMode) => void;
   // The question the next message would follow up on (the one that started
   // the current conversation), or null when there is nothing to follow up.
@@ -18,7 +18,6 @@ interface QueryInputProps {
 
 const MODES: { value: QueryMode; label: string; title: string }[] = [
   { value: 'ruling', label: 'Ruling', title: 'The lawyer reads the rules and answers' },
-  { value: 'lookup', label: 'Lookup', title: 'Just the matching rules sections, no LLM' },
   { value: 'cite', label: 'Cite', title: 'The lawyer researches the question and quotes the rules verbatim, no ruling' },
 ];
 
@@ -81,10 +80,8 @@ export function QueryInput({
     }
   };
 
-  const isLookup = mode === 'lookup';
   const isCite = mode === 'cite';
-  // A lookup never continues a conversation: there is no judge to follow up with.
-  const hasConversation = followUpSubject !== null && !isLookup;
+  const hasConversation = followUpSubject !== null;
   const asksFollowUp = hasConversation && !detached;
 
   return (
@@ -92,11 +89,9 @@ export function QueryInput({
       <div className="flex items-center max-w-4xl mx-auto mb-2 text-sm gap-3">
         <ModeSwitch mode={mode} onChange={(m) => onModeChange?.(m)} />
         <span className="text-gray-600 truncate">
-          {isLookup
-            ? 'Matching rules sections with the relevant passage. You make the call.'
-            : isCite
-              ? 'The lawyer searches and reads the rules, then quotes the relevant text verbatim. You make the call.'
-              : 'The lawyer reads the rules and gives a ruling with citations.'}
+          {isCite
+            ? 'The lawyer searches and reads the rules, then quotes the relevant text verbatim. You make the call.'
+            : 'The lawyer reads the rules and gives a ruling with citations.'}
         </span>
       </div>
       <div className="flex gap-3 items-end max-w-4xl mx-auto">
@@ -128,15 +123,13 @@ export function QueryInput({
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={handleKeyDown}
             placeholder={
-              isLookup
-                ? 'Look up a rule...'
-                : asksFollowUp
-                  ? 'Ask a follow-up question...'
-                  : hasConversation
-                    ? 'Ask a new question...'
-                    : isCite
-                      ? 'Ask a rules question to get the relevant quotes...'
-                      : 'Ask a rules question...'
+              asksFollowUp
+                ? 'Ask a follow-up question...'
+                : hasConversation
+                  ? 'Ask a new question...'
+                  : isCite
+                    ? 'Ask a rules question to get the relevant quotes...'
+                    : 'Ask a rules question...'
             }
             disabled={isLoading}
             rows={1}

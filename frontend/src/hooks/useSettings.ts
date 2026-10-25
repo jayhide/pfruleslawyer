@@ -14,7 +14,10 @@ export function useSettings() {
       if (saved) {
         const parsed = JSON.parse(saved);
         // Merge with defaults to handle new settings added in updates
-        return { ...DEFAULT_SETTINGS, ...parsed };
+        const merged: Settings = { ...DEFAULT_SETTINGS, ...parsed };
+        // Lookup mode is not offered in the web UI for now; the API still has it
+        if (merged.mode === 'lookup') merged.mode = DEFAULT_SETTINGS.mode;
+        return merged;
       }
     } catch {
       console.warn('Failed to load settings from localStorage');

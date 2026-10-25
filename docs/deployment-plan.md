@@ -1,6 +1,6 @@
 # Deployment plan: sharing the rules lawyer with friends
 
-Written 2026-10-24. Goal: expose the web UI (ruling, lookup and cite modes) to a
+Written 2026-10-24. Goal: expose the web UI (ruling and cite modes; lookup left the UI on 2026-10-24) to a
 small, fixed set of friends and nobody else, without exposing the Anthropic API
 key or letting anyone outside that group spend money on it. Run it on the home
 WSL2 machine first; move to a rented box if the friends end up wanting it 24/7.

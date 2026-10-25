@@ -129,9 +129,9 @@ The streaming endpoint sends these event types:
 
 The server is stateless; `useStreamingQuestion` keeps the `conversation` from the last `done` event in chat state and `askQuestion(question, settings, followUp)` sends it back in the request when `followUp` is true, which makes the question a follow-up to the ruling (same sources and numbering, no fresh initial search; the lawyer searches for more itself). Once a conversation exists, `QueryInput` shows a dismissable chip above the textarea, "Following up on <the question that started the conversation>", and the placeholder reads "Ask a follow-up question...". Dismissing the chip (×) detaches the next question only: `App` holds that `detached` flag and resets it on send, so there is no sticky mode to remember. A detached question starts a fresh conversation, `UserMessage` renders a "New question" divider before it, and once its ruling arrives a new chip appears for it. "Clear chat" drops the conversation too. An aborted answer never arrives at `done`, so it is not part of the conversation the next follow-up continues.
 
-### Lookup mode
+### Lookup mode (not offered in the UI for now)
 
-`Settings.mode` is `'ruling'` (ask the lawyer), `'lookup'` (just the rules) or `'cite'` (the lawyer's research, quoted; see below). `QueryInput` shows a Ruling/Lookup/Cite switch above the textarea, persisted with the other settings. In lookup mode `askQuestion` calls `lookupQuestion()` (`services/api.ts`, plain JSON) instead of the SSE stream, shows a "Searching the rules…" line while it runs, and appends an assistant message whose `lookup` field holds the `LookupResultInfo[]`; `ChatContainer` renders that message with `LookupResults`. A lookup never sends or creates a `conversation`, so the follow-up chip is hidden and a later ruling starts fresh.
+`Settings.mode` is `'ruling'` (ask the lawyer), `'lookup'` (just the rules) or `'cite'` (the lawyer's research, quoted; see below). `QueryInput` shows a Ruling/Cite switch above the textarea, persisted with the other settings. Lookup mode was removed from the hosted UI on 2026-10-24 (it added little over cite mode): the switch has no Lookup position, the settings panel has no Lookup section, and `useSettings` turns a saved `'lookup'` mode back into `'ruling'`. The code path below is still in place, as are `/api/lookup` and `pfrules --lookup`, so adding the position back to `MODES` in `QueryInput` re-enables it. In lookup mode `askQuestion` calls `lookupQuestion()` (`services/api.ts`, plain JSON) instead of the SSE stream, shows a "Searching the rules…" line while it runs, and appends an assistant message whose `lookup` field holds the `LookupResultInfo[]`; `ChatContainer` renders that message with `LookupResults`. A lookup never sends or creates a `conversation`, so the follow-up chip is hidden and a later ruling starts fresh.
 
 `LookupResults` renders one card per section: number, title › sub-heading as a deep link, source name, category pill, and a Jev label ("answers the question" / "defines a term") when the server supplied the probabilities. Results the server flagged `primary` start expanded; the others expand on click. `SnippetText` prints `snippet.text` as plain pre-wrapped text with the `highlights` spans wrapped in `<mark>` and ellipses where `truncated_start`/`truncated_end` are set. The mark style follows `highlight_kind`: a light wash for the question's terms, a stronger amber mark with a tooltip for the key phrases Haiku marked as answering the question. A pill marks snippets with `extracted` set: "quoted by Haiku", or "quoted by Haiku, answer marked" when the highlights are answer phrases.
 
@@ -151,8 +151,8 @@ Every `SourceInfo` carries `n`, the section's `SOURCE n` number on the server. T
 
 Settings are persisted to localStorage under the key `pf-rules-settings`:
 
-- **mode**: "ruling" | "lookup" | "cite" (default: "ruling") - ask the lawyer, return the matching sections with snippets, or have the lawyer quote the rules it finds
-- **lookup_extractive**: boolean (default: false) - in lookup mode, Claude Haiku picks verbatim quotes for the top results
+- **mode**: "ruling" | "lookup" | "cite" (default: "ruling") - ask the lawyer, return the matching sections with snippets, or have the lawyer quote the rules it finds. The UI offers only ruling and cite for now; a saved "lookup" loads as "ruling"
+- **lookup_extractive**: boolean (default: false) - in lookup mode, Claude Haiku picks verbatim quotes for the top results (no control in the UI while lookup is hidden)
 - **model**: "sonnet" | "opus" | "haiku" (default: "sonnet") - applies to ruling and cite modes
 - **n_results**: 1-20 (default: 7)
 - **rerank**: boolean (default: true)
@@ -174,8 +174,8 @@ Multi-line textarea with:
 - Auto-resize up to 200px
 - Enter to submit, Shift+Enter for newline
 - Stop button during streaming
-- Ruling/Lookup/Cite mode switch with a one-line description of the mode
-- "Following up on …" chip once a ruling or cite result exists, naming the question the conversation started with; its × asks the next question fresh instead. Hidden in lookup mode
+- Ruling/Cite mode switch with a one-line description of the mode (Lookup hidden for now)
+- "Following up on …" chip once a ruling or cite result exists, naming the question the conversation started with; its × asks the next question fresh instead
 
 ### SettingsPanel
 
@@ -185,7 +185,6 @@ Slide-out drawer with:
 - Reranking toggle
 - Follow-up searches toggle
 - Reranker model dropdown
-- Quote with Haiku toggle (Lookup mode section)
 - Show reasoning toggle (Debug section)
 - Verbose logging toggle (Debug section)
 - Show transcript toggle (Debug section)

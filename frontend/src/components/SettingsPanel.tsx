@@ -201,39 +201,6 @@ export function SettingsPanel({
             {/* Divider */}
             <div className="border-t border-gray-200 pt-4">
               <p className="text-xs text-gray-500 uppercase tracking-wide mb-3">
-                Lookup mode
-              </p>
-            </div>
-
-            {/* Extractive quotes toggle */}
-            <div className="flex items-center justify-between">
-              <div>
-                <label className="text-sm font-medium text-gray-700">
-                  Quote with Haiku
-                </label>
-                <p className="text-xs text-gray-500">
-                  Claude Haiku picks verbatim quotes for the top results (adds ~1s, still no ruling)
-                </p>
-              </div>
-              <button
-                role="switch"
-                aria-checked={settings.lookup_extractive}
-                onClick={() => onUpdateSetting('lookup_extractive', !settings.lookup_extractive)}
-                className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${
-                  settings.lookup_extractive ? 'bg-primary-600' : 'bg-gray-200'
-                }`}
-              >
-                <span
-                  className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
-                    settings.lookup_extractive ? 'translate-x-6' : 'translate-x-1'
-                  }`}
-                />
-              </button>
-            </div>
-
-            {/* Divider */}
-            <div className="border-t border-gray-200 pt-4">
-              <p className="text-xs text-gray-500 uppercase tracking-wide mb-3">
                 Debug
               </p>
             </div>
