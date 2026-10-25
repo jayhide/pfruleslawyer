@@ -63,6 +63,7 @@ The `/api/ask` endpoint uses Server-Sent Events (SSE) to stream responses as the
 - `timing` - Timing data for an operation (when `timing=true`)
 - `timing_summary` - Final timing summary with all operations
 - `turn_complete` - Agentic turn finished, with `is_final` flag indicating if this was the final answer or intermediate reasoning
+- At the tool-call limit (5 per question, same as the CLI) the stream does not end in an `error`: the refused turn's `tool_use` blocks are closed with `tool_limit_results()`, a `turn_complete` with `is_final: false` is emitted, and the judge gets one last turn without tools to answer from the sections it already has
 - `error` - An error occurred
 - `done` - Response complete (includes full API transcript for debugging, the `conversation` to pass back for a follow-up, and `usage`: `{tokens: {input, output, cache_read, cache_write}, cost_usd}` for the question's model calls; `error` events carry `usage` too)
 

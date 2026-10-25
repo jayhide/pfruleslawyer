@@ -18,6 +18,7 @@ from pfruleslawyer.rag import (
     Conversation,
     content_to_dicts,
     start_followup,
+    tool_limit_results,
     format_context,
     format_followed_section,
     execute_search,
@@ -92,7 +93,7 @@ def log_reasoning(text: str) -> None:
 
 def log_max_tool_calls(max_calls: int) -> None:
     """Log max tool calls warning."""
-    print(f"{Colors.RED}[Warning] Reached max tool calls ({max_calls}), returning current response{Colors.RESET}", file=sys.stderr)
+    print(f"{Colors.RED}[Warning] Reached max tool calls ({max_calls}), asking for an answer from the rules retrieved{Colors.RESET}", file=sys.stderr)
 
 
 async def stream_rules_question(
@@ -304,15 +305,15 @@ async def stream_rules_question(
         # Check tool call limit
         if tool_calls >= max_tool_calls:
             log_max_tool_calls(max_tool_calls)
-            # Emit final timing summary
-            if ctx:
-                yield {"event": "timing_summary", "data": ctx.as_dict()}
-            yield {"event": "turn_complete", "data": {"is_final": True}}
-            yield {
-                "event": "error",
-                "data": {"message": f"Max tool calls ({max_tool_calls}) reached", "usage": usage_summary()},
-            }
-            return
+            # Close out the unanswered tool calls (so the history stays valid
+            # for a follow-up) and give the judge one last turn, without
+            # tools, to answer from what it already has. Mirrors the CLI loop
+            # in rules_lawyer.answer_question().
+            messages.append({"role": "assistant", "content": content_to_dicts(final_message.content)})
+            messages.append({"role": "user", "content": tool_limit_results(tool_uses)})
+            use_tools = False
+            yield {"event": "turn_complete", "data": {"is_final": False}}
+            continue
 
         # Process tool calls
         tool_results = []
