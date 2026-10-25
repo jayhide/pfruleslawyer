@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-dazing.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-dazing/",
+  "source_name": "Rod: Metamagic Rod, Dazing",
+  "sections": [
+    {
+      "id": "metamagic_dazing",
+      "title": "Dazing Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Dazing",
+      "description": "The magic rod Dazing Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Dazing Rod",
+        "Rod of Dazing"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

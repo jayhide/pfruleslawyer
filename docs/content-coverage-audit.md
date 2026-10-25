@@ -16,7 +16,7 @@ Counts below are pages, not sections. The live sitemap (October 2026) has 45,430
 
 ## Covered completely
 
-Spells, feats, Paizo archetypes, wondrous items, magic weapon and armor special abilities, weapon descriptions, skills, every configured class and prestige class, core and ARG featured/uncommon races, Paizo monster statblocks and templates, and the chapter pages for combat, conditions, magic, special abilities, afflictions (overview), glossary, ability scores, universal monster rules, creature types, exploration and movement, special materials, armor, weapons, and the potion/scroll/wand/rod/staff/wondrous overview pages.
+Spells, feats, Paizo archetypes, wondrous items, magic weapon and armor special abilities, specific magic weapons, armor and shields, rings, rods, staves, weapon descriptions, skills, every configured class and prestige class, core and ARG featured/uncommon races, Paizo monster statblocks and templates, and the chapter pages for combat, conditions, magic, special abilities, afflictions (overview), glossary, ability scores, universal monster rules, creature types, exploration and movement, special materials, armor, weapons, and the potion/scroll/wand/rod/staff/wondrous overview pages.
 
 ## Pages the config named but never processed
 
@@ -70,8 +70,12 @@ Lives under `/alternative-rule-systems/paizo-rules-systems/occult-adventures/`, 
 |---|---|---|---|
 | Magic Items chapter overview, magic item creation | 2 | slots, saving throws, charges, pricing, crafting | done 2026-10-21 (subpage link block, "Making Ordinary Treasures Special" and the Unchained Dynamic Magic Item Creation system removed via `markdown_modifications.yaml`) |
 | Magic weapon special abilities, magic armor and shield special abilities | 178 + 116 Paizo pages | "what does keen do" | done (title-only, 2026-10-21) |
-| Specific magic weapons, armor and shields | 298 + 134 + 50 | named items | open |
-| Rings, rods, staves, artifacts, cursed items, intelligent items | 590 | only the type overview pages are in | open |
+| Specific magic weapons, armor and shields | 295 + 133 + 49 Paizo pages | named items | done 2026-10-25 (title-only categories `Specific Magic Weapons` and `Specific Magic Armor`; comma-inverted names flipped, "Bloodfeast Shield" dropped as third-party, the two shadowcraft link pages excluded) |
+| Rings, rods, staves | 141 + 106 + 91 | named items; the type overview pages were already in | done 2026-10-25 (title-only; metamagic rods indexed as "Empower Metamagic Rod" with aliases "Empower Rod" and "Rod of Empower"). Of the 815 item pages indexed, 43 are from Adventure Path volumes (29 weapons, 9 rings, 3 armor, 1 rod, 1 staff) and carry some story text; the rest are rulebook, Player Companion or Campaign Setting gear |
+| Artifacts (major, minor, metagame), relics, legacy items and their chapter pages | 234 + 13 + 9 + 3 | named items | **skip** (decision 2026-10-25): indexed and then removed the same day. By Section 15 source, 89 artifacts are from Adventure Path volumes, 71 from Campaign Setting books (54 from Artifacts & Legends, which gives each artifact's history and whereabouts) and only 72 from rulebooks (20 Core Rulebook, 31 Ultimate Equipment, 9 Mythic Adventures); all 13 relics are from AP #128 and #141; the legacy items are from the Chronicle of Legends Player Companion. Their text is plot spoilers and they rarely come up at the table. If the rulebook artifacts are ever wanted, a `source` content filter on the Section 15 product line would keep those 72 and drop the rest |
+| Cursed items | 1 page, 60 named items as H4 sections | Bag of Devouring, Helm of Opposite Alignment, cursed item effects | open: the page mixes the cursed-item rules (which should be embedded) with the named items (which should be title-only), and category weights are per manifest |
+| Intelligent items, magic item sets, magic plants | 3 | ego and personality rules; named sets and plants | open |
+| Sin runes | 8 | | skip: tagged 3.5, never updated to PF1 |
 | Environmental rules | 1 | falling, drowning, suffocation, heat, cold, fire | done 2026-10-21 (Frog God Games "Hot Terrain Challenges" removed) |
 | Character advancement | 1 | XP table, multiclassing, favored class | open |
 | Alignment pages | 5 | the alignment chapter | open |
@@ -111,4 +115,4 @@ Lives under `/alternative-rule-systems/paizo-rules-systems/occult-adventures/`, 
 
 ## How to add an area
 
-Each gap is a config entry in `config/preprocess_config.yaml`, not a retrieval change. Single-name option pages (a domain, a mystery, a talent) go in as `template` mode under a title-only category; chapter pages go in as `full`. Pages whose names are a bare common word ("Battle", "Cloud", "Air") take a `title_suffix` so the indexed title is "Battle Mystery" rather than "Battle" (see `config/CLAUDE.md`). Content under `/alternative-rule-systems/` needs the allow-list in `scraper/filter_urls.py` extended and a scrape before the config entry does anything.
+Each gap is a config entry in `config/preprocess_config.yaml`, not a retrieval change. Single-name option pages (a domain, a mystery, a talent) and named items (a ring, an artifact) go in as `template` mode under a title-only category, so that only a question using the name reaches them; chapter pages go in as `full`. d20pfsrd writes some item names comma-inverted ("Bullet, Alchemist's"), which `flip_comma` undoes, and tags others with a source or variant ("(MTT)", "(Aeon)"), which `strip_parenthetical` drops. Pages whose names are a bare common word ("Battle", "Cloud", "Air") take a `title_suffix` so the indexed title is "Battle Mystery" rather than "Battle" (see `config/CLAUDE.md`). Content under `/alternative-rule-systems/` needs the allow-list in `scraper/filter_urls.py` extended and a scrape before the config entry does anything.

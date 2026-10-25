@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-bouncing.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-bouncing/",
+  "source_name": "Rod: Metamagic Rod, Bouncing",
+  "sections": [
+    {
+      "id": "metamagic_bouncing",
+      "title": "Bouncing Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Bouncing",
+      "description": "The magic rod Bouncing Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Bouncing Rod",
+        "Rod of Bouncing"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

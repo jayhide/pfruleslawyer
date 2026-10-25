@@ -1,0 +1,20 @@
+{
+  "file": "rod-eclipsed-metamagic.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/rod-eclipsed-metamagic/",
+  "source_name": "Rod: Metamagic Rod, Eclipsed",
+  "sections": [
+    {
+      "id": "rod_eclipsed_metamagic",
+      "title": "Eclipsed Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Eclipsed",
+      "description": "The magic rod Eclipsed Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Eclipsed Rod",
+        "Rod of Eclipsed"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

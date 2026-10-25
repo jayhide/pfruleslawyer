@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-enlarge.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-enlarge/",
+  "source_name": "Rod: Metamagic Rod, Enlarge",
+  "sections": [
+    {
+      "id": "metamagic_enlarge",
+      "title": "Enlarge Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Enlarge",
+      "description": "The magic rod Enlarge Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Enlarge Rod",
+        "Rod of Enlarge"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

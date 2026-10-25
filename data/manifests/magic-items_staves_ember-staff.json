@@ -1,0 +1,15 @@
+{
+  "file": "ember-staff.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/staves/ember-staff/",
+  "source_name": "Staff: Ember Staff",
+  "sections": [
+    {
+      "id": "ember_staff",
+      "title": "Ember Staff",
+      "anchor_heading": "# Ember Staff",
+      "description": "The magic staff Ember Staff: its aura, caster level, price, the spells it holds and their charge costs, and its construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Staves"
+}

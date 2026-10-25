@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-authoritative.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-authoritative/",
+  "source_name": "Rod: Metamagic Rod, Authoritative",
+  "sections": [
+    {
+      "id": "metamagic_rod_authoritative",
+      "title": "Authoritative Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Authoritative",
+      "description": "The magic rod Authoritative Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Authoritative Rod",
+        "Rod of Authoritative"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

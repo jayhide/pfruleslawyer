@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-blissful.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-blissful/",
+  "source_name": "Rod: Metamagic Rod, Blissful",
+  "sections": [
+    {
+      "id": "metamagic_rod_blissful",
+      "title": "Blissful Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Blissful",
+      "description": "The magic rod Blissful Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Blissful Rod",
+        "Rod of Blissful"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-maximize.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-maximize/",
+  "source_name": "Rod: Metamagic Rod, Maximize",
+  "sections": [
+    {
+      "id": "metamagic_maximize",
+      "title": "Maximize Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Maximize",
+      "description": "The magic rod Maximize Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Maximize Rod",
+        "Rod of Maximize"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

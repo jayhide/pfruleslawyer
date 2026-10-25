@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-sickening.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-sickening/",
+  "source_name": "Rod: Metamagic Rod, Sickening",
+  "sections": [
+    {
+      "id": "metamagic_sickening",
+      "title": "Sickening Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Sickening",
+      "description": "The magic rod Sickening Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Sickening Rod",
+        "Rod of Sickening"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

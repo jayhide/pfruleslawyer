@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-burning.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-burning/",
+  "source_name": "Rod: Metamagic Rod, Burning",
+  "sections": [
+    {
+      "id": "metamagic_rod_burning",
+      "title": "Burning Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Burning",
+      "description": "The magic rod Burning Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Burning Rod",
+        "Rod of Burning"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

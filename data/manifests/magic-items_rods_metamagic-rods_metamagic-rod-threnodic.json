@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-threnodic.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-threnodic/",
+  "source_name": "Rod: Metamagic Rod, Threnodic",
+  "sections": [
+    {
+      "id": "metamagic_rod_threnodic",
+      "title": "Threnodic Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Threnodic",
+      "description": "The magic rod Threnodic Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Threnodic Rod",
+        "Rod of Threnodic"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

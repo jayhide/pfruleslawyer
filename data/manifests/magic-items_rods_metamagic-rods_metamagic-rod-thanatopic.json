@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-thanatopic.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-thanatopic/",
+  "source_name": "Rod: Metamagic Rod, Thanatopic",
+  "sections": [
+    {
+      "id": "metamagic_rod_thanatopic",
+      "title": "Thanatopic Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Thanatopic",
+      "description": "The magic rod Thanatopic Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Thanatopic Rod",
+        "Rod of Thanatopic"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

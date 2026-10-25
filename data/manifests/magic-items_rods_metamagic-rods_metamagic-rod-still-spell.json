@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-still-spell.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-still-spell/",
+  "source_name": "Rod: Metamagic Rod, Still Spell",
+  "sections": [
+    {
+      "id": "metamagic_rod_still_spell",
+      "title": "Still Spell Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Still Spell",
+      "description": "The magic rod Still Spell Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Still Spell Rod",
+        "Rod of Still Spell"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

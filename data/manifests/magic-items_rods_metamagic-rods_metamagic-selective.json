@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-selective.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-selective/",
+  "source_name": "Rod: Metamagic Rod, Selective",
+  "sections": [
+    {
+      "id": "metamagic_selective",
+      "title": "Selective Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Selective",
+      "description": "The magic rod Selective Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Selective Rod",
+        "Rod of Selective"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

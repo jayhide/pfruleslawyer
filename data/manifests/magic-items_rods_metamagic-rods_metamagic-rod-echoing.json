@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-echoing.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-echoing/",
+  "source_name": "Rod: Metamagic Rod, Echoing",
+  "sections": [
+    {
+      "id": "metamagic_rod_echoing",
+      "title": "Echoing Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Echoing",
+      "description": "The magic rod Echoing Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Echoing Rod",
+        "Rod of Echoing"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

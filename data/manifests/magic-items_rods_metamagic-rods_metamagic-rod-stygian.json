@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-stygian.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-stygian/",
+  "source_name": "Rod: Metamagic Rod, Stygian",
+  "sections": [
+    {
+      "id": "metamagic_rod_stygian",
+      "title": "Stygian Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Stygian",
+      "description": "The magic rod Stygian Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Stygian Rod",
+        "Rod of Stygian"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

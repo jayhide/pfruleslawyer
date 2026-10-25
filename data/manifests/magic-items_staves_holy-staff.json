@@ -1,0 +1,15 @@
+{
+  "file": "holy-staff.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/staves/holy-staff/",
+  "source_name": "Staff: Holy Staff",
+  "sections": [
+    {
+      "id": "holy_staff",
+      "title": "Holy Staff",
+      "anchor_heading": "# Holy Staff",
+      "description": "The magic staff Holy Staff: its aura, caster level, price, the spells it holds and their charge costs, and its construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Staves"
+}

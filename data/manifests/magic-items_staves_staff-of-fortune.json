@@ -1,0 +1,15 @@
+{
+  "file": "staff-of-fortune.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/staves/staff-of-fortune/",
+  "source_name": "Staff: Staff of Fortune",
+  "sections": [
+    {
+      "id": "staff_of_fortune",
+      "title": "Staff of Fortune",
+      "anchor_heading": "# Staff of Fortune",
+      "description": "The magic staff Staff of Fortune: its aura, caster level, price, the spells it holds and their charge costs, and its construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Staves"
+}

@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-rime.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-rime/",
+  "source_name": "Rod: Metamagic Rod, Rime",
+  "sections": [
+    {
+      "id": "metamagic_rod_rime",
+      "title": "Rime Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Rime",
+      "description": "The magic rod Rime Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Rime Rod",
+        "Rod of Rime"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

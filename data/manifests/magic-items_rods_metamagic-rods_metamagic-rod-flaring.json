@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-flaring.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-flaring/",
+  "source_name": "Rod: Metamagic Rod, Flaring",
+  "sections": [
+    {
+      "id": "metamagic_rod_flaring",
+      "title": "Flaring Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Flaring",
+      "description": "The magic rod Flaring Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Flaring Rod",
+        "Rod of Flaring"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

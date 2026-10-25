@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-piercing.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-piercing/",
+  "source_name": "Rod: Metamagic Rod, Piercing",
+  "sections": [
+    {
+      "id": "metamagic_rod_piercing",
+      "title": "Piercing Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Piercing",
+      "description": "The magic rod Piercing Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Piercing Rod",
+        "Rod of Piercing"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

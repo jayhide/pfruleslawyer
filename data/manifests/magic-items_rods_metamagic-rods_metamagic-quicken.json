@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-quicken.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-quicken/",
+  "source_name": "Rod: Metamagic Rod, Quicken",
+  "sections": [
+    {
+      "id": "metamagic_quicken",
+      "title": "Quicken Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Quicken",
+      "description": "The magic rod Quicken Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Quicken Rod",
+        "Rod of Quicken"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

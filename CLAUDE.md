@@ -150,7 +150,7 @@ Root `package.json` provides convenience scripts (`build`, `dev`, `type-check`, 
 
 **Scraping Pipeline** - Scripts in `scraper/` discover URLs, fetch HTML, and convert to markdown. See `scraper/CLAUDE.md`.
 
-**Preprocessing** - LLM-powered section extraction from markdown into manifests. Spells, feats, items, magic weapon and armor special abilities, monster statblocks and class feature options (domains, mysteries, talents, schools...) are indexed title-only without an LLM; bestiary templates are indexed whole-page without an LLM but embedded. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
+**Preprocessing** - LLM-powered section extraction from markdown into manifests. Spells, feats, items, magic weapon and armor special abilities, named magic items (specific weapons, armor and shields, rings, rods, staves; artifacts and relics are left out as adventure spoilers), monster statblocks and class feature options (domains, mysteries, talents, schools...) are indexed title-only without an LLM, so only a question that uses the name reaches them; bestiary templates are indexed whole-page without an LLM but embedded. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
 
 **Benchmarks** - `config/ranking_benchmark.yaml` holds retrieval cases for `pfrules-bench`. `config/community_questions.yaml` holds 76 hard PF1e questions from the Paizo FAQ, rpg.stackexchange and r/Pathfinder_RPG with accepted answers; `pfrules-answer-bench` asks them and grades the rulings with a second model call. `config/tricky_questions.yaml` holds table questions whose answers are not yet known. See `config/CLAUDE.md`.
 

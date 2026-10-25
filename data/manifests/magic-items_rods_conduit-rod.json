@@ -1,0 +1,15 @@
+{
+  "file": "conduit-rod.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/conduit-rod/",
+  "source_name": "Rod: Conduit Rod",
+  "sections": [
+    {
+      "id": "conduit_rod",
+      "title": "Conduit Rod",
+      "anchor_heading": "# Conduit Rod",
+      "description": "The magic rod Conduit Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Rods"
+}

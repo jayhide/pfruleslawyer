@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-persistent.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-persistent/",
+  "source_name": "Rod: Metamagic Rod, Persistent",
+  "sections": [
+    {
+      "id": "metamagic_persistent",
+      "title": "Persistent Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Persistent",
+      "description": "The magic rod Persistent Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Persistent Rod",
+        "Rod of Persistent"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

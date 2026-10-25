@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-elemental.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-elemental/",
+  "source_name": "Rod: Metamagic Rod, Elemental",
+  "sections": [
+    {
+      "id": "metamagic_elemental",
+      "title": "Elemental Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Elemental",
+      "description": "The magic rod Elemental Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Elemental Rod",
+        "Rod of Elemental"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "dragon-staff.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/staves/dragon-staff/",
+  "source_name": "Staff: Dragon Staff",
+  "sections": [
+    {
+      "id": "dragon_staff",
+      "title": "Dragon Staff",
+      "anchor_heading": "# Dragon Staff",
+      "description": "The magic staff Dragon Staff: its aura, caster level, price, the spells it holds and their charge costs, and its construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Staves"
+}

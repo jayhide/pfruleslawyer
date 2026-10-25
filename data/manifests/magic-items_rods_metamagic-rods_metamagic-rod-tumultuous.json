@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-tumultuous.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-tumultuous/",
+  "source_name": "Rod: Metamagic Rod, Tumultuous",
+  "sections": [
+    {
+      "id": "metamagic_rod_tumultuous",
+      "title": "Tumultuous Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Tumultuous",
+      "description": "The magic rod Tumultuous Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Tumultuous Rod",
+        "Rod of Tumultuous"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

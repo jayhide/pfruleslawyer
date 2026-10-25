@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-reach.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-reach/",
+  "source_name": "Rod: Metamagic Rod, Reach",
+  "sections": [
+    {
+      "id": "metamagic_reach",
+      "title": "Reach Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Reach",
+      "description": "The magic rod Reach Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Reach Rod",
+        "Rod of Reach"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

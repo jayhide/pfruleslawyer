@@ -1,0 +1,15 @@
+{
+  "file": "musical-staff.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/staves/musical-staff/",
+  "source_name": "Staff: Musical Staff",
+  "sections": [
+    {
+      "id": "musical_staff",
+      "title": "Musical Staff",
+      "anchor_heading": "# Musical Staff",
+      "description": "The magic staff Musical Staff: its aura, caster level, price, the spells it holds and their charge costs, and its construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Staves"
+}

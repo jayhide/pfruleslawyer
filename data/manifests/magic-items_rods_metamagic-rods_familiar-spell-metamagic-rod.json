@@ -1,0 +1,20 @@
+{
+  "file": "familiar-spell-metamagic-rod.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/familiar-spell-metamagic-rod/",
+  "source_name": "Rod: Metamagic Rod, Familiar",
+  "sections": [
+    {
+      "id": "familiar_spell_metamagic_rod",
+      "title": "Familiar Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Familiar",
+      "description": "The magic rod Familiar Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Familiar Rod",
+        "Rod of Familiar"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

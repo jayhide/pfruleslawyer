@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-disruptive.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-disruptive/",
+  "source_name": "Rod: Metamagic Rod, Disruptive",
+  "sections": [
+    {
+      "id": "metamagic_disruptive",
+      "title": "Disruptive Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Disruptive",
+      "description": "The magic rod Disruptive Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Disruptive Rod",
+        "Rod of Disruptive"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

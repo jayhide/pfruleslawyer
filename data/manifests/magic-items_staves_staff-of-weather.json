@@ -1,0 +1,15 @@
+{
+  "file": "staff-of-weather.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/staves/staff-of-weather/",
+  "source_name": "Staff: Staff of Weather",
+  "sections": [
+    {
+      "id": "staff_of_weather",
+      "title": "Staff of Weather",
+      "anchor_heading": "# Staff of Weather",
+      "description": "The magic staff Staff of Weather: its aura, caster level, price, the spells it holds and their charge costs, and its construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Staves"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "guard-of-man.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/magic-armor/specific-magic-shields/guard-of-man/",
+  "source_name": "Magic Shield: Guard of Man",
+  "sections": [
+    {
+      "id": "guard_of_man",
+      "title": "Guard of Man",
+      "anchor_heading": "# Guard of Man",
+      "description": "The specific magic armor or shield Guard of Man: its aura, caster level, price, enhancement bonus and special abilities, what it does, and its construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Specific Magic Armor"
+}

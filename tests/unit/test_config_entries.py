@@ -216,3 +216,78 @@ class TestUnmatchedEntryUrls:
     def test_all_matched_is_empty(self):
         config = {"entries": [{"url": "https://x/a/", "mode": "full"}]}
         assert unmatched_entry_urls(config, ["https://x/a/"]) == []
+
+
+class TestNamedItemTitles:
+    """Named magic items are indexed by the name a question would use."""
+
+    def test_comma_inverted_item_name_is_flipped_and_tag_dropped(self):
+        m = process_markdown_template(
+            "# Ring of Spell Storing, Minor\n\n**Aura** moderate...", "x/rings/ring-of-spell-storing-minor/",
+            "Rings", strip_parenthetical=True, flip_comma=True,
+        )
+        section = m["sections"][0]
+        assert section["title"] == "Minor Ring of Spell Storing"
+        assert section["anchor_heading"] == "# Ring of Spell Storing, Minor"
+        assert "index_anchor" not in section
+        m = process_markdown_template(
+            "# Mammoth Hide (MTT)\n", "x/specific-magic-armor/mammoth-hide-mtt/",
+            "Specific Magic Armor", strip_parenthetical=True, flip_comma=True,
+        )
+        assert m["sections"][0]["title"] == "Mammoth Hide"
+        assert m["sections"][0]["description"].startswith("The specific magic armor or shield Mammoth Hide")
+
+    def test_variants_collapse_to_the_bare_name_but_keep_the_full_h1(self):
+        # Twelve "Ring of Summoning Affinity (X)" pages all answer to the bare name;
+        # the H1 stays the anchor (indexed as a second title key) so "(Aeon)" still picks one.
+        m = process_markdown_template(
+            "# Ring of Summoning Affinity (Aeon)\n", "x/rings/ring-of-summoning-affinity-aeon/",
+            "Rings", strip_parenthetical=True, flip_comma=True,
+        )
+        section = m["sections"][0]
+        assert section["title"] == "Ring of Summoning Affinity"
+        assert section["anchor_heading"] == "# Ring of Summoning Affinity (Aeon)"
+        assert section.get("index_anchor", True) is True
+
+    def test_metamagic_rod_is_named_by_its_feat_with_aliases(self):
+        m = process_markdown_template(
+            "# Metamagic Rod, Empower\n\n**Aura** strong...", "x/rods/metamagic-rods/metamagic-empower/",
+            "Rods", strip_prefixes=["Metamagic Rod,"], title_suffix="Metamagic Rod",
+            alias_templates=["{name} Rod", "Rod of {name}"],
+        )
+        section = m["sections"][0]
+        assert section["title"] == "Empower Metamagic Rod"
+        assert section["aliases"] == ["Empower Rod", "Rod of Empower"]
+        # the bare feat name "Empower" must not become a title key
+        assert section["index_anchor"] is False
+        assert section["anchor_heading"] == "# Metamagic Rod, Empower"
+
+
+class TestConfigConsistency:
+    """Every category the real config indexes title-only has its weights and description template."""
+
+    def test_template_categories_have_weights_and_descriptions(self):
+        import yaml
+        from pathlib import Path
+        from pfruleslawyer.preprocessing.processor import CATEGORY_DESCRIPTION_TEMPLATES
+
+        config = yaml.safe_load(Path("config/preprocess_config.yaml").read_text(encoding="utf-8"))
+        weights = config["category_weights"]
+        template_categories = {e["category"] for e in config["entries"] if e.get("mode") == "template"}
+        # A template-mode category without weights is embedded with the defaults; only the
+        # bestiary templates want that (their body answers the question), so anything else is a slip
+        missing_weights = sorted(c for c in template_categories if c not in weights)
+        assert missing_weights == ["Templates"], f"template categories without category_weights: {missing_weights}"
+        # Title-only categories carry no keyword/semantic weight: nothing but the name finds them
+        title_only = {c for c, w in weights.items() if isinstance(w, dict) and w.get("semantic_weight") == 0}
+        for category in ("Specific Magic Weapons", "Specific Magic Armor", "Rings", "Rods", "Staves",
+                         "Wondrous Items", "Spells"):
+            assert category in title_only, category
+            assert weights[category]["keyword_boost"] == 0
+            assert weights[category]["subheading_boost"] == 0
+        missing_descriptions = sorted(c for c in template_categories if c not in CATEGORY_DESCRIPTION_TEMPLATES)
+        # Older option categories fall back to the generic template; the item categories must not
+        assert not (set(missing_descriptions) & {
+            "Specific Magic Weapons", "Specific Magic Armor", "Rings", "Rods", "Staves"}), missing_descriptions
+        # Artifacts, relics and legacy items are deliberately not indexed (adventure spoilers)
+        assert not ({"Artifacts", "Relics", "Legacy Items"} & template_categories)

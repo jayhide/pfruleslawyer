@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-thundering.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-thundering/",
+  "source_name": "Rod: Metamagic Rod, Thundering",
+  "sections": [
+    {
+      "id": "metamagic_thundering",
+      "title": "Thundering Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Thundering",
+      "description": "The magic rod Thundering Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Thundering Rod",
+        "Rod of Thundering"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

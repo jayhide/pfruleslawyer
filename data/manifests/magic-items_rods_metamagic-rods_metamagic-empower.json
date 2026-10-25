@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-empower.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-empower/",
+  "source_name": "Rod: Metamagic Rod, Empower",
+  "sections": [
+    {
+      "id": "metamagic_empower",
+      "title": "Empower Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Empower",
+      "description": "The magic rod Empower Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Empower Rod",
+        "Rod of Empower"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

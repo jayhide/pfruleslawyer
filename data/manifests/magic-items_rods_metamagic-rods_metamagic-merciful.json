@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-merciful.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-merciful/",
+  "source_name": "Rod: Metamagic Rod, Merciful",
+  "sections": [
+    {
+      "id": "metamagic_merciful",
+      "title": "Merciful Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Merciful",
+      "description": "The magic rod Merciful Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Merciful Rod",
+        "Rod of Merciful"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

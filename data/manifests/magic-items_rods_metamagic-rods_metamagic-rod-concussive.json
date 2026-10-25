@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-concussive.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-concussive/",
+  "source_name": "Rod: Metamagic Rod, Concussive",
+  "sections": [
+    {
+      "id": "metamagic_rod_concussive",
+      "title": "Concussive Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Concussive",
+      "description": "The magic rod Concussive Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Concussive Rod",
+        "Rod of Concussive"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-ectoplasmic.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-ectoplasmic/",
+  "source_name": "Rod: Metamagic Rod, Ectoplasmic",
+  "sections": [
+    {
+      "id": "metamagic_ectoplasmic",
+      "title": "Ectoplasmic Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Ectoplasmic",
+      "description": "The magic rod Ectoplasmic Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Ectoplasmic Rod",
+        "Rod of Ectoplasmic"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

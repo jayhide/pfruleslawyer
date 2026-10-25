@@ -1,0 +1,15 @@
+{
+  "file": "spark-staff.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/staves/spark-staff/",
+  "source_name": "Staff: Spark Staff",
+  "sections": [
+    {
+      "id": "spark_staff",
+      "title": "Spark Staff",
+      "anchor_heading": "# Spark Staff",
+      "description": "The magic staff Spark Staff: its aura, caster level, price, the spells it holds and their charge costs, and its construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Staves"
+}

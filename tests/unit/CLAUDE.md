@@ -98,6 +98,8 @@ Tests for `pfruleslawyer.preprocessing.from_db` entry resolution and `processor.
 - `TestTitleHelpers` - Qualified ability tags "(Ex; Samsaran)", trailing parentheticals, footnote asterisks, suffix added once
 - `TestTemplateManifest` - Bare names get the suffix and aliases, the parenthetical goes before the suffix, an alias equal to or extending the title is dropped, default behaviour unchanged
 - `TestUnmatchedEntryUrls` - Exact `url`/`urls` that differ from the cached URL in case or trailing slash are reported
+- `TestNamedItemTitles` - Named magic items: comma-inverted names flipped and type tags dropped, variants collapse to the bare name but keep the H1 as a key, metamagic rods named by their feat with aliases and no bare-feat key
+- `TestConfigConsistency` - Reads the real `config/preprocess_config.yaml`: every template-mode category has weights, the item categories are title-only and have description templates, and artifacts, relics and legacy items are not indexed
 
 ### test_preprocess_sections.py
 

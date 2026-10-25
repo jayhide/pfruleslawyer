@@ -1,0 +1,20 @@
+{
+  "file": "metamagic-rod-toppling.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/metamagic-rod-toppling/",
+  "source_name": "Rod: Metamagic Rod, Toppling",
+  "sections": [
+    {
+      "id": "metamagic_rod_toppling",
+      "title": "Toppling Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Toppling",
+      "description": "The magic rod Toppling Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Toppling Rod",
+        "Rod of Toppling"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

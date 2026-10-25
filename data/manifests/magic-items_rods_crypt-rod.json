@@ -1,0 +1,15 @@
+{
+  "file": "crypt-rod.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/crypt-rod/",
+  "source_name": "Rod: Crypt Rod",
+  "sections": [
+    {
+      "id": "crypt_rod",
+      "title": "Crypt Rod",
+      "anchor_heading": "# Crypt Rod",
+      "description": "The magic rod Crypt Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": []
+    }
+  ],
+  "category": "Rods"
+}

@@ -1,0 +1,20 @@
+{
+  "file": "rod-of-metamagic-murky.md",
+  "source_path": "https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/rod-of-metamagic-murky/",
+  "source_name": "Rod: Metamagic Rod, Murky",
+  "sections": [
+    {
+      "id": "rod_of_metamagic_murky",
+      "title": "Murky Metamagic Rod",
+      "anchor_heading": "# Metamagic Rod, Murky",
+      "description": "The magic rod Murky Metamagic Rod: its aura, caster level, price, what it does, and its construction requirements.",
+      "keywords": [],
+      "aliases": [
+        "Murky Rod",
+        "Rod of Murky"
+      ],
+      "index_anchor": false
+    }
+  ],
+  "category": "Rods"
+}

@@ -85,6 +85,12 @@ category_weights:
   Rage Powers: *title_only
   Sorcerer Bloodlines: *title_only
   Bloodrager Bloodlines: *title_only
+  # Named magic items: reached only by an explicit item name, never by topic
+  Specific Magic Weapons: *title_only   # 295 pages (Holy Avenger, Flame Tongue...)
+  Specific Magic Armor: *title_only     # 133 armor + 49 shield pages
+  Rings: *title_only                    # 141 pages
+  Rods: *title_only                     # 65 rods + 41 metamagic rods
+  Staves: *title_only                   # 91 pages
 
   # Races use mixed semantic + title matching
   Races:
@@ -477,6 +483,98 @@ entries:
     first_party_only: true
     exclude:
       - https://www.d20pfsrd.com/magic-items/magic-armor/magic-armor-and-shield-special-abilities/
+
+  # ---------------------------------------------------------------------------
+  # Named magic items (title lookup only, no LLM): specific weapons, armor and
+  # shields, rings, rods and staves. A question that names the item finds its
+  # page; nothing else does, since these categories have no semantic, keyword
+  # or subheading weight. The folder roots are link lists (the rings, rods and
+  # staves roots are also the rules pages, indexed in full mode above) and
+  # stay out. d20pfsrd writes some names comma-inverted ("Bullet,
+  # Alchemist's", "Ring of Spell Storing, Minor"), so `flip_comma` restores
+  # speaking order; a trailing source or variant tag is dropped. Variants
+  # that share a name after that ("Ring of Summoning Affinity" x12, "Mammoth
+  # Hide" x3) are all returned on the bare name and the full H1 stays a title
+  # key. Artifacts, relics and legacy items are left out on purpose
+  # (2026-10-25): most come from Adventure Paths and Campaign Setting books
+  # and their text is plot spoilers; see docs/content-coverage-audit.md.
+  # ---------------------------------------------------------------------------
+  - pattern: https://www.d20pfsrd.com/magic-items/magic-weapons/specific-magic-weapons/*
+    mode: template
+    category: Specific Magic Weapons
+    name_prefix: Magic Weapon
+    strip_parenthetical: true
+    flip_comma: true
+    first_party_only: true
+    exclude_index_pages: true
+    exclude:
+      # link pages grouping the shadowcraft weapon variants
+      - https://www.d20pfsrd.com/magic-items/magic-weapons/specific-magic-weapons/shadowcraft-weapon/advanced-shadowcraft-weapons/
+      - https://www.d20pfsrd.com/magic-items/magic-weapons/specific-magic-weapons/shadowcraft-weapon/divine-shadowcraft-weapons/
+
+  - pattern: https://www.d20pfsrd.com/magic-items/magic-armor/specific-magic-armor/*
+    mode: template
+    category: Specific Magic Armor
+    name_prefix: Magic Armor
+    strip_parenthetical: true
+    flip_comma: true
+    first_party_only: true
+    exclude_index_pages: true
+
+  - pattern: https://www.d20pfsrd.com/magic-items/magic-armor/specific-magic-shields/*
+    mode: template
+    category: Specific Magic Armor
+    name_prefix: Magic Shield
+    strip_parenthetical: true
+    flip_comma: true
+    first_party_only: true   # Bloodfeast Shield is third-party
+    exclude_index_pages: true
+
+  - pattern: https://www.d20pfsrd.com/magic-items/rings/*
+    mode: template
+    category: Rings
+    name_prefix: Ring
+    strip_parenthetical: true
+    flip_comma: true
+    first_party_only: true
+    exclude_index_pages: true
+
+  # Rods proper are the folder's direct children; the metamagic rods sit one
+  # level down and get their own entry.
+  - pattern: https://www.d20pfsrd.com/magic-items/rods/*
+    mode: template
+    category: Rods
+    name_prefix: Rod
+    depth: 1
+    strip_parenthetical: true
+    flip_comma: true
+    first_party_only: true
+    exclude_index_pages: true
+    exclude:
+      # the lesser/normal/greater rules are in the Rods page; this is its link list
+      - https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/
+
+  # "Metamagic Rod, Empower" is indexed as "Empower Metamagic Rod" and answers
+  # to "empower rod" and "rod of empower" as well (so "lesser empower rod"
+  # finds it); the bare feat name is not a title key.
+  - pattern: https://www.d20pfsrd.com/magic-items/rods/metamagic-rods/*
+    mode: template
+    category: Rods
+    name_prefix: Rod
+    strip_prefixes: ["Metamagic Rod,"]
+    title_suffix: Metamagic Rod
+    alias_templates: ["{name} Rod", "Rod of {name}"]
+    first_party_only: true
+    exclude_index_pages: true
+
+  - pattern: https://www.d20pfsrd.com/magic-items/staves/*
+    mode: template
+    category: Staves
+    name_prefix: Staff
+    strip_parenthetical: true
+    flip_comma: true
+    first_party_only: true
+    exclude_index_pages: true
 
   # ---------------------------------------------------------------------------
   # Feats
