@@ -38,9 +38,12 @@ pfruleslawyer/
 │   │   ├── lookup.py            # Lookup mode: search results with snippets, no judge
 │   │   └── cite.py              # Cite mode: the judge's research as verified quotations, no ruling
 │   └── web/                     # FastAPI web server
-│       ├── app.py               # FastAPI app with frontend serving
+│       ├── app.py               # FastAPI app (create_app) with frontend serving
 │       ├── models.py            # Request/response models
-│       └── streaming.py         # SSE streaming logic
+│       ├── streaming.py         # SSE streaming logic
+│       ├── auth.py              # Cloudflare Access JWT middleware
+│       ├── limits.py            # Model allowlist, size caps, rate limits, daily budget
+│       └── usage.py             # SQLite usage log
 │
 ├── frontend/                    # React SPA frontend
 │   ├── src/
@@ -79,8 +82,12 @@ pfruleslawyer/
 │   ├── manifests/               # Section manifests (JSON)
 │   └── vectordb/                # ChromaDB passages + sections.json + lemmatized indices
 │
+├── deploy/                      # Sharing the server with friends: systemd unit, .env example, setup checklist
+│
 ├── docs/                        # Project notes
-│   └── content-coverage-audit.md  # What d20pfsrd content is indexed, what is missing, what is skipped
+│   ├── content-coverage-audit.md  # What d20pfsrd content is indexed, what is missing, what is skipped
+│   ├── cite-mode-review-2026-10.md  # Cite mode baseline measurements, review findings, what changed
+│   └── deployment-plan.md         # Plan for sharing the web UI with friends: Cloudflare Access, server-side guardrails, WSL2 then VPS
 │
 ├── tests/                       # Test suite
 │   ├── unit/                    # Unit tests
@@ -118,6 +125,7 @@ poetry run pfrules-preprocess -v               # Process markdown to manifests
 poetry run pfrules-db stats                    # Database statistics
 poetry run pfrules-bench                       # Compare rerankers on hard queries
 poetry run pfrules-answer-bench --limit 5       # Grade the judge's rulings against accepted answers
+poetry run pfrules-answer-bench --mode cite      # Grade cite mode's quotes: reconstructable, ordered, bolded
 poetry run pfrules-server                      # Start web server
 ```
 
@@ -144,7 +152,7 @@ Root `package.json` provides convenience scripts (`build`, `dev`, `type-check`, 
 
 **Preprocessing** - LLM-powered section extraction from markdown into manifests. Spells, feats, items, magic weapon and armor special abilities, monster statblocks and class feature options (domains, mysteries, talents, schools...) are indexed title-only without an LLM; bestiary templates are indexed whole-page without an LLM but embedded. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
 
-**Benchmarks** - `config/ranking_benchmark.yaml` holds retrieval cases for `pfrules-bench`. `config/community_questions.yaml` holds 77 hard PF1e questions from the Paizo FAQ, rpg.stackexchange and r/Pathfinder_RPG with accepted answers; `pfrules-answer-bench` asks them and grades the rulings with a second model call. `config/tricky_questions.yaml` holds table questions whose answers are not yet known. See `config/CLAUDE.md`.
+**Benchmarks** - `config/ranking_benchmark.yaml` holds retrieval cases for `pfrules-bench`. `config/community_questions.yaml` holds 76 hard PF1e questions from the Paizo FAQ, rpg.stackexchange and r/Pathfinder_RPG with accepted answers; `pfrules-answer-bench` asks them and grades the rulings with a second model call. `config/tricky_questions.yaml` holds table questions whose answers are not yet known. See `config/CLAUDE.md`.
 
 **Content coverage** - `docs/content-coverage-audit.md` lists which parts of d20pfsrd are indexed, which first-party areas are still missing (specific magic items, rings, rods, staves, afflictions, traits...), and which were left out on purpose (optional subsystems, third-party content). Occult Adventures is included; Mythic is not.
 
@@ -191,3 +199,5 @@ See `tests/CLAUDE.md` for test organization details.
 ## Environment
 
 Requires `ANTHROPIC_API_KEY` in `.env` file. The default `jev` reranker needs `TYPESAFE_API_KEY`; without it, searches fall back to the local `ms-marco` cross-encoder.
+
+**Shared deployment.** The web server can sit behind Cloudflare Tunnel plus Cloudflare Access so only an allowlist of friends reaches it. `PFRULES_ACCESS_TEAM_DOMAIN` and `PFRULES_ACCESS_AUD` turn on token verification in the app itself; `PFRULES_ALLOWED_MODELS`, `PFRULES_RATE_PER_MINUTE`/`_HOUR`, `PFRULES_DAILY_BUDGET_USD` and friends cap what a request may cost; every request is logged to `data/usage.db` (`pfrules-server --usage`). All of it is off when unset. See `docs/deployment-plan.md`, `deploy/README.md` and `src/pfruleslawyer/web/CLAUDE.md`.

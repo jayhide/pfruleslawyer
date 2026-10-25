@@ -27,6 +27,7 @@ from pfruleslawyer.rag import (
     Colors,
     format_score_breakdown,
 )
+from pfruleslawyer.rag.rules_lawyer import count_tokens, total_cost
 from pfruleslawyer.search import RulesVectorStore
 
 load_dotenv()
@@ -117,6 +118,7 @@ async def stream_rules_question(
         - timing: Timing data for an operation (when timing=True)
         - error: An error occurred
         - done: Response complete, with the conversation to pass back for a follow-up
+          and the question's ``usage`` (token totals and USD cost of its model calls)
 
     Args:
         question: The rules question to ask
@@ -192,10 +194,15 @@ async def stream_rules_question(
     max_tool_calls = 5
     tool_calls = 0
     model_turn = 0
+    model_id = MODEL_IDS[model]
+    usages = []
+
+    def usage_summary() -> dict:
+        return {"tokens": count_tokens(usages), "cost_usd": total_cost(usages, model_id)}
 
     while True:
         kwargs = {
-            "model": MODEL_IDS[model],
+            "model": model_id,
             "max_tokens": 8192,
             "system": SYSTEM_PROMPT,
             "messages": messages,
@@ -249,6 +256,7 @@ async def stream_rules_question(
 
                 # Get final message for stop reason
                 final_message = await stream.get_final_message()
+                usages.append(final_message.usage)
 
                 # Record model timing
                 if ctx:
@@ -257,7 +265,7 @@ async def stream_rules_question(
                     yield {"event": "timing", "data": {"operation": f"model_call_{model_turn}", "duration_ms": round(duration_ms)}}
 
         except anthropic.APIError as e:
-            yield {"event": "error", "data": {"message": str(e)}}
+            yield {"event": "error", "data": {"message": str(e), "usage": usage_summary()}}
             return
 
         # If no tool use, we're done - this turn was the final answer
@@ -284,6 +292,7 @@ async def stream_rules_question(
                         "messages": messages,
                         "sources": registry.sources,
                     },
+                    "usage": usage_summary(),
                 },
             }
             return
@@ -301,7 +310,7 @@ async def stream_rules_question(
             yield {"event": "turn_complete", "data": {"is_final": True}}
             yield {
                 "event": "error",
-                "data": {"message": f"Max tool calls ({max_tool_calls}) reached"},
+                "data": {"message": f"Max tool calls ({max_tool_calls}) reached", "usage": usage_summary()},
             }
             return
 

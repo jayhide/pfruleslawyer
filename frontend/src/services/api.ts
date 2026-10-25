@@ -6,7 +6,62 @@ import type {
   Conversation,
   LookupResponse,
   CiteResponse,
+  MeResponse,
 } from '../types';
+
+/** An API response the server refused; `status` is the HTTP code, `message` is fit to show. */
+export class ApiError extends Error {
+  status: number;
+  constructor(status: number, message: string) {
+    super(message);
+    this.name = 'ApiError';
+    this.status = status;
+  }
+}
+
+/**
+ * Behind Cloudflare Access an expired session does not come back as a 401:
+ * the fetch is redirected to the login page and returns HTML. Reloading the
+ * page lets Cloudflare prompt for a new sign-in.
+ */
+function sessionExpired(response: Response): boolean {
+  if (response.redirected && !new URL(response.url, window.location.href).pathname.startsWith('/api/')) {
+    return true;
+  }
+  const type = response.headers.get('content-type') || '';
+  return response.ok && type.includes('text/html');
+}
+
+const FRIENDLY: Record<number, string> = {
+  401: 'Your session has expired; reload the page to sign in again.',
+  413: 'This conversation has grown too large to continue; start a new question.',
+  429: 'Slow down a little: this server limits how many questions it answers.',
+  503: 'The server cannot check your sign-in right now; try again in a minute.',
+};
+
+/**
+ * fetch() for the API: throws an `ApiError` with a message fit to show for any
+ * non-OK response (the server's `detail` when it sent one), and reloads the
+ * page when the Cloudflare Access session has expired.
+ */
+export async function apiFetch(input: string, init?: RequestInit): Promise<Response> {
+  const response = await fetch(input, init);
+  if (sessionExpired(response)) {
+    window.location.reload();
+    throw new ApiError(401, FRIENDLY[401]);
+  }
+  if (!response.ok) {
+    let message = FRIENDLY[response.status] || `HTTP ${response.status}: ${response.statusText}`;
+    try {
+      const body = await response.json();
+      if (typeof body?.detail === 'string') message = body.detail;
+    } catch {
+      // not JSON; keep the friendly message
+    }
+    throw new ApiError(response.status, message);
+  }
+  return response;
+}
 
 /**
  * Stream a rules question to the API and yield SSE events.
@@ -19,7 +74,7 @@ export async function* streamQuestion(
   settings: Settings,
   conversation: Conversation | null = null
 ): AsyncGenerator<SSEEvent> {
-  const response = await fetch('/api/ask', {
+  const response = await apiFetch('/api/ask', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
@@ -33,10 +88,6 @@ export async function* streamQuestion(
       conversation,
     }),
   });
-
-  if (!response.ok) {
-    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-  }
 
   if (!response.body) {
     throw new Error('Response body is null');
@@ -97,7 +148,7 @@ export async function lookupQuestion(
   settings: Settings,
   signal?: AbortSignal
 ): Promise<LookupResponse> {
-  const response = await fetch('/api/lookup', {
+  const response = await apiFetch('/api/lookup', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
@@ -110,9 +161,6 @@ export async function lookupQuestion(
     }),
     signal,
   });
-  if (!response.ok) {
-    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-  }
   return response.json();
 }
 
@@ -128,7 +176,7 @@ export async function citeQuestion(
   conversation: Conversation | null = null,
   signal?: AbortSignal
 ): Promise<CiteResponse> {
-  const response = await fetch('/api/cite', {
+  const response = await apiFetch('/api/cite', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
@@ -143,9 +191,6 @@ export async function citeQuestion(
     }),
     signal,
   });
-  if (!response.ok) {
-    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-  }
   return response.json();
 }
 
@@ -153,10 +198,7 @@ export async function citeQuestion(
  * Check API health.
  */
 export async function checkHealth(): Promise<HealthResponse> {
-  const response = await fetch('/api/health');
-  if (!response.ok) {
-    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-  }
+  const response = await apiFetch('/api/health');
   return response.json();
 }
 
@@ -164,9 +206,15 @@ export async function checkHealth(): Promise<HealthResponse> {
  * Get vector store statistics.
  */
 export async function getStats(): Promise<StatsResponse> {
-  const response = await fetch('/api/stats');
-  if (!response.ok) {
-    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-  }
+  const response = await apiFetch('/api/stats');
+  return response.json();
+}
+
+/**
+ * Who is signed in (null when the server runs without Cloudflare Access) and
+ * which models it offers.
+ */
+export async function getMe(): Promise<MeResponse> {
+  const response = await apiFetch('/api/me');
   return response.json();
 }

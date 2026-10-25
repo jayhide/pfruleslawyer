@@ -72,8 +72,12 @@ poetry run pfrules-server                # start on localhost:8000
 poetry run pfrules-server --port 8080    # custom port
 poetry run pfrules-server --host 0.0.0.0 # bind to all interfaces
 poetry run pfrules-server --reload       # development mode with auto-reload
-poetry run pfrules-server --workers 4    # multiple workers
+poetry run pfrules-server --workers 4    # multiple workers (the store is loaded per process; use 1 on a shared box)
+poetry run pfrules-server --usage        # print the usage log for the last 7 days, by user and mode, and exit
+poetry run pfrules-server --usage 30     # last 30 days
 ```
+
+At startup it prints whether Cloudflare Access verification is on, the models offered and the rate limits and daily budget (all from the environment, see `src/pfruleslawyer/web/CLAUDE.md`, "Authentication and guardrails"), warns when binding to a non-localhost address with verification off, and exits with code 2 when `PFRULES_ALLOWED_MODELS` names an unknown model. `deploy/` holds the systemd unit, an example `.env` and the setup checklist.
 
 ### pfrules-bench
 Compare rerankers on the hard-query cases in `config/ranking_benchmark.yaml`:
@@ -89,15 +93,18 @@ Each case lists sections that must rank within `top` and tempting false positive
 ### pfrules-answer-bench
 Ask the judge the community questions in `config/community_questions.yaml` and grade each ruling against the accepted answer with a second model call:
 ```bash
-poetry run pfrules-answer-bench                      # all 77 questions, Sonnet judge and grader
+poetry run pfrules-answer-bench                      # all 76 questions, Sonnet judge and grader
 poetry run pfrules-answer-bench --limit 5 --workers 3  # quick run, three questions at a time
 poetry run pfrules-answer-bench --topic combat --no-faq  # rules-text combat questions only
 poetry run pfrules-answer-bench --id trip-lock-standing-up -v  # one question, show the judge's searches
 poetry run pfrules-answer-bench --model haiku --save haiku.json
 poetry run pfrules-answer-bench --save after.json --compare before.json  # verdict changes since a run
 poetry run pfrules-answer-bench --regrade baseline.json --id some-question  # re-grade saved rulings only
+poetry run pfrules-answer-bench --mode cite --workers 4 --save bench/cite.json  # grade cite mode's quotes instead of rulings
 ```
-The grader returns `correct` (reaches the reference's main conclusion, contradicts nothing), `partial` (main conclusion right but a secondary point missed or contradicted, or hedging between answers) or `wrong`, with a one-line reason printed under every non-correct question. The score counts correct as 1 and partial as 0.5. The summary splits FAQ-backed questions (whose accepted answer rests on a Paizo FAQ; the FAQs are indexed, so a miss there is usually a retrieval failure) from rules-text questions, then by topic, and totals judge time and cost. `--save` writes the report, with every ruling, after each question so an interrupted run keeps what it did. `--workers` runs questions concurrently through one shared store and client. `--regrade report.json` re-grades the rulings saved in a report without asking the judge again, for a changed grader, grader prompt or reference answer (combine with `--id` to re-grade a few). A full Sonnet run is roughly 77 x 15-30s of judge time and $3-6. Judge options (`--model`, `-n`, `--reranker`, `--no-rerank`, `--no-tools`) are those of `pfrules`.
+The grader returns `correct` (reaches the reference's main conclusion, contradicts nothing), `partial` (main conclusion right but a secondary point missed or contradicted, or hedging between answers) or `wrong`, with a one-line reason printed under every non-correct question. The score counts correct as 1 and partial as 0.5. The summary splits FAQ-backed questions (whose accepted answer rests on a Paizo FAQ; the FAQs are indexed, so a miss there is usually a retrieval failure) from rules-text questions, then by topic, and totals judge time and cost. `--save` writes the report, with every ruling, after each question so an interrupted run keeps what it did. `--workers` runs questions concurrently through one shared store and client. `--regrade report.json` re-grades the rulings saved in a report without asking the judge again, for a changed grader, grader prompt or reference answer (combine with `--id` to re-grade a few). A full Sonnet run is roughly 76 x 15-30s of judge time and $3-6. Judge options (`--model`, `-n`, `--reranker`, `--no-rerank`, `--no-tools`) are those of `pfrules`.
+
+`--mode cite` runs `cite_rules()` instead of the judge and grades the citations with `CITE_GRADER_SYSTEM`: the quotes are rendered in order with their section, label and `**key**` phrase (`render_citations()`), and the grader is asked whether a careful reader could reach the reference's main conclusion from the quotes alone (`correct`/`partial`/`wrong`, same scoring), whether the quote that decides the question is first (`ordering` good/poor) and whether the bold spans mark the decisive words (`emphasis` good/poor/none; `none` is forced when nothing is bolded). It also returns `missing`, the rules a reader would still need, printed under non-correct questions. The summary adds ordering and emphasis tallies, quotes per question and quotes dropped as not verbatim. The saved report keeps the rendered text as `ruling` (so `--regrade --mode cite` works) plus the structured `citations`, `missing`, `dropped`, `unparsed` and the titles of every section read (`sources`). A report records its `mode`; `--regrade` refuses a report from the other mode.
 
 ### pfrules-db
 Query the HTML cache database:

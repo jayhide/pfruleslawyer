@@ -1,6 +1,7 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Header, SettingsPanel, ChatContainer, QueryInput } from './components';
 import { useSettings } from './hooks/useSettings';
+import { useServerInfo } from './hooks/useServerInfo';
 import { useStreamingQuestion } from './hooks/useStreamingQuestion';
 
 function App() {
@@ -9,6 +10,14 @@ function App() {
   const [followUp, setFollowUp] = useState(true);
   const { settings, updateSetting, resetSettings } = useSettings();
   const { state, askQuestion, abort, clearChat } = useStreamingQuestion();
+  const server = useServerInfo();
+
+  // A saved model this server does not offer falls back to the first it does.
+  useEffect(() => {
+    if (!server.allowed_models.includes(settings.model)) {
+      updateSetting('model', server.allowed_models[0]);
+    }
+  }, [server.allowed_models, settings.model, updateSetting]);
 
   const handleSubmit = (question: string) => {
     askQuestion(question, settings, followUp);
@@ -37,6 +46,8 @@ function App() {
         settings={settings}
         onUpdateSetting={updateSetting}
         onReset={resetSettings}
+        allowedModels={server.allowed_models}
+        userEmail={server.email}
       />
 
       {/* Clear chat button (only show when there are messages) */}

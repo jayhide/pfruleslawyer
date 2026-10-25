@@ -29,6 +29,7 @@ frontend/
 │   │   └── index.ts          # Component exports
 │   ├── hooks/
 │   │   ├── useSettings.ts    # Settings with localStorage persistence
+│   │   ├── useServerInfo.ts  # /api/me: signed-in user and the models this server offers
 │   │   └── useStreamingQuestion.ts # SSE consumer, lookup and cite requests, and chat state
 │   ├── services/
 │   │   └── api.ts            # API calls and SSE streaming
@@ -102,7 +103,12 @@ The frontend connects to the FastAPI backend:
 - **POST /api/lookup** - Lookup mode: ranked sections with snippets, JSON, no ruling
 - **POST /api/cite** - Cite mode: the lawyer's research as verified verbatim quotes, JSON, no ruling
 - **GET /api/health** - Health check
+- **GET /api/me** - Signed-in user (Cloudflare Access) and `allowed_models`
 - **GET /api/stats** - Vector store statistics
+
+All calls go through `apiFetch()` in `services/api.ts`. A non-OK response becomes an `ApiError` whose message is the server's `detail` (the 400 "model not available", 413 "conversation too large", 429 rate-limit and budget messages are written for display) or a friendly default; `useStreamingQuestion` shows it in the error box. Behind Cloudflare Access an expired session is not a 401: the fetch is redirected to the login page and comes back as HTML, so `apiFetch` detects a redirect off `/api/` or an HTML body and reloads the page, which lets Cloudflare prompt for a new sign-in.
+
+`useServerInfo()` fetches `/api/me` once. `App` drops a saved model the server does not offer back to the first allowed one, and `SettingsPanel` only lists the allowed models and shows "Signed in as …" in its footer when there is a user. Until the call answers (or against a server without the endpoint) every model is assumed available.
 
 ### SSE Event Types
 
@@ -174,7 +180,7 @@ Multi-line textarea with:
 ### SettingsPanel
 
 Slide-out drawer with:
-- Model selection (radio buttons: Sonnet, Opus, Haiku)
+- Model selection (radio buttons: Sonnet, Opus, Haiku; only the models `/api/me` lists as allowed)
 - Result count slider
 - Reranking toggle
 - Follow-up searches toggle
@@ -184,6 +190,7 @@ Slide-out drawer with:
 - Verbose logging toggle (Debug section)
 - Show transcript toggle (Debug section)
 - Reset to defaults button
+- "Signed in as …" line when the server reports a Cloudflare Access user
 
 ### AssistantMessage
 

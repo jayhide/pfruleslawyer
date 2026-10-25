@@ -1,0 +1,38 @@
+# systemd unit for the rules lawyer web server.
+#
+#   sudo cp deploy/pfrules.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now pfrules
+#   journalctl -u pfrules -f
+#
+# Edit User and the paths for the machine. ExecStart runs the virtualenv's
+# python directly with `-m cli.server`: systemd has a minimal PATH, so `poetry`
+# itself is not found there, and the `cli` package is not installed into the
+# venv, so it must be imported from WorkingDirectory. Find the venv with
+# `poetry env info --path`.
+# The server reads its configuration from .env in the repo (python-dotenv);
+# EnvironmentFile is an alternative.
+
+[Unit]
+Description=Pathfinder Rules Lawyer web server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=jhyde
+WorkingDirectory=/home/jhyde/projects/pfruleslawyer
+# EnvironmentFile=/home/jhyde/projects/pfruleslawyer/.env
+ExecStart=/home/jhyde/.cache/pypoetry/virtualenvs/pfruleslawyer-Mv0FajOU-py3.10/bin/python -m cli.server --host 127.0.0.1 --port 8000 --workers 1
+Restart=on-failure
+RestartSec=5
+# The store, embedding model and cross-encoder take a few seconds to load.
+TimeoutStartSec=180
+# Hardening: the service needs the repo (usage.db is written there) and nothing else.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/jhyde/projects/pfruleslawyer/data /home/jhyde/.cache
+
+[Install]
+WantedBy=multi-user.target

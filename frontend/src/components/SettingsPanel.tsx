@@ -1,4 +1,10 @@
-import type { RerankerModel, Settings } from '../types';
+import type { ModelName, RerankerModel, Settings } from '../types';
+
+const MODEL_OPTIONS: { value: ModelName; label: string; note: string }[] = [
+  { value: 'sonnet', label: 'Claude Sonnet', note: 'faster' },
+  { value: 'opus', label: 'Claude Opus', note: 'more capable' },
+  { value: 'haiku', label: 'Claude Haiku', note: 'cheapest; skips searches more often' },
+];
 
 interface SettingsPanelProps {
   isOpen: boolean;
@@ -6,6 +12,10 @@ interface SettingsPanelProps {
   settings: Settings;
   onUpdateSetting: <K extends keyof Settings>(key: K, value: Settings[K]) => void;
   onReset: () => void;
+  /** Models this server offers (from /api/me); others are not shown. */
+  allowedModels?: ModelName[];
+  /** The signed-in Cloudflare Access user, or null when the server runs without it. */
+  userEmail?: string | null;
 }
 
 export function SettingsPanel({
@@ -14,7 +24,10 @@ export function SettingsPanel({
   settings,
   onUpdateSetting,
   onReset,
+  allowedModels,
+  userEmail,
 }: SettingsPanelProps) {
+  const modelOptions = MODEL_OPTIONS.filter((m) => !allowedModels || allowedModels.includes(m.value));
   return (
     <>
       {/* Backdrop */}
@@ -65,48 +78,21 @@ export function SettingsPanel({
                 Model
               </label>
               <div className="space-y-2">
-                <label className="flex items-center gap-2 cursor-pointer">
-                  <input
-                    type="radio"
-                    name="model"
-                    value="sonnet"
-                    checked={settings.model === 'sonnet'}
-                    onChange={() => onUpdateSetting('model', 'sonnet')}
-                    className="w-4 h-4 text-primary-600"
-                  />
-                  <span className="text-sm text-gray-900">
-                    Claude Sonnet{' '}
-                    <span className="text-gray-500">(faster)</span>
-                  </span>
-                </label>
-                <label className="flex items-center gap-2 cursor-pointer">
-                  <input
-                    type="radio"
-                    name="model"
-                    value="opus"
-                    checked={settings.model === 'opus'}
-                    onChange={() => onUpdateSetting('model', 'opus')}
-                    className="w-4 h-4 text-primary-600"
-                  />
-                  <span className="text-sm text-gray-900">
-                    Claude Opus{' '}
-                    <span className="text-gray-500">(more capable)</span>
-                  </span>
-                </label>
-                <label className="flex items-center gap-2 cursor-pointer">
-                  <input
-                    type="radio"
-                    name="model"
-                    value="haiku"
-                    checked={settings.model === 'haiku'}
-                    onChange={() => onUpdateSetting('model', 'haiku')}
-                    className="w-4 h-4 text-primary-600"
-                  />
-                  <span className="text-sm text-gray-900">
-                    Claude Haiku{' '}
-                    <span className="text-gray-500">(cheapest; skips searches more often)</span>
-                  </span>
-                </label>
+                {modelOptions.map((m) => (
+                  <label key={m.value} className="flex items-center gap-2 cursor-pointer">
+                    <input
+                      type="radio"
+                      name="model"
+                      value={m.value}
+                      checked={settings.model === m.value}
+                      onChange={() => onUpdateSetting('model', m.value)}
+                      className="w-4 h-4 text-primary-600"
+                    />
+                    <span className="text-sm text-gray-900">
+                      {m.label} <span className="text-gray-500">({m.note})</span>
+                    </span>
+                  </label>
+                ))}
               </div>
             </div>
 
@@ -332,7 +318,12 @@ export function SettingsPanel({
           </div>
 
           {/* Footer */}
-          <div className="p-4 border-t border-gray-200">
+          <div className="p-4 border-t border-gray-200 space-y-2">
+            {userEmail && (
+              <p className="text-xs text-gray-500 truncate" title={userEmail}>
+                Signed in as {userEmail}
+              </p>
+            )}
             <button
               onClick={onReset}
               className="w-full px-4 py-2 text-sm text-gray-700 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors"

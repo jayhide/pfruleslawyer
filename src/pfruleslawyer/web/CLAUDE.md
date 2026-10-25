@@ -7,6 +7,19 @@ FastAPI REST API for the Pathfinder Rules Lawyer with integrated frontend servin
 - `app.py` - FastAPI application with routes and static file serving
 - `models.py` - Pydantic request/response models
 - `streaming.py` - Async streaming logic for agentic loop; also owns the process-wide `RulesVectorStore` (`get_store()`)
+- `auth.py` - Cloudflare Access JWT verification middleware (off unless configured)
+- `limits.py` - Server-side guardrails: model allowlist, follow-up size caps, rate limits, daily budget, judge concurrency
+- `usage.py` - SQLite usage log (`data/usage.db`): who asked what, tokens, cost
+
+## Authentication and guardrails
+
+The server is built by `create_app(limits, verifier, usage_log)`; the module-level `app` uvicorn serves is `create_app()` configured from the environment, and tests build their own with fakes. See `docs/deployment-plan.md` for why these exist and `deploy/README.md` for the setup outside the repo.
+
+**Cloudflare Access (`auth.py`).** With `PFRULES_ACCESS_TEAM_DOMAIN` and `PFRULES_ACCESS_AUD` set, every request (the SPA included) must carry the JWT Cloudflare Access puts in the `Cf-Access-Jwt-Assertion` header or the `CF_Authorization` cookie. `AccessVerifier` checks the RS256 signature against the team's JWKS (`<team>/cdn-cgi/access/certs`, cached, refetched on an unknown key id or after six hours), the `aud` claim against the application's AUD tag, the issuer and expiry. Failures are 401 with a "reload to sign in" hint; a key fetch failure is 503, never an open door. The verified email lands in `request.state.user` (`auth.user_of()`). With either variable unset the middleware is off and requests are anonymous: local development mode, and `pfrules-server` warns when it binds to a non-localhost address in that state.
+
+**Limits (`limits.py`).** `ServerLimits.from_env()` reads `PFRULES_ALLOWED_MODELS` (default: all), `PFRULES_MAX_CONVERSATION_MESSAGES` / `PFRULES_MAX_CONVERSATION_CHARS` (60 / 400,000), `PFRULES_RATE_PER_MINUTE` / `PFRULES_RATE_PER_HOUR` (judge requests per user; 0 = unlimited), `PFRULES_LOOKUP_RATE_PER_MINUTE`, `PFRULES_DAILY_BUDGET_USD` (0 = unlimited), `PFRULES_MAX_CONCURRENT_JUDGE` (3) and `PFRULES_ALLOW_VERBOSE` (`0` ignores the client's `verbose` flag). `Guardrails` enforces them: `/api/ask`, `/api/ask/sync` and `/api/cite` go through `admit_judge_request()` before any model call (400 for a model not offered, 413 for a follow-up history over the caps, 429 with `Retry-After` over the per-user sliding-window rate limit or once today's logged spend reaches the budget) and then run under an `asyncio.Semaphore` so bursts queue instead of fanning out. `/api/lookup` has its own rate limit and no budget check: it makes no model call. Requests are keyed by the Access email, else client address. `question` is capped at 2,000 characters on every request model (422).
+
+**Usage log (`usage.py`).** Every judge and lookup request is appended to `requests` in the SQLite file `PFRULES_USAGE_DB` (default `data/usage.db`): timestamp, user, mode (`ruling`, `cite`, `lookup`), model, token counts, `cost_usd`, elapsed ms, status, question length, follow-up flag. Token counts come from `RulesAnswer.tokens` / `CiteResult.tokens` and, for the stream, the `usage` field of the `done`/`error` event. A refused request (400/413/429) is not logged; a failed one is logged with status 500. `UsageLog.spent_today()` feeds the daily budget and `pfrules-server --usage [DAYS]` prints `summary()` by user and mode. Lookups log a zero cost (the optional Haiku quote tier is about a tenth of a cent).
 
 ## Shared vector store
 
@@ -31,6 +44,7 @@ Then access the web UI at `http://localhost:8000/`.
 | POST | `/api/lookup` | Look up the rules: ranked sections with snippets, no ruling (JSON) |
 | POST | `/api/cite` | The judge's research as verified verbatim quotations, no ruling (JSON) |
 | GET | `/api/health` | Health check |
+| GET | `/api/me` | Signed-in user (null when auth is off), `auth_enabled`, `allowed_models` |
 | GET | `/api/stats` | Vector store statistics |
 
 ## Streaming
@@ -46,7 +60,7 @@ The `/api/ask` endpoint uses Server-Sent Events (SSE) to stream responses as the
 - `timing_summary` - Final timing summary with all operations
 - `turn_complete` - Agentic turn finished, with `is_final` flag indicating if this was the final answer or intermediate reasoning
 - `error` - An error occurred
-- `done` - Response complete (includes full API transcript for debugging and the `conversation` to pass back for a follow-up)
+- `done` - Response complete (includes full API transcript for debugging, the `conversation` to pass back for a follow-up, and `usage`: `{tokens: {input, output, cache_read, cache_write}, cost_usd}` for the question's model calls; `error` events carry `usage` too)
 
 ### Follow-up questions
 
@@ -133,7 +147,7 @@ curl -X POST http://localhost:8000/api/ask/sync \
 - `question` (required) - The rules question to ask
 - `conversation` (default: null) - The `conversation` from a previous answer, to ask `question` as a follow-up to it
 - `n_results` (default: 7) - Number of sections to retrieve
-- `model` (default: "sonnet") - Claude model: "sonnet" or "opus"
+- `model` (default: "sonnet") - Claude model: "sonnet", "opus" or "haiku"; a deployment may offer fewer (`PFRULES_ALLOWED_MODELS`, see `/api/me`), others get a 400
 - `rerank` (default: true) - Use cross-encoder reranking
 - `use_tools` (default: true) - Allow follow-up searches
 - `reranker_model` (default: null, meaning "jev") - Reranker: "ms-marco", "bge-large", "llm-haiku", or "jev"
