@@ -18,6 +18,7 @@ from pfruleslawyer.rag.lookup import lookup_rules
 from pfruleslawyer.search import RulesVectorStore
 from pfruleslawyer.search import snippets
 from pfruleslawyer.web import auth
+from pfruleslawyer.web import limits as limits_module
 from pfruleslawyer.web.auth import AccessConfig, AccessVerifier, user_of
 from pfruleslawyer.web.limits import Guardrails, ServerLimits
 from pfruleslawyer.web.models import (
@@ -92,6 +93,10 @@ def create_app(
     app.state.usage_log = usage_log
     app.state.auth_enabled = verifier is not None
     app.state.judge_slots = None  # asyncio.Semaphore, created on the serving loop
+    # Middleware runs outermost-last-added: the request checks (body size,
+    # JSON content type, cross-site refusal) sit inside authentication, so an
+    # unauthenticated request is a 401 whatever else is wrong with it.
+    limits_module.install(app, limits)
     auth.install(app, verifier)
     register_routes(app)
     return app
@@ -360,6 +365,7 @@ def register_routes(app: FastAPI) -> None:
 
     # Static file serving for frontend
     if STATIC_DIR.exists():
+        static_root = STATIC_DIR.resolve()
         # Mount static assets (JS, CSS, etc.)
         assets_dir = STATIC_DIR / "assets"
         if assets_dir.exists():
@@ -372,8 +378,16 @@ def register_routes(app: FastAPI) -> None:
             if full_path.startswith("api/"):
                 raise HTTPException(status_code=404, detail="Not found")
 
-            # Check if it's a static file that exists
-            file_path = STATIC_DIR / full_path
+            # Serve a built file only when its resolved path stays under the
+            # static directory. `STATIC_DIR / full_path` alone is not safe:
+            # pathlib drops the left side for an absolute right side, so
+            # `//etc/passwd` became `/etc/passwd`, and `..` segments are not
+            # collapsed, so `/../../.env` read the repo's .env.
+            file_path = (STATIC_DIR / full_path.lstrip("/")).resolve()
+            try:
+                file_path.relative_to(static_root)
+            except ValueError:
+                raise HTTPException(status_code=404, detail="Not found")
             if file_path.is_file():
                 return FileResponse(file_path)
 

@@ -74,6 +74,10 @@ def fake_cite(question, **kwargs):
 
 @pytest.fixture
 def client_factory(tmp_path, monkeypatch):
+    # The repo's .env may configure Cloudflare Access (streaming.py loads it on
+    # import); `create_app(verifier=None)` would then build a verifier from it.
+    monkeypatch.delenv("PFRULES_ACCESS_TEAM_DOMAIN", raising=False)
+    monkeypatch.delenv("PFRULES_ACCESS_AUD", raising=False)
     monkeypatch.setattr(app_module, "get_store", lambda: FakeStore())
     monkeypatch.setattr(app_module, "cite_rules", fake_cite)
 
@@ -330,3 +334,109 @@ class TestUsageLog:
 
     def test_empty_summary_text(self):
         assert "No requests" in format_summary([], 7)
+
+
+# --- static files and request checks -----------------------------------------
+
+def asgi_request(app, path: str, method: str = "GET", headers: dict | None = None, body: bytes = b""):
+    """Call the ASGI app directly with a raw path.
+
+    HTTP clients normalise `..` segments and read `//etc/passwd` as a host, so
+    the paths these tests need never reach the server through `TestClient`.
+    """
+    import asyncio
+
+    scope = {
+        "type": "http", "asgi": {"version": "3.0"}, "http_version": "1.1", "method": method,
+        "scheme": "http", "path": path, "raw_path": path.encode(), "query_string": b"", "root_path": "",
+        "headers": [(k.lower().encode(), v.encode()) for k, v in (headers or {}).items()],
+        "client": ("127.0.0.1", 1234), "server": ("127.0.0.1", 8000),
+    }
+    messages = [{"type": "http.request", "body": body, "more_body": False}]
+    sent = {"status": None, "body": b""}
+
+    async def receive():
+        return messages.pop(0) if messages else {"type": "http.disconnect"}
+
+    async def send(message):
+        if message["type"] == "http.response.start":
+            sent["status"] = message["status"]
+        elif message["type"] == "http.response.body":
+            sent["body"] += message.get("body", b"")
+
+    asyncio.run(app(scope, receive, send))
+    return sent["status"], sent["body"]
+
+
+class TestStaticFiles:
+    @pytest.fixture
+    def static_client(self, client_factory, tmp_path, monkeypatch):
+        static = tmp_path / "static"
+        (static / "assets").mkdir(parents=True)
+        (static / "index.html").write_text("<!doctype html>app")
+        (static / "assets" / "x.js").write_text("js")
+        (tmp_path / "secret.env").write_text("KEY=1")
+        monkeypatch.setattr(app_module, "STATIC_DIR", static)
+        return client_factory()
+
+    def test_spa_routes_and_assets_served(self, static_client):
+        assert static_client.get("/").text == "<!doctype html>app"
+        assert static_client.get("/some/client/route").text == "<!doctype html>app"
+        assert static_client.get("/index.html").text == "<!doctype html>app"
+        assert static_client.get("/assets/x.js").text == "js"
+        assert static_client.get("/api/nothing").status_code == 404
+
+    def test_absolute_path_does_not_escape_static_dir(self, static_client):
+        # `//etc/passwd` is `etc/passwd` under the static dir: not a file, so
+        # the SPA fallback answers. The point is that /etc/passwd is not read.
+        status, body = asgi_request(static_client.app, "//etc/passwd")
+        assert (status, body) == (200, b"<!doctype html>app")
+
+    def test_dot_segments_do_not_escape_static_dir(self, static_client):
+        for path in ("/../secret.env", "/../../etc/passwd", "/assets/../../secret.env"):
+            status, body = asgi_request(static_client.app, path)
+            assert status == 404, path
+            assert b"KEY=1" not in body and b"root:" not in body
+
+
+class TestRequestChecks:
+    def test_body_over_cap_is_413_before_parsing(self, client_factory):
+        client = client_factory(limits=ServerLimits(max_body_bytes=100))
+        r = client.post("/api/cite", json={"question": "x" * 200})
+        assert r.status_code == 413
+        assert client.post("/api/cite", json={"question": "q"}).status_code == 200
+
+    def test_body_must_be_json(self, client_factory):
+        client = client_factory()
+        body = b'{"question": "q"}'
+        assert client.post("/api/cite", content=body).status_code == 415
+        assert client.post("/api/cite", content=body, headers={"Content-Type": "text/plain"}).status_code == 415
+        assert client.post("/api/cite", content=body,
+                           headers={"Content-Type": "application/json; charset=utf-8"}).status_code == 200
+
+    def test_cross_site_is_403(self, client_factory):
+        client = client_factory()
+        assert client.post("/api/cite", json={"question": "q"}, headers={"Sec-Fetch-Site": "cross-site"}).status_code == 403
+        assert client.post("/api/cite", json={"question": "q"}, headers={"Sec-Fetch-Site": "same-origin"}).status_code == 200
+
+    def test_chunked_body_without_length_is_411(self, client_factory):
+        client = client_factory()
+        status, _ = asgi_request(client.app, "/api/cite", "POST",
+                                 {"content-type": "application/json", "transfer-encoding": "chunked"},
+                                 b'{"question": "q"}')
+        assert status == 411
+
+    def test_reads_are_not_checked(self, client_factory):
+        client = client_factory()
+        assert client.get("/api/health").status_code == 200
+        assert client.get("/api/me").status_code == 200
+
+    def test_authentication_is_checked_first(self, client_factory, verifier):
+        client = client_factory(verifier=verifier)
+        assert client.post("/api/cite", content=b"{}").status_code == 401
+
+    def test_body_cap_from_env(self, monkeypatch):
+        monkeypatch.setenv("PFRULES_MAX_BODY_BYTES", "4096")
+        assert ServerLimits.from_env().max_body_bytes == 4096
+        monkeypatch.delenv("PFRULES_MAX_BODY_BYTES")
+        assert ServerLimits.from_env().max_body_bytes == 2_000_000

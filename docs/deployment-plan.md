@@ -118,6 +118,11 @@ Priority order, highest first. Everything in this section is small.
    `conversation` gets a cap on message count (40) and total serialized size
    (200k chars). The client controls that history and the server replays it as
    input tokens on every follow-up.
+   The body itself is capped from `Content-Length` before it is read
+   (`PFRULES_MAX_BODY_BYTES`, 2MB): the other caps run after the whole body is
+   parsed, and uvicorn has no body limit of its own. The same middleware
+   requires `application/json` and refuses `Sec-Fetch-Site: cross-site`, the
+   CSRF defence for the Access cookie.
 3. **Concurrency semaphore** of 3-4 simultaneous judge runs (`/api/ask`,
    `/api/ask/sync`, `/api/cite`), so a burst cannot fan out into many parallel
    tool-using loops. Excess requests wait rather than fail.

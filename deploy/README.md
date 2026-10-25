@@ -36,6 +36,10 @@ Needs a domain on Cloudflare and Zero Trust enabled (free up to 50 users).
    `pfrules.yourdomain.com`. Login method: One-time PIN. Session duration:
    2-4 weeks. One policy, action Allow, include "Emails" with the friends'
    addresses. No bypass rules.
+   Under the application's Settings, Cookie settings: SameSite Attribute
+   "Lax" and HTTP Only on, so a page on another site cannot send a friend's
+   session cookie with a request to the API (the server also refuses
+   cross-site writes itself).
 4. From the application's overview copy the Audience (AUD) tag, and note the
    team domain (`https://<team>.cloudflareaccess.com`). Put both in `.env`:
    `PFRULES_ACCESS_AUD`, `PFRULES_ACCESS_TEAM_DOMAIN`.

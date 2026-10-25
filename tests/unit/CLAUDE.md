@@ -21,7 +21,7 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_snippets.py` - Tests for lookup-mode snippet selection (`search.snippets`)
 - `test_lookup.py` - Tests for `rag.lookup` with a fake store and a stub passage scorer
 - `test_extractive.py` - Tests for the Haiku quote tier (`search.extractive`, `snippets.apply_quotes`, `lookup_rules(extractive=True)`) with a fake Anthropic client
-- `test_web_guardrails.py` - Tests for the web server's Cloudflare Access verification (RSA test keys, wrong audience/issuer/expiry/signature, header and cookie, 503 on key fetch failure), limits (model allowlist, question and conversation caps, sliding-window rate limiter, daily budget, verbose override, judge semaphore) and the SQLite usage log, against `create_app()` with a fake `cite_rules`
+- `test_web_guardrails.py` - Tests for the web server's Cloudflare Access verification (RSA test keys, wrong audience/issuer/expiry/signature, header and cookie, 503 on key fetch failure), limits (model allowlist, question and conversation caps, sliding-window rate limiter, daily budget, verbose override, judge semaphore), request checks (body size from `Content-Length`, JSON content type, `Sec-Fetch-Site: cross-site`, chunked without length, auth checked first), static file containment (`//etc/passwd` and `..` paths via raw ASGI calls) and the SQLite usage log, against `create_app()` with a fake `cite_rules`
 - `test_cite.py` - Tests for cite mode (`rag.cite`): citations JSON parsing, quote verification against section text, grouping and deep links, follow-ups, with a fake Anthropic client
 
 ## Test Coverage

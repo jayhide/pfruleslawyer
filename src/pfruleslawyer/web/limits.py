@@ -19,6 +19,18 @@ when unset, so local development and the tests behave as before:
   further requests wait their turn rather than fail.
 - ``PFRULES_ALLOW_VERBOSE``: set to ``0`` to ignore the client's ``verbose``
   flag (it only writes to the server log).
+- ``PFRULES_MAX_BODY_BYTES``: the largest request body an ``/api/`` write may
+  declare (default 2,000,000; a conversation at the 400,000-char cap fits).
+  Checked from ``Content-Length`` before the body is read: the other caps run
+  only after the whole body has been parsed into memory, and neither uvicorn
+  nor Cloudflare (100MB) limits it otherwise.
+
+``install()`` adds the middleware that enforces the body cap and two request
+hygiene rules on ``/api/`` writes: the body must be declared
+``application/json`` (FastAPI parses JSON from a body with no content type at
+all, which a cross-site page can send with a typeless Blob), and a request a
+browser marks ``Sec-Fetch-Site: cross-site`` is refused. Together with the
+Access cookie that is the cross-site request forgery defence.
 
 Users are keyed by the Access email when authentication is on, otherwise by
 client address.
@@ -33,6 +45,7 @@ from collections import defaultdict, deque
 from dataclasses import dataclass, field
 
 from fastapi import HTTPException, Request
+from fastapi.responses import JSONResponse
 
 from pfruleslawyer.rag import MODEL_IDS
 from pfruleslawyer.web.auth import user_of
@@ -59,6 +72,7 @@ class ServerLimits:
     daily_budget_usd: float = 0.0     # 0 = unlimited
     max_concurrent_judge: int = 3
     allow_verbose: bool = True
+    max_body_bytes: int = 2_000_000
 
     @classmethod
     def from_env(cls) -> "ServerLimits":
@@ -77,6 +91,7 @@ class ServerLimits:
             daily_budget_usd=_env_float("PFRULES_DAILY_BUDGET_USD", 0.0),
             max_concurrent_judge=max(1, _env_int("PFRULES_MAX_CONCURRENT_JUDGE", cls.max_concurrent_judge)),
             allow_verbose=os.environ.get("PFRULES_ALLOW_VERBOSE", "1").strip().lower() not in ("0", "false", "no"),
+            max_body_bytes=max(1, _env_int("PFRULES_MAX_BODY_BYTES", cls.max_body_bytes)),
         )
 
 
@@ -200,3 +215,50 @@ def conversation_chars(messages: list) -> int:
         elif isinstance(item, (list, tuple)):
             stack.extend(item)
     return total
+
+
+# --- request checks before the body is read ---------------------------------
+
+WRITE_METHODS = ("POST", "PUT", "PATCH")
+
+
+def is_json_content_type(value: str | None) -> bool:
+    """Whether a Content-Type header declares JSON (``application/json`` or ``+json``, parameters ignored)."""
+    if not value:
+        return False
+    media = value.split(";", 1)[0].strip().lower()
+    return media == "application/json" or media.endswith("+json")
+
+
+def install(app, limits: ServerLimits) -> None:
+    """Add the middleware that checks ``/api/`` writes before their body is read.
+
+    - ``Sec-Fetch-Site: cross-site`` is refused (403): the API is only ever
+      called by the SPA on the same origin. Browsers set this header on every
+      request; curl and old browsers do not, and are let through.
+    - The body must be declared JSON (415). FastAPI would otherwise parse a
+      body with no content type, the one shape a cross-site page can send
+      without a CORS preflight.
+    - The body must declare its length (411) and stay under
+      ``max_body_bytes`` (413). Every other cap runs after the body is parsed.
+    """
+
+    @app.middleware("http")
+    async def request_checks(request: Request, call_next):
+        if request.url.path.startswith("/api/") and request.method in WRITE_METHODS:
+            if request.headers.get("sec-fetch-site", "").strip().lower() == "cross-site":
+                return JSONResponse({"detail": "Cross-site requests are not accepted"}, status_code=403)
+            if not is_json_content_type(request.headers.get("content-type")):
+                return JSONResponse({"detail": "Request body must be application/json"}, status_code=415)
+            length = request.headers.get("content-length")
+            if length is None:
+                return JSONResponse({"detail": "Content-Length required"}, status_code=411)
+            try:
+                size = int(length)
+            except ValueError:
+                return JSONResponse({"detail": "Invalid Content-Length"}, status_code=400)
+            if size > limits.max_body_bytes:
+                return JSONResponse(
+                    {"detail": "Request too large; start a new question"}, status_code=413
+                )
+        return await call_next(request)
