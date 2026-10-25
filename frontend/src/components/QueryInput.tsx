@@ -8,9 +8,12 @@ interface QueryInputProps {
   onAbort?: () => void;
   mode?: QueryMode; // ruling (ask the lawyer) or lookup (rules sections only)
   onModeChange?: (mode: QueryMode) => void;
-  canFollowUp?: boolean; // a ruling exists to follow up on
-  followUp?: boolean; // next question continues the conversation
-  onFollowUpChange?: (followUp: boolean) => void;
+  // The question the next message would follow up on (the one that started
+  // the current conversation), or null when there is nothing to follow up.
+  followUpSubject?: string | null;
+  // Whether the user has detached the next question from that conversation
+  detached?: boolean;
+  onDetach?: () => void;
 }
 
 const MODES: { value: QueryMode; label: string; title: string }[] = [
@@ -47,9 +50,9 @@ export function QueryInput({
   onAbort,
   mode = 'ruling',
   onModeChange,
-  canFollowUp = false,
-  followUp = false,
-  onFollowUpChange,
+  followUpSubject = null,
+  detached = false,
+  onDetach,
 }: QueryInputProps) {
   const [input, setInput] = useState('');
   const textareaRef = useRef<HTMLTextAreaElement>(null);
@@ -80,51 +83,45 @@ export function QueryInput({
 
   const isLookup = mode === 'lookup';
   const isCite = mode === 'cite';
-  const asksFollowUp = canFollowUp && followUp && !isLookup;
+  // A lookup never continues a conversation: there is no judge to follow up with.
+  const hasConversation = followUpSubject !== null && !isLookup;
+  const asksFollowUp = hasConversation && !detached;
 
   return (
     <div className="border-t border-gray-200 bg-white p-4">
-      <div className="flex items-center justify-between max-w-4xl mx-auto mb-2 text-sm gap-3">
-        <div className="flex items-center gap-3 min-w-0">
-          <ModeSwitch mode={mode} onChange={(m) => onModeChange?.(m)} />
-          <span className="text-gray-600 truncate">
-            {isLookup
-              ? 'Matching rules sections with the relevant passage. You make the call.'
-              : canFollowUp
-                ? asksFollowUp
-                  ? isCite
-                    ? 'Following up on the research above. The lawyer keeps its sources and quotes more rules.'
-                    : 'Following up on the ruling above. The lawyer keeps its sources and can search for more.'
-                  : 'Asking a new question. The lawyer starts from a fresh search.'
-                : isCite
-                  ? 'The lawyer searches and reads the rules, then quotes the relevant text verbatim. You make the call.'
-                  : 'The lawyer reads the rules and gives a ruling with citations.'}
-          </span>
-        </div>
-        {canFollowUp && !isLookup && (
-          <label className="flex items-center gap-2 text-gray-700 cursor-pointer select-none flex-shrink-0">
-            <span>Follow up</span>
-            <button
-              type="button"
-              role="switch"
-              aria-checked={asksFollowUp}
-              aria-label="Ask as a follow-up to the ruling above"
-              onClick={() => onFollowUpChange?.(!followUp)}
-              className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${
-                asksFollowUp ? 'bg-primary-600' : 'bg-gray-200'
-              }`}
-            >
-              <span
-                className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
-                  asksFollowUp ? 'translate-x-6' : 'translate-x-1'
-                }`}
-              />
-            </button>
-          </label>
-        )}
+      <div className="flex items-center max-w-4xl mx-auto mb-2 text-sm gap-3">
+        <ModeSwitch mode={mode} onChange={(m) => onModeChange?.(m)} />
+        <span className="text-gray-600 truncate">
+          {isLookup
+            ? 'Matching rules sections with the relevant passage. You make the call.'
+            : isCite
+              ? 'The lawyer searches and reads the rules, then quotes the relevant text verbatim. You make the call.'
+              : 'The lawyer reads the rules and gives a ruling with citations.'}
+        </span>
       </div>
       <div className="flex gap-3 items-end max-w-4xl mx-auto">
         <div className="flex-1 relative">
+          {asksFollowUp && (
+            <div
+              className="inline-flex items-center gap-2 max-w-full mb-2 pl-3 pr-1 py-1 rounded-full bg-primary-50 border border-primary-200 text-xs text-primary-800"
+              title="The lawyer keeps its sources and can search for more. Dismiss to start from a fresh search."
+            >
+              <span className="truncate">
+                Following up on <span className="font-medium">{followUpSubject}</span>
+              </span>
+              <button
+                type="button"
+                onClick={onDetach}
+                aria-label="Ask a new question instead"
+                title="Ask a new question instead"
+                className="flex-shrink-0 w-5 h-5 inline-flex items-center justify-center rounded-full text-primary-600 hover:bg-primary-100 hover:text-primary-700 transition-colors"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className="w-3.5 h-3.5">
+                  <path d="M6.28 5.22a.75.75 0 00-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 101.06 1.06L10 11.06l3.72 3.72a.75.75 0 101.06-1.06L11.06 10l3.72-3.72a.75.75 0 00-1.06-1.06L10 8.94 6.28 5.22z" />
+                </svg>
+              </button>
+            </div>
+          )}
           <textarea
             ref={textareaRef}
             value={input}
@@ -135,9 +132,11 @@ export function QueryInput({
                 ? 'Look up a rule...'
                 : asksFollowUp
                   ? 'Ask a follow-up question...'
-                  : isCite
-                    ? 'Ask a rules question to get the relevant quotes...'
-                    : 'Ask a rules question...'
+                  : hasConversation
+                    ? 'Ask a new question...'
+                    : isCite
+                      ? 'Ask a rules question to get the relevant quotes...'
+                      : 'Ask a rules question...'
             }
             disabled={isLoading}
             rows={1}

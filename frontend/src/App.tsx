@@ -6,8 +6,9 @@ import { useStreamingQuestion } from './hooks/useStreamingQuestion';
 
 function App() {
   const [settingsOpen, setSettingsOpen] = useState(false);
-  // Once a ruling exists, questions follow up on it unless the user turns this off
-  const [followUp, setFollowUp] = useState(true);
+  // Once a ruling exists, the next question follows up on it unless the user
+  // dismisses the follow-up chip. The choice is per question: it resets on send.
+  const [detached, setDetached] = useState(false);
   const { settings, updateSetting, resetSettings } = useSettings();
   const { state, askQuestion, abort, clearChat } = useStreamingQuestion();
   const server = useServerInfo();
@@ -20,8 +21,16 @@ function App() {
   }, [server.allowed_models, settings.model, updateSetting]);
 
   const handleSubmit = (question: string) => {
-    askQuestion(question, settings, followUp);
+    askQuestion(question, settings, !detached);
+    setDetached(false);
   };
+
+  // The question that started the current conversation: the last user message
+  // that was not itself a follow-up. Shown in the follow-up chip.
+  const followUpSubject =
+    state.conversation === null
+      ? null
+      : [...state.messages].reverse().find((m) => m.role === 'user' && !m.isFollowUp)?.content ?? null;
 
   return (
     <div className="flex flex-col h-screen bg-gray-50">
@@ -35,9 +44,9 @@ function App() {
         onAbort={abort}
         mode={settings.mode}
         onModeChange={(mode) => updateSetting('mode', mode)}
-        canFollowUp={state.conversation !== null}
-        followUp={followUp}
-        onFollowUpChange={setFollowUp}
+        followUpSubject={followUpSubject}
+        detached={detached}
+        onDetach={() => setDetached(true)}
       />
 
       <SettingsPanel
