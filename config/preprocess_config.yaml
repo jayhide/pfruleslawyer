@@ -786,6 +786,26 @@ entries:
   # feature in a paragraph; these are the option pages themselves. A page
   # whose H1 is a bare word ("Battle", "Cloud") gets a title_suffix so the
   # indexed title is "Battle Mystery", and alias_templates add the other
+  # Dragon kinds (green dragon, gold dragon, sky dragon...): the page above the
+  # age-category statblocks, with base statistics, the full text of the kind's
+  # special abilities (Miasma, Woodland Stride...), its spell-like abilities by
+  # age and its variants (Jungle Dragon, Petrified Dragon). The monster entry
+  # above skips these pages because they carry BASE STATISTICS rather than a
+  # DEFENSE/OFFENSE/STATISTICS block. Embedded like the templates: the body
+  # answers the question. "(Chromatic) Green" -> "Green Dragon"; depth 1 keeps
+  # the age-category pages with the monster entry. The guardian dragon has no
+  # age categories and is a plain statblock, already indexed as a monster.
+  - pattern: https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/*
+    mode: template
+    category: Dragons
+    name_prefix: Dragon
+    depth: 1
+    first_party_only: true
+    strip_prefixes: ["(Chromatic)", "(Metallic)", "(Imperial)", "(Primal)"]
+    title_suffix: Dragon
+    exclude:
+      - https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/dragon-guardian/
+
   # phrasings a question uses ("Battle Oracle"). See docs/content-coverage-audit.md.
   # ---------------------------------------------------------------------
 

@@ -1,0 +1,16 @@
+{
+  "file": "chromatic-red.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/chromatic-red/",
+  "source_name": "Dragon: (Chromatic) Red",
+  "sections": [
+    {
+      "id": "chromatic_red",
+      "title": "Red Dragon",
+      "anchor_heading": "# (Chromatic) Red",
+      "description": "The Red Dragon as a kind: base statistics, the abilities and spell-like abilities it gains by age category, the full text of its special abilities, and its variants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Dragons"
+}

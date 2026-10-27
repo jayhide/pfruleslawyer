@@ -218,6 +218,24 @@ class TestUnmatchedEntryUrls:
         assert unmatched_entry_urls(config, ["https://x/a/"]) == []
 
 
+class TestDragonKindTitles:
+    """The page above a dragon's age-category statblocks is named by the kind."""
+
+    def test_family_tag_is_dropped_and_dragon_appended(self):
+        m = process_markdown_template(
+            "# (Chromatic) Green\n\nContents...", "x/dragons/dragon/chromatic-green/", "Dragons",
+            strip_prefixes=["(Chromatic)", "(Metallic)", "(Imperial)", "(Primal)"], title_suffix="Dragon",
+        )
+        section = m["sections"][0]
+        assert section["title"] == "Green Dragon"
+        assert section["anchor_heading"] == "# (Chromatic) Green"
+        # "Green" alone must not be a title key
+        assert section["index_anchor"] is False
+        assert section["description"].startswith("The Green Dragon as a kind")
+        assert process_markdown_template("# (Imperial) Sky\n", "x/imperial-sky/", "Dragons",
+                                         strip_prefixes=["(Imperial)"], title_suffix="Dragon")["sections"][0]["title"] == "Sky Dragon"
+
+
 class TestNamedItemTitles:
     """Named magic items are indexed by the name a question would use."""
 
@@ -275,9 +293,10 @@ class TestConfigConsistency:
         weights = config["category_weights"]
         template_categories = {e["category"] for e in config["entries"] if e.get("mode") == "template"}
         # A template-mode category without weights is embedded with the defaults; only the
-        # bestiary templates want that (their body answers the question), so anything else is a slip
+        # bestiary templates and the dragon kinds want that (their body answers the
+        # question), so anything else is a slip
         missing_weights = sorted(c for c in template_categories if c not in weights)
-        assert missing_weights == ["Templates"], f"template categories without category_weights: {missing_weights}"
+        assert missing_weights == ["Dragons", "Templates"], f"template categories without category_weights: {missing_weights}"
         # Title-only categories carry no keyword/semantic weight: nothing but the name finds them
         title_only = {c for c, w in weights.items() if isinstance(w, dict) and w.get("semantic_weight") == 0}
         for category in ("Specific Magic Weapons", "Specific Magic Armor", "Rings", "Rods", "Staves",

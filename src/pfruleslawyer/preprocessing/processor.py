@@ -71,6 +71,7 @@ CATEGORY_DESCRIPTION_TEMPLATES = {
     "Psychic Disciplines": "The psychic {title}: its phrenic pool ability, discipline spells and discipline powers.",
     "Emotional Foci": "The spiritualist phantom emotional focus {title}: skills, saves and the phantom's abilities by level.",
     "Templates": "The {title}: how it is applied to a base creature, the CR adjustment, and the changed statistics and special abilities it grants.",
+    "Dragons": "The {title} as a kind: base statistics, the abilities and spell-like abilities it gains by age category, the full text of its special abilities, and its variants.",
     "Specific Magic Weapons": "The specific magic weapon {title}: its aura, caster level, price, enhancement bonus and special abilities, what it does, and its construction requirements.",
     "Specific Magic Armor": "The specific magic armor or shield {title}: its aura, caster level, price, enhancement bonus and special abilities, what it does, and its construction requirements.",
     "Rings": "The magic ring {title}: its aura, caster level, price, what it does, and its construction requirements.",

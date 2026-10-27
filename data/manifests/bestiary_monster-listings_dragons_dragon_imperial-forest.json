@@ -1,0 +1,16 @@
+{
+  "file": "imperial-forest.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/imperial-forest/",
+  "source_name": "Dragon: (Imperial) Forest",
+  "sections": [
+    {
+      "id": "imperial_forest",
+      "title": "Forest Dragon",
+      "anchor_heading": "# (Imperial) Forest",
+      "description": "The Forest Dragon as a kind: base statistics, the abilities and spell-like abilities it gains by age category, the full text of its special abilities, and its variants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Dragons"
+}

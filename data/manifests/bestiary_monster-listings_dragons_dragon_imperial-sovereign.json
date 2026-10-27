@@ -1,0 +1,16 @@
+{
+  "file": "imperial-sovereign.md",
+  "source_path": "https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/imperial-sovereign/",
+  "source_name": "Dragon: (Imperial) Sovereign",
+  "sections": [
+    {
+      "id": "imperial_sovereign",
+      "title": "Sovereign Dragon",
+      "anchor_heading": "# (Imperial) Sovereign",
+      "description": "The Sovereign Dragon as a kind: base statistics, the abilities and spell-like abilities it gains by age category, the full text of its special abilities, and its variants.",
+      "keywords": [],
+      "index_anchor": false
+    }
+  ],
+  "category": "Dragons"
+}
