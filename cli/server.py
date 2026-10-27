@@ -46,6 +46,13 @@ def main():
     args = parser.parse_args()
     load_dotenv()
 
+    # The server bills friends' queries to its own key, so local testing (pfrules,
+    # benchmarks, preprocessing) can keep ANTHROPIC_API_KEY. Every Anthropic client
+    # in the server reads ANTHROPIC_API_KEY, and uvicorn's workers inherit os.environ.
+    server_key = os.environ.get("PFRULES_SERVER_ANTHROPIC_API_KEY")
+    if server_key:
+        os.environ["ANTHROPIC_API_KEY"] = server_key
+
     if args.usage is not None:
         from pfruleslawyer.web.usage import UsageLog, format_summary
 
@@ -73,6 +80,14 @@ def main():
             )
     else:
         print(f"Cloudflare Access verification on: {access.team_domain} (aud {access.aud[:8]}...)", file=sys.stderr)
+    if server_key:
+        print("Anthropic key: PFRULES_SERVER_ANTHROPIC_API_KEY", file=sys.stderr)
+    else:
+        print(
+            "Anthropic key: ANTHROPIC_API_KEY (set PFRULES_SERVER_ANTHROPIC_API_KEY to bill "
+            "the server separately from local testing)",
+            file=sys.stderr,
+        )
     print(
         f"Models offered: {', '.join(limits.allowed_models)}; "
         f"rate limits: {limits.rate_per_minute or 'none'}/min, {limits.rate_per_hour or 'none'}/hour; "

@@ -77,7 +77,7 @@ poetry run pfrules-server --usage        # print the usage log for the last 7 da
 poetry run pfrules-server --usage 30     # last 30 days
 ```
 
-At startup it prints whether Cloudflare Access verification is on, the models offered and the rate limits and daily budget (all from the environment, see `src/pfruleslawyer/web/CLAUDE.md`, "Authentication and guardrails"), warns when binding to a non-localhost address with verification off, and exits with code 2 when `PFRULES_ALLOWED_MODELS` names an unknown model. `deploy/` holds the systemd unit, an example `.env` and the setup checklist.
+When `PFRULES_SERVER_ANTHROPIC_API_KEY` is set, the server copies it into `ANTHROPIC_API_KEY` for its own process before anything else runs, so friends' queries bill to the server's key and every other command keeps the local one. At startup it prints which key it uses, whether Cloudflare Access verification is on, the models offered and the rate limits and daily budget (all from the environment, see `src/pfruleslawyer/web/CLAUDE.md`, "Authentication and guardrails"), warns when binding to a non-localhost address with verification off, and exits with code 2 when `PFRULES_ALLOWED_MODELS` names an unknown model. `deploy/` holds the systemd unit, an example `.env` and the setup checklist.
 
 ### pfrules-bench
 Compare rerankers on the hard-query cases in `config/ranking_benchmark.yaml`:

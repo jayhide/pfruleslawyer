@@ -198,6 +198,6 @@ See `tests/CLAUDE.md` for test organization details.
 
 ## Environment
 
-Requires `ANTHROPIC_API_KEY` in `.env` file. The default `jev` reranker needs `TYPESAFE_API_KEY`; without it, searches fall back to the local `ms-marco` cross-encoder.
+Requires `ANTHROPIC_API_KEY` in `.env` file. `pfrules-server` uses `PFRULES_SERVER_ANTHROPIC_API_KEY` instead when set, so the friends' web app and local testing bill to separate keys. The default `jev` reranker needs `TYPESAFE_API_KEY`; without it, searches fall back to the local `ms-marco` cross-encoder.
 
 **Shared deployment.** The web server can sit behind Cloudflare Tunnel plus Cloudflare Access so only an allowlist of friends reaches it. `PFRULES_ACCESS_TEAM_DOMAIN` and `PFRULES_ACCESS_AUD` turn on token verification in the app itself; `PFRULES_ALLOWED_MODELS`, `PFRULES_RATE_PER_MINUTE`/`_HOUR`, `PFRULES_DAILY_BUDGET_USD` and friends cap what a request may cost; every request is logged to `data/usage.db` (`pfrules-server --usage`). All of it is off when unset. See `docs/deployment-plan.md`, `deploy/README.md` and `src/pfruleslawyer/web/CLAUDE.md`.

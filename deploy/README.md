@@ -9,7 +9,10 @@ these steps are the parts done outside the repo.
 
 1. Create a workspace for this app and an API key inside it.
 2. Set a monthly spend limit on the workspace and alerts at 50% and 80%.
-3. Put the key in `.env` as `ANTHROPIC_API_KEY`. Never commit it.
+3. Put the key in `.env` as `PFRULES_SERVER_ANTHROPIC_API_KEY`. Never commit it.
+   `pfrules-server` uses it in place of `ANTHROPIC_API_KEY`, which stays the
+   key for local testing (`pfrules`, the benchmarks, preprocessing), so the two
+   bill separately. Make the local key in a different workspace.
 
 ## 2. Cloudflare
 

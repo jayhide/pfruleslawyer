@@ -30,6 +30,9 @@ are done outside the repo (Console, Cloudflare, WSL2 or VPS).
   which the server replays as input tokens.
 - `ANTHROPIC_API_KEY` and `TYPESAFE_API_KEY` come from `.env`, which is
   gitignored. The key never reaches the browser.
+  `pfrules-server` uses `PFRULES_SERVER_ANTHROPIC_API_KEY` in place of
+  `ANTHROPIC_API_KEY` when set (added 2026-10-27), so friends' queries and
+  local testing bill to separate keys.
 - One process holds the vector store, embedding model and cross-encoder;
   `--workers 1` is the right setting.
 
