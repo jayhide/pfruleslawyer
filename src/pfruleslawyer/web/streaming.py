@@ -53,10 +53,11 @@ _options = None
 
 
 def get_options():
-    """The process-wide character options index, loaded on first use.
+    """The process-wide character options index, built and warmed on first use.
 
-    Not warmed at startup: its embedder (bge-large, about 1.3GB with torch)
-    is only needed by builder requests.
+    The app's lifespan calls this at startup unless PFRULES_PRELOAD_OPTIONS=0,
+    so builder requests do not pay for loading its embedder (bge-large,
+    about 1.3GB with torch).
     """
     global _options
     if _options is None:

@@ -3,6 +3,8 @@
 import asyncio
 import json
 import logging
+import os
+import sys
 import time
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -63,6 +65,20 @@ async def lifespan(app: FastAPI):
         snippets.warmup()
     except Exception as e:  # pragma: no cover - depends on the local install
         logger.warning("Snippet cross-encoder unavailable: %s", e)
+    # Builder mode's options index and its bge-large embedder (torch plus
+    # about 1.3GB) take several seconds to load; load them now so the first
+    # Build request does not wait. PFRULES_PRELOAD_OPTIONS=0 defers the load
+    # to that first request instead, for a box short on memory. A failure
+    # (no options.json yet) leaves builds to fail with the error, not startup.
+    if os.environ.get("PFRULES_PRELOAD_OPTIONS", "1") != "0":
+        started = time.perf_counter()
+        try:
+            get_options()
+            # uvicorn's log config hides this module's INFO records; the other
+            # startup lines (cli/server.py) go to stderr too
+            print(f"Options index (builder) loaded in {time.perf_counter() - started:.1f}s", file=sys.stderr)
+        except Exception as e:  # pragma: no cover - depends on the local index
+            logger.warning("Options index unavailable, builder requests will fail: %s", e)
     yield
     # Cleanup on shutdown
     _store = None

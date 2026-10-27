@@ -319,7 +319,7 @@ needs the cached HTML; not done). Two changes from the plan:
   with one query per kind. bge-small reached 0.33/0.41, bge-base 0.35/0.41,
   e5-base 0.32/0.40 and bge-large 0.40/0.50, so the options collection uses
   bge-large through sentence-transformers (2.5 minutes to embed on a GPU,
-  about 1.3GB loaded on first use). A BM25 lane fused by reciprocal rank added
+  about 1.3GB, loaded at server startup unless PFRULES_PRELOAD_OPTIONS=0). A BM25 lane fused by reciprocal rank added
   at most 0.04 and was dropped.
 - **Facets in Chroma.** Chroma filters scalars only, so a class becomes
   `c_<class>`/`cl_<class>` keys; an unknown level is stored as 0 and passes
