@@ -1,0 +1,15 @@
+{
+  "file": "masked-faith.md",
+  "source_path": "https://www.d20pfsrd.com/traits/faith-traits/masked-faith/",
+  "source_name": "Trait: Masked",
+  "sections": [
+    {
+      "id": "masked_faith",
+      "title": "Masked",
+      "anchor_heading": "# Masked",
+      "description": "The character trait or drawback Masked: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

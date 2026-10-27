@@ -1,0 +1,15 @@
+{
+  "file": "sprint-gnome.md",
+  "source_path": "https://www.d20pfsrd.com/traits/combat-traits/sprint-gnome/",
+  "source_name": "Trait: Sprint (Gnome)",
+  "sections": [
+    {
+      "id": "sprint_gnome",
+      "title": "Sprint",
+      "anchor_heading": "# Sprint (Gnome)",
+      "description": "The character trait or drawback Sprint: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

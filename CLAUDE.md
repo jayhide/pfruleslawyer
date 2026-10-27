@@ -32,11 +32,14 @@ pfruleslawyer/
 │   │   ├── lemmatizer.py        # Lemmatizer singleton
 │   │   ├── reranker.py          # Reranker singleton
 │   │   ├── snippets.py          # Snippet selection for lookup mode
-│   │   └── extractive.py        # Optional Haiku quote tier for lookup mode
+│   │   ├── extractive.py        # Optional Haiku quote tier for lookup mode
+│   │   ├── option_facets.py     # Character options: kinds, facets, effect text
+│   │   └── options.py           # OptionsIndex: options searched by what they do (builder)
 │   ├── rag/                     # RAG application logic
 │   │   ├── rules_lawyer.py      # Q&A logic
 │   │   ├── lookup.py            # Lookup mode: search results with snippets, no judge
-│   │   └── cite.py              # Cite mode: the judge's research as verified quotations, no ruling
+│   │   ├── cite.py              # Cite mode: the judge's research as verified quotations, no ruling
+│   │   └── builder.py           # Builder mode: option survey for a character goal, proposed builds, legality check
 │   └── web/                     # FastAPI web server
 │       ├── app.py               # FastAPI app (create_app) with frontend serving
 │       ├── models.py            # Request/response models
@@ -60,7 +63,8 @@ pfruleslawyer/
 │   ├── vectordb.py              # vector store management CLI
 │   ├── db.py                    # database query CLI
 │   ├── benchmark.py             # ranking benchmark CLI
-│   └── answer_benchmark.py      # answer benchmark CLI (rulings graded against accepted answers)
+│   ├── answer_benchmark.py      # answer benchmark CLI (rulings graded against accepted answers)
+│   └── builder_benchmark.py     # builder benchmark CLI (options recall, survey recall, build legality)
 │
 ├── scraper/                     # Standalone scraping pipeline
 │   ├── fetch_sitemap_urls.py
@@ -76,18 +80,20 @@ pfruleslawyer/
 │   ├── ranking_benchmark.yaml   # hard-query cases for pfrules-bench
 │   ├── tricky_questions.yaml    # hard table questions, answers unknown
 │   ├── community_questions.yaml # community-sourced hard questions with accepted answers
+│   ├── builder_benchmark.yaml   # character goals and the options a survey must name
 │   └── class_secondary_urls.json
 │
 ├── data/                        # Generated/runtime data
 │   ├── manifests/               # Section manifests (JSON)
-│   └── vectordb/                # ChromaDB passages + sections.json + lemmatized indices
+│   └── vectordb/                # ChromaDB passages + options + sections.json + options.json + lemmatized indices
 │
 ├── deploy/                      # Sharing the server with friends: systemd unit, .env example, setup checklist
 │
 ├── docs/                        # Project notes
 │   ├── content-coverage-audit.md  # What d20pfsrd content is indexed, what is missing, what is skipped
 │   ├── cite-mode-review-2026-10.md  # Cite mode baseline measurements, review findings, what changed
-│   └── deployment-plan.md         # Plan for sharing the web UI with friends: Cloudflare Access, server-side guardrails, WSL2 then VPS
+│   ├── deployment-plan.md         # Plan for sharing the web UI with friends: Cloudflare Access, server-side guardrails, WSL2 then VPS
+│   └── character-builder-plan.md  # Character builder plan (2026-10-27) and what was built and measured
 │
 ├── tests/                       # Test suite
 │   ├── unit/                    # Unit tests
@@ -120,12 +126,15 @@ poetry run python -m spacy download en_core_web_sm
 poetry run pfrules "How does grappling work?"  # Ask a rules question
 poetry run pfrules --lookup "How does grappling work?"  # Matching sections with snippets, no LLM
 poetry run pfrules --cite "Can I cast a spell while grappled?"  # Judge's research as verbatim quotes, no ruling
+poetry run pfrules --build "a PC who specializes in sniping"    # Character builder: cited option survey plus builds
 poetry run pfrules-vectordb --build            # Build search index
 poetry run pfrules-preprocess -v               # Process markdown to manifests
 poetry run pfrules-db stats                    # Database statistics
 poetry run pfrules-bench                       # Compare rerankers on hard queries
 poetry run pfrules-answer-bench --limit 5       # Grade the judge's rulings against accepted answers
 poetry run pfrules-answer-bench --mode cite      # Grade cite mode's quotes: reconstructable, ordered, bolded
+poetry run pfrules-builder-bench                 # Options-index recall on the builder goals (no LLM)
+poetry run pfrules-builder-bench --mode build    # The builder's surveys and builds, graded mechanically
 poetry run pfrules-server                      # Start web server
 ```
 
@@ -150,17 +159,19 @@ Root `package.json` provides convenience scripts (`build`, `dev`, `type-check`, 
 
 **Scraping Pipeline** - Scripts in `scraper/` discover URLs, fetch HTML, and convert to markdown. See `scraper/CLAUDE.md`.
 
-**Preprocessing** - LLM-powered section extraction from markdown into manifests. Spells, feats, items, magic weapon and armor special abilities, named magic items (specific weapons, armor and shields, rings, rods, staves; artifacts and relics are left out as adventure spoilers), monster statblocks and class feature options (domains, mysteries, talents, schools...) are indexed title-only without an LLM, so only a question that uses the name reaches them; bestiary templates and the 20 dragon kinds (green dragon, gold dragon...) are indexed whole-page without an LLM but embedded. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
+**Preprocessing** - LLM-powered section extraction from markdown into manifests. Spells, feats, items, magic weapon and armor special abilities, named magic items (specific weapons, armor and shields, rings, rods, staves; artifacts and relics are left out as adventure spoilers), monster statblocks, character traits and class feature options (domains, mysteries, talents, schools...) are indexed title-only without an LLM, so only a question that uses the name reaches them; bestiary templates and the 20 dragon kinds (green dragon, gold dragon...) are indexed whole-page without an LLM but embedded. See `src/pfruleslawyer/preprocessing/CLAUDE.md` and `config/CLAUDE.md`.
 
-**Benchmarks** - `config/ranking_benchmark.yaml` holds retrieval cases for `pfrules-bench`. `config/community_questions.yaml` holds 76 hard PF1e questions from the Paizo FAQ, rpg.stackexchange and r/Pathfinder_RPG with accepted answers; `pfrules-answer-bench` asks them and grades the rulings with a second model call. `config/tricky_questions.yaml` holds table questions whose answers are not yet known. See `config/CLAUDE.md`.
+**Benchmarks** - `config/ranking_benchmark.yaml` holds retrieval cases for `pfrules-bench`. `config/community_questions.yaml` holds 76 hard PF1e questions from the Paizo FAQ, rpg.stackexchange and r/Pathfinder_RPG with accepted answers; `pfrules-answer-bench` asks them and grades the rulings with a second model call. `config/tricky_questions.yaml` holds table questions whose answers are not yet known. `config/builder_benchmark.yaml` holds 20 character goals with the options a survey must name, for `pfrules-builder-bench`. See `config/CLAUDE.md`.
 
-**Content coverage** - `docs/content-coverage-audit.md` lists which parts of d20pfsrd are indexed, which first-party areas are still missing (specific magic items, rings, rods, staves, afflictions, traits...), and which were left out on purpose (optional subsystems, third-party content). Occult Adventures is included; Mythic is not.
+**Content coverage** - `docs/content-coverage-audit.md` lists which parts of d20pfsrd are indexed, which first-party areas are still missing (afflictions, cursed items, ARG racial archetypes...), and which were left out on purpose (optional subsystems, third-party content). Occult Adventures is included; Mythic is not.
 
 **Vector Search** - Semantic search over rules using ChromaDB embeddings. See `src/pfruleslawyer/search/CLAUDE.md`.
 
 **RAG Q&A** - Retrieval-augmented generation for answering rules questions. After a ruling, the user can ask follow-up questions in the same conversation; the server is stateless and the client passes the conversation back. See `src/pfruleslawyer/rag/CLAUDE.md`.
 
 **Lookup mode** - The same search without the judge: the ranked sections come back directly, each with the passage most relevant to the question, for users who want a fast link to the rules and will make the ruling themselves. `pfrules --lookup` and `POST /api/lookup`; the web UI does not offer it for now (removed 2026-10-24, it added little over cite mode). An optional extractive tier has Claude Haiku pick verbatim quotes, verified against the text (`--extract`, `extractive`, "Quote with Haiku"). See `src/pfruleslawyer/search/CLAUDE.md` (snippet selection) and `src/pfruleslawyer/rag/CLAUDE.md`.
+
+**Builder mode** - A character goal in plain words ("a PC who specializes in sniping") goes to a model that browses a second index, `pf_options`: about 16,400 feats, spells, archetypes, traits, races and racial traits, class features, class options and items, embedded by their effect text with bge-large and filterable by kind, class, level, race and price. The rules index stays title-only for options. The model decomposes the goal into mechanics, searches per mechanic and kind, reads every option it will name, and answers with a survey grouped by kind (each option cited `[Sn]`) plus up to three builds to level 12 as JSON. Each build's feats are checked against the prerequisite graph, BAB, level and skill ranks. Follow-ups revise the builds. `pfrules --build`, `POST /api/build`, and the Build position of the web UI's mode switch. Traits (1,328 pages) were indexed for it. See `src/pfruleslawyer/rag/CLAUDE.md`, "Builder mode", `src/pfruleslawyer/search/CLAUDE.md`, "Options index", and `docs/character-builder-plan.md`.
 
 **Cite mode** - Between lookup and a ruling: the judge runs its full research loop (follow-up searches, link following, follow-up questions) but returns verified verbatim quotations grouped by section, each with a short label and a deep link, instead of a ruling. Lookup mode fails on questions whose answer is spread over several rules or turns on a term the top results only reference; cite mode fixes that at the judge's cost (8-13s, $0.02-0.06 with Sonnet). `pfrules --cite`, `POST /api/cite`, and the Cite position of the Ruling/Cite switch in the web UI. See `src/pfruleslawyer/rag/CLAUDE.md`, "Cite mode".
 

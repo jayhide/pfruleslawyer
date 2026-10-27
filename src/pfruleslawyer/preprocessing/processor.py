@@ -76,6 +76,7 @@ CATEGORY_DESCRIPTION_TEMPLATES = {
     "Specific Magic Armor": "The specific magic armor or shield {title}: its aura, caster level, price, enhancement bonus and special abilities, what it does, and its construction requirements.",
     "Rings": "The magic ring {title}: its aura, caster level, price, what it does, and its construction requirements.",
     "Rods": "The magic rod {title}: its aura, caster level, price, what it does, and its construction requirements.",
+    "Traits": "The character trait or drawback {title}: its benefit (or drawback) and any requirement.",
     "Staves": "The magic staff {title}: its aura, caster level, price, the spells it holds and their charge costs, and its construction requirements.",
 }
 

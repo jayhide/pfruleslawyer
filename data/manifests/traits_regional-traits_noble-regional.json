@@ -1,0 +1,15 @@
+{
+  "file": "noble-regional.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/noble-regional/",
+  "source_name": "Trait: Noble",
+  "sections": [
+    {
+      "id": "noble_regional",
+      "title": "Noble",
+      "anchor_heading": "# Noble",
+      "description": "The character trait or drawback Noble: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

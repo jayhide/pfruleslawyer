@@ -1,0 +1,15 @@
+{
+  "file": "dependent.md",
+  "source_path": "https://www.d20pfsrd.com/traits/drawbacks/dependent/",
+  "source_name": "Trait: Dependent",
+  "sections": [
+    {
+      "id": "dependent",
+      "title": "Dependent",
+      "anchor_heading": "# Dependent",
+      "description": "The character trait or drawback Dependent: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "hill-fighter.md",
+  "source_path": "https://www.d20pfsrd.com/traits/combat-traits/hill-fighter/",
+  "source_name": "Trait: Hill Fighter",
+  "sections": [
+    {
+      "id": "hill_fighter",
+      "title": "Hill Fighter",
+      "anchor_heading": "# Hill Fighter",
+      "description": "The character trait or drawback Hill Fighter: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

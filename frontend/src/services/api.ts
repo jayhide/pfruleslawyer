@@ -6,6 +6,7 @@ import type {
   Conversation,
   LookupResponse,
   CiteResponse,
+  BuildResponse,
   MeResponse,
 } from '../types';
 
@@ -186,6 +187,31 @@ export async function citeQuestion(
       rerank: settings.rerank,
       use_tools: settings.use_tools,
       reranker_model: settings.reranker_model,
+      verbose: settings.verbose,
+      conversation,
+    }),
+    signal,
+  });
+  return response.json();
+}
+
+/**
+ * Builder mode: survey the character options for a goal and propose builds.
+ * Plain JSON after the builder has browsed and read (one to two minutes). With a
+ * conversation, the message revises the previous answer.
+ */
+export async function buildQuestion(
+  question: string,
+  settings: Settings,
+  conversation: Conversation | null = null,
+  signal?: AbortSignal
+): Promise<BuildResponse> {
+  const response = await apiFetch('/api/build', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      question,
+      model: settings.model,
       verbose: settings.verbose,
       conversation,
     }),

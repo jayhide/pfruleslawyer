@@ -1,0 +1,15 @@
+{
+  "file": "provider.md",
+  "source_path": "https://www.d20pfsrd.com/traits/religion-traits/provider/",
+  "source_name": "Trait: Provider",
+  "sections": [
+    {
+      "id": "provider",
+      "title": "Provider",
+      "anchor_heading": "# Provider",
+      "description": "The character trait or drawback Provider: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "criminal.md",
+  "source_path": "https://www.d20pfsrd.com/traits/social-traits/criminal/",
+  "source_name": "Trait: Criminal",
+  "sections": [
+    {
+      "id": "criminal",
+      "title": "Criminal",
+      "anchor_heading": "# Criminal",
+      "description": "The character trait or drawback Criminal: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

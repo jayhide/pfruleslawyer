@@ -19,7 +19,22 @@ interface QueryInputProps {
 const MODES: { value: QueryMode; label: string; title: string }[] = [
   { value: 'ruling', label: 'Ruling', title: 'The lawyer reads the rules and answers' },
   { value: 'cite', label: 'Cite', title: 'The lawyer researches the question and quotes the rules verbatim, no ruling' },
+  { value: 'build', label: 'Build', title: 'Describe a character goal; get the options that serve it and proposed builds' },
 ];
+
+const DESCRIPTIONS: Record<QueryMode, string> = {
+  ruling: 'The lawyer reads the rules and gives a ruling with citations.',
+  cite: 'The lawyer searches and reads the rules, then quotes the relevant text verbatim. You make the call.',
+  lookup: 'Matching rules sections with the most relevant passage.',
+  build: 'Describe what your character should do. The builder surveys the options and proposes builds (one to two minutes).',
+};
+
+const PLACEHOLDERS: Record<QueryMode, string> = {
+  ruling: 'Ask a rules question...',
+  cite: 'Ask a rules question to get the relevant quotes...',
+  lookup: 'Ask a rules question...',
+  build: 'Describe a character goal, e.g. "a halfling who snipes from the shadows"...',
+};
 
 function ModeSwitch({ mode, onChange }: { mode: QueryMode; onChange: (mode: QueryMode) => void }) {
   return (
@@ -80,7 +95,6 @@ export function QueryInput({
     }
   };
 
-  const isCite = mode === 'cite';
   const hasConversation = followUpSubject !== null;
   const asksFollowUp = hasConversation && !detached;
 
@@ -88,11 +102,7 @@ export function QueryInput({
     <div className="border-t border-gray-200 bg-white p-4">
       <div className="flex items-center max-w-4xl mx-auto mb-2 text-sm gap-3">
         <ModeSwitch mode={mode} onChange={(m) => onModeChange?.(m)} />
-        <span className="text-gray-600 truncate">
-          {isCite
-            ? 'The lawyer searches and reads the rules, then quotes the relevant text verbatim. You make the call.'
-            : 'The lawyer reads the rules and gives a ruling with citations.'}
-        </span>
+        <span className="text-gray-600 truncate">{DESCRIPTIONS[mode]}</span>
       </div>
       <div className="flex gap-3 items-end max-w-4xl mx-auto">
         <div className="flex-1 relative">
@@ -124,12 +134,12 @@ export function QueryInput({
             onKeyDown={handleKeyDown}
             placeholder={
               asksFollowUp
-                ? 'Ask a follow-up question...'
+                ? mode === 'build'
+                  ? 'Revise the builds, e.g. "make it a halfling" or "take it to 20"...'
+                  : 'Ask a follow-up question...'
                 : hasConversation
                   ? 'Ask a new question...'
-                  : isCite
-                    ? 'Ask a rules question to get the relevant quotes...'
-                    : 'Ask a rules question...'
+                  : PLACEHOLDERS[mode]
             }
             disabled={isLoading}
             rows={1}

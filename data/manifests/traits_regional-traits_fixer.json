@@ -1,0 +1,15 @@
+{
+  "file": "fixer.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/fixer/",
+  "source_name": "Trait: Fixer",
+  "sections": [
+    {
+      "id": "fixer",
+      "title": "Fixer",
+      "anchor_heading": "# Fixer",
+      "description": "The character trait or drawback Fixer: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

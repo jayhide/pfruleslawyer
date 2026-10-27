@@ -25,6 +25,7 @@ frontend/
 │   │   ├── SourcesList.tsx   # Cited sources, then the rest of the retrieved sections
 │   │   ├── LookupResults.tsx # Lookup-mode result cards with highlighted snippets
 │   │   ├── CiteResults.tsx   # Cite-mode cards: verbatim quotes grouped by section
+│   │   ├── BuildResults.tsx  # Build mode: option survey with citations, build level tables, prerequisite check
 │   │   ├── TranscriptModal.tsx # Debug modal for API transcript
 │   │   └── index.ts          # Component exports
 │   ├── hooks/
@@ -102,6 +103,7 @@ The frontend connects to the FastAPI backend:
 - **POST /api/ask/sync** - Synchronous JSON endpoint
 - **POST /api/lookup** - Lookup mode: ranked sections with snippets, JSON, no ruling
 - **POST /api/cite** - Cite mode: the lawyer's research as verified verbatim quotes, JSON, no ruling
+- **POST /api/build** - Build mode: option survey plus proposed builds, JSON
 - **GET /api/health** - Health check
 - **GET /api/me** - Signed-in user (Cloudflare Access) and `allowed_models`
 - **GET /api/stats** - Vector store statistics
@@ -143,6 +145,10 @@ In cite mode `askQuestion` calls `citeQuestion()` (`services/api.ts`, plain JSON
 
 `CiteResults` renders one card per cited section, most relevant first: number, title › sub-heading as a deep link, source name, then each quote as an amber blockquote under the lawyer's `about` label, with its own sub-heading link when the quote sits under a different heading than the card's. Below the cards: any "Not found" notes (`missing`), a collapsed list of the sections read but not quoted, and a footer with the quote and section counts, the number of quotes the server dropped as not verbatim, and the time taken. When `unparsed` is set (the lawyer's final message held no citations) the raw message is shown in a plain bubble instead.
 
+### Build mode
+
+The mode switch's fourth position, Build, sends the message to `buildQuestion()` (`services/api.ts`, plain JSON on `/api/build` with `model`, `verbose` and the `conversation`), shows "Browsing feats, archetypes, traits, spells and items… this takes one to two minutes" while it runs, and appends an assistant message whose `build` field holds the `BuildResponse`. The response's `conversation` becomes the chat's conversation, so the follow-up chip revises the builds ("make it a halfling", "take it to 20"; the placeholder says so). `BuildResults` renders the survey markdown through `RulesMarkdown` (so `[Sn]` markers link to the rules text), then one card per build: race, class and archetype, summary, racial traits and traits, a level table (feats with where they come from; class features and choices), items, the trade-off, and an amber "Prerequisite check" box listing anything the server's legality check flagged. Below: the cited sources first and the rest collapsed (`SourcesList`), and a footer with counts and time. There is no target-level setting; the user says the level in the goal.
+
 ### Citations
 
 Every `SourceInfo` carries `n`, the section's `SOURCE n` number on the server. The answer text cites sections inline as `[S2]` or `[S2, S5]`. `RulesMarkdown` rewrites those markers to `#cite-n` links before rendering and swaps in a superscript badge that links to `SourceInfo.url`, a deep link to the section heading on d20pfsrd.com (with the matched sub-heading in `heading` when there is one). The lookup uses the sources already received, so markers become links while the answer streams. `SourcesList` lists the `citations` subset first under "Cited in this ruling" and keeps the remaining retrieved sections behind a collapsed toggle. The raw text kept in state still contains the markers; only rendering changes.
@@ -151,7 +157,7 @@ Every `SourceInfo` carries `n`, the section's `SOURCE n` number on the server. T
 
 Settings are persisted to localStorage under the key `pf-rules-settings`:
 
-- **mode**: "ruling" | "lookup" | "cite" (default: "ruling") - ask the lawyer, return the matching sections with snippets, or have the lawyer quote the rules it finds. The UI offers only ruling and cite for now; a saved "lookup" loads as "ruling"
+- **mode**: "ruling" | "lookup" | "cite" | "build" (default: "ruling") - ask the lawyer, return the matching sections with snippets, or have the lawyer quote the rules it finds. The UI offers only ruling and cite for now; a saved "lookup" loads as "ruling"
 - **lookup_extractive**: boolean (default: false) - in lookup mode, Claude Haiku picks verbatim quotes for the top results (no control in the UI while lookup is hidden)
 - **model**: "sonnet" | "opus" | "haiku" (default: "sonnet") - applies to ruling and cite modes
 - **n_results**: 1-20 (default: 7)
@@ -174,7 +180,7 @@ Multi-line textarea with:
 - Auto-resize up to 200px
 - Enter to submit, Shift+Enter for newline
 - Stop button during streaming
-- Ruling/Cite mode switch with a one-line description of the mode (Lookup hidden for now)
+- Ruling/Cite/Build mode switch with a one-line description of the mode (Lookup hidden for now)
 - "Following up on …" chip once a ruling or cite result exists, naming the question the conversation started with; its × asks the next question fresh instead
 
 ### SettingsPanel
@@ -205,6 +211,10 @@ Renders AI responses with:
 ### LookupResults
 
 Lookup-mode result list (see "Lookup mode" above): one card per section with the deep link, category, optional Jev label, and the highlighted snippet, expanded for `primary` results.
+
+### BuildResults
+
+Build-mode result (see "Build mode" above): the cited survey, a card per proposed build with its level table and prerequisite-check findings, the sources and a footer.
 
 ### CiteResults
 

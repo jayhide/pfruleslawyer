@@ -1,0 +1,15 @@
+{
+  "file": "cold-resilience.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/cold-resilience/",
+  "source_name": "Trait: Cold Resilience",
+  "sections": [
+    {
+      "id": "cold_resilience",
+      "title": "Cold Resilience",
+      "anchor_heading": "# Cold Resilience",
+      "description": "The character trait or drawback Cold Resilience: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

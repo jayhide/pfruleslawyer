@@ -45,7 +45,7 @@ CREATE INDEX IF NOT EXISTS requests_user_ts ON requests (user, ts);
 @dataclass
 class UsageRecord:
     user: str | None
-    mode: str                 # ruling, cite, lookup
+    mode: str                 # ruling, cite, lookup, build
     model: str | None
     tokens: dict | None = None  # input/output/cache_read/cache_write
     cost_usd: float | None = None

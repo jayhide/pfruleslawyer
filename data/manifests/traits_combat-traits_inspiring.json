@@ -1,0 +1,15 @@
+{
+  "file": "inspiring.md",
+  "source_path": "https://www.d20pfsrd.com/traits/combat-traits/inspiring/",
+  "source_name": "Trait: Inspiring",
+  "sections": [
+    {
+      "id": "inspiring",
+      "title": "Inspiring",
+      "anchor_heading": "# Inspiring",
+      "description": "The character trait or drawback Inspiring: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

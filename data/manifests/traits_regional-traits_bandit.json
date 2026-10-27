@@ -1,0 +1,15 @@
+{
+  "file": "bandit.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/bandit/",
+  "source_name": "Trait: Bandit",
+  "sections": [
+    {
+      "id": "bandit",
+      "title": "Bandit",
+      "anchor_heading": "# Bandit",
+      "description": "The character trait or drawback Bandit: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "on-guard.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/on-guard/",
+  "source_name": "Trait: On Guard",
+  "sections": [
+    {
+      "id": "on_guard",
+      "title": "On Guard",
+      "anchor_heading": "# On Guard",
+      "description": "The character trait or drawback On Guard: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

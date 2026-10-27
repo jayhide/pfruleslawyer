@@ -225,6 +225,14 @@ Excludes can be specified as:
     - "*/skills-from-other-publishers/"  # 3rd party content
 ```
 
+### Traits
+
+The 1,328 first-party trait and drawback pages (`/traits/<type>-traits/<name>/`, `/traits/drawbacks/<name>/`) are one title-only section each in the `Traits` category, added 2026-10-27 for the character builder (`docs/character-builder-plan.md`). The entry uses `depth: 2` (the type folders are depth 1), `strip_parenthetical` (the H1 qualifier, "Sprint (Gnome)" or "Blade of the Society (Rogue, Society)", stays as a second title key) and `first_party_only`. Campaign traits are excluded: each belongs to one Adventure Path. The trait type comes from the URL folder and is a facet of the options index, not part of the title.
+
+## builder_benchmark.yaml
+
+Twenty character goals for the builder (`pfrules-builder-bench`, see `cli/CLAUDE.md`), written 2026-10-27 before any tuning. Each goal has `id`, `goal` (the request as a player would make it), `expect` (option titles a competent survey names; every one must be an indexed option title, which `pfrules-builder-bench --check` verifies), optional `avoid` (titles that match a word of the goal but do not serve it), `level` and `notes`. Matching is by name with case, punctuation and ability tags aside, and the part after a comma also counts ("Goggles, Sniper Goggles" answers to "Sniper Goggles").
+
 ## tricky_questions.yaml
 
 A running list of rules questions that were hard to adjudicate at the table, each with a note on what makes it hard. It is not run by anything; it is the pool from which `pfrules-bench` cases are drawn once the sections an answer needs are known. Entries carry `question`, `note`, and an optional `benchmark_case` naming the matching case in `ranking_benchmark.yaml`. Add to it whenever a tricky question comes up.

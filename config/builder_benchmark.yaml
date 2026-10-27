@@ -1,0 +1,121 @@
+# Character-builder benchmark: goals and the options a survey must name.
+#
+# Written 2026-10-27 before any tuning of the options index or the builder
+# prompt, so the criteria can be tested on cases that did not motivate them
+# (see docs/character-builder-plan.md, section 3.6). Twenty goals across
+# archetype families, plus a race-first, a party-fit and a flavour-first ask.
+#
+# Fields:
+#   id       stable slug
+#   goal     the request as a player would make it
+#   expect   option titles a competent survey names. Matched against the
+#            options index by name (case, punctuation and ability tags aside),
+#            so each must be an indexed title; `pfrules-builder-bench --check`
+#            reports any that are not. These are the core of the build, not
+#            everything that could help.
+#   avoid    titles that look relevant by word but do not serve the goal; a
+#            survey that names one has followed a word, not the mechanics
+#   level    optional: the level the builds should reach
+#   notes    why the case is hard or what it tests
+#
+# Two runners read this file (see cli/CLAUDE.md):
+#   pfrules-builder-bench --mode recall   raw search_options recall, no LLM:
+#                                         the goal as one query, then one
+#                                         query per option kind
+#   pfrules-builder-bench --mode build    the builder's survey and builds,
+#                                         graded mechanically from the options
+#                                         it cited, plus a legality check of
+#                                         each build's feats
+
+goals:
+  - id: sniper
+    goal: "A PC who specializes in sniping: ranged attacks from stealth, staying hidden afterwards."
+    expect: [Expert Sniper, Stealthy Sniper, Sniping, Deadly Aim, Point-Blank Shot, Precise Shot, Sniper's Eye]
+    avoid: [Sniper Goggles]
+    notes: The goal word is in many option names; the mechanics (the -20 Stealth penalty, ranged sneak attack within 30 ft) are not.
+
+  - id: reach-fighter
+    goal: "A melee character who controls the battlefield with a reach weapon, punishing enemies who approach."
+    expect: [Combat Reflexes, Lunge, Stand Still, Polearm Master, Enlarge Person, Combat Patrol]
+    avoid: [Reach Spell]
+    notes: '"Reach" is also a metamagic feat that has nothing to do with weapons.'
+
+  - id: evocation-blaster
+    goal: "An arcane caster who deals as much area damage as possible with fire and lightning spells."
+    expect: [Fireball, Spell Focus, Empower Spell, Intensified Spell, Admixture School, Magical Lineage, Elemental Bloodline]
+    notes: Needs metamagic, a school or bloodline, and a trait.
+
+  - id: debuffer
+    goal: "A caster who shuts enemies down with save-or-suck spells and makes the saves hard to pass."
+    expect: [Persistent Spell, Spell Focus, Greater Spell Focus, Slow, Glitterdust, Evil Eye, Misfortune]
+    notes: Mixes metamagic, spells and witch hexes.
+
+  - id: summoner-conjurer
+    goal: "A character whose main contribution is summoning monsters to fight for the party."
+    expect: [Augment Summoning, Superior Summoning, Summon Monster I, Master Summoner, Spell Focus]
+
+  - id: skill-monkey
+    goal: "A skill monkey with as many skills and as high bonuses as possible."
+    expect: [Skill Focus, Inspiration, Versatile Performance, Skilled, Rogue's Edge]
+    notes: The answer spans class features, racial traits and feats.
+
+  - id: mounted-charger
+    goal: "A mounted lancer who charges on horseback for huge damage."
+    expect: [Mounted Combat, Ride-By Attack, Spirited Charge, Lance, Cavalier's Charge, Mounted Skirmisher]
+
+  - id: unarmed
+    goal: "A character who fights unarmed and hits as hard as an armed warrior."
+    expect: [Improved Unarmed Strike, Dragon Style, Feral Combat Training, Amulet of Mighty Fists, Brawler's Flurry]
+    avoid: [Unarmed Combat Training]
+
+  - id: grappler
+    goal: "A grappler who grabs enemies and keeps them pinned so they cannot act."
+    expect: [Improved Grapple, Greater Grapple, Rapid Grappler, Grabbing Style, Chokehold]
+
+  - id: party-face
+    goal: "The party's face: talks our way past fights, lies convincingly and gathers information."
+    expect: [Persuasive, Glib Lie, Honeyed Tongue, Charmer, Skill Focus]
+
+  - id: battle-healer
+    goal: "A healer who fights in melee and can heal without giving up their turn's attacks."
+    expect: [Lay on Hands, Fervor, Channel Smite, Selective Channeling, Quicken Spell]
+    notes: Swift-action healing (paladin lay on hands, warpriest fervor) is the mechanic, not more healing spells.
+
+  - id: two-weapon
+    goal: "A two-weapon fighter who makes as many attacks as possible each round."
+    expect: [Two-Weapon Fighting, Improved Two-Weapon Fighting, Double Slice, Two-Weapon Rend, Two-Weapon Defense]
+
+  - id: thrown-weapons
+    goal: "A warrior who fights with thrown weapons and never runs out of things to throw."
+    expect: [Quick Draw, Returning, Throw Anything, Startoss Style, Distance Thrower]
+
+  - id: dirty-tricks
+    goal: "A combatant who blinds, entangles and trips enemies with dirty tricks."
+    expect: [Improved Dirty Trick, Greater Dirty Trick, Quick Dirty Trick, Dirty Fighting]
+
+  - id: intimidate
+    goal: "Something that makes Intimidate matter in combat: demoralize every round and keep enemies shaken or worse."
+    expect: [Dazzling Display, Shatter Defenses, Intimidating Prowess, Cornugon Smash, Enforcer, Hurtful]
+
+  - id: gunslinger
+    goal: "A firearms specialist who reloads fast and shoots several times a round."
+    expect: [Rapid Reload, Deadly Aim, Musket Master, Amateur Gunslinger, Point-Blank Shot]
+
+  - id: animal-companion
+    goal: "A character whose animal companion does most of the fighting."
+    expect: [Boon Companion, Hunter, Animal Ally, Outflank, Nature Bond]
+
+  - id: halfling-race-first
+    goal: "I want to play a halfling. What options make the most of being a halfling in combat?"
+    expect: [Underfoot, Swift as Shadows, Warslinger, Halfling Slinger]
+    notes: Race-first ask; most answers are racial feats, traits and alternate racial traits.
+
+  - id: party-fit
+    goal: "Our party has a fighter, a wizard and a cleric. Build a character that covers traps, locks and scouting and still contributes in a fight."
+    expect: [Trapfinding, Sneak Attack, Trap Spotter, Evasion]
+    notes: The goal names gaps, not mechanics; class features are the answer.
+
+  - id: flavour-fire-rage
+    goal: "A character who fights with fire and fury: rage that sets their weapons and body ablaze."
+    expect: [Elemental Bloodline, Flaming, Bloodrage, Flame Blade]
+    notes: Flavour-first ask; the mechanics have to be inferred.

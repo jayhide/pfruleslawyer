@@ -5,6 +5,7 @@ import argparse
 import sys
 
 from pfruleslawyer.rag import answer_rules_question, format_citations, interactive_mode, Colors
+from pfruleslawyer.rag.builder import build_character, builder_interactive, format_build_answer
 from pfruleslawyer.rag.cite import cite_interactive, cite_rules, format_cite
 from pfruleslawyer.rag.lookup import format_lookup, lookup_interactive, lookup_rules
 from pfruleslawyer.search import DEFAULT_RERANKER
@@ -68,6 +69,16 @@ def main():
         help="Run the judge's research (with follow-up searches) but return verified verbatim quotations instead of a ruling"
     )
     parser.add_argument(
+        "--build",
+        action="store_true",
+        help="Character builder: survey the options for a goal (e.g. \"a PC who specializes in sniping\") and propose builds"
+    )
+    parser.add_argument(
+        "--level",
+        type=int,
+        help="With --build: the level the builds should reach (default 12, or what the goal says)"
+    )
+    parser.add_argument(
         "--extract",
         action="store_true",
         help="With --lookup: have Claude Haiku pick verbatim quotes for the top results (one small model call)"
@@ -76,7 +87,15 @@ def main():
     args = parser.parse_args()
 
     try:
-        if args.cite:
+        if args.build:
+            if args.question:
+                answer = build_character(args.question, model=args.model, verbose=args.verbose,
+                                         timing=args.timing, level=args.level)
+                from pfruleslawyer.search.options import OptionsIndex
+                print(format_build_answer(answer, OptionsIndex()), end="")
+            else:
+                builder_interactive(model=args.model, verbose=args.verbose, timing=args.timing)
+        elif args.cite:
             if args.question:
                 result = cite_rules(
                     args.question,

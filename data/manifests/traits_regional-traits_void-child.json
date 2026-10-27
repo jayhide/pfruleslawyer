@@ -1,0 +1,15 @@
+{
+  "file": "void-child.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/void-child/",
+  "source_name": "Trait: Void Child",
+  "sections": [
+    {
+      "id": "void_child",
+      "title": "Void Child",
+      "anchor_heading": "# Void Child",
+      "description": "The character trait or drawback Void Child: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

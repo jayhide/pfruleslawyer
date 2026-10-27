@@ -1,0 +1,15 @@
+{
+  "file": "merchant.md",
+  "source_path": "https://www.d20pfsrd.com/traits/social-traits/merchant/",
+  "source_name": "Trait: Merchant",
+  "sections": [
+    {
+      "id": "merchant",
+      "title": "Merchant",
+      "anchor_heading": "# Merchant",
+      "description": "The character trait or drawback Merchant: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

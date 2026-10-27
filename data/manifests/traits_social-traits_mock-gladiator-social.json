@@ -1,0 +1,15 @@
+{
+  "file": "mock-gladiator-social.md",
+  "source_path": "https://www.d20pfsrd.com/traits/social-traits/mock-gladiator-social/",
+  "source_name": "Trait: Mock Gladiator",
+  "sections": [
+    {
+      "id": "mock_gladiator_social",
+      "title": "Mock Gladiator",
+      "anchor_heading": "# Mock Gladiator",
+      "description": "The character trait or drawback Mock Gladiator: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

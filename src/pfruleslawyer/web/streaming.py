@@ -49,6 +49,24 @@ def get_store() -> RulesVectorStore:
     return _store
 
 
+_options = None
+
+
+def get_options():
+    """The process-wide character options index, loaded on first use.
+
+    Not warmed at startup: its embedder (bge-large, about 1.3GB with torch)
+    is only needed by builder requests.
+    """
+    global _options
+    if _options is None:
+        from pfruleslawyer.search.options import OptionsIndex
+        index = OptionsIndex(store=get_store())
+        index.warmup()
+        _options = index
+    return _options
+
+
 def log_initial_search(question: str, results: list[dict], verbose: bool = False) -> None:
     """Log initial search results to stderr (mirrors CLI output)."""
     print(f"{Colors.CYAN}[Initial search]{Colors.RESET} \"{question}\"", file=sys.stderr)

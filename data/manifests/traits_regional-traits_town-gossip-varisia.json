@@ -1,0 +1,15 @@
+{
+  "file": "town-gossip-varisia.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/town-gossip-varisia/",
+  "source_name": "Trait: Town Gossip",
+  "sections": [
+    {
+      "id": "town_gossip_varisia",
+      "title": "Town Gossip",
+      "anchor_heading": "# Town Gossip",
+      "description": "The character trait or drawback Town Gossip: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

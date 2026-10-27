@@ -1,0 +1,15 @@
+{
+  "file": "alien-tradition.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/alien-tradition/",
+  "source_name": "Trait: Alien Tradition",
+  "sections": [
+    {
+      "id": "alien_tradition",
+      "title": "Alien Tradition",
+      "anchor_heading": "# Alien Tradition",
+      "description": "The character trait or drawback Alien Tradition: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

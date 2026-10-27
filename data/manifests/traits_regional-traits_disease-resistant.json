@@ -1,0 +1,15 @@
+{
+  "file": "disease-resistant.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/disease-resistant/",
+  "source_name": "Trait: Disease Resistant",
+  "sections": [
+    {
+      "id": "disease_resistant",
+      "title": "Disease Resistant",
+      "anchor_heading": "# Disease Resistant",
+      "description": "The character trait or drawback Disease Resistant: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

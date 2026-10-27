@@ -1,0 +1,15 @@
+{
+  "file": "called.md",
+  "source_path": "https://www.d20pfsrd.com/traits/faith-traits/called/",
+  "source_name": "Trait: Called",
+  "sections": [
+    {
+      "id": "called",
+      "title": "Called",
+      "anchor_heading": "# Called",
+      "description": "The character trait or drawback Called: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

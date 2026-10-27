@@ -9,15 +9,17 @@ import type {
   Conversation,
   LookupResultInfo,
   CiteResponse,
+  BuildResponse,
   QueryMode,
 } from '../types';
 import { initialChatState } from '../types';
-import { streamQuestion, lookupQuestion, citeQuestion } from '../services/api';
+import { streamQuestion, lookupQuestion, citeQuestion, buildQuestion } from '../services/api';
 
 type ChatAction =
   | { type: 'START_STREAMING'; question: string; isFollowUp: boolean; mode: QueryMode }
   | { type: 'COMPLETE_LOOKUP'; results: LookupResultInfo[]; searchMs: number }
   | { type: 'COMPLETE_CITE'; response: CiteResponse }
+  | { type: 'COMPLETE_BUILD'; response: BuildResponse }
   | { type: 'APPEND_TEXT'; text: string }
   | { type: 'ADD_TOOL_CALL'; toolCall: ToolCallData }
   | { type: 'ADD_SOURCES'; sources: SourceInfo[] }
@@ -91,6 +93,24 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
         ...state,
         messages: [...state.messages, citeMessage],
         // The lawyer's research can be followed up on like a ruling
+        conversation: action.response.conversation ?? state.conversation,
+        isStreaming: false,
+      };
+    }
+
+    case 'COMPLETE_BUILD': {
+      const buildMessage: Message = {
+        id: generateId(),
+        role: 'assistant',
+        content: '',
+        timestamp: new Date(),
+        build: action.response,
+        sources: action.response.sources,
+      };
+      return {
+        ...state,
+        messages: [...state.messages, buildMessage],
+        // "Make it a halfling" revises the builds in the same conversation
         conversation: action.response.conversation ?? state.conversation,
         isStreaming: false,
       };
@@ -265,9 +285,12 @@ export function useStreamingQuestion() {
       abortControllerRef.current = new AbortController();
       dispatch({ type: 'START_STREAMING', question, isFollowUp, mode: settings.mode });
 
-      if (settings.mode === 'lookup' || settings.mode === 'cite') {
+      if (settings.mode === 'lookup' || settings.mode === 'cite' || settings.mode === 'build') {
         try {
-          if (settings.mode === 'cite') {
+          if (settings.mode === 'build') {
+            const response = await buildQuestion(question, settings, conversation, abortControllerRef.current.signal);
+            dispatch({ type: 'COMPLETE_BUILD', response });
+          } else if (settings.mode === 'cite') {
             const response = await citeQuestion(question, settings, conversation, abortControllerRef.current.signal);
             dispatch({ type: 'COMPLETE_CITE', response });
           } else {

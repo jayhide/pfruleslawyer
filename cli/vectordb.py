@@ -6,6 +6,7 @@ import argparse
 from dotenv import load_dotenv
 
 from pfruleslawyer.search import RulesVectorStore, DEFAULT_RERANKER
+from pfruleslawyer.search.options import OptionsIndex, format_row
 from pfruleslawyer.search.vector_store import build_index
 
 
@@ -18,6 +19,17 @@ def main():
         "--rebuild-indices", action="store_true",
         help="Rebuild only the lemmatized keyword/title indices (no re-embedding)"
     )
+    parser.add_argument(
+        "--build-options", action="store_true",
+        help="Rebuild only the character options index (the builder's search by effect text); --build also does this"
+    )
+    parser.add_argument(
+        "--options", type=str, metavar="QUERY",
+        help="Search the character options index by what an option does"
+    )
+    parser.add_argument("--kind", type=str, help="With --options: feat, spell, archetype, trait, item, class_option...")
+    parser.add_argument("--class", dest="classes", action="append", help="With --options: options this class can take (repeatable)")
+    parser.add_argument("--max-level", type=int, help="With --options: available by this character level")
     parser.add_argument("--query", "-q", type=str, help="Query to search for")
     parser.add_argument("--results", "-n", type=int, default=5, help="Number of results")
     parser.add_argument("--no-rerank", action="store_true", help="Disable cross-encoder reranking")
@@ -31,8 +43,13 @@ def main():
     args = parser.parse_args()
 
     if args.build:
-        build_index()
+        store = build_index()
+        print("\nBuilding character options index...")
+        print(f"Options: {OptionsIndex(store=store).build()}")
         print()
+    elif args.build_options:
+        print("Building character options index...")
+        print(f"Options: {OptionsIndex().build()}\n")
     elif args.rebuild_indices:
         store = RulesVectorStore()
         print("Rebuilding lemmatized indices...")
@@ -69,7 +86,15 @@ def main():
             print(f"   {result['description']}")
             print()
 
-    if not args.build and not args.rebuild_indices and not args.query:
+    if args.options:
+        index = OptionsIndex()
+        results = index.search(args.options, kind=args.kind, classes=args.classes,
+                               max_level=args.max_level, n=args.results)
+        print(f"Options for: {args.options}\n")
+        for i, rec in enumerate(results, 1):
+            print(format_row(rec, i) + f"\n   distance {rec['distance']:.3f}  {rec['url']}")
+
+    if not (args.build or args.build_options or args.rebuild_indices or args.query or args.options):
         # Default: show stats or build if needed
         store = RulesVectorStore()
         stats = store.get_stats()

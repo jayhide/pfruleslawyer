@@ -440,3 +440,43 @@ class TestRequestChecks:
         assert ServerLimits.from_env().max_body_bytes == 4096
         monkeypatch.delenv("PFRULES_MAX_BODY_BYTES")
         assert ServerLimits.from_env().max_body_bytes == 2_000_000
+
+
+class TestBuildEndpoint:
+    @pytest.fixture
+    def build_client(self, client_factory, monkeypatch):
+        from pfruleslawyer.rag.builder import BuildAnswer
+
+        calls = {}
+
+        def fake_build(question, **kwargs):
+            calls.update(kwargs, question=question)
+            conv = Conversation(messages=[{"role": "user", "content": question},
+                                          {"role": "assistant", "content": [{"type": "text", "text": "s"}]}],
+                                sources=[])
+            return BuildAnswer(text="**Expert Sniper** [S1]", sources=[], citations=[], conversation=conv,
+                               builds=[{"name": "Sniper", "class": "slayer", "levels": []}], cost_usd=0.2,
+                               tool_calls=9, tokens={"input": 50, "output": 4000, "cache_read": 9000, "cache_write": 3000})
+
+        monkeypatch.setattr(app_module, "build_character", fake_build)
+        monkeypatch.setattr(app_module, "get_options", lambda: "index")
+        monkeypatch.setattr(app_module, "check_build_legality",
+                            lambda b, index: {"name": b["name"], "problems": ["level 1: x needs y first"]})
+        client = client_factory(limits=ServerLimits(allowed_models=("sonnet",)))
+        client.calls = calls
+        return client
+
+    def test_build_returns_survey_builds_and_legality(self, build_client):
+        r = build_client.post("/api/build", json={"question": "a sniper", "level": 8})
+        assert r.status_code == 200
+        data = r.json()
+        assert data["survey"] == "**Expert Sniper** [S1]"
+        assert data["builds"][0]["name"] == "Sniper"
+        assert data["legality"] == [{"name": "Sniper", "problems": ["level 1: x needs y first"]}]
+        assert data["conversation"]["messages"][0]["content"] == "a sniper"
+        assert build_client.calls["level"] == 8 and build_client.calls["options"] == "index"
+        assert build_client.usage_log.summary(days=1)[0]["mode"] == "build"
+
+    def test_build_goes_through_the_judge_guardrails(self, build_client):
+        assert build_client.post("/api/build", json={"question": "q", "model": "opus"}).status_code == 400
+        assert build_client.post("/api/build", json={"question": "q", "level": 25}).status_code == 422

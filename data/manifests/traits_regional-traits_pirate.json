@@ -1,0 +1,15 @@
+{
+  "file": "pirate.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/pirate/",
+  "source_name": "Trait: Pirate",
+  "sections": [
+    {
+      "id": "pirate",
+      "title": "Pirate",
+      "anchor_heading": "# Pirate",
+      "description": "The character trait or drawback Pirate: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

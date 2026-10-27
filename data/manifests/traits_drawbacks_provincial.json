@@ -1,0 +1,15 @@
+{
+  "file": "provincial.md",
+  "source_path": "https://www.d20pfsrd.com/traits/drawbacks/provincial/",
+  "source_name": "Trait: Provincial",
+  "sections": [
+    {
+      "id": "provincial",
+      "title": "Provincial",
+      "anchor_heading": "# Provincial",
+      "description": "The character trait or drawback Provincial: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

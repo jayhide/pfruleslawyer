@@ -1,0 +1,15 @@
+{
+  "file": "suspicious.md",
+  "source_path": "https://www.d20pfsrd.com/traits/social-traits/suspicious/",
+  "source_name": "Trait: Suspicious",
+  "sections": [
+    {
+      "id": "suspicious",
+      "title": "Suspicious",
+      "anchor_heading": "# Suspicious",
+      "description": "The character trait or drawback Suspicious: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

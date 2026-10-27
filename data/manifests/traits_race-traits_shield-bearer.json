@@ -1,0 +1,15 @@
+{
+  "file": "shield-bearer.md",
+  "source_path": "https://www.d20pfsrd.com/traits/race-traits/shield-bearer/",
+  "source_name": "Trait: Shield Bearer",
+  "sections": [
+    {
+      "id": "shield_bearer",
+      "title": "Shield Bearer",
+      "anchor_heading": "# Shield Bearer",
+      "description": "The character trait or drawback Shield Bearer: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

@@ -103,6 +103,9 @@ category_weights:
   # Alternate racial traits - title-only like spells/feats
   Alternate Racial Traits: *title_only
 
+  # Character traits and drawbacks (Reactionary, Indomitable Faith...): one page each
+  Traits: *title_only
+
   # Monster statblocks - reached by the creature's name only (see monster mode)
   Monsters: *title_only
 
@@ -539,6 +542,25 @@ entries:
     first_party_only: true
     exclude_index_pages: true
 
+  # Character traits and drawbacks, one page per trait. The trait type is the
+  # folder (combat-traits, regional-traits, drawbacks...); the character
+  # builder reads it from the URL. Campaign traits are left out: each belongs
+  # to one Adventure Path and its text is written for that campaign's plot.
+  # The H1 parenthetical ("Sprint (Gnome)", "Blade of the Society (Rogue,
+  # Society)") is dropped from the title and kept as a second title key.
+  - pattern: https://www.d20pfsrd.com/traits/*
+    mode: template
+    category: Traits
+    name_prefix: Trait
+    depth: 2
+    strip_parenthetical: true
+    first_party_only: true
+    exclude_index_pages: true
+    exclude:
+      - https://www.d20pfsrd.com/traits/
+      - "*/traits/campaign-traits/*"
+      - "*/traits/tools/*"
+
   # Rods proper are the folder's direct children; the metamagic rods sit one
   # level down and get their own entry.
   - pattern: https://www.d20pfsrd.com/magic-items/rods/*
@@ -764,6 +786,26 @@ entries:
       - "*/templates/*"
       - "*/summoned-creature-*/"
 
+  # Dragon kinds (green dragon, gold dragon, sky dragon...): the page above the
+  # age-category statblocks, with base statistics, the full text of the kind's
+  # special abilities (Miasma, Woodland Stride...), its spell-like abilities by
+  # age and its variants (Jungle Dragon, Petrified Dragon). The monster entry
+  # above skips these pages because they carry BASE STATISTICS rather than a
+  # DEFENSE/OFFENSE/STATISTICS block. Embedded like the templates: the body
+  # answers the question. "(Chromatic) Green" -> "Green Dragon"; depth 1 keeps
+  # the age-category pages with the monster entry. The guardian dragon has no
+  # age categories and is a plain statblock, already indexed as a monster.
+  - pattern: https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/*
+    mode: template
+    category: Dragons
+    name_prefix: Dragon
+    depth: 1
+    first_party_only: true
+    strip_prefixes: ["(Chromatic)", "(Metallic)", "(Imperial)", "(Primal)"]
+    title_suffix: Dragon
+    exclude:
+      - https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/dragon-guardian/
+
   # Bestiary templates (vampire, lich, skeleton, half-dragon, the simple
   # templates...): rules pages, so they are embedded rather than title-only.
   # One section per page with the whole page as content; the title is the
@@ -786,26 +828,6 @@ entries:
   # feature in a paragraph; these are the option pages themselves. A page
   # whose H1 is a bare word ("Battle", "Cloud") gets a title_suffix so the
   # indexed title is "Battle Mystery", and alias_templates add the other
-  # Dragon kinds (green dragon, gold dragon, sky dragon...): the page above the
-  # age-category statblocks, with base statistics, the full text of the kind's
-  # special abilities (Miasma, Woodland Stride...), its spell-like abilities by
-  # age and its variants (Jungle Dragon, Petrified Dragon). The monster entry
-  # above skips these pages because they carry BASE STATISTICS rather than a
-  # DEFENSE/OFFENSE/STATISTICS block. Embedded like the templates: the body
-  # answers the question. "(Chromatic) Green" -> "Green Dragon"; depth 1 keeps
-  # the age-category pages with the monster entry. The guardian dragon has no
-  # age categories and is a plain statblock, already indexed as a monster.
-  - pattern: https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/*
-    mode: template
-    category: Dragons
-    name_prefix: Dragon
-    depth: 1
-    first_party_only: true
-    strip_prefixes: ["(Chromatic)", "(Metallic)", "(Imperial)", "(Primal)"]
-    title_suffix: Dragon
-    exclude:
-      - https://www.d20pfsrd.com/bestiary/monster-listings/dragons/dragon/dragon-guardian/
-
   # phrasings a question uses ("Battle Oracle"). See docs/content-coverage-audit.md.
   # ---------------------------------------------------------------------
 

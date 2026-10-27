@@ -1,0 +1,15 @@
+{
+  "file": "scrapper.md",
+  "source_path": "https://www.d20pfsrd.com/traits/race-traits/scrapper/",
+  "source_name": "Trait: Scrapper (Half-Orc)",
+  "sections": [
+    {
+      "id": "scrapper",
+      "title": "Scrapper",
+      "anchor_heading": "# Scrapper (Half-Orc)",
+      "description": "The character trait or drawback Scrapper: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "faithful-artist.md",
+  "source_path": "https://www.d20pfsrd.com/traits/religion-traits/faithful-artist/",
+  "source_name": "Trait: Divine Artist",
+  "sections": [
+    {
+      "id": "faithful_artist",
+      "title": "Divine Artist",
+      "anchor_heading": "# Divine Artist",
+      "description": "The character trait or drawback Divine Artist: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

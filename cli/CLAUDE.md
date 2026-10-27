@@ -11,6 +11,7 @@ Command-line interface entry points.
 - `db.py` - Database queries (`pfrules-db`)
 - `benchmark.py` - Ranking benchmark over hard queries (`pfrules-bench`)
 - `answer_benchmark.py` - Answer benchmark: the judge's rulings graded against accepted answers (`pfrules-answer-bench`)
+- `builder_benchmark.py` - Character-builder benchmark: options-index recall and the builder's surveys and builds, graded mechanically (`pfrules-builder-bench`)
 
 ## Commands
 
@@ -29,6 +30,9 @@ poetry run pfrules --lookup              # interactive lookup
 poetry run pfrules --lookup --extract "..."  # Claude Haiku picks verbatim quotes for the top results
 poetry run pfrules --cite "Can I cast a spell while grappled?"  # the judge's research as verified quotations, no ruling
 poetry run pfrules --cite                # interactive cite mode with follow-ups
+poetry run pfrules --build "a PC who specializes in sniping"  # character builder: option survey plus builds
+poetry run pfrules --build --level 8 "a halfling grappler"     # builds to level 8
+poetry run pfrules --build               # interactive builder: follow-ups revise the builds
 ```
 
 Interactive mode keeps a conversation: after a ruling, the prompt becomes `Follow-up:` and the next question is answered in context (the lawyer keeps its sources and searches for more as needed). Type `new` to start a fresh conversation.
@@ -37,6 +41,8 @@ Interactive mode keeps a conversation: after a ruling, the prompt becomes `Follo
 
 `--cite` runs the full judge loop (initial search plus the model's own `search_rules`/`follow_link` calls) but returns verbatim quotations instead of a ruling (see `src/pfruleslawyer/rag/CLAUDE.md`, "Cite mode"). Each quote is verified against the section text and dropped if it is not verbatim; the output lists sections in order of relevance, each quote under a short label of what it covers, with a deep link to the sub-heading it sits under. `--model` (`sonnet`, `opus`, `haiku`), `-n`, `--no-tools`, `--reranker` and `--timing` apply. Without a question it runs a REPL where further questions are follow-ups in the same conversation (`new` starts over). About 8-13s and $0.02-0.06 with Sonnet.
 
+`--build` runs the character builder (see `src/pfruleslawyer/rag/CLAUDE.md`, "Builder mode"): the model searches the options index by effect, reads every option it names, and prints a survey of options by kind with `[Sn]` citations, then up to three builds as level tables, each followed by the mechanical prerequisite check's findings (`! level 7: Master Sniper needs Rapid Shot first`), then the cited sources. `--model`, `--level`, `-v` and `--timing` apply. Without a goal it runs a REPL where further messages revise the answer ("make it a halfling", "take it to 20"). About 60-130s and $0.20-0.45 per goal with Sonnet (mean 85s and $0.30 on the builder benchmark).
+
 The answer cites rules inline as `[S2]` markers and is followed by a `Sources cited:` list with a d20pfsrd.com link per cited section (see `src/pfruleslawyer/rag/CLAUDE.md`).
 
 ### pfrules-vectordb
@@ -44,6 +50,8 @@ Manage the vector search index:
 ```bash
 poetry run pfrules-vectordb --build      # build/rebuild index
 poetry run pfrules-vectordb --rebuild-indices  # rebuild lemmatized indices only (after lemmatizer changes)
+poetry run pfrules-vectordb --build-options    # rebuild only the character options index (--build does both)
+poetry run pfrules-vectordb --options "reduce the stealth penalty for sniping" --kind feat --class slayer --max-level 6
 poetry run pfrules-vectordb -q "grapple" # query
 poetry run pfrules-vectordb -q "grapple" --reranker jev  # query with a specific reranker
 poetry run pfrules-vectordb              # show stats
@@ -105,6 +113,16 @@ poetry run pfrules-answer-bench --mode cite --workers 4 --save bench/cite.json  
 The grader returns `correct` (reaches the reference's main conclusion, contradicts nothing), `partial` (main conclusion right but a secondary point missed or contradicted, or hedging between answers) or `wrong`, with a one-line reason printed under every non-correct question. The score counts correct as 1 and partial as 0.5. The summary splits FAQ-backed questions (whose accepted answer rests on a Paizo FAQ; the FAQs are indexed, so a miss there is usually a retrieval failure) from rules-text questions, then by topic, and totals judge time and cost. `--save` writes the report, with every ruling, after each question so an interrupted run keeps what it did. `--workers` runs questions concurrently through one shared store and client. `--regrade report.json` re-grades the rulings saved in a report without asking the judge again, for a changed grader, grader prompt or reference answer (combine with `--id` to re-grade a few). A full Sonnet run is roughly 76 x 15-30s of judge time and $3-6. Judge options (`--model`, `-n`, `--reranker`, `--no-rerank`, `--no-tools`) are those of `pfrules`.
 
 `--mode cite` runs `cite_rules()` instead of the judge and grades the citations with `CITE_GRADER_SYSTEM`: the quotes are rendered in order with their section, label and `**key**` phrase (`render_citations()`), and the grader is asked whether a careful reader could reach the reference's main conclusion from the quotes alone (`correct`/`partial`/`wrong`, same scoring), whether the quote that decides the question is first (`ordering` good/poor) and whether the bold spans mark the decisive words (`emphasis` good/poor/none; `none` is forced when nothing is bolded). It also returns `missing`, the rules a reader would still need, printed under non-correct questions. The summary adds ordering and emphasis tallies, quotes per question and quotes dropped as not verbatim. The saved report keeps the rendered text as `ruling` (so `--regrade --mode cite` works) plus the structured `citations`, `missing`, `dropped`, `unparsed` and the titles of every section read (`sources`). A report records its `mode`; `--regrade` refuses a report from the other mode.
+
+### pfrules-builder-bench
+Measure the character builder on the goals in `config/builder_benchmark.yaml`:
+```bash
+poetry run pfrules-builder-bench --check                # every expected title is an indexed option
+poetry run pfrules-builder-bench                        # recall mode: raw options-index recall, no LLM (seconds)
+poetry run pfrules-builder-bench --mode build --workers 5 --save bench/builder.json  # the builder itself (~$6, ~7 min with 5 workers)
+poetry run pfrules-builder-bench --mode build --id sniper -v  # one goal, print the answer
+```
+`recall` runs `OptionsIndex.search()` with the goal as one query (top 40) and again once per option kind (top 15 each) and reports how many `expect` titles each reached, plus any `avoid` title in the single query's top 40. It measures the embedder and the facets; the builder decomposes the goal into mechanics first, so its own recall is higher. `build` runs `build_character()` per goal and grades it without a model call: survey recall is the share of `expect` titles among the sources the answer cites, `avoid` titles cited are listed, and each proposed build goes through `check_build_legality()`. The summary gives total recall, builds proposed, illegal feat placements, cost and mean seconds per goal; `--save` keeps every answer, its parsed builds and the titles of everything read.
 
 ### pfrules-db
 Query the HTML cache database:

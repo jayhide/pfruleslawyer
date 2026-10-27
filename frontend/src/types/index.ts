@@ -3,8 +3,9 @@ export type RerankerModel = 'ms-marco' | 'bge-large' | 'llm-haiku' | 'jev';
 // 'ruling' asks the lawyer for an answer; 'lookup' returns the matching
 // rules sections with snippets and no LLM; 'cite' has the lawyer research
 // the question (follow-up searches included) but return verbatim quotes
-// instead of a ruling.
-export type QueryMode = 'ruling' | 'lookup' | 'cite';
+// instead of a ruling; 'build' surveys the character options for a goal
+// and proposes builds.
+export type QueryMode = 'ruling' | 'lookup' | 'cite' | 'build';
 
 export type ModelName = 'sonnet' | 'opus' | 'haiku';
 
@@ -113,6 +114,46 @@ export interface CiteResponse {
   raw: string; // the lawyer's final message, for debugging
   sources: SourceInfo[]; // everything the lawyer read
   conversation?: Conversation | null;
+  elapsed_ms: number;
+}
+
+// Builder mode: one proposed build, as the builder's JSON block gives it.
+export interface BuildFeat {
+  name: string;
+  via?: string | null; // where a non-general feat comes from (bonus feat, talent...)
+  ignores_prereqs?: boolean;
+}
+
+export interface BuildLevel {
+  level: number;
+  feats?: (BuildFeat | string)[];
+  class_features?: string[];
+  choices?: string[];
+}
+
+export interface BuildInfo {
+  name?: string;
+  summary?: string;
+  race?: string | null;
+  alternate_racial_traits?: string[];
+  class?: string | null;
+  archetype?: string | null;
+  traits?: string[];
+  levels?: BuildLevel[];
+  items?: ({ name: string; when?: string } | string)[];
+  tradeoff?: string;
+}
+
+export interface BuildResponse {
+  question: string;
+  survey: string; // markdown with [Sn] markers
+  builds: BuildInfo[];
+  legality: { name: string; problems: string[] }[]; // same order as builds
+  builds_unparsed: boolean;
+  citations: SourceInfo[];
+  sources: SourceInfo[];
+  conversation?: Conversation | null;
+  tool_calls: number;
   elapsed_ms: number;
 }
 
@@ -236,6 +277,7 @@ export interface Message {
   lookup?: LookupResultInfo[]; // Lookup-mode results (content is empty)
   lookupMs?: number;
   cite?: CiteResponse; // Cite-mode results (content is empty)
+  build?: BuildResponse; // Builder-mode results (content is empty)
 }
 
 export interface ChatState {

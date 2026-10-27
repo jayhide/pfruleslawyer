@@ -2,6 +2,7 @@
 
 import re
 import sys
+from collections.abc import Callable
 from dataclasses import dataclass, field
 
 import anthropic
@@ -56,6 +57,9 @@ def summarize_cost(usages: list, model_id: str) -> str:
     if cost is None:
         return f"{parts} (no pricing for {model_id})"
     return f"${cost:.4f} ({parts})"
+
+# Searches and links the judge may make per question.
+MAX_TOOL_CALLS = 5
 
 SEARCH_TOOL = {
     "name": "search_rules",
@@ -594,6 +598,13 @@ def answer_rules_question(
     prompt_template: str = USER_PROMPT_TEMPLATE,
     followup_template: str = FOLLOWUP_PROMPT_TEMPLATE,
     client: anthropic.Anthropic | None = None,
+    extra_tools: list[dict] | None = None,
+    tool_handlers: dict[str, Callable[[dict, "SourceRegistry"], str]] | None = None,
+    max_tool_calls: int = MAX_TOOL_CALLS,
+    initial_search: bool = True,
+    max_tokens: int = 8192,
+    cache_prompt: bool = False,
+    limit_note: str | None = None,
 ) -> RulesAnswer:
     """Ask a question about Pathfinder rules using RAG.
 
@@ -616,6 +627,22 @@ def answer_rules_question(
             judge's instructions. Cite mode (`rag.cite`) runs the same loop
             with prompts that ask for quotations instead of a ruling.
         client: Anthropic client to use (tests pass a fake).
+        extra_tools, tool_handlers: More tools beside search_rules and
+            follow_link, and for each its handler, called with the tool
+            input and the source registry and returning the tool_result
+            text. Builder mode (`rag.builder`) adds its options tools here.
+        max_tool_calls: Tool calls allowed per question.
+        initial_search: Run the rules search for the question first. Without
+            it the first prompt is `prompt_template` with an empty context.
+        max_tokens: Output cap per model call.
+        cache_prompt: Mark the system prompt and the end of the history for
+            prompt caching, so each turn of a long tool loop re-reads the
+            earlier turns from cache.
+        limit_note: When set, every tool result batch ends with a line saying
+            how many tool calls are left, and the turn after the limit keeps
+            the tools (with ``tool_choice: none``, so the cached prefix holds)
+            and adds this note as an instruction to answer now. Without it the
+            final turn drops the tools, as rulings do.
 
     Returns:
         The answer text (with inline `[Sn]` markers), the sources it cites,
@@ -635,6 +662,9 @@ def answer_rules_question(
         print(f"{Colors.CYAN}[Follow-up]{Colors.RESET} \"{question}\" "
               f"{Colors.DIM}({len(conversation.sources)} sections already delivered){Colors.RESET}", file=sys.stderr)
         registry, messages = start_followup(conversation, question, template=followup_template)
+    elif not initial_search:
+        registry = SourceRegistry()
+        messages = [{"role": "user", "content": prompt_template.format(context="", question=question)}]
     else:
         # Initial search for relevant sections
         print(f"{Colors.CYAN}[Initial search]{Colors.RESET} \"{question}\"", file=sys.stderr)
@@ -674,7 +704,8 @@ def answer_rules_question(
     model_id = MODEL_IDS[model]
 
     # Agentic loop - allow model to issue additional searches
-    max_tool_calls = 5
+    tool_handlers = tool_handlers or {}
+    tools = [SEARCH_TOOL, FOLLOW_LINK_TOOL] + list(extra_tools or [])
     tool_calls = 0
     model_turn = 0
     usages = []
@@ -699,12 +730,17 @@ def answer_rules_question(
         # Call Claude (with or without tools)
         kwargs = {
             "model": model_id,
-            "max_tokens": 8192,
+            "max_tokens": max_tokens,
             "system": system_prompt,
             "messages": messages,
         }
         if use_tools:
-            kwargs["tools"] = [SEARCH_TOOL, FOLLOW_LINK_TOOL]
+            kwargs["tools"] = tools
+        elif limit_note is not None:
+            kwargs["tools"] = tools
+            kwargs["tool_choice"] = {"type": "none"}
+        if cache_prompt:
+            kwargs["system"], kwargs["messages"] = cache_marked(system_prompt, messages)
 
         model_turn += 1
         with optional_timing(ctx, f"Model call {model_turn}"):
@@ -736,7 +772,11 @@ def answer_rules_question(
             # for a follow-up) and give the judge one last turn, without
             # tools, to answer from what it already has.
             messages.append({"role": "assistant", "content": content_to_dicts(response.content)})
-            messages.append({"role": "user", "content": tool_limit_results(tool_uses)})
+            closing = tool_limit_results(tool_uses)
+            if limit_note is not None:
+                # Sonnet answered a bare tool-less turn with only a thinking block
+                closing.append({"type": "text", "text": limit_note})
+            messages.append({"role": "user", "content": closing})
             use_tools = False
             continue
 
@@ -763,6 +803,21 @@ def answer_rules_question(
                     "tool_use_id": tool_use.id,
                     "content": search_results
                 })
+
+            elif tool_use.name in tool_handlers:
+                tool_calls += 1
+                print(f"{Colors.CYAN}[{tool_use.name} {tool_calls}]{Colors.RESET} "
+                      f"{Colors.DIM}{tool_use.input}{Colors.RESET}", file=sys.stderr)
+                with optional_timing(ctx, f"Tool: {tool_use.name}"):
+                    try:
+                        content = tool_handlers[tool_use.name](tool_use.input, registry)
+                        is_error = False
+                    except Exception as e:  # a bad argument should not end the answer
+                        content, is_error = f"Error: {e}", True
+                result_block = {"type": "tool_result", "tool_use_id": tool_use.id, "content": content}
+                if is_error:
+                    result_block["is_error"] = True
+                tool_results.append(result_block)
 
             elif tool_use.name == "follow_link":
                 url = tool_use.input.get("url", "")
@@ -797,10 +852,43 @@ def answer_rules_question(
                     "content": content
                 })
 
+            else:
+                # Every tool_use needs a tool_result or the next request is rejected
+                tool_results.append({"type": "tool_result", "tool_use_id": tool_use.id, "is_error": True,
+                                     "content": f"Unknown tool {tool_use.name}."})
+
+        if limit_note is not None and tool_results:
+            left = max(max_tool_calls - tool_calls, 0)
+            tool_results.append({"type": "text", "text": f"[{left} tool call(s) left for this request]"})
+
         # Add assistant response and tool results to messages (as plain dicts,
         # so the conversation handed back is JSON-serializable)
         messages.append({"role": "assistant", "content": content_to_dicts(response.content)})
         messages.append({"role": "user", "content": tool_results})
+
+
+def cache_marked(system_prompt: str, messages: list[dict]) -> tuple[list[dict], list[dict]]:
+    """System prompt and history with prompt-cache breakpoints, for one request.
+
+    Marks the system prompt and the last block of the last message. The
+    stored history is not changed (a marker left in it would pile up past
+    the four-breakpoint limit), so the last message and its block are copied.
+    """
+    system = [{"type": "text", "text": system_prompt, "cache_control": {"type": "ephemeral"}}]
+    if not messages:
+        return system, messages
+    last = dict(messages[-1])
+    content = last["content"]
+    if isinstance(content, str):
+        content = [{"type": "text", "text": content}]
+    content = [dict(b) for b in content]
+    for block in reversed(content):
+        # thinking blocks cannot carry a breakpoint
+        if block.get("type") not in ("thinking", "redacted_thinking"):
+            block["cache_control"] = {"type": "ephemeral"}
+            break
+    last["content"] = content
+    return system, messages[:-1] + [last]
 
 
 def format_citations(citations: list[dict]) -> str:

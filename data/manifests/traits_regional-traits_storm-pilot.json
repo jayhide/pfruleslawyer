@@ -1,0 +1,15 @@
+{
+  "file": "storm-pilot.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/storm-pilot/",
+  "source_name": "Trait: Storm Pilot",
+  "sections": [
+    {
+      "id": "storm_pilot",
+      "title": "Storm Pilot",
+      "anchor_heading": "# Storm Pilot",
+      "description": "The character trait or drawback Storm Pilot: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

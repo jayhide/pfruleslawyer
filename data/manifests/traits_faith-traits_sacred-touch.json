@@ -1,0 +1,15 @@
+{
+  "file": "sacred-touch.md",
+  "source_path": "https://www.d20pfsrd.com/traits/faith-traits/sacred-touch/",
+  "source_name": "Trait: Sacred Touch",
+  "sections": [
+    {
+      "id": "sacred_touch",
+      "title": "Sacred Touch",
+      "anchor_heading": "# Sacred Touch",
+      "description": "The character trait or drawback Sacred Touch: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

@@ -95,7 +95,7 @@ Lives under `/alternative-rule-systems/paizo-rules-systems/occult-adventures/`, 
 
 | Area | Pages | Status |
 |---|---|---|
-| Traits (APG, Ultimate Campaign and later; drawbacks) | ~1,500 | open |
+| Traits (APG, Ultimate Campaign and later; drawbacks) | 1,328 indexed | done 2026-10-27: title-only `Traits` category (combat, faith, magic, social, race, regional, religion, equipment, family, mount, exemplar traits and drawbacks), `first_party_only`; the 114 campaign traits are left out (each belongs to one Adventure Path) |
 | ARG racial archetypes under the core race pages | 27 | open |
 | "More races" (android, kasatha, gathlain, ghoran, wyrwood, centaur and others) | 53 | open |
 | Retraining, young characters | 2 | open |

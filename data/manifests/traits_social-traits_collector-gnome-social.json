@@ -1,0 +1,15 @@
+{
+  "file": "collector-gnome-social.md",
+  "source_path": "https://www.d20pfsrd.com/traits/social-traits/collector-gnome-social/",
+  "source_name": "Trait: Collector (Gnome)",
+  "sections": [
+    {
+      "id": "collector_gnome_social",
+      "title": "Collector",
+      "anchor_heading": "# Collector (Gnome)",
+      "description": "The character trait or drawback Collector: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

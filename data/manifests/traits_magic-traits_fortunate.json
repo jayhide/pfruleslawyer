@@ -1,0 +1,15 @@
+{
+  "file": "fortunate.md",
+  "source_path": "https://www.d20pfsrd.com/traits/magic-traits/fortunate/",
+  "source_name": "Trait: Fortunate",
+  "sections": [
+    {
+      "id": "fortunate",
+      "title": "Fortunate",
+      "anchor_heading": "# Fortunate",
+      "description": "The character trait or drawback Fortunate: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

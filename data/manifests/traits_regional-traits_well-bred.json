@@ -1,0 +1,15 @@
+{
+  "file": "well-bred.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/well-bred/",
+  "source_name": "Trait: Well Bred",
+  "sections": [
+    {
+      "id": "well_bred",
+      "title": "Well Bred",
+      "anchor_heading": "# Well Bred",
+      "description": "The character trait or drawback Well Bred: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

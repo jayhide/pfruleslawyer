@@ -1,0 +1,15 @@
+{
+  "file": "cypher-resistance-riddleport.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/cypher-resistance-riddleport/",
+  "source_name": "Trait: Cypher Resistance",
+  "sections": [
+    {
+      "id": "cypher_resistance_riddleport",
+      "title": "Cypher Resistance",
+      "anchor_heading": "# Cypher Resistance",
+      "description": "The character trait or drawback Cypher Resistance: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

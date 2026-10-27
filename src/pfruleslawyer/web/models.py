@@ -185,6 +185,43 @@ class CiteResponse(BaseModel):
     elapsed_ms: int = 0
 
 
+class BuildRequest(BaseModel):
+    """Request body for builder mode: a character goal, surveyed and built."""
+
+    question: str = Field(..., min_length=1, max_length=MAX_QUESTION_CHARS,
+                          description="The character goal, or a follow-up that revises the builds")
+    conversation: ConversationState | None = Field(
+        default=None, description="Conversation from a previous build response; makes this a follow-up"
+    )
+    level: int | None = Field(default=None, ge=1, le=20, description="Level the builds should reach (default 12)")
+    model: Literal["sonnet", "opus", "haiku"] = Field(default="sonnet", description="Claude model to use")
+    verbose: bool = Field(default=False, description="Print verbose debug output to server logs")
+
+
+class BuildLegality(BaseModel):
+    """Problems the mechanical check found in one build's feats."""
+
+    name: str
+    problems: list[str] = Field(default_factory=list)
+
+
+class BuildResponse(BaseModel):
+    """The option survey (markdown with [Sn] markers) and the proposed builds."""
+
+    question: str
+    survey: str = Field(..., description="Markdown survey of the options by kind, citing sources as [Sn]")
+    builds: list[dict] = Field(default_factory=list, description="Proposed builds: race, class, levels 1..N, items, tradeoff")
+    legality: list[BuildLegality] = Field(default_factory=list, description="Feat legality check per build, same order")
+    builds_unparsed: bool = Field(default=False, description="The model's answer held no builds block")
+    citations: list[SourceRef] = Field(default_factory=list, description="Sources the survey cites, in citation order")
+    sources: list[SourceRef] = Field(default_factory=list, description="Every source read")
+    conversation: ConversationState | None = Field(
+        default=None, description="Pass back with the next message to revise the builds"
+    )
+    tool_calls: int = 0
+    elapsed_ms: int = 0
+
+
 class HealthResponse(BaseModel):
     """Response for health check endpoint."""
 

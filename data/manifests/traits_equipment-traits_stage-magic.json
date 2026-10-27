@@ -1,0 +1,15 @@
+{
+  "file": "stage-magic.md",
+  "source_path": "https://www.d20pfsrd.com/traits/equipment-traits/stage-magic/",
+  "source_name": "Trait: Stage Magic",
+  "sections": [
+    {
+      "id": "stage_magic",
+      "title": "Stage Magic",
+      "anchor_heading": "# Stage Magic",
+      "description": "The character trait or drawback Stage Magic: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

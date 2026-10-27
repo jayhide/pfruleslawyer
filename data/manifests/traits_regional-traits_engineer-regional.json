@@ -1,0 +1,15 @@
+{
+  "file": "engineer-regional.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/engineer-regional/",
+  "source_name": "Trait: Engineer (Regional)",
+  "sections": [
+    {
+      "id": "engineer_regional",
+      "title": "Engineer",
+      "anchor_heading": "# Engineer (Regional)",
+      "description": "The character trait or drawback Engineer: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

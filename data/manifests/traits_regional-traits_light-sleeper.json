@@ -1,0 +1,15 @@
+{
+  "file": "light-sleeper.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/light-sleeper/",
+  "source_name": "Trait: Light Sleeper",
+  "sections": [
+    {
+      "id": "light_sleeper",
+      "title": "Light Sleeper",
+      "anchor_heading": "# Light Sleeper",
+      "description": "The character trait or drawback Light Sleeper: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

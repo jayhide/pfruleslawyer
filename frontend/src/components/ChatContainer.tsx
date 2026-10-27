@@ -4,6 +4,7 @@ import { UserMessage } from './UserMessage';
 import { AssistantMessage } from './AssistantMessage';
 import { LookupResults } from './LookupResults';
 import { CiteResults } from './CiteResults';
+import { BuildResults } from './BuildResults';
 
 interface ChatContainerProps {
   state: ChatState;
@@ -66,6 +67,8 @@ export function ChatContainer({ state, showReasoning, showTranscript }: ChatCont
               <LookupResults key={message.id} results={message.lookup} searchMs={message.lookupMs} />
             ) : message.cite ? (
               <CiteResults key={message.id} response={message.cite} />
+            ) : message.build ? (
+              <BuildResults key={message.id} response={message.build} />
             ) : (
               <AssistantMessage
                 key={message.id}
@@ -93,6 +96,15 @@ export function ChatContainer({ state, showReasoning, showTranscript }: ChatCont
             <div className="flex justify-start mb-4">
               <div className="text-sm text-gray-500 animate-pulse">
                 Searching and reading the rules… this takes about ten seconds.
+              </div>
+            </div>
+          )}
+
+          {/* Build in flight: the builder browses and reads options */}
+          {state.isStreaming && state.currentMode === 'build' && (
+            <div className="flex justify-start mb-4">
+              <div className="text-sm text-gray-500 animate-pulse">
+                Browsing feats, archetypes, traits, spells and items… this takes one to two minutes.
               </div>
             </div>
           )}

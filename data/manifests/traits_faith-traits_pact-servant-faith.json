@@ -1,0 +1,15 @@
+{
+  "file": "pact-servant-faith.md",
+  "source_path": "https://www.d20pfsrd.com/traits/faith-traits/pact-servant-faith/",
+  "source_name": "Trait: Pact Servant",
+  "sections": [
+    {
+      "id": "pact_servant_faith",
+      "title": "Pact Servant",
+      "anchor_heading": "# Pact Servant",
+      "description": "The character trait or drawback Pact Servant: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

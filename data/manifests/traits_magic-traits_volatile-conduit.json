@@ -1,0 +1,15 @@
+{
+  "file": "volatile-conduit.md",
+  "source_path": "https://www.d20pfsrd.com/traits/magic-traits/volatile-conduit/",
+  "source_name": "Trait: Volatile Conduit",
+  "sections": [
+    {
+      "id": "volatile_conduit",
+      "title": "Volatile Conduit",
+      "anchor_heading": "# Volatile Conduit",
+      "description": "The character trait or drawback Volatile Conduit: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

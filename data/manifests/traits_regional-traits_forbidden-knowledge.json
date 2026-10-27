@@ -1,0 +1,15 @@
+{
+  "file": "forbidden-knowledge.md",
+  "source_path": "https://www.d20pfsrd.com/traits/regional-traits/forbidden-knowledge/",
+  "source_name": "Trait: Forbidden Knowledge",
+  "sections": [
+    {
+      "id": "forbidden_knowledge",
+      "title": "Forbidden Knowledge",
+      "anchor_heading": "# Forbidden Knowledge",
+      "description": "The character trait or drawback Forbidden Knowledge: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

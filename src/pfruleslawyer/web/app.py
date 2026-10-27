@@ -13,6 +13,7 @@ from fastapi.staticfiles import StaticFiles
 from sse_starlette.sse import EventSourceResponse
 
 from pfruleslawyer.rag import Conversation, answer_rules_question
+from pfruleslawyer.rag.builder import build_character, check_build_legality
 from pfruleslawyer.rag.cite import cite_rules
 from pfruleslawyer.rag.lookup import lookup_rules
 from pfruleslawyer.search import RulesVectorStore
@@ -24,6 +25,8 @@ from pfruleslawyer.web.limits import Guardrails, ServerLimits
 from pfruleslawyer.web.models import (
     AskRequest,
     AskResponse,
+    BuildRequest,
+    BuildResponse,
     CiteRequest,
     CiteResponse,
     ConversationState,
@@ -33,7 +36,7 @@ from pfruleslawyer.web.models import (
     MeResponse,
     StatsResponse,
 )
-from pfruleslawyer.web.streaming import get_store, stream_rules_question
+from pfruleslawyer.web.streaming import get_options, get_store, stream_rules_question
 from pfruleslawyer.web.usage import UsageLog, UsageRecord
 
 logger = logging.getLogger(__name__)
@@ -311,6 +314,62 @@ def register_routes(app: FastAPI) -> None:
                 messages=result.conversation.messages,
                 sources=result.conversation.sources,
             ) if result.conversation else None,
+            elapsed_ms=round((time.perf_counter() - start) * 1000),
+        )
+
+    @app.post("/api/build", response_model=BuildResponse)
+    async def build(request: Request, body: BuildRequest) -> BuildResponse:
+        """Survey the character options for a goal and propose builds.
+
+        The model browses the options index by effect, reads every option it
+        names, and returns a cited survey plus up to three builds; each
+        build's feats are then checked mechanically. A follow-up
+        (`conversation` set) revises the answer. 60-130s and $0.20-0.45 with
+        Sonnet, so it runs under the judge slots and budget like a ruling.
+        """
+        await admit_judge_request(request, body.model, body.conversation)
+        rails = guardrails_of(request)
+        loop = asyncio.get_event_loop()
+        start = time.perf_counter()
+        result = None
+        status = 200
+        try:
+            async with judge_slots(request):
+                index = await loop.run_in_executor(None, get_options)
+                result = await loop.run_in_executor(
+                    None,
+                    lambda: build_character(
+                        body.question,
+                        model=body.model,
+                        verbose=rails.verbose(body.verbose),
+                        store=get_store(),
+                        options=index,
+                        conversation=to_conversation(body.conversation),
+                        level=body.level,
+                    ),
+                )
+                legality = [check_build_legality(b, index) for b in result.builds]
+        except Exception:
+            status = 500
+            raise
+        finally:
+            record_usage(request, "build", body.model, start,
+                         tokens=result.tokens if result else None,
+                         cost_usd=result.cost_usd if result else None,
+                         status=status, question=body.question, followup=body.conversation is not None)
+        return BuildResponse(
+            question=body.question,
+            survey=result.text,
+            builds=result.builds,
+            legality=legality,
+            builds_unparsed=result.builds_unparsed,
+            citations=result.citations,
+            sources=result.sources,
+            conversation=ConversationState(
+                messages=result.conversation.messages,
+                sources=result.conversation.sources,
+            ) if result.conversation else None,
+            tool_calls=result.tool_calls,
             elapsed_ms=round((time.perf_counter() - start) * 1000),
         )
 

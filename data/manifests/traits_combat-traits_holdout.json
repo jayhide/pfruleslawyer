@@ -1,0 +1,15 @@
+{
+  "file": "holdout.md",
+  "source_path": "https://www.d20pfsrd.com/traits/combat-traits/holdout/",
+  "source_name": "Trait: Holdout",
+  "sections": [
+    {
+      "id": "holdout",
+      "title": "Holdout",
+      "anchor_heading": "# Holdout",
+      "description": "The character trait or drawback Holdout: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "blessed.md",
+  "source_path": "https://www.d20pfsrd.com/traits/faith-traits/blessed/",
+  "source_name": "Trait: Blessed",
+  "sections": [
+    {
+      "id": "blessed",
+      "title": "Blessed",
+      "anchor_heading": "# Blessed",
+      "description": "The character trait or drawback Blessed: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

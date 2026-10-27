@@ -1,0 +1,15 @@
+{
+  "file": "alert.md",
+  "source_path": "https://www.d20pfsrd.com/traits/combat-traits/alert/",
+  "source_name": "Trait: Alert",
+  "sections": [
+    {
+      "id": "alert",
+      "title": "Alert",
+      "anchor_heading": "# Alert",
+      "description": "The character trait or drawback Alert: its benefit (or drawback) and any requirement.",
+      "keywords": []
+    }
+  ],
+  "category": "Traits"
+}

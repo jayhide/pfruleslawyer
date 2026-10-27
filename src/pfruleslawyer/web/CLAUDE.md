@@ -23,7 +23,7 @@ The server is built by `create_app(limits, verifier, usage_log)`; the module-lev
 
 **Static files.** `serve_spa` serves a file from `data/static/` only when its resolved path stays under that directory; otherwise it serves `index.html` for client-side routes. Without the check `//etc/passwd` and `/../../.env` were served (pathlib drops the left side of a join for an absolute right side and does not collapse `..`). `tests/unit/test_web_guardrails.py` calls the ASGI app directly with those raw paths, since HTTP clients normalise them away.
 
-**Usage log (`usage.py`).** Every judge and lookup request is appended to `requests` in the SQLite file `PFRULES_USAGE_DB` (default `data/usage.db`): timestamp, user, mode (`ruling`, `cite`, `lookup`), model, token counts, `cost_usd`, elapsed ms, status, question length, follow-up flag. Token counts come from `RulesAnswer.tokens` / `CiteResult.tokens` and, for the stream, the `usage` field of the `done`/`error` event. A refused request (400/413/429) is not logged; a failed one is logged with status 500. `UsageLog.spent_today()` feeds the daily budget and `pfrules-server --usage [DAYS]` prints `summary()` by user and mode. Lookups log a zero cost (the optional Haiku quote tier is about a tenth of a cent).
+**Usage log (`usage.py`).** Every judge and lookup request is appended to `requests` in the SQLite file `PFRULES_USAGE_DB` (default `data/usage.db`): timestamp, user, mode (`ruling`, `cite`, `lookup`, `build`), model, token counts, `cost_usd`, elapsed ms, status, question length, follow-up flag. Token counts come from `RulesAnswer.tokens` / `CiteResult.tokens` and, for the stream, the `usage` field of the `done`/`error` event. A refused request (400/413/429) is not logged; a failed one is logged with status 500. `UsageLog.spent_today()` feeds the daily budget and `pfrules-server --usage [DAYS]` prints `summary()` by user and mode. Lookups log a zero cost (the optional Haiku quote tier is about a tenth of a cent).
 
 ## Shared vector store
 
@@ -47,6 +47,7 @@ Then access the web UI at `http://localhost:8000/`.
 | POST | `/api/ask/sync` | Ask question (JSON response) |
 | POST | `/api/lookup` | Look up the rules: ranked sections with snippets, no ruling (JSON) |
 | POST | `/api/cite` | The judge's research as verified verbatim quotations, no ruling (JSON) |
+| POST | `/api/build` | Character builder: option survey with citations plus proposed builds and their legality check (JSON) |
 | GET | `/api/health` | Health check |
 | GET | `/api/me` | Signed-in user (null when auth is off), `auth_enabled`, `allowed_models` |
 | GET | `/api/stats` | Vector store statistics |
@@ -162,6 +163,10 @@ curl -X POST http://localhost:8000/api/ask/sync \
 ## Cite
 
 `POST /api/cite` takes `question`, an optional `conversation` (from a previous cite response, making this a follow-up), `n_results`, `model` (`sonnet`, `opus`, `haiku`), `rerank`, `use_tools`, `reranker_model` and `verbose`. It runs `rag.cite.cite_rules()` in the executor (see `rag/CLAUDE.md`, "Cite mode"): the full judge loop with follow-up searches, returning `citations` (source records with `quotes: [{text, about, heading, url}]`, most relevant first), `missing` (what the model could not find), `dropped` (quotes rejected as not verbatim), `unparsed`/`raw` (the final message held no citations), `sources`, the `conversation` to pass back, and `elapsed_ms`. Plain JSON, not streamed: the result is structured, and the model's reasoning text is not shown. Takes 8-13s with Sonnet. The frontend's Cite mode calls it (see `frontend/CLAUDE.md`, "Cite mode").
+
+## Build
+
+`POST /api/build` takes `question` (the character goal, or a follow-up that revises the answer), an optional `conversation` from a previous build response, `level` (1-20, the level the builds should reach; default 12), `model` and `verbose`. It runs `rag.builder.build_character()` in the executor under the judge slots, with the same model allowlist, conversation caps, rate limit and daily budget as `/api/cite` (it is the most expensive request: 60-130s and $0.20-0.45 with Sonnet, about $0.30 on average). It returns `survey` (markdown with `[Sn]` markers), `builds` (the builder's JSON builds: name, summary, race, class, archetype, traits, `levels` with feats, items, tradeoff), `legality` (one `{name, problems}` per build from `check_build_legality()`), `builds_unparsed`, `citations`, `sources`, the `conversation` to pass back, `tool_calls` and `elapsed_ms`. Usage is logged with mode `build`. The options index (`streaming.get_options()`) is loaded on the first build request, not at startup: its embedder costs about 1.3GB and a few seconds, which a server that never gets a build request should not pay.
 
 ## Lookup
 
