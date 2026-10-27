@@ -3,3 +3,5 @@ __pycache__/
 data/vectordb/
 scraper/html_cache.db
 data/usage.db
+bench/
+/html_cache.db
