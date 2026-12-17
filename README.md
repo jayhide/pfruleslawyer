@@ -94,6 +94,10 @@ poetry run pfrules-answer-bench --limit 5   # grade rulings against accepted ans
 
 Most directories have a `CLAUDE.md` with detailed documentation. Start with the [root one](CLAUDE.md), or [cli/CLAUDE.md](cli/CLAUDE.md) for every command and option.
 
+## AI disclosure
+
+This project is developed with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding agent, which is used to write code, tests and documentation, including this README. Commits made with it carry a `Co-Authored-By: Claude` line.
+
 ## License
 
 Private/Internal Use
