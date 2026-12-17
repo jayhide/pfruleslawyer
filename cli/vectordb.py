@@ -24,6 +24,10 @@ def main():
         help="Rebuild only the character options index (the builder's search by effect text); --build also does this"
     )
     parser.add_argument(
+        "--rebuild-option-records", action="store_true",
+        help="Rewrite options.json (row summaries, prerequisites, feat graph) from the sections without re-embedding"
+    )
+    parser.add_argument(
         "--options", type=str, metavar="QUERY",
         help="Search the character options index by what an option does"
     )
@@ -50,6 +54,12 @@ def main():
     elif args.build_options:
         print("Building character options index...")
         print(f"Options: {OptionsIndex().build()}\n")
+    elif args.rebuild_option_records:
+        print("Rewriting options.json (summaries, prerequisites, feat graph) without re-embedding...")
+        try:
+            print(f"Options: {OptionsIndex().rebuild_records()}\n")
+        except RuntimeError as e:
+            raise SystemExit(f"options.json not rewritten: {e}")
     elif args.rebuild_indices:
         store = RulesVectorStore()
         print("Rebuilding lemmatized indices...")
@@ -94,7 +104,7 @@ def main():
         for i, rec in enumerate(results, 1):
             print(format_row(rec, i) + f"\n   distance {rec['distance']:.3f}  {rec['url']}")
 
-    if not (args.build or args.build_options or args.rebuild_indices or args.query or args.options):
+    if not (args.build or args.build_options or args.rebuild_option_records or args.rebuild_indices or args.query or args.options):
         # Default: show stats or build if needed
         store = RulesVectorStore()
         stats = store.get_stats()

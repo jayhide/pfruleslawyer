@@ -147,7 +147,8 @@ def to_conversation(state: ConversationState | None) -> Conversation | None:
     )
 
 
-async def admit_judge_request(request: Request, model: str, conversation: ConversationState | None) -> None:
+async def admit_judge_request(request: Request, model: str, conversation: ConversationState | None,
+                              max_conversation_chars: int | None = None) -> None:
     """Checks every ruling or cite request passes before any model call.
 
     Raises an HTTPException: 400 for a model this server does not offer, 413
@@ -156,7 +157,7 @@ async def admit_judge_request(request: Request, model: str, conversation: Conver
     """
     rails = guardrails_of(request)
     rails.check_model(model)
-    rails.check_conversation(conversation)
+    rails.check_conversation(conversation, max_conversation_chars)
     if rails.limits.daily_budget_usd > 0:
         loop = asyncio.get_event_loop()
         spent = await loop.run_in_executor(None, usage_log_of(request).spent_today)
@@ -343,8 +344,9 @@ def register_routes(app: FastAPI) -> None:
         (`conversation` set) revises the answer. 60-130s and $0.20-0.45 with
         Sonnet, so it runs under the judge slots and budget like a ruling.
         """
-        await admit_judge_request(request, body.model, body.conversation)
         rails = guardrails_of(request)
+        await admit_judge_request(request, body.model, body.conversation,
+                                  max_conversation_chars=rails.limits.max_build_conversation_chars)
         loop = asyncio.get_event_loop()
         start = time.perf_counter()
         result = None

@@ -1,5 +1,9 @@
 """Unit tests for the character options index: facets, filters, feat graph (no index needed)."""
 
+import json
+
+import pytest
+
 from pfruleslawyer.search.option_facets import (
     archetype_class,
     effect_text,
@@ -12,6 +16,7 @@ from pfruleslawyer.search.option_facets import (
     spell_unlock_level,
 )
 from pfruleslawyer.search.options import (
+    OptionsIndex,
     build_feat_graph,
     class_variants,
     format_row,
@@ -73,7 +78,38 @@ class TestFacets:
         assert rec.prerequisites == "Stealth 3 ranks."
         assert "reduce the penalty" in rec.effect and "Prerequisite" not in rec.effect
         assert "https://" not in rec.effect
-        assert rec.summary == "Your quick ranged attacks make you difficult to locate."
+        # the row leads with the Benefit, not the flavor line
+        assert rec.summary == "You reduce the penalty on your Stealth checks to stay hidden while sniping by 10."
+
+    def test_summary_keeps_a_second_sentence_after_a_short_lead(self):
+        content = ("# Weapon Focus (Combat)\n\nChoose one type of weapon.\n\n**Prerequisites**: Proficiency with "
+                   "selected weapon, base attack bonus +1.\n\n**Benefit**: Choose one type of weapon. You gain a +1 "
+                   "bonus on all attack rolls you make using the selected weapon. That is all.\n")
+        rec = option_record("u::wf", section("Weapon Focus", "Feats", content,
+                                             url="https://www.d20pfsrd.com/feats/combat-feats/weapon-focus-combat/"))
+        assert rec.summary == ("Choose one type of weapon. You gain a +1 bonus on all attack rolls you make using "
+                               "the selected weapon.")
+
+    def test_item_summary_skips_the_placement_restriction(self):
+        content = ("# Advancing\n\n**Price** +2 bonus; **Aura** faint transmutation; **CL** 5th\n\nDESCRIPTION\n\n"
+                   "This ability can only be placed on melee weapons. Once per round, when the wielder damages a "
+                   "creature in melee with an advancing weapon, she can take a 5-foot step as a swift action.\n\n"
+                   "CONSTRUCTION REQUIREMENTS\n\n**Feats** Craft Magic Arms and Armor\n")
+        rec = option_record("u::adv", section("Advancing", "Weapon Special Abilities", content))
+        assert rec.summary.startswith("Once per round, when the wielder damages")
+        content = ("# Adaptive\n\n**Price** +1,000 gp\n\nDESCRIPTION\n\n**Requirement**: This ability can only be "
+                   "placed on composite bows.\n\nAn adaptive bow responds to the strength of its wielder, acting as a "
+                   "bow with a strength rating equal to its wielder's Strength bonus.\n\nCONSTRUCTION REQUIREMENTS\n")
+        rec = option_record("u::ada", section("Adaptive", "Weapon Special Abilities", content))
+        assert rec.summary.startswith("An adaptive bow responds")
+
+    def test_trait_summary_is_the_benefit(self):
+        content = ("# Accelerated Drinker\n\nYou know how to drink a potion efficiently.\n\n**Benefit**: You may drink "
+                   "a potion as a move action instead of a standard action as long as you start your turn with the "
+                   "potion in your hand.\n")
+        rec = option_record("u::t", section("Accelerated Drinker", "Traits", content,
+                                            url="https://www.d20pfsrd.com/traits/combat-traits/accelerated-drinker/"))
+        assert rec.summary.startswith("You may drink a potion as a move action")
 
     def test_monster_feats_are_not_options(self):
         assert option_record("u::m", section("Awesome Blow", "Feats", FEAT,
@@ -208,3 +244,43 @@ class TestMetadataAndRows:
     def test_normalize_name(self):
         assert normalize_name("Sniper’s Eye (Ex)") == "sniper's eye"
         assert normalize_name("Point-Blank Shot") == "point blank shot"
+
+
+class FakeEmbedder:
+    def __init__(self, name="model-a"):
+        self.name = name
+
+    def documents(self, texts):
+        return [[1.0, 0.0] for _ in texts]
+
+
+class TestRebuildRecords:
+    SECTIONS = {"u::f": section("Expert Sniper", "Feats", FEAT), "u::s": section("Abeyance", "Spells", SPELL)}
+
+    @pytest.fixture
+    def built(self, tmp_path):
+        index = OptionsIndex(persist_dir=tmp_path, embedder=FakeEmbedder())
+        index.build(self.SECTIONS, verbose=False)
+        return index
+
+    def test_rewrites_records_when_the_options_match(self, built):
+        changed = {**self.SECTIONS, "u::f": section("Expert Sniper", "Feats", FEAT.replace("by 10", "by 15"))}
+        assert built.rebuild_records(changed) == {"options": 2}
+        stored = json.loads(built.records_path.read_text(encoding="utf-8"))
+        assert stored["records"]["u::f"]["summary"].endswith("by 15.")
+
+    def test_refuses_another_embedder(self, built, tmp_path):
+        before = built.records_path.read_bytes()
+        with pytest.raises(RuntimeError, match="built with model-a, not model-b"):
+            OptionsIndex(persist_dir=tmp_path, embedder=FakeEmbedder("model-b")).rebuild_records(self.SECTIONS)
+        assert built.records_path.read_bytes() == before
+
+    def test_refuses_added_or_removed_options(self, built):
+        before = built.records_path.read_bytes()
+        with pytest.raises(RuntimeError, match="1 not embedded, 1 gone"):
+            built.rebuild_records({"u::f": self.SECTIONS["u::f"], "u::new": self.SECTIONS["u::s"]})
+        assert built.records_path.read_bytes() == before
+
+    def test_refuses_without_a_collection(self, tmp_path):
+        with pytest.raises(RuntimeError, match="no options collection"):
+            OptionsIndex(persist_dir=tmp_path, embedder=FakeEmbedder()).rebuild_records(self.SECTIONS)

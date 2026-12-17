@@ -477,6 +477,18 @@ class TestBuildEndpoint:
         assert build_client.calls["level"] == 8 and build_client.calls["options"] == "index"
         assert build_client.usage_log.summary(days=1)[0]["mode"] == "build"
 
+    def test_build_has_its_own_conversation_cap(self, build_client):
+        limits = build_client.app.state.guardrails.limits
+        limits.max_conversation_chars, limits.max_build_conversation_chars = 100, 300
+
+        def status(path, chars):
+            conv = {"messages": [{"role": "user", "content": "y" * chars}], "sources": []}
+            return build_client.post(path, json={"question": "q", "conversation": conv}).status_code
+
+        assert status("/api/build", 200) == 200
+        assert status("/api/build", 400) == 413
+        assert status("/api/cite", 200) == 413
+
     def test_build_goes_through_the_judge_guardrails(self, build_client):
         assert build_client.post("/api/build", json={"question": "q", "model": "opus"}).status_code == 400
         assert build_client.post("/api/build", json={"question": "q", "level": 25}).status_code == 422

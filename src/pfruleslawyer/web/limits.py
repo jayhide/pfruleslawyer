@@ -10,6 +10,9 @@ when unset, so local development and the tests behave as before:
 - ``PFRULES_MAX_CONVERSATION_MESSAGES`` / ``PFRULES_MAX_CONVERSATION_CHARS``:
   caps on a follow-up's history (defaults 60 messages, 400,000 chars, about
   100k tokens). The history is replayed as input tokens on every follow-up.
+- ``PFRULES_MAX_BUILD_CONVERSATION_CHARS``: the character cap for builder
+  follow-ups instead (default 800,000): one build reads up to 60 options and
+  its history alone can come close to 400,000.
 - ``PFRULES_RATE_PER_MINUTE`` / ``PFRULES_RATE_PER_HOUR``: judge requests
   (ruling, cite) one user may make. ``PFRULES_LOOKUP_RATE_PER_MINUTE`` is the
   same for lookups, which make no model call.
@@ -20,7 +23,7 @@ when unset, so local development and the tests behave as before:
 - ``PFRULES_ALLOW_VERBOSE``: set to ``0`` to ignore the client's ``verbose``
   flag (it only writes to the server log).
 - ``PFRULES_MAX_BODY_BYTES``: the largest request body an ``/api/`` write may
-  declare (default 2,000,000; a conversation at the 400,000-char cap fits).
+  declare (default 2,000,000; a conversation at either character cap fits).
   Checked from ``Content-Length`` before the body is read: the other caps run
   only after the whole body has been parsed into memory, and neither uvicorn
   nor Cloudflare (100MB) limits it otherwise.
@@ -66,6 +69,7 @@ class ServerLimits:
     allowed_models: tuple[str, ...] = tuple(MODEL_IDS)
     max_conversation_messages: int = 60
     max_conversation_chars: int = 400_000
+    max_build_conversation_chars: int = 800_000
     rate_per_minute: int = 0          # 0 = unlimited
     rate_per_hour: int = 0
     lookup_rate_per_minute: int = 0
@@ -85,6 +89,8 @@ class ServerLimits:
             allowed_models=models,
             max_conversation_messages=_env_int("PFRULES_MAX_CONVERSATION_MESSAGES", cls.max_conversation_messages),
             max_conversation_chars=_env_int("PFRULES_MAX_CONVERSATION_CHARS", cls.max_conversation_chars),
+            max_build_conversation_chars=_env_int("PFRULES_MAX_BUILD_CONVERSATION_CHARS",
+                                                  cls.max_build_conversation_chars),
             rate_per_minute=_env_int("PFRULES_RATE_PER_MINUTE", 0),
             rate_per_hour=_env_int("PFRULES_RATE_PER_HOUR", 0),
             lookup_rate_per_minute=_env_int("PFRULES_LOOKUP_RATE_PER_MINUTE", 0),
@@ -151,8 +157,11 @@ class Guardrails:
                 detail=f"Model '{model}' is not available here; choose one of: {', '.join(self.limits.allowed_models)}",
             )
 
-    def check_conversation(self, conversation) -> None:
-        """Reject a follow-up history too large to replay cheaply."""
+    def check_conversation(self, conversation, max_chars: int | None = None) -> None:
+        """Reject a follow-up history too large to replay cheaply.
+
+        `max_chars` replaces the general character cap (the builder has its own).
+        """
         if conversation is None:
             return
         messages = conversation.messages
@@ -162,7 +171,7 @@ class Guardrails:
                 detail=f"This conversation is too long to continue ({len(messages)} turns); start a new question",
             )
         size = conversation_chars(messages)
-        if size > self.limits.max_conversation_chars:
+        if size > (self.limits.max_conversation_chars if max_chars is None else max_chars):
             raise HTTPException(
                 status_code=413,
                 detail="This conversation is too large to continue; start a new question",

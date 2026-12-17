@@ -246,14 +246,64 @@ def archetype_summary(content: str) -> str:
     return "\n".join(out)
 
 
-def first_sentence(text: str, max_chars: int = 160) -> str:
-    """One-line summary: the first sentence of the effect text, capped."""
+def first_sentence(text: str, max_chars: int = 160, min_chars: int = 0) -> str:
+    """The first sentence of `text`, capped at `max_chars`.
+
+    With `min_chars`, further sentences are added while the result is shorter
+    than that: "Choose one type of weapon." alone says nothing about Weapon
+    Focus, so the sentence after it is kept too.
+    """
     text = re.sub(r'\s+', ' ', text).strip()
-    m = re.match(r'(.+?[.!?])(\s|$)', text)
-    s = m.group(1) if m else text
-    if len(s) > max_chars:
-        s = s[:max_chars - 1].rsplit(' ', 1)[0] + '…'
-    return s
+    out = ""
+    rest = text
+    while rest:
+        m = re.match(r'(.+?[.!?])(?:\s+|$)(.*)', rest, re.S)
+        sentence, rest = (m.group(1), m.group(2)) if m else (rest, "")
+        out = f"{out} {sentence}".strip()
+        if len(out) >= min_chars:
+            break
+    if len(out) > max_chars:
+        out = out[:max_chars - 1].rsplit(' ', 1)[0] + '…'
+    return out
+
+
+SUMMARY_MIN_CHARS = 60
+
+# "This ability can only be placed on melee weapons." / "Requirement: This
+# special ability can be placed only on composite bows." open many weapon and
+# armor special abilities and say nothing about what the ability does.
+_PLACEMENT_RE = re.compile(
+    r"^(?:(?:Requirements?|Restrictions?):?\s+)?(?:This|The [\w'’ -]{1,40}?) (?:special )?(?:weapon |armor )?"
+    r"(?:ability|property|enhancement) (?:can|may|cannot|can't) (?:only )?be (?:placed|added|put|applied)\b[^.]*\.\s*"
+    r"(?:Only [^.]*\.\s*)?", re.I)
+
+
+def summary_text(category: str, content: str, effect: str) -> str:
+    """The one line the builder browses: what the option does.
+
+    Leads with the Benefit for feats, class options and traits, because the
+    effect text's first sentence is usually the flavor line ("Your quick
+    ranged attacks make you difficult to locate" says nothing about Expert
+    Sniper's -10). Items skip the "can only be placed on..." restriction that
+    opens many weapon and armor special abilities. Everything else, and any
+    option without a Benefit field, gets the effect text's opening sentence(s).
+    """
+    if category == "Feats" or category in CLASS_OPTION_CATEGORIES or category == "Traits":
+        field = bold_field(content, *_BENEFIT_NAMES)
+        if not field and category == "Traits":
+            field = bold_field(content, r'Drawbacks?')
+        if field:
+            return first_sentence(clean(field), min_chars=SUMMARY_MIN_CHARS)
+    text = effect
+    if category in ITEM_SUBKINDS or category == "Wondrous Items":
+        text = text.strip()
+        while True:
+            stripped = _PLACEMENT_RE.sub('', text, count=1)
+            if stripped == text:
+                break
+            text = stripped
+        text = text or effect
+    return first_sentence(text, min_chars=SUMMARY_MIN_CHARS)
 
 
 def spell_levels(content: str) -> dict[str, int]:
@@ -513,7 +563,7 @@ def option_record(uid: str, section: dict) -> OptionRecord | None:
                 min(pf["class_levels"].values()) if pf.get("class_levels") else None)
 
     rec.effect = effect_text(category, title, content)
-    rec.summary = first_sentence(rec.effect)
+    rec.summary = summary_text(category, content, rec.effect)
     return rec
 
 

@@ -43,7 +43,12 @@ EMBED_BATCH = 64
 # Kinds that belong to one class; feats, traits, races and items are open to all.
 CLASS_BOUND_KINDS = {"spell", "archetype", "class_option", "class_feature"}
 
-SEARCH_DEFAULT_N = 15
+# Rows per search_options call. 15 was the first default; a row is about 150
+# characters, and on the 2026-10-27 review the options a survey needed often
+# sat at ranks 15-40 (Combat Reflexes at 69 for "extra attacks of opportunity
+# with a reach weapon"), while a reranker over the pool was a wash. Twice the
+# rows per call is the cheap half of the fix.
+SEARCH_DEFAULT_N = 30
 SEARCH_MAX_N = 40
 # Passages fetched per requested option before collapsing to parents.
 PASSAGES_PER_RESULT = 6
@@ -338,9 +343,8 @@ class OptionsIndex:
 
     # -- build -------------------------------------------------------------
 
-    def build(self, sections: dict[str, dict] | None = None, batch_size: int = 200,
-              verbose: bool = True) -> dict:
-        """Rebuild the options collection and options.json from the section store."""
+    def _records_from_sections(self, sections: dict[str, dict] | None) -> dict[str, dict]:
+        """Option records (with effect text) for every option section, feat graph included."""
         if sections is None:
             with open(self.persist_dir / SECTIONS_FILENAME, encoding="utf-8") as f:
                 sections = json.load(f)
@@ -355,6 +359,61 @@ class OptionsIndex:
             if r["kind"] == "feat" and r.get("subkind") == "racial" and not r.get("race"):
                 r["race"] = _racial_feat_race(r, races)
         build_feat_graph(records)
+        return records
+
+    def _write_records(self, records: dict[str, dict]) -> None:
+        # Effect text is kept out of options.json; it is re-derivable and large.
+        stored = {uid: {k: v for k, v in r.items() if k != "effect"} for uid, r in records.items()}
+        with open(self.records_path, "w", encoding="utf-8") as f:
+            json.dump({"version": OPTIONS_VERSION, "embedder": self.embedder.name, "records": stored},
+                      f, ensure_ascii=False)
+        self._records = stored
+        self._by_name = None
+
+    def _embedded_option_ids(self) -> set[str]:
+        """Ids of the options in the collection, checked to come from this embedder."""
+        # Not `self.collection`: that would create a missing collection.
+        try:
+            collection = self._ensure_client().get_collection(OPTIONS_COLLECTION, embedding_function=None)
+        except Exception as e:
+            raise RuntimeError("no options collection; run `pfrules-vectordb --build-options`.") from e
+        built_with = {(collection.metadata or {}).get("embedder")}
+        if self.records_path.exists():
+            with open(self.records_path, encoding="utf-8") as f:
+                built_with.add(json.load(f).get("embedder"))
+        other = built_with - {None, self.embedder.name}
+        if other:
+            raise RuntimeError(
+                f"options index was built with {', '.join(sorted(other))}, not {self.embedder.name}; "
+                f"run `pfrules-vectordb --build-options`.")
+        # Passage ids are "<option id>::o<i>".
+        return {pid.rpartition("::o")[0] for pid in collection.get(include=[])["ids"]}
+
+    def rebuild_records(self, sections: dict[str, dict] | None = None) -> dict:
+        """Rewrite options.json from the section store without re-embedding.
+
+        For changes to the row summary, prerequisite parsing or the feat graph,
+        which live only in options.json. The collection's embeddings and filter
+        metadata are untouched, so a change to the effect text or to a facet
+        still needs `build()`. A few seconds, no GPU.
+
+        Raises RuntimeError, leaving options.json alone, when the collection was
+        embedded with another model or holds a different set of options.
+        """
+        embedded = self._embedded_option_ids()
+        records = self._records_from_sections(sections)
+        added, removed = len(records.keys() - embedded), len(embedded - records.keys())
+        if added or removed:
+            raise RuntimeError(
+                f"the sections no longer match the embedded options ({added} not embedded, {removed} gone); "
+                f"run `pfrules-vectordb --build-options`.")
+        self._write_records(records)
+        return {"options": len(records)}
+
+    def build(self, sections: dict[str, dict] | None = None, batch_size: int = 200,
+              verbose: bool = True) -> dict:
+        """Rebuild the options collection and options.json from the section store."""
+        records = self._records_from_sections(sections)
 
         client = self._ensure_client()
         try:
@@ -383,13 +442,7 @@ class OptionsIndex:
         if verbose:
             print(file=sys.stderr)
 
-        # Effect text is kept out of options.json; it is re-derivable and large.
-        stored = {uid: {k: v for k, v in r.items() if k != "effect"} for uid, r in records.items()}
-        with open(self.records_path, "w", encoding="utf-8") as f:
-            json.dump({"version": OPTIONS_VERSION, "embedder": self.embedder.name, "records": stored},
-                      f, ensure_ascii=False)
-        self._records = stored
-        self._by_name = None
+        self._write_records(records)
         counts: dict[str, int] = {}
         for r in records.values():
             counts[r["kind"]] = counts.get(r["kind"], 0) + 1

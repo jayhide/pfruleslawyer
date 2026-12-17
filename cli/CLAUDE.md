@@ -51,6 +51,7 @@ Manage the vector search index:
 poetry run pfrules-vectordb --build      # build/rebuild index
 poetry run pfrules-vectordb --rebuild-indices  # rebuild lemmatized indices only (after lemmatizer changes)
 poetry run pfrules-vectordb --build-options    # rebuild only the character options index (--build does both)
+poetry run pfrules-vectordb --rebuild-option-records  # rewrite options.json (row summaries, prerequisites, feat graph) without re-embedding, ~6s
 poetry run pfrules-vectordb --options "reduce the stealth penalty for sniping" --kind feat --class slayer --max-level 6
 poetry run pfrules-vectordb -q "grapple" # query
 poetry run pfrules-vectordb -q "grapple" --reranker jev  # query with a specific reranker
@@ -122,7 +123,7 @@ poetry run pfrules-builder-bench                        # recall mode: raw optio
 poetry run pfrules-builder-bench --mode build --workers 5 --save bench/builder.json  # the builder itself (~$6, ~7 min with 5 workers)
 poetry run pfrules-builder-bench --mode build --id sniper -v  # one goal, print the answer
 ```
-`recall` runs `OptionsIndex.search()` with the goal as one query (top 40) and again once per option kind (top 15 each) and reports how many `expect` titles each reached, plus any `avoid` title in the single query's top 40. It measures the embedder and the facets; the builder decomposes the goal into mechanics first, so its own recall is higher. `build` runs `build_character()` per goal and grades it without a model call: survey recall is the share of `expect` titles among the sources the answer cites, `avoid` titles cited are listed, and each proposed build goes through `check_build_legality()`. The summary gives total recall, builds proposed, illegal feat placements, cost and mean seconds per goal; `--save` keeps every answer, its parsed builds and the titles of everything read.
+`recall` runs `OptionsIndex.search()` with the goal as one query (top 40) and again once per option kind (top `SEARCH_DEFAULT_N`, 30, each: what one `search_options` call shows the builder) and reports how many `expect` titles each reached, plus any `avoid` title in the single query's top 40. It measures the embedder and the facets; the builder decomposes the goal into mechanics first, so its own recall is higher. `build` runs `build_character()` per goal and grades it without a model call: survey recall is the share of `expect` titles among the sources the answer cites, `avoid` titles cited are listed, and each proposed build goes through `check_build_legality()`. The summary gives total recall, builds proposed, illegal feat placements, cost and mean seconds per goal; `--save` keeps every answer, its parsed builds and the titles of everything read.
 
 ### pfrules-db
 Query the HTML cache database:

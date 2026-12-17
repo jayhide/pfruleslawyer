@@ -1,6 +1,6 @@
 # Character-builder assistant: implementation plan
 
-Written 2026-10-27. Status: built the same day, steps 1-7 (section 6 records what was built and measured); step 8 open.
+Written 2026-10-27. Status: built the same day, steps 1-7 (section 6 records what was built and measured, and the review of the search path that followed); step 8 open.
 
 The idea: Pathfinder 1e has more character options than anyone can browse by
 hand (the index alone holds 3,279 feats, 2,686 spells, 1,283 archetypes, 1,668
@@ -372,11 +372,55 @@ line ("Your quick ranged attacks make you difficult to locate" for Expert
 Sniper) rather than the benefit, so rows alone say little about what a feat
 does; Sonnet compensates by reading pages.
 
+**Review of the search path (2026-10-27, later the same day).** Neither Jev
+nor Haiku touches `search_options`: it is a bare bge-large query against
+Chroma collapsed to the best passage per option. Jev reaches the builder only
+through `search_rules`. Three findings, measured against the budget-20 run:
+
+- 21 of its 23 missed options were never delivered to the model at all (only
+  Hunter and Bloodrage were read and left out), so surfacing, not judgment,
+  is the bottleneck.
+- At 15 rows the bi-encoder alone missed plain cases: Combat Reflexes sat at
+  rank 69 for "extra attacks of opportunity with a reach weapon", Spell Focus
+  at 50 among feats for "make enemies fail saving throws against my spells".
+  Reranking a 100-option pool with ms-marco or bge-reranker-large was a wash
+  (Combat Reflexes 69 to 2 or 12, Enforcer 12 to 1, but Combat Patrol 14 to
+  44 or 58 and Superior Summoning 7 to 50), so no reranker was added. The
+  wider pool itself was what helped.
+- Rows said little: the summary was the effect text's first sentence, the
+  flavor line for feats ("Choose a school of magic." for Spell Focus; "This
+  special ability can be placed only on ranged weapons." for every weapon
+  property).
+
+Two fixes, both free: the row summary now leads with the Benefit (items skip
+the placement sentence; `pfrules-vectordb --rebuild-option-records` rewrites
+`options.json` in 6 seconds without re-embedding; 5,594 of 16,435 summaries
+changed), and `search_options` returns 30 rows by default instead of 15.
+Raw per-kind recall went from 0.50 to 0.57 (the goal-only figure is top 40
+either way and stayed at 0.40). The builder on the three goals whose misses
+looked like surfacing failures, one run each, Sonnet:
+
+| Goal | Survey before | Survey after | Cost before/after | Time before/after |
+|---|---|---|---|---|
+| reach-fighter | 5/6 (missed Enlarge Person) | 5/6 (same) | $0.27 / $0.25 | 67s / 60s |
+| intimidate | 5/6 (missed Shatter Defenses) | 6/6 | $0.24 / $0.31 | 78s / 89s |
+| gunslinger | 3/5 (missed Deadly Aim, Amateur Gunslinger) | 5/5 | $0.36 / $0.41 | 96s / 101s |
+
+16/17 against 13/17 for the same three goals before, at about 10% more cost
+from the larger tool results (cache writes 53-85k tokens against 41-73k).
+Single runs are noisy; the full twenty-goal run has not been repeated
+(`bench/builder-build-n30-benefit.json` holds these three). Still open from
+the review: a mechanic-level recall benchmark (effect-phrased queries, which
+is what the model sends, rather than goals), under which an embedder, a
+lexical lane or a reranker could be judged; and the core races' standard
+racial traits, which are one record per race, so the human Skilled trait
+cannot be found by effect (the benchmark's `--check` passes it only because a
+kitsune alternate trait shares the name).
+
 **Next: Haiku browses, Sonnet builds (proposed 2026-10-27, not started).**
 Sonnet as the whole builder costs about $0.30 per goal, five to ten times a
 cite-mode answer. Proposed split:
-1. Rows lead with what the option does: the summary becomes the Benefit's
-   first sentence (flavor line as fallback). Free, and it helps any browser.
+1. Done (see the review above): rows lead with the Benefit.
 2. Haiku decomposes the goal and runs `search_options` per mechanic and kind,
    returning a shortlist of 30-50 option names with a reason each. Its
    context holds rows only.

@@ -27,14 +27,14 @@ from pathlib import Path
 import yaml
 from dotenv import load_dotenv
 
-from pfruleslawyer.search.options import OptionsIndex, normalize_name, _strip_paren
+from pfruleslawyer.search.options import SEARCH_DEFAULT_N, OptionsIndex, normalize_name, _strip_paren
 
 DEFAULT_GOALS = Path(__file__).parent.parent / "config" / "builder_benchmark.yaml"
 
 # Kinds searched one by one in the recall mode's second pass.
 RECALL_KINDS = ["feat", "spell", "archetype", "class_option", "class_feature", "trait", "racial_trait", "item"]
 RECALL_N_GOAL = 40
-RECALL_N_KIND = 15
+RECALL_N_KIND = SEARCH_DEFAULT_N  # what one search_options call shows the builder
 
 
 def load_goals(path: Path) -> list[dict]:
