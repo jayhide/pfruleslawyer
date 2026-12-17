@@ -11,6 +11,7 @@ Fast unit tests that don't require external resources (database, vector store, A
 - `test_passages.py` - Tests for `split_into_passages()` (heading boundaries, forward merging, size limits)
 - `test_splitter.py` - Tests for deterministic manifest splitting and extractor end-heading/id matching
 - `test_link_tables.py` - Tests for compact delivery of link-heavy reference sections
+- `test_resolve_link.py` - Tests for `resolve_link()` (old-style fragments, moved and repeated-segment URLs, core class links served by the unchained page, section lists) and how `follow_link` results and errors are rendered for the judge
 - `test_reranker.py` - Tests for reranker module (LLM, Jev, and cross-encoder)
 - `test_rules_lawyer_dedup.py` - Tests for search result deduplication
 - `test_citations.py` - Tests for source numbering (`SourceRegistry`), `[Sn]` marker parsing, citation resolution and d20pfsrd deep-link anchors

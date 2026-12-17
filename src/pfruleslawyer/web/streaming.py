@@ -21,6 +21,7 @@ from pfruleslawyer.rag import (
     tool_limit_results,
     format_context,
     format_followed_section,
+    format_link_error,
     execute_search,
     extract_citations,
     source_from_result,
@@ -408,11 +409,7 @@ async def stream_rules_question(
                 log_follow_link_result(result, verbose=verbose)
 
                 if "error" in result:
-                    content = f"Error: {result['error']}"
-                    if "available_sections" in result:
-                        content += (
-                            f"\nAvailable sections: {', '.join(result['available_sections'])}"
-                        )
+                    content = format_link_error(result)
                     yield {
                         "event": "tool_result",
                         "data": {"tool": "follow_link", "found": False},

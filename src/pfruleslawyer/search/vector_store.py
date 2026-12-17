@@ -119,6 +119,44 @@ def normalize_url(url: str) -> tuple[str, str | None]:
     return base, fragment
 
 
+def anchor_key(anchor: str) -> str:
+    """Comparison key for an anchor id, link fragment or heading text.
+
+    Links use the site's old fragment style and pages its current one, so
+    'TOC-Dexterity-Dex-', 'dexterity_dex' and 'Dexterity (Dex)' must all
+    compare equal: the TOC prefix goes, and every run of other characters
+    than letters and digits becomes one underscore, with none at the ends.
+    """
+    text = re.sub(r'^\d*toc[-_]', '', anchor.lower())
+    return re.sub(r'[^a-z0-9]+', '_', text).strip('_')
+
+
+# Old locations that links in the rules text still use -> where the page is now.
+MOVED_URL_PARTS = (
+    ("/alternative-rule-systems/occult-adventures/", "/alternative-rule-systems/paizo-rules-systems/occult-adventures/"),
+    ("/rules-for-monsters/creature-types/universal-monster-rules/", "/rules-for-monsters/universal-monster-rules/"),
+    ("/classes/base-classes/summoner-unchained/", "/classes/unchained-classes/summoner-unchained/"),
+    ("/paizo---", "/paizo-"),
+)
+
+# Only the unchained versions of these classes are indexed. A link to the core
+# class page is answered from the unchained page, with a note saying so.
+_CLASSES = "https://www.d20pfsrd.com/classes/"
+UNCHAINED_PAGES = {
+    f"{_CLASSES}core-classes/barbarian/": f"{_CLASSES}unchained-classes/barbarian-unchained/",
+    f"{_CLASSES}core-classes/monk/": f"{_CLASSES}unchained-classes/monk-unchained/",
+    f"{_CLASSES}core-classes/rogue/": f"{_CLASSES}unchained-classes/rogue-unchained/",
+    f"{_CLASSES}base-classes/summoner/": f"{_CLASSES}unchained-classes/summoner-unchained/",
+}
+UNCHAINED_NOTE = (
+    "The linked page is the original (chained) version of this class, which is not in the database. "
+    "The sections given here are from the unchained version, whose rules can differ."
+)
+
+# Sections of a page listed for the judge when a link does not name one
+MAX_LISTED_SECTIONS = 40
+
+
 def extract_headings_from_content(content: str) -> list[tuple[str, str | None]]:
     """Extract all headings from markdown content with their anchor IDs.
 
@@ -689,72 +727,102 @@ class RulesVectorStore:
             url: Full URL, optionally with fragment (e.g., #TOC-Something)
 
         Returns:
-            Dict with section data including 'content', or error dict with 'error' key
+            Dict with section data including 'content', or error dict with 'error' key.
+            Either may carry a 'note' (the unchained page stands in for a core
+            class); a link without a fragment to a page of several sections
+            returns the first and names the rest in 'other_sections'.
         """
         self._load_keyword_index()
 
         base_url, fragment = normalize_url(url)
 
-        # Check if we have this URL in our index
-        if base_url not in self._url_index:
-            # Try without trailing slash, then with a duplicated path
-            # segment collapsed (old site links like
-            # /wondrous-items/wondrous-items/e-g/feather-token)
-            alt_url = base_url.rstrip("/")
-            collapsed = re.sub(r'/([^/]+)/\1/', r'/\1/', alt_url) + "/"
-            for candidate in (alt_url + "/", alt_url, collapsed, collapsed.rstrip("/")):
-                if candidate in self._url_index:
-                    base_url = candidate
-                    break
-            else:
-                return {"error": "URL not in database", "url": url}
-
-        section_ids = self._url_index.get(base_url, [])
+        base_url, note = self._resolve_page(base_url)
+        section_ids = self._url_index.get(base_url, []) if base_url else []
         if not section_ids:
             return {"error": "URL not in database", "url": url}
 
-        # If no fragment, return the first section for this URL
+        def found(unique_id: str) -> dict:
+            result = self._get_section_result(unique_id)
+            if note:
+                result["note"] = note
+            return result
+
+        # If no fragment, return the first section for this URL and name the rest
         if not fragment:
-            unique_id = section_ids[0]
-            return self._get_section_result(unique_id)
+            result = found(section_ids[0])
+            if len(section_ids) > 1:
+                result["other_sections"] = self._list_sections(base_url, section_ids[1:])
+            return result
 
-        # Try direct anchor ID lookup first (most reliable)
+        # Exact anchor id first, then the same id or heading in another spelling
         anchor_map = self._anchor_id_index.get(base_url, {})
-
-        # Try exact match on anchor ID
         if fragment in anchor_map:
-            return self._get_section_result(anchor_map[fragment])
+            return found(anchor_map[fragment])
 
-        # Try normalized fragment: strip TOC- prefix, convert to lowercase with underscores
-        normalized_fragment = fragment
-        if normalized_fragment.upper().startswith("TOC-"):
-            normalized_fragment = normalized_fragment[4:]
-        normalized_fragment = normalized_fragment.lower().replace("-", "_")
-
-        if normalized_fragment in anchor_map:
-            return self._get_section_result(anchor_map[normalized_fragment])
-
-        # Fallback: Convert fragment to heading text and look up
-        heading_text = fragment_to_heading_text(fragment)
         heading_map = self._heading_to_section.get(base_url, {})
-
-        # Try exact match first
-        if heading_text in heading_map:
-            unique_id = heading_map[heading_text]
-            return self._get_section_result(unique_id)
+        by_key: dict[str, str] = {}
+        for name, uid in [*anchor_map.items(), *heading_map.items()]:
+            by_key.setdefault(anchor_key(name), uid)
+        key = anchor_key(fragment)
+        # "Material-Plane1" is the site's suffix for a repeated heading
+        for candidate in (key, re.sub(r'(?<=[a-z])\d+$', '', key)):
+            if candidate and candidate in by_key:
+                return found(by_key[candidate])
 
         # Try partial/fuzzy match - find heading containing the fragment text
-        for heading, uid in heading_map.items():
-            if heading_text in heading or heading in heading_text:
-                return self._get_section_result(uid)
+        heading_text = fragment_to_heading_text(fragment)
+        if heading_text:
+            for heading, uid in heading_map.items():
+                if heading_text in heading or heading in heading_text:
+                    return found(uid)
 
-        # Fragment not found - return first section with a note
-        return {
+        result = {
             "error": "Fragment not found",
             "url": url,
             "fragment": fragment,
-            "available_sections": [self._section_metadata[sid]["title"] for sid in section_ids[:5]]
+            "available_sections": self._list_sections(base_url, section_ids),
         }
+        if note:
+            result["note"] = note
+        return result
+
+    def _resolve_page(self, base_url: str) -> tuple[str | None, str | None]:
+        """The indexed page a link's base URL means, and a note for the judge.
+
+        Tries the URL itself, then its current location if the page moved,
+        then with a repeated path segment collapsed (old site links like
+        /wondrous-items/wondrous-items/ or /ability-scores/ability-scores/),
+        then the unchained page for a core class that is not indexed.
+        Returns (None, None) when the page is not in the database.
+        """
+        moved = base_url
+        for old, new in MOVED_URL_PARTS:
+            moved = moved.replace(old, new)
+        collapsed = re.sub(r'/([^/]+)/\1/', r'/\1/', moved)
+        for candidate in (base_url, moved, collapsed):
+            if candidate in self._url_index:
+                return candidate, None
+        unchained = UNCHAINED_PAGES.get(collapsed)
+        if unchained in self._url_index:
+            return unchained, UNCHAINED_NOTE
+        return None, None
+
+    def _list_sections(self, base_url: str, section_ids: list[str]) -> list[str]:
+        """Sections as "Title (url#anchor)" lines the judge can follow.
+
+        The URL is left off when its anchor does not lead back to the section.
+        """
+        anchor_map = self._anchor_id_index.get(base_url, {})
+        listed = []
+        for uid in section_ids[:MAX_LISTED_SECTIONS]:
+            metadata = self._section_metadata[uid]
+            match = re.search(r'\{#([^}]+)\}\s*$', metadata["anchor_heading"])
+            anchor = match.group(1) if match else next((a for a, owner in anchor_map.items() if owner == uid), None)
+            linked = anchor is not None and anchor_map.get(anchor) == uid
+            listed.append(f"{metadata['title']} ({base_url}#{anchor})" if linked else metadata["title"])
+        if len(section_ids) > MAX_LISTED_SECTIONS:
+            listed.append(f"... and {len(section_ids) - MAX_LISTED_SECTIONS} more")
+        return listed
 
     def section_content(self, unique_id: str) -> str | None:
         """The markdown text of a section by unique id, or None if unknown."""

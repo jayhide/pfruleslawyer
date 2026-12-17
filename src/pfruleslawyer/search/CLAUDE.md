@@ -165,6 +165,16 @@ During `--build`, lemmatized indices are precomputed and saved to `data/vectordb
 
 Titles and subheadings are names. When a longer name matches the query, shorter names that occur only inside it get no credit for that occurrence: "Freedom" and "Movement" inside "Freedom of Movement", "Shield" inside "Shield Other", "Armor" inside "Medium Armor". Without this, the spell Freedom scored the same full title boost as Freedom of Movement, and two "Movement" sections stacked title, subheading, and keyword boosts to outrank both the spell and the terrain rules. A separate occurrence still counts ("Does Shield stack with Shield Other?" matches both spells), and keywords are topic tags rather than names, so they are exempt. Implemented in `_find_exact_matches()` from the character spans of the matched n-grams: a name is credited only when one of its spans is not covered by a longer matched name's span. Title-only sections whose only match was subsumed end with a zero score and drop out of retrieval.
 
+## Following Links
+
+`resolve_link(url)` turns a link in the rules text into a section (the judge's `follow_link`). Links use the site's old URLs, pages their current ones, so both halves are normalized:
+
+- **Page** (`_resolve_page()`): the URL itself, then its current location (`MOVED_URL_PARTS`: Occult Adventures, universal monster rules, `paizo---` folders), then with a repeated path segment collapsed (`/ability-scores/ability-scores/`), then, for core barbarian, monk, rogue and summoner, the unchained page (`UNCHAINED_PAGES`) with a `note` telling the judge which version it got.
+- **Fragment**: the exact anchor id, then `anchor_key()` equality against the page's anchor ids and headings (`TOC-Dexterity-Dex-`, `dexterity_dex` and "Dexterity (Dex)" share a key; a digit glued to the last word, as in `Material-Plane1`, is dropped if needed), then the old substring match.
+- A link with no fragment to a page of several sections returns the first and names the rest in `other_sections`; an unknown fragment returns an error with `available_sections`. Both list up to `MAX_LISTED_SECTIONS` (40) as "Title (url#anchor)".
+
+`rag.format_followed_section()` and `rag.format_link_error()` render these for the judge; notes and lists stay out of the section's `content`, so cite mode cannot quote them. Measured 2026-12-17 over the 54,012 absolute d20pfsrd links in embedded sections: failures went from 15,061 (28%) to 4,286 (8%). Most of the rest are pages that are not indexed (planes, poisons, diseases, familiars, adventuring gear). Page-relative links (`#burn_ex`) still do not resolve.
+
 ## Title Disambiguation
 
 Titles that match common words can cause false positives (e.g., "Medium" archetype matching "medium armor" queries). The `disambiguation_rules` config section defines negative contexts that suppress title matches:

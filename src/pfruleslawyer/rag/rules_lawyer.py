@@ -556,8 +556,26 @@ def format_followed_section(result: dict, registry: SourceRegistry | None = None
     prefix = "###"
     if registry is not None:
         prefix = f"# SOURCE {registry.register(result)}:"
-    return format_section_for_judge(result['title'], result['source_name'], result['content'],
+    text = format_section_for_judge(result['title'], result['source_name'], result['content'],
                                     heading_prefix=prefix)
+    # Kept outside the section body: none of this is rules text to quote
+    if result.get("note"):
+        text = f"*Note: {result['note']}*\n\n{text}"
+    if result.get("other_sections"):
+        text += ("\n\n---\n\n*The link names a page of several sections; the one above is only the first. "
+                 "To read another, follow its link or search for its title:*\n"
+                 + "\n".join(f"- {s}" for s in result["other_sections"]))
+    return text
+
+
+def format_link_error(result: dict) -> str:
+    """Render a failed follow_link for the judge, with the sections it could read instead."""
+    text = f"Error: {result['error']}"
+    if result.get("note"):
+        text += f"\nNote: {result['note']}"
+    if result.get("available_sections"):
+        text += "\nAvailable sections:\n" + "\n".join(f"- {s}" for s in result["available_sections"])
+    return text
 
 
 def ask_rules_question(
@@ -830,9 +848,7 @@ def answer_rules_question(
 
                 if "error" in result:
                     print(f"  {Colors.RED}Error: {result['error']}{Colors.RESET}", file=sys.stderr)
-                    content = f"Error: {result['error']}"
-                    if "available_sections" in result:
-                        content += f"\nAvailable sections: {', '.join(result['available_sections'])}"
+                    content = format_link_error(result)
                 else:
                     print(f"  {Colors.YELLOW}-> {result['title']}{Colors.RESET} {Colors.DIM}({result['source_name']}){Colors.RESET}", file=sys.stderr)
                     # Format similar to search results
